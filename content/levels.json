@@ -2318,5 +2318,364 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l8",
+  "title": "Il passato regolare",
+  "lessons": [
+   {
+    "id": "l8-01",
+    "title": "Che cosa ho fatto ieri",
+    "teoria": {
+     "it": "Per parlare di ieri con i verbi regolari, aggiungi «-ed» alla fine: «work» diventa «worked», «call» diventa «called», «help» diventa «helped». Se il verbo finisce già con «e», aggiungi solo «d»: «arrive» diventa «arrived». Con «I» e con tutti gli altri la forma è sempre uguale. «-ed» si legge in tre modi: «worked» finisce con «t», «called» con «d», «wanted» con «id». Esempi: \"I worked yesterday\" è «Ieri ho lavorato», \"I called the doctor\" è «Ho chiamato il dottore».",
+     "en": "For regular verbs, add \"-ed\" to talk about yesterday: \"work\" becomes \"worked\", \"call\" becomes \"called\". If the verb ends in \"e\", add only \"d\": \"arrive\" becomes \"arrived\". It is the same for I, you, he, she, we and they. Say \"-ed\" in three ways: \"worked\" ends with a \"t\" sound, \"called\" with a \"d\" sound, \"wanted\" with an \"id\" sound. Example: \"I called the doctor\"."
+    },
+    "items": [
+     {
+      "id": "l8-01-i-worked-yesterday",
+      "en": "I worked yesterday",
+      "it": "Ieri ho lavorato",
+      "accept": [
+       "I worked yesterday",
+       "Yesterday I worked"
+      ]
+     },
+     {
+      "id": "l8-01-i-called-the-doctor",
+      "en": "I called the doctor",
+      "it": "Ho chiamato il dottore",
+      "accept": [
+       "I called the doctor",
+       "I phoned the doctor"
+      ]
+     },
+     {
+      "id": "l8-01-i-helped-a-patient",
+      "en": "I helped a patient",
+      "it": "Ho aiutato un paziente"
+     },
+     {
+      "id": "l8-01-i-cleaned-the-kitchen",
+      "en": "I cleaned the kitchen",
+      "it": "Ho pulito la cucina"
+     },
+     {
+      "id": "l8-01-i-cooked-dinner",
+      "en": "I cooked dinner",
+      "it": "Ho cucinato la cena",
+      "accept": [
+       "I cooked dinner",
+       "I made dinner"
+      ]
+     },
+     {
+      "id": "l8-01-i-stayed-at-home",
+      "en": "I stayed at home",
+      "it": "Sono rimasta a casa",
+      "accept": [
+       "I stayed at home",
+       "I stayed home"
+      ]
+     },
+     {
+      "id": "l8-01-i-walked-in-the-park",
+      "en": "I walked in the park",
+      "it": "Ho camminato nel parco"
+     },
+     {
+      "id": "l8-01-i-watched-tv",
+      "en": "I watched TV",
+      "it": "Ho guardato la tv",
+      "accept": [
+       "I watched TV",
+       "I watched television"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l8-02",
+    "title": "Lui, lei, noi e loro",
+    "teoria": {
+     "it": "Anche con «he», «she», «we» e «they» il passato non cambia: niente «s» e niente altre forme. «She called» è «Lei ha chiamato», «they arrived» è «sono arrivati». Qualche verbo cambia un po' nello scritto: «stop» diventa «stopped» (la «p» raddoppia) e «study» diventa «studied» (la «y» diventa «ied»). Esempi: \"He helped me\" è «Lui mi ha aiutata», \"We worked together\" è «Abbiamo lavorato insieme».",
+     "en": "In the past, \"he\", \"she\", \"we\" and \"they\" use the same verb as \"I\". There is no \"s\". \"She called\" and \"they arrived\" are right. Some verbs change a little when you write them: \"stop\" becomes \"stopped\" (two \"p\") and \"study\" becomes \"studied\" (\"y\" becomes \"ied\"). Example: \"He helped me\"."
+    },
+    "items": [
+     {
+      "id": "l8-02-she-called-her-sister",
+      "en": "She called her sister",
+      "it": "Lei ha chiamato sua sorella",
+      "accept": [
+       "She called her sister",
+       "She phoned her sister"
+      ]
+     },
+     {
+      "id": "l8-02-he-helped-me",
+      "en": "He helped me",
+      "it": "Lui mi ha aiutata"
+     },
+     {
+      "id": "l8-02-we-worked-together",
+      "en": "We worked together",
+      "it": "Abbiamo lavorato insieme"
+     },
+     {
+      "id": "l8-02-they-arrived-late",
+      "en": "They arrived late",
+      "it": "Sono arrivati tardi"
+     },
+     {
+      "id": "l8-02-she-arrived-at-nine",
+      "en": "She arrived at nine",
+      "it": "Lei è arrivata alle nove",
+      "accept": [
+       "She arrived at nine",
+       "She arrived at 9"
+      ]
+     },
+     {
+      "id": "l8-02-she-studied-english",
+      "en": "She studied English",
+      "it": "Lei ha studiato inglese"
+     },
+     {
+      "id": "l8-02-the-bus-stopped-here",
+      "en": "The bus stopped here",
+      "it": "L'autobus si è fermato qui"
+     },
+     {
+      "id": "l8-02-he-visited-his-mother",
+      "en": "He visited his mother",
+      "it": "Lui è andato a trovare sua madre"
+     }
+    ]
+   },
+   {
+    "id": "l8-03",
+    "title": "Quando è successo",
+    "teoria": {
+     "it": "Per dire quando è successo, metti una parola di tempo. «Yesterday» è «ieri», «last night» è «ieri sera», «last week» è «la settimana scorsa». «Ago» vuol dire «fa» e va dopo il tempo: \"two days ago\" è «due giorni fa», \"an hour ago\" è «un'ora fa». Puoi metterla in fondo alla frase o all'inizio: \"I worked last night\" e \"Last night I worked\" vanno bene tutte e due.",
+     "en": "Use a time word to say when it happened. \"Yesterday\" is the day before today. \"Last night\" is the night before today. \"Last week\" is the week before this one. \"Ago\" goes after the time: \"two days ago\", \"an hour ago\". Put the time at the end or at the start: \"I worked last night\" or \"Last night I worked\"."
+    },
+    "items": [
+     {
+      "id": "l8-03-i-worked-last-night",
+      "en": "I worked last night",
+      "it": "Ieri sera ho lavorato",
+      "accept": [
+       "I worked last night",
+       "Last night I worked"
+      ]
+     },
+     {
+      "id": "l8-03-we-visited-my-mother-last-week",
+      "en": "We visited my mother last week",
+      "it": "Abbiamo fatto visita a mia madre la settimana scorsa",
+      "accept": [
+       "We visited my mother last week",
+       "Last week we visited my mother"
+      ]
+     },
+     {
+      "id": "l8-03-she-called-an-hour-ago",
+      "en": "She called an hour ago",
+      "it": "Lei ha chiamato un'ora fa",
+      "accept": [
+       "She called an hour ago",
+       "She called one hour ago",
+       "She phoned an hour ago"
+      ]
+     },
+     {
+      "id": "l8-03-i-started-work-two-hours-ago",
+      "en": "I started work two hours ago",
+      "it": "Ho iniziato il lavoro due ore fa",
+      "accept": [
+       "I started work two hours ago",
+       "I started working two hours ago"
+      ]
+     },
+     {
+      "id": "l8-03-he-arrived-two-days-ago",
+      "en": "He arrived two days ago",
+      "it": "Lui è arrivato due giorni fa"
+     },
+     {
+      "id": "l8-03-i-cleaned-the-house-yesterday-morning",
+      "en": "I cleaned the house yesterday morning",
+      "it": "Ieri mattina ho pulito la casa",
+      "accept": [
+       "I cleaned the house yesterday morning",
+       "Yesterday morning I cleaned the house"
+      ]
+     },
+     {
+      "id": "l8-03-they-stayed-here-last-week",
+      "en": "They stayed here last week",
+      "it": "Sono rimasti qui la settimana scorsa",
+      "accept": [
+       "They stayed here last week",
+       "Last week they stayed here"
+      ]
+     },
+     {
+      "id": "l8-03-i-called-you-yesterday",
+      "en": "I called you yesterday",
+      "it": "Ieri ti ho chiamato",
+      "accept": [
+       "I called you yesterday",
+       "Yesterday I called you"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l8-04",
+    "title": "Non ho fatto",
+    "teoria": {
+     "it": "Per dire di no, usa «didn't» (o «did not») prima del verbo. Dopo «didn't» il verbo torna come nel dizionario, senza «-ed»: \"I didn't work\", non «I didn't worked». Vale per tutti: I, you, he, she, we, they. Lo stesso vale per i verbi che già conosci: \"I didn't understand\" è «Non ho capito». Esempi: \"She didn't call me\" è «Lei non mi ha chiamata».",
+     "en": "To say no, put \"didn't\" (or \"did not\") before the verb. After \"didn't\", use the simple verb without \"-ed\": \"I didn't work\", not \"I didn't worked\". It is the same for I, you, he, she, we and they. It also works with verbs you already know: \"I didn't understand\". Example: \"She didn't call me\"."
+    },
+    "items": [
+     {
+      "id": "l8-04-i-didn-t-work-yesterday",
+      "en": "I didn't work yesterday",
+      "it": "Ieri non ho lavorato",
+      "accept": [
+       "I didn't work yesterday",
+       "I did not work yesterday",
+       "Yesterday I didn't work",
+       "Yesterday I did not work"
+      ]
+     },
+     {
+      "id": "l8-04-she-didn-t-call-me",
+      "en": "She didn't call me",
+      "it": "Lei non mi ha chiamata",
+      "accept": [
+       "She didn't call me",
+       "She did not call me"
+      ]
+     },
+     {
+      "id": "l8-04-we-didn-t-stay-long",
+      "en": "We didn't stay long",
+      "it": "Non siamo rimasti a lungo",
+      "accept": [
+       "We didn't stay long",
+       "We did not stay long"
+      ]
+     },
+     {
+      "id": "l8-04-they-didn-t-arrive-on-time",
+      "en": "They didn't arrive on time",
+      "it": "Non sono arrivati in orario",
+      "accept": [
+       "They didn't arrive on time",
+       "They did not arrive on time"
+      ]
+     },
+     {
+      "id": "l8-04-i-didn-t-clean-the-kitchen",
+      "en": "I didn't clean the kitchen",
+      "it": "Non ho pulito la cucina",
+      "accept": [
+       "I didn't clean the kitchen",
+       "I did not clean the kitchen"
+      ]
+     },
+     {
+      "id": "l8-04-he-didn-t-help-me",
+      "en": "He didn't help me",
+      "it": "Lui non mi ha aiutata",
+      "accept": [
+       "He didn't help me",
+       "He did not help me"
+      ]
+     },
+     {
+      "id": "l8-04-i-didn-t-cook-dinner",
+      "en": "I didn't cook dinner",
+      "it": "Non ho cucinato la cena",
+      "accept": [
+       "I didn't cook dinner",
+       "I did not cook dinner"
+      ]
+     },
+     {
+      "id": "l8-04-i-didn-t-understand",
+      "en": "I didn't understand",
+      "it": "Non ho capito",
+      "accept": [
+       "I didn't understand",
+       "I did not understand"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l8-05",
+    "title": "Hai fatto…? Le domande",
+    "teoria": {
+     "it": "Per fare una domanda sul passato, metti «Did» all'inizio e poi il verbo senza «-ed»: \"Did you call the doctor?\" è «Hai chiamato il dottore?». Anche qui il verbo resta come nel dizionario: \"Did she arrive?\", non «Did she arrived?». Funziona con ogni verbo, anche con quelli che già conosci: \"Did you sleep well?\" è «Hai dormito bene?». Per rispondere basta dire «Yes, I did» o «No, I didn't». Con una parola per domandare, come «where» o «what», va prima di «did»: \"Where did you work?\".",
+     "en": "For a question about the past, put \"Did\" first and then the simple verb, without \"-ed\": \"Did you call the doctor?\". The verb stays simple: \"Did she arrive?\", not \"Did she arrived?\". It works with every verb, also the ones you know: \"Did you sleep well?\". Short answers: \"Yes, I did\" or \"No, I didn't\". Put \"where\" or \"what\" before \"did\": \"Where did you work?\"."
+    },
+    "items": [
+     {
+      "id": "l8-05-did-you-call-the-doctor",
+      "en": "Did you call the doctor?",
+      "it": "Hai chiamato il dottore?"
+     },
+     {
+      "id": "l8-05-did-you-sleep-well",
+      "en": "Did you sleep well?",
+      "it": "Hai dormito bene?"
+     },
+     {
+      "id": "l8-05-did-you-eat-lunch",
+      "en": "Did you eat lunch?",
+      "it": "Hai pranzato?",
+      "accept": [
+       "Did you eat lunch?",
+       "Did you have lunch?"
+      ]
+     },
+     {
+      "id": "l8-05-did-she-arrive-on-time",
+      "en": "Did she arrive on time?",
+      "it": "Lei è arrivata in orario?"
+     },
+     {
+      "id": "l8-05-where-did-you-work",
+      "en": "Where did you work?",
+      "it": "Dove hai lavorato?"
+     },
+     {
+      "id": "l8-05-what-did-you-cook",
+      "en": "What did you cook?",
+      "it": "Che cosa hai cucinato?",
+      "accept": [
+       "What did you cook?",
+       "What did you make?"
+      ]
+     },
+     {
+      "id": "l8-05-yes-i-did",
+      "en": "Yes, I did",
+      "it": "Sì, l'ho fatto (risposta breve)"
+     },
+     {
+      "id": "l8-05-no-i-didn-t",
+      "en": "No, I didn't",
+      "it": "No, non l'ho fatto (risposta breve)",
+      "accept": [
+       "No, I didn't",
+       "No, I did not"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
