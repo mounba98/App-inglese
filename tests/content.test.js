@@ -214,7 +214,7 @@ test('validateCorso: rifiuta campi mancanti, vuoti o di tipo sbagliato', () => {
 test('il file reale content/corso.json è valido e uguale ai valori di default', () => {
   const corso = JSON.parse(readFileSync(new URL('../content/corso.json', import.meta.url), 'utf8'));
   assert.deepEqual(validateCorso(corso), []);
-  assert.deepEqual(corso, { lingua: 'en-US', nome: 'inglese', titolo: "Imparo l'inglese", voce_piper: 'en_US-ljspeech-high', regole: 'latino' });
+  assert.deepEqual(corso, { lingua: 'en-US', nome: 'inglese', titolo: "Imparo l'inglese", voce_piper: 'en_US-ljspeech-high', regole: 'latino', salvataggio: { url: 'https://xzxfimkxyvfwrlqoxucj.supabase.co', chiave: 'sb_publishable_rQyX-rc3LktaYGnX5u7H2Q_SuEAXKDF' } });
   assert.equal(corso.chiave_progressi, undefined);
   assert.equal(readFileSync(new URL('../content/corso.json', import.meta.url), 'utf8'), JSON.stringify(corso, null, 1) + '\n');
 });
@@ -268,4 +268,20 @@ test('tipo "ascolto": fino a 30 elementi, le altre lezioni restano a 10', () => 
   assert.deepEqual(validateContent(mk(30, 'ascolto'), []), []);
   assert.match(joined(validateContent(mk(31, 'ascolto'), [])), /ha 31 elementi, il massimo è 30/);
   assert.match(joined(validateContent(mk(11), [])), /ha 11 elementi, il massimo è 10/);
+});
+
+test('validateCorso: «salvataggio» è facoltativo, ma se c\'è vuole url https e chiave', () => {
+  const sv = { url: 'https://x.supabase.co', chiave: 'k' };
+  assert.deepEqual(validateCorso({ ...corsoOk(), salvataggio: sv }), []);
+  for (const bad of [5, [], null, {}, { url: 'https://x.co' }, { chiave: 'k' }, { url: ' ', chiave: 'k' }, { url: 'https://x.co', chiave: '' }, { url: 'http://x.co', chiave: 'k' }, { url: 'x.co', chiave: 'k' }]) {
+    assert.match(validateCorso({ ...corsoOk(), salvataggio: bad }).join('\n'), /salvataggio/, JSON.stringify(bad));
+  }
+});
+
+test('loadContent: il corso mantiene «salvataggio»; senza, la funzione è spenta', async () => {
+  const sv = { url: 'https://x.supabase.co', chiave: 'k' };
+  const con = async (url) => resp(url === 'content/levels.json' ? ok() : url === 'content/corso.json' ? { ...corsoOk(), salvataggio: sv } : []);
+  assert.deepEqual((await loadContent(con)).corso.salvataggio, sv);
+  const senza = async (url) => resp(url === 'content/levels.json' ? ok() : url === 'content/corso.json' ? corsoOk() : []);
+  assert.equal((await loadContent(senza)).corso.salvataggio, undefined);
 });

@@ -125,6 +125,15 @@ export function validateCorso(corso) {
   if (corso.chiave_progressi !== undefined && blank(corso.chiave_progressi)) {
     errors.push('corso.json: «chiave_progressi», se c\'è, deve essere un testo non vuoto.');
   }
+  if (corso.salvataggio !== undefined) {
+    const s = corso.salvataggio;
+    if (!isObj(s)) errors.push('corso.json: «salvataggio», se c\'è, deve essere un oggetto con «url» e «chiave».');
+    else {
+      if (blank(s.url)) errors.push('corso.json: «salvataggio.url» manca o è vuoto.');
+      else if (!/^https:\/\/[^\s/]+/.test(s.url)) errors.push('corso.json: «salvataggio.url» deve iniziare con https://.');
+      if (blank(s.chiave)) errors.push('corso.json: «salvataggio.chiave» manca o è vuota.');
+    }
+  }
   return errors;
 }
 

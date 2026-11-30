@@ -7,6 +7,7 @@ import { numberItems } from './numbers.js';
 import { pickPractice, nextMode } from './practice.js';
 import { hasSpeech, whenVoicesReady, speak } from './speech.js';
 import { loadAudioIndex, createPlayer } from './audio.js';
+import { generaCodice, normalizzaCodice, unisciProgressi, createSync } from './sync.js';
 import { lessonStatus, STATUS_LABEL, paragraphs, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
 
 const REVIEW_MAX = 8;
@@ -29,6 +30,23 @@ const player = createPlayer({
 });
 let lastSlot = true; // alterna: prima una sessione scritta, poi una a dettato (vedi nextMode)
 let session = null; // { lesson, flow, feedback, recorded }
+
+// Salvataggio online con codice personale (attivo solo se corso.json ha «salvataggio»).
+const SALVA_DOPO_MS = 2000;
+let sync = null;
+let codice = null; // codice personale corrente
+let sincronizzato = false; // vero solo dopo aver letto (o creato) lo stato online: prima non si scrive mai
+let saveTimer = null;
+let inHome = false;
+const keyCodice = () => `${corso.chiave_progressi}-codice`;
+const keyConfermato = () => `${corso.chiave_progressi}-codice-ok`;
+function lsGet(k) {
+  try { return window.localStorage.getItem(k); } catch { return null; }
+}
+function lsSet(k, v) {
+  try { window.localStorage.setItem(k, v); } catch { /* ignora */ }
+}
+const codiceConfermato = () => lsGet(keyConfermato()) === '1';
 
 // Codice breve della lingua per gli attributi lang (es. «en-US» → «en»).
 const langCode = () => String(corso.lingua).split('-')[0];
@@ -60,6 +78,7 @@ function h(tag, props = {}, ...kids) {
 }
 
 function show(...nodes) {
+  inHome = false;
   document.body.setAttribute('data-pronta', ''); // dice a index.html che l'app è partita
   root.replaceChildren(...nodes.filter((n) => n));
   // Niente doppi tocchi durante la transizione.
@@ -88,6 +107,7 @@ function renderHome() {
   const review = reviewItems();
   const nodes = [h('h1', {}, corso.titolo)];
   const total = levels.length;
+  if (sync && codice && !codiceConfermato()) nodes.push(codiceCard());
 
   if (today) {
     const levelNo = levels.indexOf(today.lv) + 1;
@@ -137,7 +157,114 @@ function renderHome() {
   if (!isStandalone()) {
     nodes.push(h('p', { class: 'hint' }, 'Consiglio: aggiungi l\'app alla schermata Home, così i progressi restano salvati.'));
   }
+  if (sync && codice && codiceConfermato()) {
+    nodes.push(h('div', { class: 'card' },
+      h('h2', {}, 'Cambi telefono?'),
+      h('p', {}, 'Il tuo codice:'),
+      h('p', { class: 'codice codice-piccolo' }, codice),
+      h('button', { class: 'secondary', onclick: renderRecupero }, 'Ho già un codice'),
+    ));
+  }
   show(...nodes);
+  inHome = true;
+}
+
+function codiceCard() {
+  return h('div', { class: 'card card-codice' },
+    h('h2', {}, 'Il tuo codice personale'),
+    h('p', { class: 'codice' }, codice),
+    h('p', {}, 'Scrivilo su un foglietto: se cambi telefono, con questo codice ritrovi tutti i progressi.'),
+    h('button', { onclick: () => { lsSet(keyConfermato(), '1'); renderHome(); } }, 'L\'ho scritto'),
+  );
+}
+
+function renderRecupero(messaggio = null, errore = false, valore = '') {
+  session = null;
+  stopAudio();
+  const input = h('input', {
+    type: 'text', id: 'codice', class: 'codice-input', autocapitalize: 'characters', autocorrect: 'off',
+    spellcheck: 'false', autocomplete: 'off', 'aria-label': 'Il tuo codice',
+  });
+  input.value = typeof valore === 'string' ? valore : '';
+  const btn = h('button', { type: 'submit' }, 'Recupera i progressi');
+  const form = h('form', {
+    class: 'stack',
+    onsubmit: async (e) => {
+      e.preventDefault();
+      const nuovo = normalizzaCodice(input.value);
+      if (!nuovo) return renderRecupero('Il codice non è giusto: controlla le lettere.', true, input.value);
+      btn.disabled = true;
+      const r = await sync.carica(nuovo);
+      if (!r.ok) return renderRecupero('Serve internet per recuperare i progressi.', true, input.value);
+      if (r.dati === null) return renderRecupero('Non trovo questo codice. Controlla di averlo scritto bene.', true, input.value);
+      const unito = unisciProgressi(progress.get(), r.dati);
+      progress.sostituisci(unito);
+      codice = nuovo;
+      lsSet(keyCodice(), nuovo);
+      lsSet(keyConfermato(), '1');
+      sincronizzato = true;
+      sync.salva(nuovo, progress.get());
+      show(
+        h('div', { class: 'card' }, h('p', { class: 'feedback ok' }, 'Fatto! Ho ritrovato i tuoi progressi.')),
+        h('button', { onclick: renderHome }, 'Vai alla home'),
+      );
+    },
+  }, input, btn);
+  show(
+    h('h1', {}, 'Ho già un codice'),
+    h('div', { class: 'card' },
+      h('p', {}, 'Scrivi qui il codice che avevi sul vecchio telefono.'),
+      messaggio ? h('p', { class: errore ? 'feedback retry' : 'muted', role: 'alert' }, messaggio) : null,
+    ),
+    form,
+    h('button', { class: 'secondary', onclick: renderHome }, 'Indietro'),
+  );
+  input.focus();
+}
+
+// Salvataggio online: in coda, mai bloccante, silenzioso se manca la rete.
+function programmaSalvataggio() {
+  if (!sync || !codice) return;
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(salvaOra, SALVA_DOPO_MS);
+}
+
+async function salvaOra() {
+  clearTimeout(saveTimer);
+  saveTimer = null;
+  if (!sync || !codice) return;
+  if (!sincronizzato) await riconcilia(); // prima di scrivere si legge: non si sovrascrive mai ciò che c'è online
+  if (!sincronizzato) return;
+  await sync.salva(codice, progress.get());
+}
+
+// Legge lo stato online e lo unisce a quello locale. Se la rete manca, riprova al prossimo cambiamento.
+async function riconcilia() {
+  const r = await sync.carica(codice);
+  if (!r.ok) return;
+  sincronizzato = true;
+  if (r.dati) {
+    const prima = JSON.stringify(progress.get());
+    const unito = unisciProgressi(progress.get(), r.dati);
+    if (JSON.stringify(unito) !== prima) {
+      progress.sostituisci(unito);
+      if (inHome) renderHome();
+    }
+  }
+}
+
+async function avviaSalvataggio() {
+  if (!sync) return;
+  codice = normalizzaCodice(lsGet(keyCodice()) || '');
+  if (!codice) {
+    codice = generaCodice((n) => crypto.getRandomValues(new Uint8Array(n)));
+    lsSet(keyCodice(), codice);
+    sincronizzato = true; // codice nuovo: online non c'è nulla da unire
+    if (inHome) renderHome();
+  } else {
+    await riconcilia();
+  }
+  if (sincronizzato) await sync.salva(codice, progress.get());
 }
 
 function level2Complete() {
@@ -503,8 +630,19 @@ async function main() {
     show(h('p', { class: 'error' }, 'Non riesco a caricare le lezioni. Controlla la connessione e riapri la pagina.'));
     return;
   }
-  progress = createProgress(safeStorage(), corso.chiave_progressi);
+  progress = createProgress(safeStorage(), corso.chiave_progressi, { onChange: programmaSalvataggio });
+  try {
+    sync = corso.salvataggio ? createSync({ url: corso.salvataggio.url, chiave: corso.salvataggio.chiave }) : null;
+  } catch { sync = null; }
+  if (sync) {
+    // il codice locale c'è già (o no): la home si disegna subito, senza aspettare la rete
+    codice = normalizzaCodice(lsGet(keyCodice()) || '');
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden' && saveTimer) salvaOra();
+    });
+  }
   renderHome();
+  avviaSalvataggio().catch(() => {});
   try { navigator.storage?.persist?.(); } catch { /* ignora */ }
   // L'indice dell'audio arriva dopo: non blocca l'avvio; quando c'è, le note diventano pulsanti.
   loadAudioIndex().then((idx) => {

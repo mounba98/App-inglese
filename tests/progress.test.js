@@ -157,3 +157,26 @@ test('chiave di salvataggio: di default «inglese-v1», un corso può averne una
   assert.deepEqual(createProgress(b, 'giapponese-v1').get().completed, ['l1-01']);
   assert.deepEqual(createProgress(b).get().completed, []);
 });
+
+test('sostituisci: sanifica, salva e sostituisce tutto lo stato', () => {
+  const s = memStore();
+  const p = createProgress(s);
+  p.completeLesson('vecchia');
+  p.sostituisci({ completed: ['a', 'a', 7], cards: { c: { box: 2, due: '2026-11-20' }, x: { box: 9, due: '2026-11-20' } }, topicsOpen: true });
+  assert.deepEqual(p.get(), { completed: ['a'], cards: { c: { box: 2, due: '2026-11-20' } }, topicsOpen: true });
+  assert.deepEqual(createProgress(s).get().completed, ['a']);
+  p.sostituisci('spazzatura');
+  assert.deepEqual(p.get(), { completed: [], cards: {}, topicsOpen: false });
+});
+
+test('onChange: chiamato dopo ogni salvataggio, anche senza storage; un errore nel callback non si propaga', () => {
+  let n = 0;
+  const p = createProgress(null, 'k', { onChange: () => { n += 1; } });
+  p.completeLesson('a');
+  p.recordAnswer('c', true, '2026-11-18');
+  p.sostituisci({ completed: [], cards: {} });
+  assert.equal(n, 3);
+  const q = createProgress(null, 'k', { onChange: () => { throw new Error('x'); } });
+  assert.doesNotThrow(() => q.completeLesson('a'));
+  assert.deepEqual(q.get().completed, ['a']);
+});
