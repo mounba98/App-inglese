@@ -3,5 +3,9 @@
  "nome": "inglese",
  "titolo": "Imparo l'inglese",
  "voce_piper": "en_US-ljspeech-high",
- "regole": "latino"
+ "regole": "latino",
+ "salvataggio": {
+  "url": "https://xzxfimkxyvfwrlqoxucj.supabase.co",
+  "chiave": "sb_publishable_rQyX-rc3LktaYGnX5u7H2Q_SuEAXKDF"
+ }
 }

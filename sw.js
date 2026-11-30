@@ -23,6 +23,7 @@ const ASSETS = [
   './src/range.js',
   './src/speech.js',
   './src/srs.js',
+  './src/sync.js',
   './src/stato.js',
   './content/corso.json',
   './content/levels.json',

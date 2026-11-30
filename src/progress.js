@@ -38,15 +38,19 @@ function load(storage, KEY) {
   }
 }
 
-export function createProgress(storage, KEY = CHIAVE_DEFAULT) {
+export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {}) {
   let state = load(storage, KEY);
 
   const save = () => {
-    if (!storage) return;
-    try {
-      storage.setItem(KEY, JSON.stringify(state));
-    } catch {
-      // storage pieno o non disponibile: si continua in memoria
+    if (storage) {
+      try {
+        storage.setItem(KEY, JSON.stringify(state));
+      } catch {
+        // storage pieno o non disponibile: si continua in memoria
+      }
+    }
+    if (onChange) {
+      try { onChange(); } catch { /* il callback non rompe mai i progressi */ }
     }
   };
 
@@ -59,6 +63,11 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT) {
         cards: Object.fromEntries(Object.entries(state.cards).map(([k, c]) => [k, { ...c }])),
         topicsOpen: state.topicsOpen,
       };
+    },
+    // Sostituisce tutto lo stato (per esempio con quello unito al salvataggio online): si sanifica e si salva.
+    sostituisci(next) {
+      state = sanitize(next);
+      save();
     },
     completeLesson(id) {
       if (!state.completed.includes(id)) state.completed.push(id);
