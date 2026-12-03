@@ -1684,5 +1684,280 @@
     ]
    }
   ]
+ },
+ {
+  "id": "negozi",
+  "title": "I negozi",
+  "lessons": [
+   {
+    "id": "negozi-01",
+    "title": "In giro per negozi",
+    "teoria": {
+     "it": "Per dire dove vai usa «to the»: \"I'm going to the store\" è «Vado al negozio». Per cercare qualcosa si dice \"I'm looking for\", che vuol dire «cerco». Per sapere se un negozio è aperto o chiuso usa «open» e «closed»: \"The pharmacy is open\" è «La farmacia è aperta». In America «store» è il negozio e «drugstore» è un altro nome per la farmacia.",
+     "en": "Use \"to the\" to say where you go: \"I'm going to the store\". Use \"I'm looking for\" when you want to find something. \"Open\" and \"closed\" tell you if a store is working now: \"The pharmacy is open\". In America, a drugstore is also a pharmacy."
+    },
+    "items": [
+     {
+      "id": "negozi-01-store",
+      "en": "I'm going to the store",
+      "it": "Vado al negozio",
+      "accept": [
+       "I'm going to the store",
+       "I am going to the store",
+       "I'm going to the shop",
+       "I am going to the shop"
+      ]
+     },
+     {
+      "id": "negozi-01-pharmacy",
+      "en": "The pharmacy is open",
+      "it": "La farmacia è aperta",
+      "accept": [
+       "The pharmacy is open",
+       "The drugstore is open"
+      ]
+     },
+     {
+      "id": "negozi-01-closed",
+      "en": "The supermarket is closed today",
+      "it": "Il supermercato oggi è chiuso",
+      "accept": [
+       "The supermarket is closed today"
+      ]
+     },
+     {
+      "id": "negozi-01-where",
+      "en": "Where is the supermarket?",
+      "it": "Dov'è il supermercato?",
+      "accept": [
+       "Where is the supermarket?",
+       "Where's the supermarket?",
+       "Where is the grocery store?"
+      ]
+     },
+     {
+      "id": "negozi-01-looking",
+      "en": "I'm looking for a pharmacy",
+      "it": "Cerco una farmacia",
+      "accept": [
+       "I'm looking for a pharmacy",
+       "I am looking for a pharmacy",
+       "I'm looking for a drugstore",
+       "I am looking for a drugstore"
+      ]
+     },
+     {
+      "id": "negozi-01-bread",
+      "en": "I need to buy some bread",
+      "it": "Devo comprare del pane",
+      "accept": [
+       "I need to buy some bread",
+       "I have to buy some bread",
+       "I need to buy bread",
+       "I have to buy bread"
+      ]
+     },
+     {
+      "id": "negozi-01-opens",
+      "en": "The store opens at nine",
+      "it": "Il negozio apre alle nove",
+      "accept": [
+       "The store opens at nine",
+       "The store opens at 9",
+       "The shop opens at nine"
+      ]
+     },
+     {
+      "id": "negozi-01-groceries",
+      "en": "I'm going grocery shopping",
+      "it": "Vado a fare la spesa",
+      "accept": [
+       "I'm going grocery shopping",
+       "I am going grocery shopping",
+       "I'm going shopping for groceries",
+       "I am going shopping for groceries"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "negozi-02",
+    "title": "Quanto costa?",
+    "teoria": {
+     "it": "Per chiedere il prezzo di una cosa sola si dice \"How much is it?\", cioè «Quanto costa?». Per più cose si dice \"How much are the apples?\", cioè «Quanto costano le mele?». Per rispondere si dice «It's» e poi il prezzo: \"It's five dollars\". Per pagare con la carta si chiede \"Can I pay by card?\". Con «too» si dice «troppo»: \"It's too expensive\".",
+     "en": "To ask the price of one thing, say \"How much is it?\". For many things, say \"How much are the apples?\". To answer, say \"It's\" and the price: \"It's five dollars\". To pay with a card, ask \"Can I pay by card?\". \"Too expensive\" means the price is more than you want."
+    },
+    "items": [
+     {
+      "id": "negozi-02-how-much",
+      "en": "How much is it?",
+      "it": "Quanto costa?",
+      "accept": [
+       "How much is it?",
+       "How much does it cost?",
+       "How much is that?"
+      ]
+     },
+     {
+      "id": "negozi-02-five",
+      "en": "It's five dollars",
+      "it": "Costa cinque dollari",
+      "accept": [
+       "It's five dollars",
+       "It is five dollars",
+       "It's 5 dollars",
+       "It costs five dollars"
+      ]
+     },
+     {
+      "id": "negozi-02-apples",
+      "en": "How much are the apples?",
+      "it": "Quanto costano le mele?",
+      "accept": [
+       "How much are the apples?",
+       "How much do the apples cost?"
+      ]
+     },
+     {
+      "id": "negozi-02-expensive",
+      "en": "It's too expensive",
+      "it": "È troppo caro",
+      "accept": [
+       "It's too expensive",
+       "It is too expensive",
+       "It's too pricey"
+      ]
+     },
+     {
+      "id": "negozi-02-milk",
+      "en": "Do you have milk?",
+      "it": "Avete il latte?",
+      "accept": [
+       "Do you have milk?",
+       "Do you have any milk?",
+       "Have you got milk?"
+      ]
+     },
+     {
+      "id": "negozi-02-sorry",
+      "en": "I'm sorry, we don't have it",
+      "it": "Mi dispiace, non ce l'abbiamo",
+      "accept": [
+       "I'm sorry, we don't have it",
+       "I am sorry, we don't have it",
+       "Sorry, we don't have it",
+       "I'm sorry, we do not have it"
+      ]
+     },
+     {
+      "id": "negozi-02-card",
+      "en": "Can I pay by card?",
+      "it": "Posso pagare con la carta?",
+      "accept": [
+       "Can I pay by card?",
+       "Can I pay with a card?",
+       "Can I pay with my card?",
+       "Can I pay by credit card?"
+      ]
+     },
+     {
+      "id": "negozi-02-cash",
+      "en": "Cash or card?",
+      "it": "Contanti o carta?",
+      "accept": [
+       "Cash or card?",
+       "Cash or credit card?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "negozi-03",
+    "title": "Alla cassa",
+    "teoria": {
+     "it": "Alla cassa si sentono frasi brevi. «Here is» vuol dire «ecco»: \"Here is your receipt\" è «Ecco il tuo scontrino». «Do you need…?» vuol dire «Ti serve…?»: \"Do you need a bag?\" è «Ti serve una busta?». Se compri qualcosa per una persona che assisti, usa «for»: \"I need medicine for a client\". Per salutare con calore si dice \"Have a nice day\".",
+     "en": "At the register you hear short phrases. \"Here is\" is for giving something: \"Here is your receipt\". \"Do you need…?\" asks if someone wants something: \"Do you need a bag?\". Use \"for\" when you buy something for another person: \"I need medicine for a client\". To say goodbye with a smile, say \"Have a nice day\"."
+    },
+    "items": [
+     {
+      "id": "negozi-03-receipt",
+      "en": "Here is your receipt",
+      "it": "Ecco il tuo scontrino",
+      "accept": [
+       "Here is your receipt",
+       "Here's your receipt",
+       "Here is the receipt"
+      ]
+     },
+     {
+      "id": "negozi-03-bag",
+      "en": "Do you need a bag?",
+      "it": "Ti serve una busta?",
+      "accept": [
+       "Do you need a bag?",
+       "Do you want a bag?",
+       "Would you like a bag?"
+      ]
+     },
+     {
+      "id": "negozi-03-change",
+      "en": "Here is your change",
+      "it": "Ecco il tuo resto",
+      "accept": [
+       "Here is your change",
+       "Here's your change"
+      ]
+     },
+     {
+      "id": "negozi-03-medicine",
+      "en": "I need medicine for a client",
+      "it": "Mi serve una medicina per un cliente",
+      "accept": [
+       "I need medicine for a client",
+       "I need some medicine for a client",
+       "I need medicine for a customer"
+      ]
+     },
+     {
+      "id": "negozi-03-excuse",
+      "en": "Excuse me, can you help me?",
+      "it": "Scusi, può aiutarmi?",
+      "accept": [
+       "Excuse me, can you help me?",
+       "Excuse me, could you help me?"
+      ]
+     },
+     {
+      "id": "negozi-03-just",
+      "en": "I'm just looking, thank you",
+      "it": "Sto solo guardando, grazie",
+      "accept": [
+       "I'm just looking, thank you",
+       "I am just looking, thank you",
+       "I'm just looking, thanks"
+      ]
+     },
+     {
+      "id": "negozi-03-corner",
+      "en": "The pharmacy is on the corner",
+      "it": "La farmacia è all'angolo",
+      "accept": [
+       "The pharmacy is on the corner",
+       "The drugstore is on the corner"
+      ]
+     },
+     {
+      "id": "negozi-03-day",
+      "en": "Have a nice day",
+      "it": "Buona giornata",
+      "accept": [
+       "Have a nice day",
+       "Have a good day",
+       "Have a great day"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
