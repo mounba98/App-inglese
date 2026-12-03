@@ -52,7 +52,58 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
         run: |
-          gh pr merge ${{ github.event.pull_request.number }} --squash --delete-branch --match-head-commit ${{ github.event.pull_request.head.sha }}
+          # Solo chiamate REST (gh api): le query GraphQL dei comandi «gh pr» a volte falliscono
+          # con errori temporanei di GitHub. Con nuovi tentativi: 4 prove, attese di 15, 30, 60 secondi.
+          ATTESE=(15 30 60)
+
+          unito() {
+            [ "$(gh api "repos/$GH_REPO/pulls/$PR_NUMBER" --jq .merged 2>/dev/null)" = "true" ]
+          }
+
+          # Unione: --sha (guardia sull'head, al posto di --match-head-commit) fa rifiutare
+          # l'unione se la PR è cambiata dopo i test.
+          for tentativo in 1 2 3 4; do
+            if unito; then
+              echo "PR già unita: passo alla pubblicazione."
+              break
+            fi
+            if esito=$(gh api -X PUT "repos/$GH_REPO/pulls/$PR_NUMBER/merge" -f merge_method=squash -f sha="$HEAD_SHA" 2>&1); then
+              echo "PR unita."
+              break
+            fi
+            echo "$esito"
+            # 405/409: head cambiato o PR non unibile. Riprovare non serve: ci vuole una persona.
+            if echo "$esito" | grep -Eq 'HTTP (405|409)'; then
+              echo "::error::Unione rifiutata (405/409): la PR è cambiata dopo i test o non è unibile. Nessun nuovo tentativo."
+              exit 1
+            fi
+            if [ "$tentativo" -eq 4 ]; then
+              echo "::error::Unione non riuscita dopo 4 tentativi."
+              exit 1
+            fi
+            attesa=${ATTESE[$((tentativo - 1))]}
+            echo "Errore temporaneo (tentativo $tentativo di 4): riprovo tra ${attesa}s."
+            sleep "$attesa"
+          done
+
+          # Pulizia del ramo: se fallisce non è grave.
+          gh api -X DELETE "repos/$GH_REPO/git/refs/heads/$HEAD_REF" || echo "Ramo non eliminato (ignoro)."
+
           # Il merge fatto con GITHUB_TOKEN non avvia pages.yml: lo lanciamo a mano.
-          gh workflow run pages.yml --ref main
+          for tentativo in 1 2 3 4; do
+            if gh api -X POST "repos/$GH_REPO/actions/workflows/pages.yml/dispatches" -f ref=main; then
+              echo "Pubblicazione avviata."
+              exit 0
+            fi
+            if [ "$tentativo" -eq 4 ]; then
+              echo "::error::Avvio di pages.yml non riuscito dopo 4 tentativi."
+              exit 1
+            fi
+            attesa=${ATTESE[$((tentativo - 1))]}
+            echo "Errore temporaneo (tentativo $tentativo di 4): riprovo tra ${attesa}s."
+            sleep "$attesa"
+          done
