@@ -2677,5 +2677,345 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l9",
+  "title": "Il passato irregolare",
+  "lessons": [
+   {
+    "id": "l9-01",
+    "title": "Sono andata, ho avuto, ho fatto",
+    "teoria": {
+     "it": "Alcuni verbi non prendono «-ed»: cambiano in un modo tutto loro e vanno imparati uno per uno, a piccoli gruppi. In questa lezione: «go» diventa «went» (andare), «come» diventa «came» (venire), «have» diventa «had» (avere) e «make» diventa «made» (fare, preparare). Sono uguali per tutti: «I went», «she went», «we went». Esempi: \"I went to the park\" è «Sono andata al parco», \"I had a good day\" è «Ho avuto una bella giornata».",
+     "en": "Some verbs do not take \"-ed\". They change in their own way, so learn them one by one, in small groups. Here: \"go\" becomes \"went\", \"come\" becomes \"came\", \"have\" becomes \"had\", \"make\" becomes \"made\". They are the same for I, you, he, she, we and they: \"I went\", \"she went\". Example: \"I went to the park\"."
+    },
+    "items": [
+     {
+      "id": "l9-01-i-went-to-the-park",
+      "en": "I went to the park",
+      "it": "Sono andata al parco"
+     },
+     {
+      "id": "l9-01-we-went-to-the-hospital",
+      "en": "We went to the hospital",
+      "it": "Siamo andati in ospedale"
+     },
+     {
+      "id": "l9-01-she-came-to-my-house",
+      "en": "She came to my house",
+      "it": "Lei è venuta a casa mia"
+     },
+     {
+      "id": "l9-01-they-came-here-yesterday",
+      "en": "They came here yesterday",
+      "it": "Sono venuti qui ieri",
+      "accept": [
+       "They came here yesterday",
+       "Yesterday they came here"
+      ]
+     },
+     {
+      "id": "l9-01-i-had-a-good-day",
+      "en": "I had a good day",
+      "it": "Ho avuto una bella giornata",
+      "accept": [
+       "I had a good day",
+       "I had a great day",
+       "I had a nice day"
+      ]
+     },
+     {
+      "id": "l9-01-he-had-a-cold",
+      "en": "He had a cold",
+      "it": "Lui aveva il raffreddore"
+     },
+     {
+      "id": "l9-01-i-made-a-cake",
+      "en": "I made a cake",
+      "it": "Ho fatto una torta"
+     },
+     {
+      "id": "l9-01-she-made-tea-for-me",
+      "en": "She made tea for me",
+      "it": "Lei ha preparato il tè per me",
+      "accept": [
+       "She made tea for me",
+       "She made me tea",
+       "She made some tea for me"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l9-02",
+    "title": "Ho visto, ho preso, ho dato, ho mangiato",
+    "teoria": {
+     "it": "Altri verbi che cambiano da soli: «see» diventa «saw» (vedere), «take» diventa «took» (prendere), «give» diventa «gave» (dare), «eat» diventa «ate» (mangiare), «get» diventa «got» (ricevere, ottenere). Anche questi sono uguali per tutti: «I saw», «he saw». «Saw» vuol dire anche «sono stata da» un medico: \"I saw the doctor\". Esempi: \"I took the bus\" è «Ho preso l'autobus», \"We ate soup\" è «Abbiamo mangiato la zuppa». «Ate» si legge «eit».",
+     "en": "More verbs change in their own way: \"see\" becomes \"saw\", \"take\" becomes \"took\", \"give\" becomes \"gave\", \"eat\" becomes \"ate\", \"get\" becomes \"got\". They are the same for everyone: \"I saw\", \"he saw\". \"I saw the doctor\" can mean you went to the doctor. Example: \"I took the bus\"."
+    },
+    "items": [
+     {
+      "id": "l9-02-i-saw-a-friend-today",
+      "en": "I saw a friend today",
+      "it": "Oggi ho visto un'amica",
+      "accept": [
+       "I saw a friend today",
+       "Today I saw a friend"
+      ]
+     },
+     {
+      "id": "l9-02-i-saw-the-doctor-yesterday",
+      "en": "I saw the doctor yesterday",
+      "it": "Ieri sono stata dal dottore",
+      "accept": [
+       "I saw the doctor yesterday",
+       "Yesterday I saw the doctor"
+      ]
+     },
+     {
+      "id": "l9-02-i-took-the-bus",
+      "en": "I took the bus",
+      "it": "Ho preso l'autobus",
+      "accept": [
+       "I took the bus",
+       "I took a bus"
+      ]
+     },
+     {
+      "id": "l9-02-she-took-her-medicine",
+      "en": "She took her medicine",
+      "it": "Lei ha preso la sua medicina",
+      "accept": [
+       "She took her medicine",
+       "She took her medication"
+      ]
+     },
+     {
+      "id": "l9-02-he-gave-me-water",
+      "en": "He gave me water",
+      "it": "Lui mi ha dato dell'acqua",
+      "accept": [
+       "He gave me water",
+       "He gave me some water"
+      ]
+     },
+     {
+      "id": "l9-02-we-ate-soup",
+      "en": "We ate soup",
+      "it": "Abbiamo mangiato la zuppa",
+      "accept": [
+       "We ate soup",
+       "We ate some soup"
+      ]
+     },
+     {
+      "id": "l9-02-i-ate-breakfast",
+      "en": "I ate breakfast",
+      "it": "Ho fatto colazione",
+      "accept": [
+       "I ate breakfast",
+       "I had breakfast"
+      ]
+     },
+     {
+      "id": "l9-02-i-got-a-message",
+      "en": "I got a message",
+      "it": "Ho ricevuto un messaggio",
+      "accept": [
+       "I got a message",
+       "I received a message"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l9-03",
+    "title": "Ho dormito, mi sono sentita, ho detto",
+    "teoria": {
+     "it": "Ancora cinque verbi da imparare: «sleep» diventa «slept» (dormire), «feel» diventa «felt» (sentirsi), «say» diventa «said» (dire) e «tell» diventa «told» (dire a qualcuno), «know» diventa «knew» (sapere, conoscere). Trucco: «said» si usa da solo, «told» vuole subito la persona: \"I told him\", \"he said yes\". Esempi: \"I slept well\" è «Ho dormito bene», \"I felt better\" è «Mi sono sentita meglio».",
+     "en": "Here are more verbs to learn: \"sleep\" becomes \"slept\", \"feel\" becomes \"felt\", \"say\" becomes \"said\", \"tell\" becomes \"told\", \"know\" becomes \"knew\". Tip: use \"said\" alone and \"told\" with a person: \"he said yes\", \"I told him\". Example: \"I slept well\"."
+    },
+    "items": [
+     {
+      "id": "l9-03-i-slept-well",
+      "en": "I slept well",
+      "it": "Ho dormito bene"
+     },
+     {
+      "id": "l9-03-she-slept-ten-hours",
+      "en": "She slept ten hours",
+      "it": "Lei ha dormito dieci ore",
+      "accept": [
+       "She slept ten hours",
+       "She slept for ten hours"
+      ]
+     },
+     {
+      "id": "l9-03-i-felt-tired",
+      "en": "I felt tired",
+      "it": "Mi sentivo stanca"
+     },
+     {
+      "id": "l9-03-he-felt-better",
+      "en": "He felt better",
+      "it": "Lui si è sentito meglio"
+     },
+     {
+      "id": "l9-03-she-said-hello",
+      "en": "She said hello",
+      "it": "Lei ha detto ciao",
+      "accept": [
+       "She said hello",
+       "She said hi"
+      ]
+     },
+     {
+      "id": "l9-03-he-said-yes",
+      "en": "He said yes",
+      "it": "Lui ha detto di sì"
+     },
+     {
+      "id": "l9-03-i-told-him-my-name",
+      "en": "I told him my name",
+      "it": "Gli ho detto il mio nome"
+     },
+     {
+      "id": "l9-03-i-knew-your-mother",
+      "en": "I knew your mother",
+      "it": "Conoscevo tua madre"
+     }
+    ]
+   },
+   {
+    "id": "l9-04",
+    "title": "Ho pensato, ho comprato, ho trovato",
+    "teoria": {
+     "it": "Tre verbi molto utili: «think» diventa «thought» (pensare), «buy» diventa «bought» (comprare), «find» diventa «found» (trovare). Trucco: «thought» e «bought» finiscono nello stesso modo, «-ought», e si leggono quasi uguale: «thot» e «bot». Si imparano insieme. Esempi: \"I bought bread\" è «Ho comprato il pane», \"I found my keys\" è «Ho trovato le mie chiavi».",
+     "en": "Three useful verbs: \"think\" becomes \"thought\", \"buy\" becomes \"bought\", \"find\" becomes \"found\". Tip: \"thought\" and \"bought\" end the same way, \"-ought\", and sound almost the same. Learn them together. Example: \"I bought bread\"."
+    },
+    "items": [
+     {
+      "id": "l9-04-i-thought-about-you",
+      "en": "I thought about you",
+      "it": "Ho pensato a te"
+     },
+     {
+      "id": "l9-04-i-thought-you-were-tired",
+      "en": "I thought you were tired",
+      "it": "Pensavo che fossi stanca"
+     },
+     {
+      "id": "l9-04-i-bought-bread",
+      "en": "I bought bread",
+      "it": "Ho comprato il pane",
+      "accept": [
+       "I bought bread",
+       "I bought some bread"
+      ]
+     },
+     {
+      "id": "l9-04-she-bought-some-milk",
+      "en": "She bought some milk",
+      "it": "Lei ha comprato del latte",
+      "accept": [
+       "She bought some milk",
+       "She bought milk"
+      ]
+     },
+     {
+      "id": "l9-04-i-found-my-keys",
+      "en": "I found my keys",
+      "it": "Ho trovato le mie chiavi"
+     },
+     {
+      "id": "l9-04-he-found-a-job",
+      "en": "He found a job",
+      "it": "Lui ha trovato lavoro",
+      "accept": [
+       "He found a job",
+       "He found work"
+      ]
+     },
+     {
+      "id": "l9-04-she-found-her-phone",
+      "en": "She found her phone",
+      "it": "Lei ha trovato il suo telefono"
+     }
+    ]
+   },
+   {
+    "id": "l9-05",
+    "title": "Non ho fatto e hai fatto?",
+    "teoria": {
+     "it": "Con «didn't» e «Did…?» il verbo torna come sempre: la forma normale, senza cambiare. Il passato è già dentro «did». Quindi \"I went\" diventa \"I didn't go\", e \"you slept\" diventa \"Did you sleep?\". Mai \"I didn't went\". Esempi: \"I didn't eat\" è «Non ho mangiato», \"Did you sleep well?\" è «Hai dormito bene?». Vale per tutti i verbi, anche per quelli che cambiano da soli.",
+     "en": "With \"didn't\" and \"Did…?\" the verb goes back to its normal form. The past is already in \"did\". So \"I went\" becomes \"I didn't go\", and \"you slept\" becomes \"Did you sleep?\". Never \"I didn't went\". Example: \"Did you sleep well?\"."
+    },
+    "items": [
+     {
+      "id": "l9-05-i-didn-t-go-to-work",
+      "en": "I didn't go to work",
+      "it": "Non sono andata al lavoro",
+      "accept": [
+       "I didn't go to work",
+       "I did not go to work"
+      ]
+     },
+     {
+      "id": "l9-05-she-didn-t-eat-lunch",
+      "en": "She didn't eat lunch",
+      "it": "Lei non ha pranzato",
+      "accept": [
+       "She didn't eat lunch",
+       "She did not eat lunch",
+       "She didn't have lunch",
+       "She did not have lunch"
+      ]
+     },
+     {
+      "id": "l9-05-he-didn-t-see-me",
+      "en": "He didn't see me",
+      "it": "Lui non mi ha vista",
+      "accept": [
+       "He didn't see me",
+       "He did not see me"
+      ]
+     },
+     {
+      "id": "l9-05-did-you-sleep-well-last-night",
+      "en": "Did you sleep well last night?",
+      "it": "Hai dormito bene stanotte?"
+     },
+     {
+      "id": "l9-05-did-you-have-breakfast",
+      "en": "Did you have breakfast?",
+      "it": "Hai fatto colazione?",
+      "accept": [
+       "Did you have breakfast?",
+       "Did you eat breakfast?"
+      ]
+     },
+     {
+      "id": "l9-05-what-did-you-eat",
+      "en": "What did you eat?",
+      "it": "Che cosa hai mangiato?"
+     },
+     {
+      "id": "l9-05-where-did-you-go",
+      "en": "Where did you go?",
+      "it": "Dove sei andata? (a una donna)"
+     },
+     {
+      "id": "l9-05-did-you-take-your-medicine",
+      "en": "Did you take your medicine?",
+      "it": "Hai preso la tua medicina?",
+      "accept": [
+       "Did you take your medicine?",
+       "Did you take the medicine?",
+       "Did you take your medication?"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

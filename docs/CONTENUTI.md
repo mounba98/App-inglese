@@ -159,7 +159,7 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 
 - [x] Livello: Il passato di essere (was / were) (fatto 2026-11-23)
 - [x] Livello: Il passato regolare (-ed: worked, called, helped) (fatto 2026-11-30)
-- [ ] Livello: Il passato irregolare (went, saw, had, made…)
+- [x] Livello: Il passato irregolare (went, saw, had, made…) (fatto 2026-12-07)
 - [ ] Livello: Il futuro con will
 - [ ] Livello: Il futuro con going to
 - [ ] Livello: Can e could (posso, riesco, potrei)
