@@ -1959,5 +1959,290 @@
     ]
    }
   ]
+ },
+ {
+  "id": "citta",
+  "title": "La città e le indicazioni",
+  "lessons": [
+   {
+    "id": "citta-01",
+    "title": "Dove si trova?",
+    "teoria": {
+     "it": "Per chiedere dove si trova un posto, comincia con «Excuse me», che vuol dire «Scusi». Poi dici \"Where is…?\", cioè «Dov'è…?»: \"Where is the train station?\". Per chiedere se c'è qualcosa qui intorno usa \"Is there a…?\", cioè «C'è un…?». Con \"next to\" dici «accanto a»: \"The bank is next to the pharmacy\". Con \"across the street\" dici «dall'altra parte della strada».",
+     "en": "Start with \"Excuse me\" to ask politely. Then say \"Where is…?\": \"Where is the train station?\". To ask if something is near, say \"Is there a…?\". Use \"next to\" for «accanto a»: \"The bank is next to the pharmacy\". Use \"across the street\" for the other side of the street."
+    },
+    "items": [
+     {
+      "id": "citta-01-bus-stop",
+      "en": "Excuse me, where is the bus stop?",
+      "it": "Scusi, dov'è la fermata dell'autobus?",
+      "accept": [
+       "Excuse me, where is the bus stop?",
+       "Excuse me, where's the bus stop?",
+       "Excuse me, where is the bus station?"
+      ]
+     },
+     {
+      "id": "citta-01-station",
+      "en": "Where is the train station?",
+      "it": "Dov'è la stazione dei treni?",
+      "accept": [
+       "Where is the train station?",
+       "Where's the train station?",
+       "Where is the railway station?"
+      ]
+     },
+     {
+      "id": "citta-01-hospital",
+      "en": "Is there a hospital near here?",
+      "it": "C'è un ospedale qui vicino?",
+      "accept": [
+       "Is there a hospital near here?",
+       "Is there a hospital nearby?",
+       "Is there a hospital close by?"
+      ]
+     },
+     {
+      "id": "citta-01-post-office",
+      "en": "The post office is across the street",
+      "it": "L'ufficio postale è dall'altra parte della strada",
+      "accept": [
+       "The post office is across the street",
+       "The post office is across the street from here",
+       "The post office is on the other side of the street"
+      ]
+     },
+     {
+      "id": "citta-01-square",
+      "en": "The market is in the main square",
+      "it": "Il mercato è nella piazza principale",
+      "accept": [
+       "The market is in the main square",
+       "The market is in the main square of town",
+       "The market is in the central square"
+      ]
+     },
+     {
+      "id": "citta-01-long-street",
+      "en": "This street is very long",
+      "it": "Questa strada è molto lunga",
+      "accept": [
+       "This street is very long",
+       "This road is very long"
+      ]
+     },
+     {
+      "id": "citta-01-next-to",
+      "en": "The bank is next to the pharmacy",
+      "it": "La banca è accanto alla farmacia",
+      "accept": [
+       "The bank is next to the pharmacy",
+       "The bank is beside the pharmacy",
+       "The bank is next to the drugstore"
+      ]
+     },
+     {
+      "id": "citta-01-nearest",
+      "en": "Where is the nearest pharmacy?",
+      "it": "Dov'è la farmacia più vicina?",
+      "accept": [
+       "Where is the nearest pharmacy?",
+       "Where's the nearest pharmacy?",
+       "Where is the closest pharmacy?",
+       "Where is the nearest drugstore?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "citta-02",
+    "title": "Dare indicazioni",
+    "teoria": {
+     "it": "Per dare indicazioni si usano parole brevi che dicono che cosa fare. \"Go straight\" vuol dire «Vai dritto». \"Turn left\" è «Gira a sinistra» e \"turn right\" è «Gira a destra». Per dire dove si trova un posto usi \"It's on the right\", cioè «È a destra», oppure \"It's across from…\", cioè «È di fronte a…». Con \"at the corner\" dici «all'angolo» e con \"at the traffic light\" dici «al semaforo».",
+     "en": "To give directions, use short words that tell the person what to do. \"Go straight\" means keep going forward. \"Turn left\" and \"turn right\" tell the person where to turn. To say where a place is, use \"It's on the right\" or \"It's across from…\". Use \"at the corner\" and \"at the traffic light\" to say where to turn."
+    },
+    "items": [
+     {
+      "id": "citta-02-straight",
+      "en": "Go straight ahead",
+      "it": "Vai sempre dritto",
+      "accept": [
+       "Go straight ahead",
+       "Go straight",
+       "Keep going straight",
+       "Go straight on"
+      ]
+     },
+     {
+      "id": "citta-02-turn-left",
+      "en": "Turn left at the corner",
+      "it": "Gira a sinistra all'angolo",
+      "accept": [
+       "Turn left at the corner",
+       "Turn left at the corner of the street",
+       "Take a left at the corner"
+      ]
+     },
+     {
+      "id": "citta-02-turn-right",
+      "en": "Turn right at the traffic light",
+      "it": "Gira a destra al semaforo",
+      "accept": [
+       "Turn right at the traffic light",
+       "Turn right at the lights",
+       "Take a right at the traffic light"
+      ]
+     },
+     {
+      "id": "citta-02-on-right",
+      "en": "It's on the right",
+      "it": "È a destra",
+      "accept": [
+       "It's on the right",
+       "It is on the right",
+       "It's on your right"
+      ]
+     },
+     {
+      "id": "citta-02-on-left",
+      "en": "It's on your left",
+      "it": "È alla tua sinistra",
+      "accept": [
+       "It's on your left",
+       "It is on your left",
+       "It's on the left"
+      ]
+     },
+     {
+      "id": "citta-02-across-from",
+      "en": "It's across from the hospital",
+      "it": "È di fronte all'ospedale",
+      "accept": [
+       "It's across from the hospital",
+       "It is across from the hospital",
+       "It's opposite the hospital",
+       "It's across the street from the hospital"
+      ]
+     },
+     {
+      "id": "citta-02-second-street",
+      "en": "Take the second street on the right",
+      "it": "Prendi la seconda strada a destra",
+      "accept": [
+       "Take the second street on the right",
+       "Take the second right",
+       "Take the second road on the right",
+       "Take the second street on your right"
+      ]
+     },
+     {
+      "id": "citta-02-cant-miss",
+      "en": "You can't miss it",
+      "it": "Lo vedrai subito",
+      "accept": [
+       "You can't miss it",
+       "You cannot miss it",
+       "You can not miss it"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "citta-03",
+    "title": "Lontano o vicino?",
+    "teoria": {
+     "it": "Per sapere se un posto è lontano chiedi \"Is it far from here?\", cioè «È lontano da qui?». Per rispondere puoi dire \"It's not far\", «Non è lontano», oppure quanto ci vuole a piedi: \"It's a five-minute walk\", «Ci vogliono cinque minuti a piedi». Per i mezzi: \"Take the number 3 bus\" vuol dire «Prendi l'autobus numero 3» e \"Get off at the second stop\" vuol dire «Scendi alla seconda fermata». Se una persona è smarrita puoi offrire aiuto: \"I'll show you the way\".",
+     "en": "To ask about distance, say \"Is it far from here?\". You can answer \"It's not far\" or say how long it takes on foot: \"It's a five-minute walk\". For the bus, say \"Take the number 3 bus\" and \"Get off at the second stop\". If a person is lost, you can offer help: \"I'll show you the way\"."
+    },
+    "items": [
+     {
+      "id": "citta-03-far",
+      "en": "Is it far from here?",
+      "it": "È lontano da qui?",
+      "accept": [
+       "Is it far from here?",
+       "Is it far?",
+       "Is it a long way from here?"
+      ]
+     },
+     {
+      "id": "citta-03-not-far",
+      "en": "It's not far from here",
+      "it": "Non è lontano da qui",
+      "accept": [
+       "It's not far from here",
+       "It is not far from here",
+       "It isn't far from here",
+       "It's not far"
+      ]
+     },
+     {
+      "id": "citta-03-walk",
+      "en": "It's a five-minute walk",
+      "it": "Ci vogliono cinque minuti a piedi",
+      "accept": [
+       "It's a five-minute walk",
+       "It is a five-minute walk",
+       "It's a 5-minute walk",
+       "It's a five minute walk",
+       "It is a five minute walk",
+       "It's five minutes on foot"
+      ]
+     },
+     {
+      "id": "citta-03-bus-number",
+      "en": "Take the number 3 bus",
+      "it": "Prendi l'autobus numero 3",
+      "accept": [
+       "Take the number 3 bus",
+       "Take bus number 3",
+       "Take the 3 bus",
+       "Take the number three bus",
+       "Take bus number three"
+      ]
+     },
+     {
+      "id": "citta-03-bus-stops",
+      "en": "The bus stops in front of the station",
+      "it": "L'autobus si ferma davanti alla stazione",
+      "accept": [
+       "The bus stops in front of the station",
+       "The bus stops in front of the train station",
+       "The bus stops outside the station"
+      ]
+     },
+     {
+      "id": "citta-03-get-off",
+      "en": "Get off at the second stop",
+      "it": "Scendi alla seconda fermata",
+      "accept": [
+       "Get off at the second stop",
+       "Get off at the second bus stop"
+      ]
+     },
+     {
+      "id": "citta-03-walk-close",
+      "en": "You can walk, it's close",
+      "it": "Puoi andare a piedi, è vicino",
+      "accept": [
+       "You can walk, it's close",
+       "You can walk, it is close",
+       "You can walk, it's near",
+       "You can walk, it's very close"
+      ]
+     },
+     {
+      "id": "citta-03-show-way",
+      "en": "I'll show you the way",
+      "it": "Ti mostro io la strada",
+      "accept": [
+       "I'll show you the way",
+       "I will show you the way",
+       "Let me show you the way"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
