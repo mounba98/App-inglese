@@ -3017,5 +3017,342 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l10",
+  "title": "Il futuro con will",
+  "lessons": [
+   {
+    "id": "l10-01",
+    "title": "Domani e più tardi",
+    "teoria": {
+     "it": "Per parlare del futuro metti «will» prima del verbo, e il verbo resta com'è, senza «-s» e senza «-ed»: «will call», «will help». «Will» è uguale per tutti: «I will», «she will», «we will», «they will». Le parole del tempo si mettono di solito alla fine: «tomorrow» (domani), «next week» (la settimana prossima), «later» (più tardi), «soon» (presto), «in an hour» (tra un'ora). Esempi: \"I will call you tomorrow\" è «Ti chiamerò domani», \"The doctor will be here soon\" è «Il dottore sarà qui presto».",
+     "en": "To talk about the future, put \"will\" before the verb. The verb does not change: no \"-s\", no \"-ed\". \"Will\" is the same for everyone: \"I will\", \"she will\", \"they will\". Time words usually go at the end: \"tomorrow\", \"next week\", \"later\", \"soon\", \"in an hour\". Example: \"I will call you tomorrow\"."
+    },
+    "items": [
+     {
+      "id": "l10-01-call-you-tomorrow",
+      "en": "I will call you tomorrow",
+      "it": "Ti chiamerò domani",
+      "accept": [
+       "I will call you tomorrow",
+       "I'll call you tomorrow",
+       "Tomorrow I will call you",
+       "Tomorrow I'll call you"
+      ]
+     },
+     {
+      "id": "l10-01-she-will-arrive-later",
+      "en": "She will arrive later",
+      "it": "Arriverà più tardi",
+      "accept": [
+       "She will arrive later",
+       "She'll arrive later",
+       "Later she will arrive",
+       "Later she'll arrive"
+      ]
+     },
+     {
+      "id": "l10-01-see-you-next-week",
+      "en": "We will see you next week",
+      "it": "Ti vedremo la prossima settimana",
+      "accept": [
+       "We will see you next week",
+       "We'll see you next week",
+       "Next week we will see you",
+       "Next week we'll see you"
+      ]
+     },
+     {
+      "id": "l10-01-sunny-tomorrow",
+      "en": "It will be sunny tomorrow",
+      "it": "Domani ci sarà il sole",
+      "accept": [
+       "It will be sunny tomorrow",
+       "It'll be sunny tomorrow",
+       "Tomorrow it will be sunny",
+       "Tomorrow it'll be sunny"
+      ]
+     },
+     {
+      "id": "l10-01-doctor-here-soon",
+      "en": "The doctor will be here soon",
+      "it": "Il dottore sarà qui presto",
+      "accept": [
+       "The doctor will be here soon",
+       "Soon the doctor will be here"
+      ]
+     },
+     {
+      "id": "l10-01-help-us-in-an-hour",
+      "en": "They will help us in an hour",
+      "it": "Ci aiuteranno tra un'ora",
+      "accept": [
+       "They will help us in an hour",
+       "They'll help us in an hour",
+       "In an hour they will help us",
+       "In an hour they'll help us"
+      ]
+     },
+     {
+      "id": "l10-01-at-work-tomorrow",
+      "en": "I will be at work tomorrow",
+      "it": "Domani sarò al lavoro",
+      "accept": [
+       "I will be at work tomorrow",
+       "I'll be at work tomorrow",
+       "Tomorrow I will be at work",
+       "Tomorrow I'll be at work"
+      ]
+     },
+     {
+      "id": "l10-01-feel-better-soon",
+      "en": "You will feel better soon",
+      "it": "Presto starai meglio",
+      "accept": [
+       "You will feel better soon",
+       "You'll feel better soon",
+       "Soon you will feel better",
+       "Soon you'll feel better"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l10-02",
+    "title": "Ti aiuto io",
+    "teoria": {
+     "it": "Quando parli, «will» si accorcia: «I will» diventa «I'll», «she will» diventa «she'll», «it will» diventa «it'll». È la forma che si usa di più. Con «I'll» offri aiuto o decidi al momento: \"I'll help you\" è «Ti aiuto io», \"I'll get you some water\" è «Ti prendo un po' d'acqua». Vale anche per le promesse: \"I'll be back in five minutes\" è «Torno tra cinque minuti». «Get you» vuol dire «prendere per te».",
+     "en": "When we speak, \"will\" gets short: \"I will\" becomes \"I'll\", \"she will\" becomes \"she'll\", \"it will\" becomes \"it'll\". Use \"I'll\" to offer help or to decide something now: \"I'll help you\". It is also good for promises: \"I'll be back in five minutes\". \"I'll get you some water\" means you go and bring it."
+    },
+    "items": [
+     {
+      "id": "l10-02-help-you",
+      "en": "I'll help you",
+      "it": "Ti aiuto io",
+      "accept": [
+       "I'll help you",
+       "I will help you"
+      ]
+     },
+     {
+      "id": "l10-02-get-you-water",
+      "en": "I'll get you some water",
+      "it": "Ti prendo un po' d'acqua",
+      "accept": [
+       "I'll get you some water",
+       "I will get you some water",
+       "I'll bring you some water"
+      ]
+     },
+     {
+      "id": "l10-02-back-in-five-minutes",
+      "en": "I'll be back in five minutes",
+      "it": "Torno tra cinque minuti",
+      "accept": [
+       "I'll be back in five minutes",
+       "I will be back in five minutes",
+       "In five minutes I'll be back"
+      ]
+     },
+     {
+      "id": "l10-02-call-you-later",
+      "en": "I'll call you later",
+      "it": "Ti chiamo più tardi",
+      "accept": [
+       "I'll call you later",
+       "I will call you later",
+       "Later I'll call you",
+       "Later I will call you"
+      ]
+     },
+     {
+      "id": "l10-02-stay-with-you",
+      "en": "I'll stay with you",
+      "it": "Resto con te",
+      "accept": [
+       "I'll stay with you",
+       "I will stay with you"
+      ]
+     },
+     {
+      "id": "l10-02-do-it-now",
+      "en": "I'll do it now",
+      "it": "Lo faccio subito",
+      "accept": [
+       "I'll do it now",
+       "I will do it now"
+      ]
+     },
+     {
+      "id": "l10-02-bring-you-a-blanket",
+      "en": "I'll bring you a blanket",
+      "it": "Ti porto una coperta",
+      "accept": [
+       "I'll bring you a blanket",
+       "I will bring you a blanket"
+      ]
+     },
+     {
+      "id": "l10-02-take-you-home",
+      "en": "I'll take you home",
+      "it": "Ti accompagno a casa",
+      "accept": [
+       "I'll take you home",
+       "I will take you home"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l10-03",
+    "title": "Non preoccuparti",
+    "teoria": {
+     "it": "Per dire «non» metti «not» dopo «will», e in pratica si dice «won't»: \"It won't hurt\" è «Non farà male». Si può dire anche «will not», ma è più formale. Per rassicurare una persona è utilissimo: \"Don't worry, it will be fine\" è «Non preoccuparti, andrà tutto bene». Anche qui il verbo dopo «won't» non cambia: \"I won't be late\", \"She won't be here tomorrow\".",
+     "en": "To say \"no\" in the future, use \"won't\": \"It won't hurt\". You can also say \"will not\", but it is more formal. It is very good to calm a person: \"Don't worry, it will be fine\". The verb after \"won't\" does not change: \"I won't be late\", \"She won't be here tomorrow\"."
+    },
+    "items": [
+     {
+      "id": "l10-03-dont-worry",
+      "en": "Don't worry, it will be fine",
+      "it": "Non preoccuparti, andrà tutto bene",
+      "accept": [
+       "Don't worry, it will be fine",
+       "Do not worry, it will be fine",
+       "Don't worry, it'll be fine",
+       "Do not worry, it'll be fine"
+      ]
+     },
+     {
+      "id": "l10-03-wont-take-long",
+      "en": "It won't take long",
+      "it": "Non ci vorrà molto",
+      "accept": [
+       "It won't take long",
+       "It will not take long"
+      ]
+     },
+     {
+      "id": "l10-03-wont-hurt",
+      "en": "It won't hurt",
+      "it": "Non farà male",
+      "accept": [
+       "It won't hurt",
+       "It will not hurt"
+      ]
+     },
+     {
+      "id": "l10-03-wont-be-late",
+      "en": "I won't be late",
+      "it": "Non farò tardi",
+      "accept": [
+       "I won't be late",
+       "I will not be late"
+      ]
+     },
+     {
+      "id": "l10-03-doctor-wont-be-long",
+      "en": "The doctor won't be long",
+      "it": "Il dottore non tarderà",
+      "accept": [
+       "The doctor won't be long",
+       "The doctor will not be long"
+      ]
+     },
+     {
+      "id": "l10-03-wont-be-alone",
+      "en": "You won't be alone",
+      "it": "Non sarai sola",
+      "accept": [
+       "You won't be alone",
+       "You will not be alone"
+      ]
+     },
+     {
+      "id": "l10-03-she-wont-be-here",
+      "en": "She won't be here tomorrow",
+      "it": "Domani lei non sarà qui",
+      "accept": [
+       "She won't be here tomorrow",
+       "She will not be here tomorrow",
+       "Tomorrow she won't be here",
+       "Tomorrow she will not be here"
+      ]
+     },
+     {
+      "id": "l10-03-wont-forget-you",
+      "en": "We won't forget you",
+      "it": "Non ti dimenticheremo",
+      "accept": [
+       "We won't forget you",
+       "We will not forget you"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l10-04",
+    "title": "Mi aiuterai? Che cosa farai?",
+    "teoria": {
+     "it": "Per fare una domanda metti «will» prima del soggetto: \"Will you help me?\" è «Mi aiuterai?». Dopo «will» il verbo non cambia: \"Will you call me later?\". Se la domanda comincia con una parola come «what», «where» o «when», questa viene per prima: \"What will you do tomorrow?\" è «Che cosa farai domani?». Per rispondere basta «Yes, I will» (sì, lo farò) oppure «No, I won't» (no, non lo farò).",
+     "en": "To ask a question, put \"will\" before the person: \"Will you help me?\". The verb does not change: \"Will you call me later?\". If the question starts with \"what\", \"where\" or \"when\", say that word first: \"What will you do tomorrow?\". Short answers: \"Yes, I will\" or \"No, I won't\"."
+    },
+    "items": [
+     {
+      "id": "l10-04-will-you-help-me",
+      "en": "Will you help me?",
+      "it": "Mi aiuterai?"
+     },
+     {
+      "id": "l10-04-will-you-be-at-home",
+      "en": "Will you be at home tomorrow?",
+      "it": "Domani sarai a casa?",
+      "accept": [
+       "Will you be at home tomorrow?",
+       "Will you be home tomorrow?",
+       "Tomorrow will you be at home?"
+      ]
+     },
+     {
+      "id": "l10-04-will-you-call-me-later",
+      "en": "Will you call me later?",
+      "it": "Mi chiamerai più tardi?",
+      "accept": [
+       "Will you call me later?",
+       "Will you phone me later?"
+      ]
+     },
+     {
+      "id": "l10-04-what-will-you-do",
+      "en": "What will you do tomorrow?",
+      "it": "Che cosa farai domani?"
+     },
+     {
+      "id": "l10-04-where-will-you-be",
+      "en": "Where will you be next week?",
+      "it": "Dove sarai la prossima settimana?"
+     },
+     {
+      "id": "l10-04-when-will-she-arrive",
+      "en": "When will she arrive?",
+      "it": "Quando arriverà lei?"
+     },
+     {
+      "id": "l10-04-yes-i-will",
+      "en": "Yes, I will",
+      "it": "Sì, lo farò"
+     },
+     {
+      "id": "l10-04-no-i-wont",
+      "en": "No, I won't",
+      "it": "No, non lo farò",
+      "accept": [
+       "No, I won't",
+       "No, I will not"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
