@@ -175,7 +175,7 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: I vestiti (fatto 2026-11-26)
 - [x] Argomento: I negozi (fatto 2026-12-03)
 - [x] Argomento: La città e le indicazioni (fatto 2026-12-10)
-- [ ] Argomento: I viaggi
+- [x] Argomento: I viaggi (fatto 2026-12-17)
 - [ ] Argomento: Il telefono
 - [ ] Argomento: Le emozioni
 - [ ] Argomento: Il corpo
