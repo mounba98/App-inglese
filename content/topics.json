@@ -2243,5 +2243,245 @@
     ]
    }
   ]
+ },
+ {
+  "id": "viaggi",
+  "title": "I viaggi",
+  "lessons": [
+   {
+    "id": "viaggi-01",
+    "title": "Da dove vieni?",
+    "teoria": {
+     "it": "Per sapere da dove viene una persona si dice \"Where do you come from?\", cioè «Da dove vieni?». Per rispondere basta \"I come from\" e il nome del Paese: \"I come from Morocco\". Per chiedere il Paese si dice \"Which country are you from?\". Per dare il benvenuto si dice \"Welcome to Italy!\". Per chiedere quando è arrivata una persona usa \"When did you arrive?\".",
+     "en": "To ask where a person is from, say \"Where do you come from?\". To answer, say \"I come from\" and the country: \"I come from Morocco\". You can also ask \"Which country are you from?\". To welcome a new person, say \"Welcome to Italy!\". To ask about the day they came, say \"When did you arrive?\"."
+    },
+    "items": [
+     {
+      "id": "viaggi-01-come-from",
+      "en": "Where do you come from?",
+      "it": "Da dove vieni?",
+      "accept": [
+       "Where do you come from?"
+      ]
+     },
+     {
+      "id": "viaggi-01-country",
+      "en": "Which country are you from?",
+      "it": "Di che paese sei?",
+      "accept": [
+       "Which country are you from?",
+       "What country are you from?"
+      ]
+     },
+     {
+      "id": "viaggi-01-morocco",
+      "en": "I come from Morocco",
+      "it": "Vengo dal Marocco",
+      "accept": [
+       "I come from Morocco",
+       "I'm from Morocco",
+       "I am from Morocco"
+      ]
+     },
+     {
+      "id": "viaggi-01-welcome",
+      "en": "Welcome to Italy!",
+      "it": "Benvenuti in Italia!",
+      "accept": [
+       "Welcome to Italy!"
+      ]
+     },
+     {
+      "id": "viaggi-01-first-time",
+      "en": "Is this your first time in Italy?",
+      "it": "È la prima volta che sei in Italia?",
+      "accept": [
+       "Is this your first time in Italy?",
+       "Is it your first time in Italy?"
+      ]
+     },
+     {
+      "id": "viaggi-01-arrive",
+      "en": "When did you arrive?",
+      "it": "Quando siete arrivati?",
+      "accept": [
+       "When did you arrive?"
+      ]
+     },
+     {
+      "id": "viaggi-01-syria",
+      "en": "My family is in Syria",
+      "it": "La mia famiglia è in Siria",
+      "accept": [
+       "My family is in Syria"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "viaggi-02",
+    "title": "Com'è andato il viaggio?",
+    "teoria": {
+     "it": "Per chiedere come è andato un viaggio si dice \"How was your trip?\", cioè «Com'è andato il viaggio?». Per dire con che cosa hai viaggiato usa «by» e il mezzo: \"I traveled by train\", cioè «Ho viaggiato in treno». Per chiedere lo stesso a una persona usa \"Did you come by plane?\". Per rispondere si dice \"I came by bus\". Il passato di «come» è «came».",
+     "en": "To ask about a journey, say \"How was your trip?\". Use \"by\" and the type of transport: \"I traveled by train\". To ask a person the same thing, say \"Did you come by plane?\". To answer, say \"I came by bus\". The past of \"come\" is \"came\"."
+    },
+    "items": [
+     {
+      "id": "viaggi-02-how-was",
+      "en": "How was your trip?",
+      "it": "Com'è andato il viaggio?",
+      "accept": [
+       "How was your trip?",
+       "How was the trip?",
+       "How was your journey?"
+      ]
+     },
+     {
+      "id": "viaggi-02-long",
+      "en": "It was a long trip",
+      "it": "È stato un viaggio lungo",
+      "accept": [
+       "It was a long trip",
+       "It was a long journey"
+      ]
+     },
+     {
+      "id": "viaggi-02-train",
+      "en": "I traveled by train",
+      "it": "Ho viaggiato in treno",
+      "accept": [
+       "I traveled by train",
+       "I travelled by train",
+       "I took the train"
+      ]
+     },
+     {
+      "id": "viaggi-02-plane",
+      "en": "Did you come by plane?",
+      "it": "Siete venuti in aereo?",
+      "accept": [
+       "Did you come by plane?",
+       "Did you travel by plane?",
+       "Did you fly here?"
+      ]
+     },
+     {
+      "id": "viaggi-02-bus",
+      "en": "I came by bus",
+      "it": "Sono venuta in autobus",
+      "accept": [
+       "I came by bus",
+       "I traveled by bus",
+       "I travelled by bus",
+       "I took the bus"
+      ]
+     },
+     {
+      "id": "viaggi-02-difficult",
+      "en": "Was the trip difficult?",
+      "it": "Il viaggio è stato difficile?",
+      "accept": [
+       "Was the trip difficult?",
+       "Was your trip difficult?",
+       "Was the journey difficult?"
+      ]
+     },
+     {
+      "id": "viaggi-02-tired",
+      "en": "Are you tired after the trip?",
+      "it": "Siete stanchi dopo il viaggio?",
+      "accept": [
+       "Are you tired after the trip?",
+       "Are you tired after the journey?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "viaggi-03",
+    "title": "Valigie, biglietti e vacanze",
+    "teoria": {
+     "it": "Per parlare di un viaggio servono poche parole: «suitcase» è la valigia, «ticket» è il biglietto, «passport» è il passaporto e «luggage» sono i bagagli. Per dire che cosa ti piacerebbe fare usa \"I'd like to\": \"I'd like to visit your country\", cioè «Mi piacerebbe visitare il tuo Paese». Per chiedere se qualcuno è in vacanza si dice \"Are you here on vacation?\". Per salutare chi parte si dice \"Have a good trip!\", cioè «Buon viaggio!».",
+     "en": "A few words are useful for a journey: \"suitcase\", \"ticket\", \"passport\" and \"luggage\". Use \"I'd like to\" for something you want to do: \"I'd like to visit your country\". To ask if someone is on a vacation, say \"Are you here on vacation?\". To say goodbye to a person who is leaving, say \"Have a good trip!\"."
+    },
+    "items": [
+     {
+      "id": "viaggi-03-suitcase",
+      "en": "Where is your suitcase?",
+      "it": "Dov'è la tua valigia?",
+      "accept": [
+       "Where is your suitcase?",
+       "Where's your suitcase?"
+      ]
+     },
+     {
+      "id": "viaggi-03-passport",
+      "en": "I lost my passport",
+      "it": "Ho perso il passaporto",
+      "accept": [
+       "I lost my passport"
+      ]
+     },
+     {
+      "id": "viaggi-03-ticket",
+      "en": "I need my ticket",
+      "it": "Mi serve il biglietto",
+      "accept": [
+       "I need my ticket",
+       "I need the ticket"
+      ]
+     },
+     {
+      "id": "viaggi-03-airport",
+      "en": "The airport is far from here",
+      "it": "L'aeroporto è lontano da qui",
+      "accept": [
+       "The airport is far from here",
+       "The airport is far away"
+      ]
+     },
+     {
+      "id": "viaggi-03-luggage",
+      "en": "Do you have any luggage?",
+      "it": "Hai dei bagagli?",
+      "accept": [
+       "Do you have any luggage?",
+       "Do you have luggage?",
+       "Do you have any bags?"
+      ]
+     },
+     {
+      "id": "viaggi-03-good-trip",
+      "en": "Have a good trip!",
+      "it": "Buon viaggio!",
+      "accept": [
+       "Have a good trip!",
+       "Have a nice trip!",
+       "Have a great trip!"
+      ]
+     },
+     {
+      "id": "viaggi-03-visit",
+      "en": "I'd like to visit your country",
+      "it": "Mi piacerebbe visitare il tuo Paese",
+      "accept": [
+       "I'd like to visit your country",
+       "I would like to visit your country",
+       "I want to visit your country"
+      ]
+     },
+     {
+      "id": "viaggi-03-vacation",
+      "en": "Are you here on vacation?",
+      "it": "Sei qui in vacanza?",
+      "accept": [
+       "Are you here on vacation?",
+       "Are you here on holiday?",
+       "Are you here for vacation?"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
