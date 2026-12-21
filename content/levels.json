@@ -3445,9 +3445,7 @@
       "it": "Abbiamo intenzione di andare al parco",
       "accept": [
        "We're going to go to the park",
-       "We are going to go to the park",
-       "We're going to the park",
-       "We are going to the park"
+       "We are going to go to the park"
       ]
      }
     ]
@@ -3655,8 +3653,7 @@
       "en": "Is the doctor going to come this afternoon?",
       "it": "Il dottore passerà questo pomeriggio?",
       "accept": [
-       "Is the doctor going to come this afternoon?",
-       "This afternoon is the doctor going to come?"
+       "Is the doctor going to come this afternoon?"
       ]
      },
      {
