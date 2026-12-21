@@ -3354,5 +3354,443 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l11",
+  "title": "Il futuro con going to",
+  "lessons": [
+   {
+    "id": "l11-01",
+    "title": "I miei programmi",
+    "teoria": {
+     "it": "Per dire che cosa hai deciso di fare, usa «am / is / are going to» e poi il verbo senza cambiarlo: «I am going to visit», «she is going to call». Si usa per i programmi e le intenzioni. Parlando si dice «I'm going to», «she's going to», «we're going to». Il verbo dopo «to» resta uguale per tutti, senza «-s». Esempi: \"I'm going to visit my mother on Sunday\" è «Domenica vado a trovare mia madre», \"We're going to see the doctor on Monday\" è «Lunedì andiamo dal dottore».",
+     "en": "To say what you decided to do, use \"am / is / are going to\" and then the verb, with no change: \"I am going to visit\", \"she is going to call\". It is for plans. When we speak we say \"I'm going to\", \"she's going to\", \"we're going to\". The verb after \"to\" is the same for everyone, with no \"-s\". Examples: \"I'm going to visit my mother on Sunday\", \"We're going to see the doctor on Monday\"."
+    },
+    "items": [
+     {
+      "id": "l11-01-visit-mother",
+      "en": "I'm going to visit my mother on Sunday",
+      "it": "Domenica vado a trovare mia madre",
+      "accept": [
+       "I'm going to visit my mother on Sunday",
+       "I am going to visit my mother on Sunday",
+       "On Sunday I'm going to visit my mother",
+       "On Sunday I am going to visit my mother"
+      ]
+     },
+     {
+      "id": "l11-01-cook-dinner",
+      "en": "I'm going to cook dinner tonight",
+      "it": "Stasera preparo la cena, l'ho deciso",
+      "accept": [
+       "I'm going to cook dinner tonight",
+       "I am going to cook dinner tonight",
+       "Tonight I'm going to cook dinner",
+       "Tonight I am going to cook dinner"
+      ]
+     },
+     {
+      "id": "l11-01-she-call",
+      "en": "She's going to call you tomorrow",
+      "it": "Domani ha intenzione di chiamarti",
+      "accept": [
+       "She's going to call you tomorrow",
+       "She is going to call you tomorrow",
+       "Tomorrow she's going to call you"
+      ]
+     },
+     {
+      "id": "l11-01-see-doctor",
+      "en": "We're going to see the doctor on Monday",
+      "it": "Lunedì andiamo dal dottore",
+      "accept": [
+       "We're going to see the doctor on Monday",
+       "We are going to see the doctor on Monday",
+       "On Monday we're going to see the doctor"
+      ]
+     },
+     {
+      "id": "l11-01-stay-home",
+      "en": "They're going to stay at home",
+      "it": "Hanno intenzione di restare a casa",
+      "accept": [
+       "They're going to stay at home",
+       "They are going to stay at home",
+       "They're going to stay home",
+       "They are going to stay home"
+      ]
+     },
+     {
+      "id": "l11-01-he-work",
+      "en": "He's going to work tomorrow",
+      "it": "Domani lui ha intenzione di lavorare",
+      "accept": [
+       "He's going to work tomorrow",
+       "He is going to work tomorrow",
+       "Tomorrow he's going to work"
+      ]
+     },
+     {
+      "id": "l11-01-study-english",
+      "en": "I'm going to study English",
+      "it": "Ho intenzione di studiare l'inglese",
+      "accept": [
+       "I'm going to study English",
+       "I am going to study English"
+      ]
+     },
+     {
+      "id": "l11-01-go-park",
+      "en": "We're going to go to the park",
+      "it": "Abbiamo intenzione di andare al parco",
+      "accept": [
+       "We're going to go to the park",
+       "We are going to go to the park",
+       "We're going to the park",
+       "We are going to the park"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l11-02",
+    "title": "Sta per succedere",
+    "teoria": {
+     "it": "Si usa «going to» anche quando vedi qualcosa che sta per accadere, perché ci sono segnali: il cielo è nero, qualcuno sta per cadere. Allora dici «It's going to rain», «sta per piovere». Non è un programma: è quello che vedi adesso. Esempi: \"Look, it's going to rain\" è «Guarda, sta per piovere», \"Be careful, you're going to fall\" è «Attenta, stai per cadere». Per le cose che fanno un po' male, \"This is going to hurt a little\" è «Ti farà un po' male».",
+     "en": "We also use \"going to\" when you can see that something is about to happen, because there are signs: the sky is dark, someone is about to fall. Then you say \"It's going to rain\". It is not a plan: it is what you see now. Examples: \"Look, it's going to rain\", \"Be careful, you're going to fall\". For things that hurt a little: \"This is going to hurt a little\"."
+    },
+    "items": [
+     {
+      "id": "l11-02-rain",
+      "en": "Look, it's going to rain",
+      "it": "Guarda, sta per piovere",
+      "accept": [
+       "Look, it's going to rain"
+      ]
+     },
+     {
+      "id": "l11-02-sunny",
+      "en": "It's going to be sunny soon",
+      "it": "Presto uscirà il sole, si vede già",
+      "accept": [
+       "It's going to be sunny soon",
+       "It is going to be sunny soon"
+      ]
+     },
+     {
+      "id": "l11-02-fall",
+      "en": "Be careful, you're going to fall",
+      "it": "Attenta, stai per cadere",
+      "accept": [
+       "Be careful, you're going to fall",
+       "Careful, you're going to fall"
+      ]
+     },
+     {
+      "id": "l11-02-bus-leave",
+      "en": "The bus is going to leave",
+      "it": "L'autobus sta per partire",
+      "accept": [
+       "The bus is going to leave"
+      ]
+     },
+     {
+      "id": "l11-02-hurt-little",
+      "en": "This is going to hurt a little",
+      "it": "Ti farà un po' male",
+      "accept": [
+       "This is going to hurt a little"
+      ]
+     },
+     {
+      "id": "l11-02-late",
+      "en": "We're going to be late",
+      "it": "Guarda l'ora: faremo tardi",
+      "accept": [
+       "We're going to be late",
+       "We are going to be late",
+       "Look at the time, we're going to be late"
+      ]
+     },
+     {
+      "id": "l11-02-sleep",
+      "en": "I'm very tired, I'm going to sleep",
+      "it": "Sono distrutta, vado a dormire",
+      "accept": [
+       "I'm very tired, I'm going to sleep",
+       "I am very tired, I am going to sleep"
+      ]
+     },
+     {
+      "id": "l11-02-long-day",
+      "en": "It's going to be a long day",
+      "it": "Sarà una lunga giornata",
+      "accept": [
+       "It's going to be a long day",
+       "It is going to be a long day"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l11-03",
+    "title": "Non ho intenzione",
+    "teoria": {
+     "it": "Per dire «non», metti «not» dopo «am / is / are»: «I'm not going to», «she isn't going to», «we aren't going to». Il verbo dopo «to» non cambia. Nel parlare si dice spesso «isn't» e «aren't»; «she's not» e «she isn't» vanno bene tutte e due. Esempi: \"I'm not going to cook tonight\" è «Stasera non ho intenzione di cucinare», \"It isn't going to rain today\" è «Oggi non pioverà».",
+     "en": "To say \"not\", put \"not\" after \"am / is / are\": \"I'm not going to\", \"she isn't going to\", \"we aren't going to\". The verb after \"to\" does not change. When we speak we often say \"isn't\" and \"aren't\"; \"she's not\" and \"she isn't\" are both fine. Examples: \"I'm not going to cook tonight\", \"It isn't going to rain today\"."
+    },
+    "items": [
+     {
+      "id": "l11-03-not-cook",
+      "en": "I'm not going to cook tonight",
+      "it": "Stasera non ho intenzione di cucinare",
+      "accept": [
+       "I'm not going to cook tonight",
+       "I am not going to cook tonight",
+       "Tonight I'm not going to cook",
+       "Tonight I am not going to cook"
+      ]
+     },
+     {
+      "id": "l11-03-not-come",
+      "en": "She isn't going to come tomorrow",
+      "it": "Domani lei non verrà",
+      "accept": [
+       "She isn't going to come tomorrow",
+       "She is not going to come tomorrow",
+       "She's not going to come tomorrow",
+       "Tomorrow she isn't going to come",
+       "Tomorrow she is not going to come"
+      ]
+     },
+     {
+      "id": "l11-03-not-work",
+      "en": "He isn't going to work today",
+      "it": "Oggi lui non ha intenzione di lavorare",
+      "accept": [
+       "He isn't going to work today",
+       "He is not going to work today",
+       "He's not going to work today"
+      ]
+     },
+     {
+      "id": "l11-03-not-late",
+      "en": "We aren't going to be late",
+      "it": "Non faremo tardi",
+      "accept": [
+       "We aren't going to be late",
+       "We are not going to be late",
+       "We're not going to be late"
+      ]
+     },
+     {
+      "id": "l11-03-not-eat-here",
+      "en": "They aren't going to eat here",
+      "it": "Non hanno intenzione di mangiare qui",
+      "accept": [
+       "They aren't going to eat here",
+       "They are not going to eat here",
+       "They're not going to eat here"
+      ]
+     },
+     {
+      "id": "l11-03-not-rain",
+      "en": "It isn't going to rain today",
+      "it": "Oggi non pioverà",
+      "accept": [
+       "It isn't going to rain today",
+       "It is not going to rain today",
+       "It's not going to rain today",
+       "Today it isn't going to rain",
+       "Today it is not going to rain"
+      ]
+     },
+     {
+      "id": "l11-03-not-forget",
+      "en": "I'm not going to forget you",
+      "it": "Non ti dimenticherò",
+      "accept": [
+       "I'm not going to forget you",
+       "I am not going to forget you"
+      ]
+     },
+     {
+      "id": "l11-03-not-hurt",
+      "en": "It isn't going to hurt",
+      "it": "Non ti farà male",
+      "accept": [
+       "It isn't going to hurt",
+       "It is not going to hurt",
+       "It's not going to hurt"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l11-04",
+    "title": "Hai intenzione di…?",
+    "teoria": {
+     "it": "Per fare una domanda metti «am / is / are» prima del soggetto: \"Are you going to eat lunch?\" è «Hai intenzione di pranzare?». Se la domanda comincia con «what», «where», «who» o «what time», questa parola viene per prima: \"What are you going to do tomorrow?\". Il verbo dopo «to» non cambia. Per rispondere basta «Yes, I am» (sì) oppure «No, I'm not» (no): non serve ripetere il verbo.",
+     "en": "To ask a question, put \"am / is / are\" before the person: \"Are you going to eat lunch?\". If the question starts with \"what\", \"where\", \"who\" or \"what time\", that word comes first: \"What are you going to do tomorrow?\". The verb after \"to\" does not change. To answer, just say \"Yes, I am\" or \"No, I'm not\": you do not need to say the verb again."
+    },
+    "items": [
+     {
+      "id": "l11-04-eat-lunch",
+      "en": "Are you going to eat lunch?",
+      "it": "Hai intenzione di pranzare?",
+      "accept": [
+       "Are you going to eat lunch?"
+      ]
+     },
+     {
+      "id": "l11-04-what-tomorrow",
+      "en": "What are you going to do tomorrow?",
+      "it": "Che cosa hai in programma per domani?",
+      "accept": [
+       "What are you going to do tomorrow?"
+      ]
+     },
+     {
+      "id": "l11-04-doctor-come",
+      "en": "Is the doctor going to come this afternoon?",
+      "it": "Il dottore passerà questo pomeriggio?",
+      "accept": [
+       "Is the doctor going to come this afternoon?",
+       "This afternoon is the doctor going to come?"
+      ]
+     },
+     {
+      "id": "l11-04-where-stay",
+      "en": "Where are you going to stay?",
+      "it": "Dove hai intenzione di stare?",
+      "accept": [
+       "Where are you going to stay?"
+      ]
+     },
+     {
+      "id": "l11-04-what-time",
+      "en": "What time is she going to arrive?",
+      "it": "A che ora pensa di arrivare lei?",
+      "accept": [
+       "What time is she going to arrive?",
+       "What time is she going to get here?"
+      ]
+     },
+     {
+      "id": "l11-04-who-help",
+      "en": "Who is going to help you?",
+      "it": "Chi ti aiuterà?",
+      "accept": [
+       "Who is going to help you?"
+      ]
+     },
+     {
+      "id": "l11-04-yes-i-am",
+      "en": "Yes, I am",
+      "it": "Sì, ho intenzione di farlo",
+      "accept": [
+       "Yes, I am"
+      ]
+     },
+     {
+      "id": "l11-04-no-im-not",
+      "en": "No, I'm not",
+      "it": "No, non ho intenzione di farlo",
+      "accept": [
+       "No, I'm not",
+       "No, I am not"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l11-05",
+    "title": "Subito o già deciso?",
+    "teoria": {
+     "it": "Hai già due modi per parlare del futuro. Usa «going to» per quello che hai già deciso o programmato: \"I'm going to call my sister tonight\". Usa «will» per decidere al momento, per offrire aiuto o per promettere: \"Wait, I'll help you\". Esempio con la stessa persona: \"I'm going to check your blood pressure\" è «Adesso ti controllo la pressione» (è già nel piano), mentre \"Don't worry, I'll stay with you\" è «Non preoccuparti, resto io con te» (lo offri adesso). Nel dubbio, se lo avevi già in mente usa «going to».",
+     "en": "You have two ways to talk about the future. Use \"going to\" for what you already decided or planned: \"I'm going to call my sister tonight\". Use \"will\" to decide at the moment, to offer help, or to promise: \"Wait, I'll help you\". Example with the same person: \"I'm going to check your blood pressure\" (it is already in the plan), but \"Don't worry, I'll stay with you\" (you offer it now). If you already had it in mind, use \"going to\"."
+    },
+    "items": [
+     {
+      "id": "l11-05-blood-pressure",
+      "en": "I'm going to check your blood pressure",
+      "it": "Adesso ti controllo la pressione",
+      "accept": [
+       "I'm going to check your blood pressure",
+       "I am going to check your blood pressure"
+      ]
+     },
+     {
+      "id": "l11-05-doctor-visit",
+      "en": "The doctor is going to visit you this afternoon",
+      "it": "Questo pomeriggio il dottore verrà a visitarti",
+      "accept": [
+       "The doctor is going to visit you this afternoon",
+       "The doctor is going to see you this afternoon",
+       "This afternoon the doctor is going to visit you",
+       "This afternoon the doctor is going to see you"
+      ]
+     },
+     {
+      "id": "l11-05-call-sister",
+      "en": "I'm going to call my sister tonight",
+      "it": "Stasera chiamo mia sorella, l'ho già deciso",
+      "accept": [
+       "I'm going to call my sister tonight",
+       "I am going to call my sister tonight",
+       "Tonight I'm going to call my sister",
+       "Tonight I am going to call my sister"
+      ]
+     },
+     {
+      "id": "l11-05-wait-help",
+      "en": "Wait, I'll help you",
+      "it": "Aspetta, ti aiuto io",
+      "accept": [
+       "Wait, I'll help you",
+       "Wait, I will help you"
+      ]
+     },
+     {
+      "id": "l11-05-stay-with-you",
+      "en": "Don't worry, I'll stay with you",
+      "it": "Non preoccuparti, resto io con te",
+      "accept": [
+       "Don't worry, I'll stay with you",
+       "Don't worry, I will stay with you",
+       "Do not worry, I'll stay with you",
+       "Do not worry, I will stay with you"
+      ]
+     },
+     {
+      "id": "l11-05-dinner-mother",
+      "en": "We're going to have dinner with my mother",
+      "it": "Ceniamo con mia madre, è già stabilito",
+      "accept": [
+       "We're going to have dinner with my mother",
+       "We are going to have dinner with my mother"
+      ]
+     },
+     {
+      "id": "l11-05-look-sky",
+      "en": "Look at the sky! It's going to rain",
+      "it": "Guarda il cielo! Sta per piovere",
+      "accept": [
+       "Look at the sky! It's going to rain",
+       "Look at the sky! It is going to rain"
+      ]
+     },
+     {
+      "id": "l11-05-promise-back",
+      "en": "I promise, I'll be back soon",
+      "it": "Prometto che torno presto",
+      "accept": [
+       "I promise, I'll be back soon",
+       "I promise, I will be back soon"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
