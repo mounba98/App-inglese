@@ -419,6 +419,7 @@
      {
       "id": "cibo-02-allergic",
       "en": "I am allergic to nuts",
+      "it_m": "Sono allergico alle noci",
       "it": "Sono allergica alle noci",
       "accept": [
        "I am allergic to nuts",
@@ -859,6 +860,7 @@
      {
       "id": "salute-01-tired",
       "en": "I am a little tired",
+      "it_m": "Sono un po' stanco",
       "it": "Sono un po' stanca",
       "accept": [
        "I am a little tired",
@@ -1035,6 +1037,7 @@
      {
       "id": "lavoro-01-nurse",
       "en": "I am a nurse",
+      "it_m": "Sono un infermiere",
       "it": "Sono un'infermiera",
       "accept": [
        "I am a nurse",
@@ -1088,6 +1091,7 @@
      {
       "id": "lavoro-01-busy",
       "en": "I am very busy today",
+      "it_m": "Oggi sono molto impegnato",
       "it": "Oggi sono molto impegnata",
       "accept": [
        "I am very busy today",
@@ -2368,6 +2372,7 @@
      {
       "id": "viaggi-02-bus",
       "en": "I came by bus",
+      "it_m": "Sono venuto in autobus",
       "it": "Sono venuta in autobus",
       "accept": [
        "I came by bus",

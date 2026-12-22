@@ -1,0 +1,58 @@
+// Testi dell'interfaccia che dipendono da chi usa l'app: logica pura, nessun DOM.
+// (I testi delle lezioni, campo «it», non passano di qui.)
+export const GENERI = ['f', 'm'];
+
+export const normalizzaGenere = (g) => (g === 'm' ? 'm' : 'f');
+
+// «Bravissima!» / «Bravissimo!»
+export const bravo = (genere) => (normalizzaGenere(genere) === 'm' ? 'Bravissimo!' : 'Bravissima!');
+
+// «pronta» / «pronto»
+export const pronto = (genere) => (normalizzaGenere(genere) === 'm' ? 'pronto' : 'pronta');
+
+// Il testo italiano di un elemento per chi usa l'app: con il genere maschile e un campo «it_m»
+// valido si usa quello, altrimenti sempre «it». Non modifica l'elemento.
+export function testoItaliano(item, genere) {
+  if (!item) return '';
+  const m = item.it_m;
+  if (genere === 'm' && typeof m === 'string' && m.trim() !== '') return m;
+  return item.it;
+}
+
+// Il nome scritto a mano: spazi ripuliti, al massimo 30 caratteri.
+export function pulisciNome(nome) {
+  if (typeof nome !== 'string') return '';
+  return nome.replace(/\s+/g, ' ').trim().slice(0, 30).trim();
+}
+
+// «Ciao, Anna!» oppure «Ciao!»
+export function saluto(nome) {
+  const n = pulisciNome(nome);
+  return n ? `Ciao, ${n}!` : 'Ciao!';
+}
+
+// «3 lezioni su 5», «1 lezione su 5»
+export const lezioniSu = (fatte, totale) => `${fatte} ${fatte === 1 ? 'lezione' : 'lezioni'} su ${totale}`;
+
+// Indicatore del passo dentro una lezione: indice da 0, totale di parole.
+export function passo(indice, totale) {
+  const i = Math.min(Math.max(indice, 0), Math.max(totale - 1, 0)) + 1;
+  return `${i} di ${totale}`;
+}
+
+export const FRASE_FINE = {
+  lezione: 'Lezione finita.',
+  ripasso: 'Ripasso finito.',
+  allenamento: 'Allenamento finito.',
+  numeri: 'Numeri finiti.',
+};
+
+const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
+// «22 dicembre alle 14:05» (l'anno solo se non è quello corrente). ms = millisecondi, adesso = data di confronto.
+export function dataOra(ms, adesso = new Date()) {
+  if (typeof ms !== 'number' || !Number.isFinite(ms)) return '';
+  const d = new Date(ms);
+  const z = (n) => String(n).padStart(2, '0');
+  const anno = d.getFullYear() === adesso.getFullYear() ? '' : ` ${d.getFullYear()}`;
+  return `${d.getDate()} ${MESI[d.getMonth()]}${anno} alle ${z(d.getHours())}:${z(d.getMinutes())}`;
+}

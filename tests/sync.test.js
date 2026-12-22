@@ -101,3 +101,20 @@ test('createSync: timeout interrompe la richiesta', async () => {
   assert.deepEqual(await s.carica('C'), { ok: false });
   assert.equal(await s.salva('C', {}), false);
 });
+
+test('createSync.elimina: chiama elimina_progressi con il codice; true con 204 e 200, false con errori, mai eccezioni', async () => {
+  const calls = [];
+  const s = createSync({ url: 'https://p.supabase.co/', chiave: 'KEY', fetchFn: async (u, o) => { calls.push([u, o]); return resp(204); } });
+  assert.equal(await s.elimina('AAAA-AAAA-AAAA'), true);
+  const [u, o] = calls[0];
+  assert.equal(u, 'https://p.supabase.co/rest/v1/rpc/elimina_progressi');
+  assert.equal(o.method, 'POST');
+  assert.equal(o.headers.apikey, 'KEY');
+  assert.deepEqual(JSON.parse(o.body), { p_codice: 'AAAA-AAAA-AAAA' });
+  const mk = (f) => createSync({ url: 'https://p', chiave: 'k', fetchFn: f });
+  assert.equal(await mk(async () => resp(200)).elimina('C'), true);
+  assert.equal(await mk(async () => resp(404)).elimina('C'), false);
+  assert.equal(await mk(async () => resp(500)).elimina('C'), false);
+  assert.equal(await mk(async () => { throw new TypeError('offline'); }).elimina('C'), false);
+  assert.equal(await mk(async () => null).elimina('C'), false);
+});

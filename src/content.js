@@ -29,6 +29,10 @@ export function validateContent(levels, topics) {
     checkId(item.id, `Elemento in «${lessonId}»`);
     if (blank(item.en)) errors.push(`Elemento «${item.id}»: il testo inglese è vuoto.`);
     if (blank(item.it)) errors.push(`Elemento «${item.id}»: il testo italiano è vuoto.`);
+    if (item.it_m !== undefined) {
+      if (blank(item.it_m)) errors.push(`Elemento «${item.id}»: «it_m», se c'è, deve essere un testo non vuoto.`);
+      else if (item.it_m === item.it) errors.push(`Elemento «${item.id}»: «it_m» deve essere diverso da «it» (se è uguale, toglilo).`);
+    }
     if (item.accept !== undefined) {
       const good = Array.isArray(item.accept) && item.accept.length > 0 && item.accept.every((a) => !blank(a));
       if (!good) errors.push(`Elemento «${item.id}»: «accept» deve essere un elenco non vuoto di testi non vuoti.`);

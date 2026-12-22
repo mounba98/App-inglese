@@ -46,7 +46,7 @@ export function unisciProgressi(a, b) {
 }
 
 // carica → { ok: true, dati: oggetto|null } (null = codice sconosciuto), oppure { ok: false } se la rete/il server falliscono.
-// salva → true|false.
+// salva, elimina → true|false.
 export function createSync({ url, chiave, fetchFn = (...a) => fetch(...a), timeoutMs = 8000 }) {
   const base = String(url).replace(/\/+$/, '');
 
@@ -81,6 +81,15 @@ export function createSync({ url, chiave, fetchFn = (...a) => fetch(...a), timeo
     async salva(codice, dati) {
       try {
         const res = await rpc('salva_progressi', { p_codice: codice, p_dati: dati });
+        return !!res && res.ok === true;
+      } catch {
+        return false;
+      }
+    },
+    // Cancella la copia online di questo codice. Vero solo se il server ha risposto 200/204.
+    async elimina(codice) {
+      try {
+        const res = await rpc('elimina_progressi', { p_codice: codice });
         return !!res && res.ok === true;
       } catch {
         return false;

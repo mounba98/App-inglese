@@ -214,7 +214,7 @@ test('validateCorso: rifiuta campi mancanti, vuoti o di tipo sbagliato', () => {
 test('il file reale content/corso.json è valido e uguale ai valori di default', () => {
   const corso = JSON.parse(readFileSync(new URL('../content/corso.json', import.meta.url), 'utf8'));
   assert.deepEqual(validateCorso(corso), []);
-  assert.deepEqual(corso, { lingua: 'en-US', nome: 'inglese', titolo: "Imparo l'inglese", voce_piper: 'en_US-ljspeech-high', regole: 'latino', salvataggio: { url: 'https://xzxfimkxyvfwrlqoxucj.supabase.co', chiave: 'sb_publishable_rQyX-rc3LktaYGnX5u7H2Q_SuEAXKDF' } });
+  assert.deepEqual(corso, { lingua: 'en-US', nome: 'inglese', titolo: "Imparo l'inglese", voce_piper: 'en_US-ljspeech-high', regole: 'latino', salvataggio: { url: 'https://cpmblyunqzezamrjtlib.supabase.co', chiave: 'sb_publishable_OjjvRapr-AkTzfJQfjQC9w_v6AYVysd' } });
   assert.equal(corso.chiave_progressi, undefined);
   assert.equal(readFileSync(new URL('../content/corso.json', import.meta.url), 'utf8'), JSON.stringify(corso, null, 1) + '\n');
 });
@@ -284,4 +284,13 @@ test('loadContent: il corso mantiene «salvataggio»; senza, la funzione è spen
   assert.deepEqual((await loadContent(con)).corso.salvataggio, sv);
   const senza = async (url) => resp(url === 'content/levels.json' ? ok() : url === 'content/corso.json' ? corsoOk() : []);
   assert.equal((await loadContent(senza)).corso.salvataggio, undefined);
+});
+
+test('«it_m»: facoltativo; se c\'è deve essere un testo non vuoto e diverso da «it»', () => {
+  const con = (extra) => { const l = ok(); Object.assign(l[0].lessons[0].items[0], extra); return validateContent(l, []); };
+  assert.deepEqual(con({ it_m: 'si legge «ai»' }), []);
+  assert.match(joined(con({ it_m: '' })), /it_m/);
+  assert.match(joined(con({ it_m: '   ' })), /it_m/);
+  assert.match(joined(con({ it_m: 5 })), /it_m/);
+  assert.match(joined(con({ it_m: 'si legge «ei»' })), /it_m.*diverso/);
 });

@@ -4,10 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Imparo l'inglese</title>
-  <meta name="theme-color" content="#1f5f8b">
+  <meta name="description" content="Impara l'inglese un po' alla volta, con lezioni brevi: ascolti, ripeti e scrivi. Funziona anche senza internet.">
+  <meta name="theme-color" content="#176356" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1a1b" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Inglese">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    // Tema e grandezza del testo scelti dall'utente, applicati subito (niente lampo di colore all'avvio).
+    (function () {
+      try {
+        var r = document.documentElement;
+        var t = localStorage.getItem('inglese-tema');
+        if (t === 'chiaro' || t === 'scuro') r.setAttribute('data-tema', t);
+        var f = { grande: 1.125, enorme: 1.25 }[localStorage.getItem('inglese-testo')];
+        if (f) r.style.setProperty('--scala', String(f));
+      } catch (e) { /* ignora */ }
+    })();
+  </script>
 </head>
 <body>
   <main id="app" aria-live="polite"><p class="msg">Caricamento…</p></main>
