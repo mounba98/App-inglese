@@ -62,4 +62,5 @@ export function applicaTema(doc, tema) {
 export function applicaTesto(doc, testo) {
   const f = Object.hasOwn(TESTI, testo) ? TESTI[testo] : 1;
   doc.documentElement.style.setProperty('--scala', String(f));
+  doc.documentElement.setAttribute('data-testo', Object.hasOwn(TESTI, testo) ? testo : 'normale');
 }

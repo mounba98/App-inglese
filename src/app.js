@@ -209,7 +209,7 @@ function gruppoScelta(titolo, opzioni, valore, onPick, { inRiga = false, compatt
     scegli(mosse[e.key], true);
   };
   const bottoni = opzioni.map((o, i) => h('button', {
-    type: 'button', role: 'radio', class: 'secondary scelta', 'aria-checked': 'false',
+    type: 'button', role: 'radio', class: 'secondary scelta', 'aria-checked': 'false', 'aria-label': o.aria ?? null,
     onclick: () => scegli(i), onkeydown: (e) => tastiera(e, i),
   }, h('span', { class: 'spia', 'aria-hidden': 'true' }, icona('spunta', { size: 16 })), o.etichetta));
   function aggiorna() {
@@ -220,7 +220,7 @@ function gruppoScelta(titolo, opzioni, valore, onPick, { inRiga = false, compatt
     });
   }
   aggiorna();
-  const box = h('div', { class: `segmenti${inRiga ? ' in-riga' : ''}${compatto ? ' compatto' : ''}`, role: 'radiogroup', 'aria-label': titolo }, bottoni);
+  const box = h('div', { class: `segmenti${inRiga ? ' in-riga' : ''}${compatto ? ' compatto' : ''}${compatto && opzioni.length === 2 ? ' due' : ''}`, role: 'radiogroup', 'aria-label': titolo }, bottoni);
   return { box, set: (v) => { corrente = v; aggiorna(); } };
 }
 
@@ -229,26 +229,30 @@ const SCELTE_GENERE = [
   { valore: 'm', etichetta: 'Al maschile' },
 ];
 
-function renderBenvenuto(errore = false) {
+function renderBenvenuto(errore = false, stato = {}) {
   session = null;
   stopAudio();
-  let genere = null;
+  let genere = stato.genere ?? null;
   const nome = h('input', {
     type: 'text', id: 'nome', maxlength: '30', autocomplete: 'given-name', autocapitalize: 'words', spellcheck: 'false',
     placeholder: 'Il tuo nome',
   });
+  nome.value = stato.nome ?? '';
   const msg = h('p', { class: 'errore', role: 'alert' }, errore ? 'Scegli come preferisci che l\'app ti parli.' : '');
-  const g = gruppoScelta('Come preferisci che l\'app ti parli?', SCELTE_GENERE, null, (v) => { genere = v; msg.textContent = ''; });
+  const g = gruppoScelta('Come preferisci che l\'app ti parli?', SCELTE_GENERE, genere, (v) => { genere = v; msg.textContent = ''; }, { compatto: true });
   show(
     h('div', { class: 'stack benvenuto' },
       marchio(72),
       h('h1', {}, corso.titolo),
       h('div', { class: 'intro' },
         h('p', {}, 'Lezioni brevi, un po\' alla volta: ascolti, ripeti e scrivi.'),
-        h('p', {}, 'Dopo la prima apertura funziona anche senza internet; solo la prima volta che ascolti ogni frase serve internet.'),
-        h('p', {}, sync
-          ? 'I progressi si salvano sul telefono e, con un codice personale, anche online, per ritrovarli su un altro telefono. Il tuo nome resta solo sul telefono. Puoi spegnere il salvataggio online in Impostazioni.'
+        h('p', { class: 'intro-piccolo' }, sync
+          ? 'I progressi si salvano sul telefono e, con un codice personale, anche online. Il tuo nome resta sul telefono.'
           : 'I tuoi progressi si salvano sul tuo telefono. Il tuo nome resta solo sul telefono.'),
+        h('button', {
+          type: 'button', class: 'link-btn',
+          onclick: () => renderInfo(() => renderBenvenuto(false, { nome: nome.value, genere })),
+        }, 'Come usiamo i dati'),
       ),
       h('label', { class: 'campo', for: 'nome' }, 'Come ti chiami? (se vuoi)', nome),
       h('fieldset', { class: 'gruppo' }, h('legend', {}, 'Come preferisci che l\'app ti parli?'), g.box, msg),
@@ -277,6 +281,7 @@ function renderImpostazioni(messaggio = null, errore = false) {
   session = null;
   stopAudio();
   const st = safeStorage();
+  applicaTesto(document, leggiTesto(st)); // anche all'avvio: lo schema delle scelte compatte dipende dalla grandezza
   const nome = h('input', { type: 'text', id: 'nome', maxlength: '30', autocomplete: 'given-name', autocapitalize: 'words', spellcheck: 'false', placeholder: 'Il tuo nome' });
   nome.value = profilo?.nome ?? '';
   nome.addEventListener('input', () => {
@@ -291,7 +296,7 @@ function renderImpostazioni(messaggio = null, errore = false) {
     { valore: 'normale', etichetta: 'Normale' }, { valore: 'grande', etichetta: 'Grande' }, { valore: 'enorme', etichetta: 'Molto grande' },
   ], leggiTesto(st), (v) => { salvaTesto(st, v); applicaTesto(document, v); }, { compatto: true });
   const tema = gruppoScelta('Tema', [
-    { valore: 'auto', etichetta: 'Automatico' }, { valore: 'chiaro', etichetta: 'Chiaro' }, { valore: 'scuro', etichetta: 'Scuro' },
+    { valore: 'auto', etichetta: 'Auto', aria: 'Automatico' }, { valore: 'chiaro', etichetta: 'Chiaro' }, { valore: 'scuro', etichetta: 'Scuro' },
   ], leggiTema(st), (v) => { salvaTema(st, v); applicaTema(document, v); coloreBarra(v); }, { compatto: true });
   show(
     h('h1', {}, 'Impostazioni'),
@@ -302,7 +307,7 @@ function renderImpostazioni(messaggio = null, errore = false) {
     h('div', { class: 'card' }, h('p', { class: 'gruppo-titolo' }, 'Tema'), tema.box),
     sezioneOnline(),
     sezioneCopia(),
-    h('button', { class: 'secondary', onclick: renderInfo }, icona('info', { size: 26 }), 'Informazioni'),
+    h('button', { class: 'secondary', onclick: () => renderInfo() }, icona('info', { size: 26 }), 'Informazioni'),
     h('button', { onclick: renderHome }, 'Indietro'),
   );
 }
@@ -324,11 +329,11 @@ function sezioneOnline() {
           h('p', { class: 'muted', id: 'ultimo-salvataggio' }, `Ultimo salvataggio online: ${ultimo ? dataOra(ultimo) : 'non ancora verificato'}`),
         );
       } else {
-        nodi.push(h('p', { class: 'muted', id: 'ultimo-salvataggio' }, 'Il salvataggio online non è ancora riuscito: riprovo da sola.'));
+        nodi.push(h('p', { class: 'muted', id: 'ultimo-salvataggio' }, 'Il salvataggio online non è ancora riuscito: l\'app riprova da sola.'));
       }
       nodi.push(h('button', { class: 'secondary', onclick: () => renderRecupero() }, 'Ho già un codice'));
     }
-    if (online.codice()) {
+    if (online.codice() && (ultimo || online.confermato())) {
       nodi.push(h('button', { class: 'secondary pericolo', onclick: renderCancellaCopia }, 'Cancella la copia online'));
     }
     dettagli.replaceChildren(...nodi);
@@ -448,7 +453,8 @@ function renderConfermaCopia(dati) {
   );
 }
 
-function renderInfo() {
+function renderInfo(indietro = null) {
+  if (typeof indietro !== 'function') indietro = () => renderImpostazioni();
   session = null;
   stopAudio();
   const nLez = levels.reduce((n, l) => n + l.lessons.length, 0);
@@ -463,14 +469,14 @@ function renderInfo() {
       sync ? h('p', {}, 'In Impostazioni puoi spegnere il salvataggio online e cancellare la copia che è già online. Il server può non rispondere: i progressi sul telefono restano al sicuro e in Impostazioni vedi la data dell\'ultimo salvataggio online.') : null,
       h('p', {}, 'In Impostazioni puoi anche salvare una copia dei progressi in un file, senza internet e senza codice.'),
       h('h2', {}, 'Senza internet'),
-      h('p', {}, 'Dopo la prima apertura l\'app funziona anche senza internet. Solo la prima volta che ascolti ogni frase serve internet.'),
+      h('p', {}, 'Dopo la prima apertura l\'app funziona anche senza internet; solo la prima volta che ascolti ogni frase serve internet.'),
       h('h2', {}, 'La voce'),
       h('p', {}, 'Le parole in inglese sono lette con Piper, un programma di sintesi vocale libero, con la voce «LJSpeech», di pubblico dominio. Dove l\'audio non c\'è, l\'app usa la voce del telefono.'),
       h('h2', {}, 'Può sbagliare'),
       h('p', {}, 'I contenuti sono preparati e controllati in modo automatico, quindi qualche errore è possibile. Se ne trovi uno, ci aiuti a migliorare.'),
       h('p', { class: 'muted' }, 'Contatti: in arrivo'),
     ),
-    h('button', { onclick: renderImpostazioni }, 'Indietro'),
+    h('button', { onclick: indietro }, 'Indietro'),
   );
 }
 
