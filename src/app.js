@@ -83,8 +83,9 @@ function show(...nodes) {
   root.replaceChildren(...nodes.filter((n) => n));
   // Niente doppi tocchi durante la transizione.
   const buttons = [...root.querySelectorAll('button')].filter((b) => !b.disabled); // quelli già spenti (es. lezione bloccata) restano spenti
-  buttons.forEach((b) => { b.disabled = true; });
-  setTimeout(() => buttons.forEach((b) => { if (b.isConnected) b.disabled = false; }), LOCK_MS);
+  // data-blocco: il blocco è solo tecnico, lo stile «spento» (sbiadito) non si applica; i pulsanti davvero spenti restano sbiaditi.
+  buttons.forEach((b) => { b.disabled = true; b.setAttribute('data-blocco', ''); });
+  setTimeout(() => buttons.forEach((b) => { b.removeAttribute('data-blocco'); if (b.isConnected) b.disabled = false; }), LOCK_MS);
   window.scrollTo(0, 0);
 }
 

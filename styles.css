@@ -134,7 +134,7 @@ button, .btn {
 button:active:not(:disabled) { transform: scale(0.985); }
 button.secondary { background: var(--surface); color: var(--primary); border-color: var(--primary); }
 button.secondary:hover:not(:disabled) { background: var(--primary-soft); }
-button:disabled { opacity: 0.55; cursor: default; }
+button:disabled:not([data-blocco]) { opacity: 0.55; cursor: default; }
 button:focus-visible, input:focus-visible, a:focus-visible { outline: 4px solid var(--focus); outline-offset: 3px; }
 .exit {
   width: auto; min-height: 3.5rem; padding: 0.5rem 1.125rem 0.5rem 0.875rem;
@@ -207,7 +207,7 @@ button.option {
 button.option:hover:not(:disabled) { border-color: var(--primary); background: var(--surface); }
 button.option.right { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); opacity: 1; }
 button.option.wrong { background: var(--err-bg); border-color: var(--err); color: var(--err); opacity: 1; }
-button.option:disabled:not(.right):not(.wrong) { opacity: 0.62; }
+button.option:disabled:not(.right):not(.wrong):not([data-blocco]) { opacity: 0.62; }
 .mark { font-weight: 900; font-size: 1.5rem; }
 
 /* Home: scheda eroe */
