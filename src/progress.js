@@ -9,7 +9,7 @@ const YMD = /^\d{4}-\d{2}-\d{2}$/;
 
 const initial = () => ({ completed: [], cards: {}, topicsOpen: false });
 
-function sanitize(raw) {
+export function sanitizzaProgressi(raw) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return initial();
   if (!Array.isArray(raw.completed)) return initial();
   if (!raw.cards || typeof raw.cards !== 'object' || Array.isArray(raw.cards)) return initial();
@@ -32,7 +32,7 @@ function load(storage, KEY) {
   try {
     const raw = storage.getItem(KEY);
     if (raw == null) return initial();
-    return sanitize(JSON.parse(raw));
+    return sanitizzaProgressi(JSON.parse(raw));
   } catch {
     return initial();
   }
@@ -66,7 +66,7 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {})
     },
     // Sostituisce tutto lo stato (per esempio con quello unito al salvataggio online): si sanifica e si salva.
     sostituisci(next) {
-      state = sanitize(next);
+      state = sanitizzaProgressi(next);
       save();
     },
     completeLesson(id) {

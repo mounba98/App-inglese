@@ -41,3 +41,9 @@ revoke all on function public.salva_progressi(text, jsonb) from public;
 revoke all on function public.carica_progressi(text) from public;
 grant execute on function public.salva_progressi(text, jsonb) to anon;
 grant execute on function public.carica_progressi(text) to anon;
+
+-- Cancellazione della copia online (a richiesta, da Impostazioni → «Cancella la copia online»).
+-- DA APPLICARE al database dal coordinatore: l'app la chiama con POST rpc/elimina_progressi {"p_codice": "..."}.
+create or replace function public.elimina_progressi(p_codice text) returns void language sql security definer set search_path = '' as $$ delete from public.progressi where codice = upper(p_codice); $$;
+revoke all on function public.elimina_progressi(text) from public, authenticated;
+grant execute on function public.elimina_progressi(text) to anon;
