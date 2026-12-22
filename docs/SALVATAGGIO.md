@@ -16,11 +16,14 @@ Serve a non perdere i progressi quando si cambia telefono. Niente account, nient
 
 ## Sicurezza
 - La chiave nel codice è quella *publishable* di Supabase: è pubblica per progettazione.
-- La tabella `public.progressi` ha RLS attiva, nessuna policy e nessun permesso per `anon`/`authenticated`. Si passa solo da due funzioni `SECURITY DEFINER` (con `search_path = ''`): `salva_progressi(p_codice, p_dati)`, `carica_progressi(p_codice)` ed `elimina_progressi(p_codice)` (quest'ultima da applicare al database: vedi `docs/supabase-progressi.sql`).
-- Il codice è la sola «password»: chi lo conosce vede i progressi (lezioni fatte e carte di ripasso, nient'altro). Il formato è controllato anche dal server, e i dati non possono superare 200.000 byte.
+- La tabella `inglese.progressi` sta nello schema `inglese`, che l'API non espone; ha RLS attiva, nessuna policy e nessun permesso per `public`/`anon`/`authenticated`. Si passa solo da tre funzioni `public.*` `SECURITY DEFINER` (con `search_path = ''`, eseguibili solo da `anon`): `salva_progressi(p_codice, p_dati)`, `carica_progressi(p_codice)` ed `elimina_progressi(p_codice)` (vedi `docs/supabase-progressi.sql`). `salva_progressi` valida codice e dati e rifiuta i codici nuovi quando ce ne sono già 1000 («spazio esaurito»).
+- Il codice è la sola «password»: chi lo conosce vede i progressi (lezioni fatte e carte di ripasso, nient'altro). Il formato è controllato anche dal server, e i dati di un codice non possono superare 100 KB (100.000 byte, controllati dal server).
 - Il service worker non intercetta le richieste verso Supabase (gestisce solo GET della stessa origine): non vengono mai messe in cache.
 
 ## Il progetto Supabase
-- Project id: `xzxfimkxyvfwrlqoxucj` — URL `https://xzxfimkxyvfwrlqoxucj.supabase.co`.
+- Il servizio sta dentro il progetto Supabase di un'altra app del proprietario, **«Tomo»** (ref `cpmblyunqzezamrjtlib`, URL `https://cpmblyunqzezamrjtlib.supabase.co`, migrazione `app_inglese_progressi`), perché il piano gratuito consente solo 2 progetti attivi.
+- Il vecchio progetto `xzxfimkxyvfwrlqoxucj` è in pausa e non si usa più. Se Tomo viene messo in pausa o cancellato, il salvataggio online si ferma (l'app continua a funzionare in locale).
+- **Limiti:** 100 KB per codice, 1000 codici in tutto. Da alzare prima di un vero lancio pubblico.
+- Chi aveva già un codice lo tiene: nel nuovo progetto non c'è ancora una riga per lui, quindi `carica_progressi` risponde `null` e l'app carica i progressi locali con lo **stesso** codice.
 - SQL completo, per memoria: `docs/supabase-progressi.sql`.
 - **Attenzione:** i progetti gratuiti di Supabase vanno in pausa dopo circa una settimana senza uso. Se succede, si riattiva dal dashboard (Restore project). Nel frattempo l'app continua a funzionare in locale; il salvataggio riprende da solo.
