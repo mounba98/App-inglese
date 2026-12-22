@@ -927,6 +927,7 @@
      {
       "id": "l3-03-im-a-nurse",
       "en": "I'm a nurse",
+      "it_m": "Sono un infermiere",
       "it": "Sono un'infermiera",
       "accept": [
        "I'm a nurse",
@@ -965,6 +966,7 @@
      {
       "id": "l3-04-im-italian",
       "en": "I'm Italian",
+      "it_m": "Sono italiano",
       "it": "Sono italiana",
       "accept": [
        "I'm Italian",
@@ -1055,6 +1057,7 @@
      {
       "id": "l4-01-im-happy",
       "en": "I'm happy",
+      "it_m": "Sono contento",
       "it": "Sono contenta",
       "accept": [
        "I'm happy",
@@ -1066,6 +1069,7 @@
      {
       "id": "l4-01-im-tired",
       "en": "I'm tired",
+      "it_m": "Sono stanco",
       "it": "Sono stanca",
       "accept": [
        "I'm tired",
@@ -1154,6 +1158,7 @@
      {
       "id": "l4-02-im-not-tired",
       "en": "I'm not tired",
+      "it_m": "Non sono stanco",
       "it": "Non sono stanca",
       "accept": [
        "I'm not tired",
@@ -1872,6 +1877,7 @@
      {
       "id": "l6-04-tired-and-hungry",
       "en": "I'm tired and hungry",
+      "it_m": "Sono stanco e ho fame",
       "it": "Sono stanca e ho fame",
       "accept": [
        "I'm tired and hungry",
@@ -1901,6 +1907,7 @@
      {
       "id": "l6-04-tired-but-happy",
       "en": "I'm tired, but I'm happy",
+      "it_m": "Sono stanco, ma contento",
       "it": "Sono stanca, ma contenta",
       "accept": [
        "I'm tired, but I'm happy",
@@ -1949,6 +1956,7 @@
      {
       "id": "l6-05-tired-because-work",
       "en": "I'm tired because I work a lot",
+      "it_m": "Sono stanco perché lavoro molto",
       "it": "Sono stanca perché lavoro molto",
       "accept": [
        "I'm tired because I work a lot",
@@ -1981,6 +1989,7 @@
      {
       "id": "l6-05-happy-when-here",
       "en": "I'm happy when you're here",
+      "it_m": "Sono contento quando sei qui",
       "it": "Sono contenta quando sei qui",
       "accept": [
        "I'm happy when you're here",
@@ -2008,6 +2017,7 @@
      {
       "id": "l7-01-tired-yesterday",
       "en": "I was tired yesterday",
+      "it_m": "Ieri ero stanco",
       "it": "Ieri ero stanca",
       "accept": [
        "I was tired yesterday",
@@ -2017,6 +2027,7 @@
      {
       "id": "l7-01-happy",
       "en": "I was happy",
+      "it_m": "Ero contento",
       "it": "Ero contenta"
      },
      {
@@ -2046,6 +2057,7 @@
      {
       "id": "l7-01-sure",
       "en": "I was sure",
+      "it_m": "Ero sicuro",
       "it": "Ero sicura"
      }
     ]
@@ -2189,6 +2201,7 @@
      {
       "id": "l7-04-not-tired",
       "en": "I wasn't tired",
+      "it_m": "Non ero stanco",
       "it": "Non ero stanca",
       "accept": [
        "I wasn't tired",
@@ -2245,6 +2258,7 @@
      {
       "id": "l7-04-not-ready",
       "en": "I wasn't ready",
+      "it_m": "Non ero pronto",
       "it": "Non ero pronta",
       "accept": [
        "I wasn't ready",
@@ -2371,6 +2385,7 @@
      {
       "id": "l8-01-i-stayed-at-home",
       "en": "I stayed at home",
+      "it_m": "Sono rimasto a casa",
       "it": "Sono rimasta a casa",
       "accept": [
        "I stayed at home",
@@ -2413,6 +2428,7 @@
      {
       "id": "l8-02-he-helped-me",
       "en": "He helped me",
+      "it_m": "Lui mi ha aiutato",
       "it": "Lui mi ha aiutata"
      },
      {
@@ -2552,6 +2568,7 @@
      {
       "id": "l8-04-she-didn-t-call-me",
       "en": "She didn't call me",
+      "it_m": "Lei non mi ha chiamato",
       "it": "Lei non mi ha chiamata",
       "accept": [
        "She didn't call me",
@@ -2588,6 +2605,7 @@
      {
       "id": "l8-04-he-didn-t-help-me",
       "en": "He didn't help me",
+      "it_m": "Lui non mi ha aiutato",
       "it": "Lui non mi ha aiutata",
       "accept": [
        "He didn't help me",
@@ -2693,6 +2711,7 @@
      {
       "id": "l9-01-i-went-to-the-park",
       "en": "I went to the park",
+      "it_m": "Sono andato al parco",
       "it": "Sono andata al parco"
      },
      {
@@ -2766,6 +2785,7 @@
      {
       "id": "l9-02-i-saw-the-doctor-yesterday",
       "en": "I saw the doctor yesterday",
+      "it_m": "Ieri sono stato dal dottore",
       "it": "Ieri sono stata dal dottore",
       "accept": [
        "I saw the doctor yesterday",
@@ -2853,6 +2873,7 @@
      {
       "id": "l9-03-i-felt-tired",
       "en": "I felt tired",
+      "it_m": "Mi sentivo stanco",
       "it": "Mi sentivo stanca"
      },
      {
@@ -2954,6 +2975,7 @@
      {
       "id": "l9-05-i-didn-t-go-to-work",
       "en": "I didn't go to work",
+      "it_m": "Non sono andato al lavoro",
       "it": "Non sono andata al lavoro",
       "accept": [
        "I didn't go to work",
@@ -2974,6 +2996,7 @@
      {
       "id": "l9-05-he-didn-t-see-me",
       "en": "He didn't see me",
+      "it_m": "Lui non mi ha visto",
       "it": "Lui non mi ha vista",
       "accept": [
        "He didn't see me",
@@ -3513,6 +3536,7 @@
      {
       "id": "l11-02-sleep",
       "en": "I'm very tired, I'm going to sleep",
+      "it_m": "Sono distrutto, vado a dormire",
       "it": "Sono distrutta, vado a dormire",
       "accept": [
        "I'm very tired, I'm going to sleep",

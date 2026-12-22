@@ -285,3 +285,12 @@ test('loadContent: il corso mantiene «salvataggio»; senza, la funzione è spen
   const senza = async (url) => resp(url === 'content/levels.json' ? ok() : url === 'content/corso.json' ? corsoOk() : []);
   assert.equal((await loadContent(senza)).corso.salvataggio, undefined);
 });
+
+test('«it_m»: facoltativo; se c\'è deve essere un testo non vuoto e diverso da «it»', () => {
+  const con = (extra) => { const l = ok(); Object.assign(l[0].lessons[0].items[0], extra); return validateContent(l, []); };
+  assert.deepEqual(con({ it_m: 'si legge «ai»' }), []);
+  assert.match(joined(con({ it_m: '' })), /it_m/);
+  assert.match(joined(con({ it_m: '   ' })), /it_m/);
+  assert.match(joined(con({ it_m: 5 })), /it_m/);
+  assert.match(joined(con({ it_m: 'si legge «ei»' })), /it_m.*diverso/);
+});

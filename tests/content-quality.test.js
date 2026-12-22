@@ -23,8 +23,9 @@ const words = (s) =>
     .split(/[^\p{L}\p{N}]+/u)
     .filter(Boolean);
 
-const shared = (it) => {
-  const itWords = words(it.it);
+// Le versioni al maschile («it_m») non devono contenere la risposta più di «it».
+const shared = (it, campo = 'it') => {
+  const itWords = words(it[campo]);
   const itSet = new Set(itWords);
   const itStems = new Set(itWords.map(stem));
   return words(it.en).filter((w) => w.length >= 4 && (itSet.has(w) || itStems.has(stem(w))));
@@ -38,6 +39,21 @@ test('la risposta non compare in «it» (parole inglesi di 4+ lettere, anche con
     if (hit.length) bad.push(`${it.id}: «${hit.join(', ')}» compare sia in en sia in it`);
   }
   assert.deepEqual(bad, [], `Nel testo italiano c'è la risposta. Riscrivi «it».\n${bad.join('\n')}`);
+});
+
+test('anche «it_m» non contiene la risposta (stesso controllo di «it»)', () => {
+  const bad = [];
+  for (const { it } of items) {
+    if (it.it_m === undefined || it.uguale === true) continue;
+    const hit = shared(it, 'it_m');
+    if (hit.length) bad.push(`${it.id}: «${hit.join(', ')}» compare sia in en sia in it_m`);
+  }
+  assert.deepEqual(bad, [], `Nel testo italiano maschile c'è la risposta. Riscrivi «it_m».\n${bad.join('\n')}`);
+});
+
+test('«it_m»: se c\'è, è un testo non vuoto e diverso da «it»', () => {
+  const bad = items.filter(({ it }) => it.it_m !== undefined && (typeof it.it_m !== 'string' || it.it_m.trim() === '' || it.it_m === it.it)).map(({ it }) => it.id);
+  assert.deepEqual(bad, [], `«it_m» non valido in: ${bad.join(', ')}`);
 });
 
 test('«uguale»: ogni parola in comune deve essere nell\'elenco delle parole ammesse', () => {

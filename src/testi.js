@@ -10,6 +10,15 @@ export const bravo = (genere) => (normalizzaGenere(genere) === 'm' ? 'Bravissimo
 // «pronta» / «pronto»
 export const pronto = (genere) => (normalizzaGenere(genere) === 'm' ? 'pronto' : 'pronta');
 
+// Il testo italiano di un elemento per chi usa l'app: con il genere maschile e un campo «it_m»
+// valido si usa quello, altrimenti sempre «it». Non modifica l'elemento.
+export function testoItaliano(item, genere) {
+  if (!item) return '';
+  const m = item.it_m;
+  if (genere === 'm' && typeof m === 'string' && m.trim() !== '') return m;
+  return item.it;
+}
+
 // Il nome scritto a mano: spazi ripuliti, al massimo 30 caratteri.
 export function pulisciNome(nome) {
   if (typeof nome !== 'string') return '';
@@ -37,3 +46,13 @@ export const FRASE_FINE = {
   allenamento: 'Allenamento finito.',
   numeri: 'Numeri finiti.',
 };
+
+const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
+// «22 dicembre alle 14:05» (l'anno solo se non è quello corrente). ms = millisecondi, adesso = data di confronto.
+export function dataOra(ms, adesso = new Date()) {
+  if (typeof ms !== 'number' || !Number.isFinite(ms)) return '';
+  const d = new Date(ms);
+  const z = (n) => String(n).padStart(2, '0');
+  const anno = d.getFullYear() === adesso.getFullYear() ? '' : ` ${d.getFullYear()}`;
+  return `${d.getDate()} ${MESI[d.getMonth()]}${anno} alle ${z(d.getHours())}:${z(d.getMinutes())}`;
+}

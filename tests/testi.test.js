@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, normalizzaGenere } from '../src/testi.js';
+import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, normalizzaGenere, testoItaliano, dataOra } from '../src/testi.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -41,4 +41,27 @@ test('privacy: il profilo non entra mai nel salvataggio online', () => {
   }
   const app = readFileSync(path.join(root, 'src/app.js'), 'utf8');
   assert.ok(!/sync\.salva\([^)]*profilo/.test(app));
+});
+
+test('testoItaliano: «it_m» solo per il genere maschile, senza modificare l\'elemento', () => {
+  const it = Object.freeze({ id: 'x', en: "I'm tired", it: 'Sono stanca', it_m: 'Sono stanco' });
+  assert.equal(testoItaliano(it, 'm'), 'Sono stanco');
+  assert.equal(testoItaliano(it, 'f'), 'Sono stanca');
+  assert.equal(testoItaliano(it, undefined), 'Sono stanca');
+  assert.equal(testoItaliano(it, 'zz'), 'Sono stanca');
+});
+
+test('testoItaliano: senza «it_m» (o con «it_m» non valido) si usa sempre «it»', () => {
+  assert.equal(testoItaliano({ it: 'Ciao' }, 'm'), 'Ciao');
+  assert.equal(testoItaliano({ it: 'Ciao', it_m: '  ' }, 'm'), 'Ciao');
+  assert.equal(testoItaliano({ it: 'Ciao', it_m: 5 }, 'm'), 'Ciao');
+  assert.equal(testoItaliano(null, 'm'), '');
+});
+
+test('dataOra: «22 dicembre alle 14:05», con l\'anno solo se non è quello corrente', () => {
+  const t = new Date(2026, 11, 22, 14, 5).getTime();
+  assert.equal(dataOra(t, new Date(2026, 11, 23)), '22 dicembre alle 14:05');
+  assert.equal(dataOra(t, new Date(2027, 0, 3)), '22 dicembre 2026 alle 14:05');
+  assert.equal(dataOra('boh'), '');
+  assert.equal(dataOra(null), '');
 });
