@@ -2488,5 +2488,272 @@
     ]
    }
   ]
+ },
+ {
+  "id": "telefono",
+  "title": "Il telefono",
+  "lessons": [
+   {
+    "id": "telefono-01",
+    "title": "Batteria e rete",
+    "teoria": {
+     "it": "Quando il telefono è scarico si dice \"My phone is dead\". Se invece c'è ancora poca carica: \"My battery is low\". Il caricabatterie è \"charger\": \"Do you have a charger?\". Per accendere si usa \"turn on\", per spegnere \"turn off\". Con «it» la parolina va in mezzo: \"Turn it off\" vuol dire «Spegnilo».",
+     "en": "When your phone has no power, say \"My phone is dead\". When it has only a little, say \"My battery is low\". You need a \"charger\": \"Do you have a charger?\". Use \"turn on\" to start the phone and \"turn off\" to stop it. With \"it\", say \"Turn it off\"."
+    },
+    "items": [
+     {
+      "id": "telefono-01-dead",
+      "en": "My phone is dead",
+      "it": "Il mio telefono è scarico",
+      "accept": [
+       "My phone is dead",
+       "My phone's dead",
+       "My phone died",
+       "My phone is out of battery",
+       "My phone's out of battery"
+      ]
+     },
+     {
+      "id": "telefono-01-low",
+      "en": "My battery is low",
+      "it": "Ho poca batteria",
+      "accept": [
+       "My battery is low",
+       "My battery's low",
+       "My phone battery is low",
+       "My phone is low on battery"
+      ]
+     },
+     {
+      "id": "telefono-01-charger",
+      "en": "Do you have a charger?",
+      "it": "Hai un caricabatterie?",
+      "accept": [
+       "Do you have a charger?",
+       "Have you got a charger?",
+       "Do you have a phone charger?"
+      ]
+     },
+     {
+      "id": "telefono-01-charge",
+      "en": "Can I charge my phone here?",
+      "it": "Posso ricaricare qui il telefono?",
+      "accept": [
+       "Can I charge my phone here?",
+       "Could I charge my phone here?",
+       "May I charge my phone here?"
+      ]
+     },
+     {
+      "id": "telefono-01-password",
+      "en": "What's the Wi-Fi password?",
+      "it": "Qual è la chiave della rete senza fili?",
+      "accept": [
+       "What's the Wi-Fi password?",
+       "What is the Wi-Fi password?",
+       "What's the wifi password?",
+       "What is the wifi password?",
+       "What's the password for the Wi-Fi?"
+      ]
+     },
+     {
+      "id": "telefono-01-turn-off",
+      "en": "Turn off your phone, please",
+      "it": "Spegni il telefono, per favore",
+      "accept": [
+       "Turn off your phone, please",
+       "Turn your phone off, please",
+       "Please turn off your phone",
+       "Please turn your phone off",
+       "Switch off your phone, please",
+       "Please switch off your phone"
+      ]
+     },
+     {
+      "id": "telefono-01-turn-on",
+      "en": "Can you turn on your phone?",
+      "it": "Puoi accendere il telefono?",
+      "accept": [
+       "Can you turn on your phone?",
+       "Can you turn your phone on?",
+       "Could you turn on your phone?",
+       "Can you switch on your phone?",
+       "Can you switch your phone on?"
+      ]
+     },
+     {
+      "id": "telefono-01-where",
+      "en": "Where is my phone?",
+      "it": "Dov'è il mio telefono?",
+      "accept": [
+       "Where is my phone?",
+       "Where's my phone?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "telefono-02",
+    "title": "Messaggi e foto",
+    "teoria": {
+     "it": "Un messaggio è \"a message\" o \"a text\". \"Send me a message\" vuol dire «Mandami un messaggio». \"Text\" si usa anche per l'azione: \"I'll text you\" è «Ti mando un messaggio». Il passato di \"send\" è \"sent\": \"I sent you a photo\". Per una foto si usa \"take\": \"Can you take a picture of us?\".",
+     "en": "\"A message\" and \"a text\" are things you send with your phone. Say \"Send me a message\". \"Text\" is also something you do: \"I'll text you\". The past of \"send\" is \"sent\": \"I sent you a photo\". For photos, use \"take\": \"Can you take a picture of us?\"."
+    },
+    "items": [
+     {
+      "id": "telefono-02-send",
+      "en": "Send me a message",
+      "it": "Mandami un messaggio",
+      "accept": [
+       "Send me a message",
+       "Send me a text",
+       "Send me a text message",
+       "Please send me a message"
+      ]
+     },
+     {
+      "id": "telefono-02-text",
+      "en": "I'll text you tonight",
+      "it": "Stasera ti mando un messaggio",
+      "accept": [
+       "I'll text you tonight",
+       "I will text you tonight",
+       "I'll message you tonight",
+       "I'll send you a message tonight",
+       "I will send you a message tonight",
+       "I'll send you a text tonight"
+      ]
+     },
+     {
+      "id": "telefono-02-get",
+      "en": "Did you get my message?",
+      "it": "Hai ricevuto il mio messaggio?",
+      "accept": [
+       "Did you get my message?",
+       "Did you receive my message?",
+       "Did you get my text?",
+       "Have you received my message?"
+      ]
+     },
+     {
+      "id": "telefono-02-sent",
+      "en": "I sent you a photo",
+      "it": "Ti ho mandato una foto",
+      "accept": [
+       "I sent you a photo",
+       "I sent you a picture",
+       "I've sent you a photo",
+       "I have sent you a photo"
+      ]
+     },
+     {
+      "id": "telefono-02-picture",
+      "en": "Can you take a picture of us?",
+      "it": "Ci puoi fare una foto?",
+      "accept": [
+       "Can you take a picture of us?",
+       "Can you take a photo of us?",
+       "Could you take a picture of us?",
+       "Could you take a photo of us?"
+      ]
+     },
+     {
+      "id": "telefono-02-not-seen",
+      "en": "I didn't see your message",
+      "it": "Non ho visto il tuo messaggio",
+      "accept": [
+       "I didn't see your message",
+       "I did not see your message",
+       "I didn't see your text",
+       "I haven't seen your message"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "telefono-03",
+    "title": "Numero e chiamate",
+    "teoria": {
+     "it": "Il numero di telefono è \"phone number\": \"What's your phone number?\". Spesso basta \"number\": \"Here is my number\". \"Call\" vuol dire chiamare: \"Can I call you?\". Se aggiungi \"back\" vuol dire richiamare: \"I'll call you back\". Se la voce non arriva, di' \"I can't hear you\".",
+     "en": "Ask \"What's your phone number?\". You can also say only \"number\": \"Here is my number\". To talk on the phone, say \"Can I call you?\". \"Call back\" means to call again: \"I'll call you back\". If there is no sound, say \"I can't hear you\"."
+    },
+    "items": [
+     {
+      "id": "telefono-03-number",
+      "en": "What's your phone number?",
+      "it": "Qual è il tuo numero di telefono?",
+      "accept": [
+       "What's your phone number?",
+       "What is your phone number?",
+       "What's your number?",
+       "What is your number?"
+      ]
+     },
+     {
+      "id": "telefono-03-here",
+      "en": "Here is my number",
+      "it": "Ecco il mio numero",
+      "accept": [
+       "Here is my number",
+       "Here's my number",
+       "Here is my phone number",
+       "Here's my phone number"
+      ]
+     },
+     {
+      "id": "telefono-03-save",
+      "en": "Save my number",
+      "it": "Salva il mio numero",
+      "accept": [
+       "Save my number",
+       "Please save my number",
+       "Save my number, please",
+       "Save my phone number"
+      ]
+     },
+     {
+      "id": "telefono-03-can-call",
+      "en": "Can I call you?",
+      "it": "Posso chiamarti?",
+      "accept": [
+       "Can I call you?",
+       "Could I call you?",
+       "May I call you?",
+       "Can I phone you?"
+      ]
+     },
+     {
+      "id": "telefono-03-call-back",
+      "en": "I'll call you back",
+      "it": "Ti richiamo",
+      "accept": [
+       "I'll call you back",
+       "I will call you back",
+       "I'll phone you back"
+      ]
+     },
+     {
+      "id": "telefono-03-hear",
+      "en": "I can't hear you",
+      "it": "Non ti sento",
+      "accept": [
+       "I can't hear you",
+       "I cannot hear you"
+      ]
+     },
+     {
+      "id": "telefono-03-missed",
+      "en": "I missed your call",
+      "it_m": "Mi sono perso la tua chiamata",
+      "it": "Mi sono persa la tua chiamata",
+      "accept": [
+       "I missed your call",
+       "I've missed your call",
+       "I have missed your call"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
