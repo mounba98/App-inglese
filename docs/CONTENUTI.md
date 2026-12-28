@@ -165,7 +165,7 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Livello: Il passato irregolare (went, saw, had, made…) (fatto 2026-12-07)
 - [x] Livello: Il futuro con will (fatto 2026-12-14)
 - [x] Livello: Il futuro con going to (fatto 2026-12-21)
-- [ ] Livello: Can e could (posso, riesco, potrei)
+- [x] Livello: Can e could (posso, riesco, potrei) (fatto 2026-12-28)
 - [ ] Livello: Must, have to, should (devo, dovrei)
 - [ ] Livello: Il presente continuo (sto facendo)
 - [ ] Livello: Paragonare le cose (più grande, migliore)
