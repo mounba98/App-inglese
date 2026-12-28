@@ -3813,5 +3813,449 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l12",
+  "title": "Can e could (posso, riesco, potrei)",
+  "lessons": [
+   {
+    "id": "l12-01",
+    "title": "Quello che so fare",
+    "teoria": {
+     "it": "Per dire che sai fare una cosa metti «can» prima del verbo: \"I can swim\" è «So nuotare». «Can» è uguale per tutti e il verbo dopo non cambia mai: \"She can drive\", senza «-s» e senza «to». Per il «non» si dice «can't», oppure «cannot», più formale. Per chiedere, metti «can» all'inizio: \"Can you swim?\". Attenzione quando ascolti: «can» e «can't» si assomigliano molto, quindi ascolta bene la fine della parola.",
+     "en": "To say that you know how to do something, put \"can\" before the verb: \"I can swim\". \"Can\" is the same for everyone, and the verb after it never changes: \"She can drive\", with no \"-s\" and no \"to\". To say \"not\", use \"can't\", or \"cannot\", which is more formal. To ask, put \"can\" first: \"Can you swim?\". Be careful when you listen: \"can\" and \"can't\" sound very similar, so listen to the end of the word."
+    },
+    "items": [
+     {
+      "id": "l12-01-swim",
+      "en": "I can swim",
+      "it": "So nuotare",
+      "accept": [
+       "I can swim"
+      ]
+     },
+     {
+      "id": "l12-01-cook",
+      "en": "I can cook",
+      "it": "So cucinare",
+      "accept": [
+       "I can cook"
+      ]
+     },
+     {
+      "id": "l12-01-she-drive",
+      "en": "She can drive",
+      "it": "Lei sa guidare",
+      "accept": [
+       "She can drive",
+       "She can drive a car"
+      ]
+     },
+     {
+      "id": "l12-01-he-italian",
+      "en": "He can speak a little Italian",
+      "it": "Lui sa parlare un po' di italiano",
+      "accept": [
+       "He can speak a little Italian",
+       "He can speak a bit of Italian"
+      ]
+     },
+     {
+      "id": "l12-01-cant-drive",
+      "en": "I can't drive",
+      "it": "Non so guidare",
+      "accept": [
+       "I can't drive",
+       "I cannot drive",
+       "I can't drive a car"
+      ]
+     },
+     {
+      "id": "l12-01-she-cant-cook",
+      "en": "She can't cook",
+      "it": "Lei non sa cucinare",
+      "accept": [
+       "She can't cook",
+       "She cannot cook"
+      ]
+     },
+     {
+      "id": "l12-01-can-you-swim",
+      "en": "Can you swim?",
+      "it": "Sai nuotare?",
+      "accept": [
+       "Can you swim?"
+      ]
+     },
+     {
+      "id": "l12-01-bike",
+      "en": "I can ride a bike",
+      "it": "So andare in bicicletta",
+      "accept": [
+       "I can ride a bike",
+       "I can ride a bicycle"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l12-02",
+    "title": "Riesci a muoverti?",
+    "teoria": {
+     "it": "«Can» vuol dire anche «riuscire»: \"Can you move your arm?\" è «Riesci a muovere il braccio?». Con «can't» dici che non ci riesci: \"I can't sleep\" è «Non riesco a dormire». Il verbo dopo «can» e «can't» resta com'è. Per rispondere basta \"Yes, I can\" oppure \"No, I can't\". Ascolta bene la fine: «can» e «can't» suonano quasi uguali.",
+     "en": "\"Can\" also asks or says if someone is able to do something: \"Can you move your arm?\". With \"can't\" you say that you are not able to: \"I can't sleep\". The verb after \"can\" and \"can't\" does not change. To answer, just say \"Yes, I can\" or \"No, I can't\". Listen to the end: \"can\" and \"can't\" sound almost the same."
+    },
+    "items": [
+     {
+      "id": "l12-02-move-arm",
+      "en": "Can you move your arm?",
+      "it": "Riesci a muovere il braccio?",
+      "accept": [
+       "Can you move your arm?"
+      ]
+     },
+     {
+      "id": "l12-02-stand-up",
+      "en": "Can you stand up?",
+      "it": "Riesci ad alzarti in piedi?",
+      "accept": [
+       "Can you stand up?",
+       "Can you get up?"
+      ]
+     },
+     {
+      "id": "l12-02-can-you-walk",
+      "en": "Can you walk?",
+      "it": "Riesci a camminare?",
+      "accept": [
+       "Can you walk?"
+      ]
+     },
+     {
+      "id": "l12-02-cant-move-leg",
+      "en": "I can't move my leg",
+      "it": "Non riesco a muovere la gamba",
+      "accept": [
+       "I can't move my leg",
+       "I cannot move my leg"
+      ]
+     },
+     {
+      "id": "l12-02-cant-sleep",
+      "en": "I can't sleep",
+      "it": "Non riesco a dormire",
+      "accept": [
+       "I can't sleep",
+       "I cannot sleep"
+      ]
+     },
+     {
+      "id": "l12-02-cant-open-bottle",
+      "en": "I can't open the bottle",
+      "it": "Non riesco ad aprire la bottiglia",
+      "accept": [
+       "I can't open the bottle",
+       "I cannot open the bottle"
+      ]
+     },
+     {
+      "id": "l12-02-yes-i-can",
+      "en": "Yes, I can",
+      "it": "Sì, ci riesco",
+      "accept": [
+       "Yes, I can"
+      ]
+     },
+     {
+      "id": "l12-02-no-i-cant",
+      "en": "No, I can't",
+      "it": "No, non ci riesco",
+      "accept": [
+       "No, I can't",
+       "No, I cannot"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l12-03",
+    "title": "Posso? Sì, puoi",
+    "teoria": {
+     "it": "Per chiedere il permesso usa \"Can I…?\": \"Can I sit here?\" è «Posso sedermi qui?». Si risponde \"Yes, you can\" (sì, puoi) oppure \"No, you can't\" (no, non puoi). Per dire a una persona che cosa può fare usa \"You can\": \"You can get dressed now\". Con \"You can't\" dici che una cosa non si può fare: \"You can't smoke here\". Il verbo dopo non cambia mai.",
+     "en": "To ask if something is OK, use \"Can I…?\": \"Can I sit here?\". The answer is \"Yes, you can\" or \"No, you can't\". To tell a person what is OK to do, use \"You can\": \"You can get dressed now\". With \"You can't\" you say that something is not OK: \"You can't smoke here\". The verb after it never changes."
+    },
+    "items": [
+     {
+      "id": "l12-03-sit-here",
+      "en": "Can I sit here?",
+      "it": "Posso sedermi qui?",
+      "accept": [
+       "Can I sit here?",
+       "May I sit here?",
+       "Could I sit here?"
+      ]
+     },
+     {
+      "id": "l12-03-yes-you-can",
+      "en": "Yes, you can",
+      "it": "Sì, puoi",
+      "accept": [
+       "Yes, you can",
+       "Yes, you may"
+      ]
+     },
+     {
+      "id": "l12-03-no-you-cant",
+      "en": "No, you can't",
+      "it": "No, non puoi",
+      "accept": [
+       "No, you can't",
+       "No, you cannot",
+       "No, you may not"
+      ]
+     },
+     {
+      "id": "l12-03-come-in",
+      "en": "Can I come in?",
+      "it": "Posso entrare?",
+      "accept": [
+       "Can I come in?",
+       "May I come in?",
+       "Could I come in?"
+      ]
+     },
+     {
+      "id": "l12-03-use-bathroom",
+      "en": "Can I use the bathroom?",
+      "it": "Posso usare il bagno?",
+      "accept": [
+       "Can I use the bathroom?",
+       "May I use the bathroom?",
+       "Could I use the bathroom?",
+       "Can I use the restroom?"
+      ]
+     },
+     {
+      "id": "l12-03-get-dressed",
+      "en": "You can get dressed now",
+      "it": "Adesso puoi rivestirti",
+      "accept": [
+       "You can get dressed now",
+       "Now you can get dressed",
+       "You may get dressed now"
+      ]
+     },
+     {
+      "id": "l12-03-wait-here",
+      "en": "You can wait here",
+      "it": "Puoi aspettare qui",
+      "accept": [
+       "You can wait here",
+       "You may wait here"
+      ]
+     },
+     {
+      "id": "l12-03-no-smoking",
+      "en": "You can't smoke here",
+      "it": "Qui non si può fumare",
+      "accept": [
+       "You can't smoke here",
+       "You cannot smoke here",
+       "You can't smoke in here",
+       "You may not smoke here"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l12-04",
+    "title": "Chiedere con gentilezza",
+    "teoria": {
+     "it": "Per chiedere una cosa in modo gentile usa «could»: \"Could you sit down, please?\" è «Potresti sederti, per favore?». \"Can you…?\" va bene, ma \"Could you…?\" è più gentile. Per chiedere una cosa per te puoi dire \"Could I have…?\", cioè «Potrei avere…?». Anche dopo «could» il verbo non cambia mai. Aggiungi \"please\" e sarà ancora più gentile.",
+     "en": "To ask for something in a kind way, use \"could\": \"Could you sit down, please?\". \"Can you…?\" is fine, but \"Could you…?\" is more polite. To ask for something for you, say \"Could I have…?\". After \"could\" the verb never changes. Add \"please\" and it is even kinder."
+    },
+    "items": [
+     {
+      "id": "l12-04-repeat",
+      "en": "Could you repeat that, please?",
+      "it": "Potresti ripetere, per favore?",
+      "accept": [
+       "Could you repeat that, please?",
+       "Could you repeat, please?",
+       "Can you repeat that, please?",
+     "Can you repeat, please?",
+       "Could you please repeat that?",
+       "Could you say that again, please?"
+      ]
+     },
+     {
+      "id": "l12-04-sit-down",
+      "en": "Could you sit down, please?",
+      "it": "Potresti sederti, per favore?",
+      "accept": [
+       "Could you sit down, please?",
+       "Can you sit down, please?",
+       "Could you please sit down?",
+       "Could you take a seat, please?"
+      ]
+     },
+     {
+      "id": "l12-04-wait-moment",
+      "en": "Could you wait a moment, please?",
+      "it": "Potresti aspettare un momento, per favore?",
+      "accept": [
+       "Could you wait a moment, please?",
+       "Can you wait a moment, please?",
+       "Could you please wait a moment?",
+       "Could you wait a minute, please?"
+      ]
+     },
+     {
+      "id": "l12-04-open-mouth",
+      "en": "Could you open your mouth, please?",
+      "it": "Potresti aprire la bocca, per favore?",
+      "accept": [
+       "Could you open your mouth, please?",
+       "Can you open your mouth, please?",
+       "Could you please open your mouth?"
+      ]
+     },
+     {
+      "id": "l12-04-come-with-me",
+      "en": "Could you come with me, please?",
+      "it": "Potresti venire con me, per favore?",
+      "accept": [
+       "Could you come with me, please?",
+       "Can you come with me, please?",
+       "Could you please come with me?"
+      ]
+     },
+     {
+      "id": "l12-04-help-bag",
+      "en": "Could you help me with this bag?",
+      "it": "Potresti aiutarmi con questa borsa?",
+      "accept": [
+       "Could you help me with this bag?",
+       "Can you help me with this bag?"
+      ]
+     },
+     {
+      "id": "l12-04-louder",
+      "en": "Could you speak a little louder, please?",
+      "it": "Potresti parlare un po' più forte, per favore?",
+      "accept": [
+       "Could you speak a little louder, please?",
+       "Can you speak a little louder, please?",
+       "Could you speak a bit louder, please?",
+       "Could you speak up, please?",
+       "Could you please speak a little louder?"
+      ]
+     },
+     {
+      "id": "l12-04-glass-water",
+      "en": "Could I have a glass of water, please?",
+      "it": "Potrei avere un bicchiere d'acqua, per favore?",
+      "accept": [
+       "Could I have a glass of water, please?",
+       "Can I have a glass of water, please?",
+       "May I have a glass of water, please?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l12-05",
+    "title": "Sapevo fare e potremmo",
+    "teoria": {
+     "it": "«Could» è anche il passato di «can»: \"I could swim\" è «Sapevo nuotare», \"I couldn't sleep\" è «Non riuscivo a dormire». «Couldn't» è la forma breve di «could not». «Could» serve anche per proporre un'idea: \"We could go for a walk\" è «Potremmo fare una passeggiata». Vale anche per una cosa possibile: \"It could rain\" è «Potrebbe piovere». Il verbo dopo non cambia mai.",
+     "en": "\"Could\" is also the past of \"can\": \"I could swim\", \"I couldn't sleep\". \"Couldn't\" is the short form of \"could not\". You can also use \"could\" to give an idea: \"We could go for a walk\". And for something that is possible: \"It could rain\". The verb after it never changes."
+    },
+    "items": [
+     {
+      "id": "l12-05-swim-child",
+      "en": "I could swim when I was a child",
+      "it_m": "Da bambino sapevo nuotare",
+      "it": "Da bambina sapevo nuotare",
+      "accept": [
+       "I could swim when I was a child",
+       "When I was a child, I could swim",
+       "I could swim as a child",
+       "I could swim when I was a kid"
+      ]
+     },
+     {
+      "id": "l12-05-couldnt-sleep",
+      "en": "I couldn't sleep last night",
+      "it_m": "Ieri notte non sono riuscito a dormire",
+      "it": "Ieri notte non sono riuscita a dormire",
+      "accept": [
+       "I couldn't sleep last night",
+       "I could not sleep last night",
+       "Last night I couldn't sleep",
+       "I wasn't able to sleep last night"
+      ]
+     },
+     {
+      "id": "l12-05-she-couldnt-come",
+      "en": "She couldn't come yesterday",
+      "it": "Ieri lei non è potuta venire",
+      "accept": [
+       "She couldn't come yesterday",
+       "She could not come yesterday",
+       "Yesterday she couldn't come",
+       "She wasn't able to come yesterday"
+      ]
+     },
+     {
+      "id": "l12-05-couldnt-find-keys",
+      "en": "I couldn't find my keys",
+      "it": "Non riuscivo a trovare le mie chiavi",
+      "accept": [
+       "I couldn't find my keys",
+       "I could not find my keys"
+      ]
+     },
+     {
+      "id": "l12-05-drive-twenty",
+      "en": "Could you drive when you were twenty?",
+      "it": "A vent'anni sapevi guidare?",
+      "accept": [
+       "Could you drive when you were twenty?",
+       "When you were twenty, could you drive?",
+       "Could you drive at twenty?"
+      ]
+     },
+     {
+      "id": "l12-05-go-walk",
+      "en": "We could go for a walk",
+      "it": "Potremmo fare una passeggiata",
+      "accept": [
+       "We could go for a walk",
+       "We could take a walk"
+      ]
+     },
+     {
+      "id": "l12-05-call-daughter",
+      "en": "You could call your daughter",
+      "it": "Potresti chiamare tua figlia",
+      "accept": [
+       "You could call your daughter",
+       "You could phone your daughter"
+      ]
+     },
+     {
+      "id": "l12-05-rain-later",
+      "en": "It could rain later",
+      "it": "Più tardi potrebbe piovere",
+      "accept": [
+       "It could rain later",
+       "Later it could rain",
+       "It might rain later",
+       "It may rain later"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
