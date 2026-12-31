@@ -2755,5 +2755,306 @@
     ]
    }
   ]
+ },
+ {
+  "id": "emozioni",
+  "title": "Le emozioni",
+  "lessons": [
+   {
+    "id": "emozioni-01",
+    "title": "Come mi sento",
+    "teoria": {
+     "it": "Per dire un'emozione si usa \"I'm\" oppure \"I feel\". \"I'm sad\" dice come sei. \"I feel sad\" dice che cosa senti dentro: il significato è quasi lo stesso. Con \"a little\" diventa più leggera: \"I'm a little nervous\". Per parlare di qualcuno che ti rende fiero o fiera si usa \"of\": \"I'm proud of you\".",
+     "en": "To talk about a feeling, use \"I'm\" or \"I feel\". \"I'm sad\" says how you are. \"I feel sad\" says what you have inside: it means almost the same. With \"a little\" the feeling is not so big: \"I'm a little nervous\". With \"proud\", use \"of\" before the person: \"I'm proud of you\"."
+    },
+    "items": [
+     {
+      "id": "emozioni-01-worried",
+      "en": "I'm worried",
+      "it_m": "Sono preoccupato",
+      "it": "Sono preoccupata",
+      "accept": [
+       "I'm worried",
+       "I am worried",
+       "I feel worried"
+      ]
+     },
+     {
+      "id": "emozioni-01-sad",
+      "en": "I feel sad today",
+      "it": "Oggi mi sento triste",
+      "accept": [
+       "I feel sad today",
+       "Today I feel sad",
+       "I'm sad today",
+       "I am sad today",
+       "I'm feeling sad today",
+       "I am feeling sad today"
+      ]
+     },
+     {
+      "id": "emozioni-01-lonely",
+      "en": "I feel lonely",
+      "it_m": "Mi sento solo",
+      "it": "Mi sento sola",
+      "accept": [
+       "I feel lonely",
+       "I'm lonely",
+       "I am lonely",
+       "I'm feeling lonely",
+       "I feel alone"
+      ]
+     },
+     {
+      "id": "emozioni-01-scared",
+      "en": "I'm scared",
+      "it": "Ho paura",
+      "accept": [
+       "I'm scared",
+       "I am scared",
+       "I'm afraid",
+       "I am afraid",
+       "I feel scared"
+      ]
+     },
+     {
+      "id": "emozioni-01-angry",
+      "en": "I'm angry",
+      "it_m": "Sono arrabbiato",
+      "it": "Sono arrabbiata",
+      "accept": [
+       "I'm angry",
+       "I am angry",
+       "I'm mad",
+       "I am mad"
+      ]
+     },
+     {
+      "id": "emozioni-01-nervous",
+      "en": "I'm a little nervous",
+      "it_m": "Sono un po' agitato",
+      "it": "Sono un po' agitata",
+      "accept": [
+       "I'm a little nervous",
+       "I am a little nervous",
+       "I'm a bit nervous",
+       "I am a bit nervous",
+       "I feel a little nervous",
+       "I feel a bit nervous"
+      ]
+     },
+     {
+      "id": "emozioni-01-relieved",
+      "en": "I'm so relieved",
+      "it_m": "Mi sento proprio sollevato",
+      "it": "Mi sento proprio sollevata",
+      "accept": [
+       "I'm so relieved",
+       "I am so relieved",
+       "I feel so relieved",
+       "I'm really relieved",
+       "I am really relieved",
+       "I feel really relieved"
+      ]
+     },
+     {
+      "id": "emozioni-01-proud",
+      "en": "I'm proud of you",
+      "it_m": "Sono fiero di te",
+      "it": "Sono fiera di te",
+      "accept": [
+       "I'm proud of you",
+       "I am proud of you"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "emozioni-02",
+    "title": "Che cosa c'è?",
+    "teoria": {
+     "it": "Se vedi che qualcosa non va, chiedi \"What's wrong?\". \"How do you feel?\" chiede come sta la persona adesso. Per le domande si mette \"Are you\" o \"Do you\" all'inizio: \"Are you scared?\", \"Do you feel lonely?\". \"Worried about\" vuol dire in pensiero per qualcosa: \"Are you worried about something?\". Poi puoi offrire ascolto: \"Do you want to talk about it?\".",
+     "en": "When you see that something is not good, ask \"What's wrong?\". \"How do you feel?\" asks about now. Questions start with \"Are you\" or \"Do you\": \"Are you scared?\", \"Do you feel lonely?\". Use \"worried about\" for the thing on your mind: \"Are you worried about something?\". Then you can ask: \"Do you want to talk about it?\"."
+    },
+    "items": [
+     {
+      "id": "emozioni-02-wrong",
+      "en": "What's wrong?",
+      "it": "Che cosa c'è che non va?",
+      "accept": [
+       "What's wrong?",
+       "What is wrong?",
+       "What's the matter?",
+       "What is the matter?"
+      ]
+     },
+     {
+      "id": "emozioni-02-worried",
+      "en": "Are you worried about something?",
+      "it": "C'è qualcosa che ti preoccupa?",
+      "accept": [
+       "Are you worried about something?",
+       "Are you worried about anything?",
+       "Is something worrying you?",
+       "Is anything worrying you?"
+      ]
+     },
+     {
+      "id": "emozioni-02-sad",
+      "en": "Are you feeling sad?",
+      "it": "Ti senti triste?",
+      "accept": [
+       "Are you feeling sad?",
+       "Do you feel sad?",
+       "Are you sad?"
+      ]
+     },
+     {
+      "id": "emozioni-02-scared",
+      "en": "Are you scared?",
+      "it": "Hai paura?",
+      "accept": [
+       "Are you scared?",
+       "Are you afraid?",
+       "Do you feel scared?",
+       "Are you feeling scared?"
+      ]
+     },
+     {
+      "id": "emozioni-02-lonely",
+      "en": "Do you feel lonely?",
+      "it": "Ti senti sola? (a una donna)",
+      "accept": [
+       "Do you feel lonely?",
+       "Are you lonely?",
+       "Are you feeling lonely?",
+       "Do you feel alone?"
+      ]
+     },
+     {
+      "id": "emozioni-02-crying",
+      "en": "Why are you crying?",
+      "it": "Perché piangi?",
+      "accept": [
+       "Why are you crying?"
+      ]
+     },
+     {
+      "id": "emozioni-02-talk",
+      "en": "Do you want to talk about it?",
+      "it": "Ti va di parlarne?",
+      "accept": [
+       "Do you want to talk about it?",
+       "Would you like to talk about it?"
+      ]
+     },
+     {
+      "id": "emozioni-02-better",
+      "en": "Do you feel a little better?",
+      "it": "Ti senti un po' meglio?",
+      "accept": [
+       "Do you feel a little better?",
+       "Are you feeling a little better?",
+       "Do you feel a bit better?",
+       "Are you feeling a bit better?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "emozioni-03",
+    "title": "Parole di conforto",
+    "teoria": {
+     "it": "Per stare vicino a qualcuno bastano frasi brevi. \"I'm here for you\" vuol dire che può contare su di te. \"Take your time\" vuol dire che non c'è fretta. Dopo \"It's okay to\" si mette quello che si può fare senza problemi: \"It's okay to cry\". Con \"how you feel\" parli di quello che l'altra persona sente: \"I understand how you feel\".",
+     "en": "Short sentences are enough to comfort a person. \"I'm here for you\" says that you are ready to help. \"Take your time\" says there is no hurry. After \"It's okay to\", say what is fine to do: \"It's okay to cry\". \"How you feel\" is about the feelings of the other person: \"I understand how you feel\"."
+    },
+    "items": [
+     {
+      "id": "emozioni-03-here",
+      "en": "I'm here for you",
+      "it": "Ci sono io per te",
+      "accept": [
+       "I'm here for you",
+       "I am here for you"
+      ]
+     },
+     {
+      "id": "emozioni-03-listening",
+      "en": "I'm listening",
+      "it": "Ti ascolto",
+      "accept": [
+       "I'm listening",
+       "I am listening",
+       "I'm listening to you",
+       "I am listening to you"
+      ]
+     },
+     {
+      "id": "emozioni-03-time",
+      "en": "Take your time",
+      "it": "Fai con calma",
+      "accept": [
+       "Take your time",
+       "There's no rush",
+       "There is no rush"
+      ]
+     },
+     {
+      "id": "emozioni-03-cry",
+      "en": "It's okay to cry",
+      "it": "Se vuoi piangere, va bene",
+      "accept": [
+       "It's okay to cry",
+       "It is okay to cry",
+       "It's OK to cry",
+       "It is OK to cry",
+       "It's all right to cry",
+       "It is all right to cry",
+       "It's alright to cry"
+      ]
+     },
+     {
+      "id": "emozioni-03-understand",
+      "en": "I understand how you feel",
+      "it": "Capisco come ti senti",
+      "accept": [
+       "I understand how you feel",
+       "I understand how you're feeling",
+       "I understand how you are feeling",
+       "I know how you feel"
+      ]
+     },
+     {
+      "id": "emozioni-03-safe",
+      "en": "You're safe here",
+      "it": "Qui sei al sicuro",
+      "accept": [
+       "You're safe here",
+       "You are safe here",
+       "Here you're safe",
+       "Here you are safe"
+      ]
+     },
+     {
+      "id": "emozioni-03-breathe",
+      "en": "Breathe slowly with me",
+      "it": "Respira piano insieme a me",
+      "accept": [
+       "Breathe slowly with me",
+       "Breathe with me slowly"
+      ]
+     },
+     {
+      "id": "emozioni-03-hug",
+      "en": "Would you like a hug?",
+      "it": "Vuoi un abbraccio?",
+      "accept": [
+       "Would you like a hug?",
+       "Do you want a hug?"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
