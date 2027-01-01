@@ -40,7 +40,7 @@ function load(storage, KEY) {
   }
 }
 
-export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {}) {
+export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange, onErrore } = {}) {
   let state = load(storage, KEY);
 
   const save = () => {
@@ -48,7 +48,8 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {})
       try {
         storage.setItem(KEY, JSON.stringify(state));
       } catch {
-        // storage pieno o non disponibile: si continua in memoria
+        // storage pieno o non disponibile: si continua in memoria, e lo si dice
+        onErrore?.();
       }
     }
     if (onChange) {

@@ -33,3 +33,5 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright@1.63.0
       - run: npx playwright install --with-deps chromium
       - run: node tests-browser/percorso.mjs
+      # Rete lenta o rotta, uso senza internet, versioni nuove e memoria piena.
+      - run: node tests-browser/rete.mjs
