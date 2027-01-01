@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy — Imparo l'inglese</title>
+  <style>
+    :root { --bg: #f1f5f0; --surface: #ffffff; --ink: #17282b; --muted: #4a5b5f; --line: #d2ddd5; --primary: #176356; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0e1a1b; --surface: #172829; --ink: #e9f2ef; --muted: #a8bcb7; --line: #2d4446; --primary: #6fd3bb; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6; font-size: 1.125rem;
+      font-family: "Avenir Next", Nunito, system-ui, "Segoe UI", Roboto, sans-serif; overflow-wrap: anywhere; }
+    main { max-width: 42rem; margin: 0 auto; padding: 1rem 1.125rem 3rem; }
+    h1 { font-size: 1.75rem; line-height: 1.2; margin: 0.75rem 0 0.25rem; }
+    h2 { font-size: 1.3125rem; line-height: 1.3; margin: 2rem 0 0.5rem; }
+    p, ul { margin: 0.75rem 0; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.375rem; }
+    a { color: var(--primary); }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 0.25rem 1.125rem; margin: 1rem 0; }
+    .muted { color: var(--muted); font-size: 1rem; }
+    hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0 1rem; }
+  </style>
+</head>
+<body>
+<main>
+<!-- DA COMPLETARE PRIMA DELLA PUBBLICAZIONE (vedi docs/STORE.md, «Blocca la pubblicazione»):
+     chi gestisce l'app (titolare del trattamento: nome o ragione sociale) e un indirizzo di contatto pubblico,
+     sia qui in italiano sia nella parte in inglese. Non scrivere dati inventati. -->
+
+<p><a href="./">← Torna all'app</a> · <a href="#english">English</a></p>
+<h1>Privacy di «Imparo l'inglese»</h1>
+<p class="muted">Ultimo aggiornamento: 1 gennaio 2027</p>
+
+<div class="card">
+  <p><strong>In breve.</strong> Non serve un account. Non ci sono pubblicità né strumenti di analisi. Il tuo nome resta sul telefono. Se il salvataggio online è acceso (lo è all'inizio), una copia dei progressi viene salvata su un server in Europa insieme a un codice personale. La puoi spegnere e cancellare.</p>
+</div>
+
+<h2>Cosa resta sul telefono</h2>
+<p>L'app salva queste informazioni nella memoria del browser, sul tuo dispositivo:</p>
+<ul>
+  <li>i progressi: le lezioni finite, le parole da ripassare (con quanto le ricordi e quando ripassarle) e se gli argomenti sono già aperti;</li>
+  <li>il nome (se lo scrivi), la scelta di parlarti al femminile o al maschile, il tema e la grandezza del testo;</li>
+  <li>il codice personale, se il salvataggio online è acceso o spento e la data dell'ultimo salvataggio;</li>
+  <li>una copia dei file dell'app e degli audio già ascoltati, per funzionare senza internet.</li>
+</ul>
+<p>Quello che scrivi negli esercizi serve solo a controllare la risposta: non viene salvato né inviato.</p>
+
+<h2>Cosa va online</h2>
+<p>Il salvataggio online serve a ritrovare i progressi se cambi telefono. <strong>È acceso quando inizi a usare l'app.</strong> Appena tocchi «Iniziamo» viene creato un codice di 12 caratteri e parte il primo salvataggio; poi l'app salva di nuovo quando i progressi cambiano.</p>
+<p>Vengono inviati soltanto:</p>
+<ul>
+  <li>il codice personale;</li>
+  <li>le lezioni finite (le sigle delle lezioni);</li>
+  <li>le parole da ripassare (la sigla di ogni frase, un livello da 1 a 5 e la data del prossimo ripasso);</li>
+  <li>se gli argomenti sono aperti.</li>
+</ul>
+<p>Il server aggiunge la data dell'ultima modifica. Il nome, le altre impostazioni e le risposte che scrivi non vengono inviati.</p>
+<p>La copia sta in un database di <a href="https://supabase.com/privacy">Supabase</a> nell'Unione europea (Francoforte, Germania).</p>
+<p>Prima di «Iniziamo» l'app non invia niente a Supabase, a meno che tu non scelga «Ho già un codice»: in quel caso invia il codice che scrivi, per cercare i tuoi progressi.</p>
+<p>In Impostazioni → Salvataggio online puoi scegliere «Spento»: da quel momento l'app non contatta più il database. La copia già salvata resta online finché non la cancelli.</p>
+<p><strong>Tieni il codice per te.</strong> È l'unica chiave: chi lo conosce può leggere, modificare o cancellare quella copia dei progressi.</p>
+
+<h2>Dati tecnici di connessione</h2>
+<p>Il sito dell'app e i file audio sono pubblicati con GitHub Pages. Quando il telefono si collega a GitHub o a Supabase, questi servizi ricevono i normali dati tecnici di una connessione, come l'indirizzo IP, il tipo di browser e l'orario. Li trattano secondo le loro regole, anche fuori dall'Unione europea: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">informativa di GitHub</a>, <a href="https://supabase.com/privacy">informativa di Supabase</a>. L'app non usa questi dati per sapere chi sei.</p>
+
+<h2>La voce del telefono</h2>
+<p>La maggior parte delle frasi è letta con file audio dell'app. In alcuni casi (per esempio quando manca un file, o per leggere la spiegazione in italiano) l'app usa la voce del telefono o del browser. Il testo da leggere viene allora gestito dal sistema del dispositivo, che per alcune voci può usare internet, secondo le regole di chi fornisce la voce.</p>
+
+<h2>Copia in un file</h2>
+<p>«Salva una copia» crea un file con i soli progressi, senza nome e senza codice. Il file resta a te: se lo condividi, va solo dove decidi tu. «Riprendi da una copia» legge il file sul telefono.</p>
+
+<h2>Cosa non c'è</h2>
+<ul>
+  <li>Nessun account, email o numero di telefono richiesto.</li>
+  <li>Nessuna pubblicità.</li>
+  <li>Nessuno strumento di analisi o di tracciamento, e l'app non imposta cookie.</li>
+  <li>Nessuna vendita dei dati.</li>
+</ul>
+
+<h2>Per quanto tempo restano i dati</h2>
+<p>La copia online resta finché non la cancelli: <strong>oggi non c'è una cancellazione automatica</strong>, neanche se smetti di usare l'app. I dati sul telefono restano finché non li cancelli tu o il browser non li rimuove.</p>
+
+<h2>Come cancellare i dati</h2>
+<ul>
+  <li><strong>Copia online:</strong> nell'app, Impostazioni → «Cancella la copia online». Serve internet. Se usi lo stesso codice su più dispositivi, spegni prima il salvataggio sugli altri: altrimenti possono salvare di nuovo la copia.</li>
+  <li><strong>Dati sul telefono:</strong> cancella i dati del sito (o dell'app) dalle impostazioni del browser o del telefono. Togliere solo l'icona può non bastare. Prima cancella la copia online, se vuoi eliminare anche quella.</li>
+  <li><strong>Se hai già cancellato i dati dal telefono</strong> ma hai il codice: scegli «Ho già un codice», poi «Cancella la copia online». Senza il codice la copia non si può ritrovare dall'app.</li>
+  <li>Se passi a un altro codice con «Ho già un codice», la copia legata al codice precedente resta online. Se la vuoi eliminare, cancellala prima di cambiare.</li>
+</ul>
+
+<h2>Bambini</h2>
+<p>L'app è pensata per chi studia l'inglese da principiante, in particolare persone adulte. Non è rivolta ai bambini, non chiede l'età e non la controlla.</p>
+
+<h2>Modifiche</h2>
+<p>Se cambia il modo in cui l'app tratta i dati, questa pagina viene aggiornata, con la nuova data in alto.</p>
+
+<h2>Contatti</h2>
+<p><strong>Contatto: in arrivo</strong></p>
+
+<hr>
+
+<section lang="en" id="english">
+<h1>Privacy of “Imparo l'inglese”</h1>
+<p class="muted">Last updated: 1 January 2027 · <a href="#" lang="it">Italiano</a></p>
+
+<div class="card">
+  <p><strong>In short.</strong> No account is needed. There are no ads and no analytics. Your name stays on your phone. If online saving is on (it is on at the start), a copy of your progress is stored on a server in Europe together with a personal code. You can switch it off and delete the copy.</p>
+</div>
+
+<h2>What stays on your phone</h2>
+<p>The app keeps this in the browser storage of your device:</p>
+<ul>
+  <li>your progress: completed lessons, words to review (how well you remember them and when to review them) and whether the topics are unlocked;</li>
+  <li>your name (if you type it), whether the app addresses you in the feminine or masculine form, theme and text size;</li>
+  <li>your personal code, whether online saving is on or off, and the date of the last save;</li>
+  <li>a copy of the app files and of the audio you have played, so the app works offline.</li>
+</ul>
+<p>What you type in the exercises is only used to check the answer: it is neither saved nor sent.</p>
+
+<h2>What goes online</h2>
+<p>Online saving lets you get your progress back on a new phone. <strong>It is on when you start using the app.</strong> As soon as you tap “Iniziamo” (Let's start), a 12-character code is created and the first save is made; after that the app saves again when your progress changes.</p>
+<p>Only this is sent:</p>
+<ul>
+  <li>the personal code;</li>
+  <li>the completed lessons (lesson identifiers);</li>
+  <li>the words to review (an identifier for each sentence, a level from 1 to 5 and the next review date);</li>
+  <li>whether the topics are unlocked.</li>
+</ul>
+<p>The server adds the date of the last change. Your name, your other settings and your typed answers are not sent.</p>
+<p>The copy is stored in a <a href="https://supabase.com/privacy">Supabase</a> database in the European Union (Frankfurt, Germany).</p>
+<p>Before you tap “Iniziamo”, the app sends nothing to Supabase, unless you choose “Ho già un codice” (I already have a code): it then sends the code you type, to look for your progress.</p>
+<p>In Impostazioni (Settings) → Salvataggio online (Online saving) you can choose “Spento” (Off): from then on the app no longer contacts the database. The copy already saved stays online until you delete it.</p>
+<p><strong>Keep your code to yourself.</strong> It is the only key: anyone who knows it can read, change or delete that copy of the progress.</p>
+
+<h2>Technical connection data</h2>
+<p>The app's website and audio files are published with GitHub Pages. When your phone connects to GitHub or Supabase, these services receive the usual technical data of a connection, such as IP address, browser type and time. They handle it under their own policies, also outside the European Union: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>, <a href="https://supabase.com/privacy">Supabase privacy policy</a>. The app does not use this data to find out who you are.</p>
+
+<h2>Your phone's voice</h2>
+<p>Most sentences are played from the app's audio files. In some cases (for example when a file is missing, or to read an explanation in Italian) the app uses the voice of your phone or browser. That text is then handled by your device's system, which may use the internet for some voices, under the voice provider's rules.</p>
+
+<h2>Copy to a file</h2>
+<p>“Salva una copia” (Save a copy) creates a file containing only your progress, without name or code. The file is yours: if you share it, it goes only where you choose. “Riprendi da una copia” (Restore from a copy) reads the file on your phone.</p>
+
+<h2>What there is not</h2>
+<ul>
+  <li>No account, email or phone number required.</li>
+  <li>No advertising.</li>
+  <li>No analytics or tracking tools, and the app sets no cookies.</li>
+  <li>No sale of data.</li>
+</ul>
+
+<h2>How long data is kept</h2>
+<p>The online copy is kept until you delete it: <strong>there is currently no automatic deletion</strong>, even if you stop using the app. Data on your phone stays until you delete it or the browser removes it.</p>
+
+<h2>How to delete your data</h2>
+<ul>
+  <li><strong>Online copy:</strong> in the app, Impostazioni → “Cancella la copia online” (Delete the online copy). It needs internet. If you use the same code on several devices, switch saving off on the others first: otherwise they may save the copy again.</li>
+  <li><strong>Data on your phone:</strong> clear the site (or app) data in your browser or phone settings. Removing only the icon may not be enough. Delete the online copy first if you want that removed too.</li>
+  <li><strong>If you have already cleared your phone</strong> but still have the code: choose “Ho già un codice”, then “Cancella la copia online”. Without the code the copy cannot be found from the app.</li>
+  <li>If you switch to another code with “Ho già un codice”, the copy linked to the previous code stays online. If you want it removed, delete it before switching.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is meant for people learning English from the beginning, in particular adults. It is not directed at children, and it does not ask for or check age.</p>
+
+<h2>Changes</h2>
+<p>If the way the app handles data changes, this page is updated, with the new date at the top.</p>
+
+<h2>Contact</h2>
+<p><strong>Contatto: in arrivo</strong> (contact details coming soon)</p>
+</section>
+</main>
+</body>
+</html>

@@ -19,7 +19,7 @@ test('pages.yml: ogni percorso copiato esiste', () => {
   const files = m[1].split(/\s+/).filter(Boolean);
   assert.ok(files.length > 0);
   for (const f of files) assert.ok(existsSync(path.join(root, f)), `manca ${f}`);
-  for (const f of ['index.html', 'sw.js', 'src', 'content', 'icons']) assert.ok(files.includes(f), f);
+  for (const f of ['index.html', 'privacy.html', 'sw.js', 'src', 'content', 'icons']) assert.ok(files.includes(f), f);
 });
 
 test('pages.yml: ha workflow_dispatch e il segnaposto è sostituito solo in sw.js', () => {
@@ -58,4 +58,12 @@ test('pages.yml: due job, build carica l\'artefatto e deploy lo pubblica con un 
   assert.equal(deploy.split('actions/deploy-pages@v4').length - 1, 2);
   assert.match(deploy, /sleep 30/);
   assert.match(deploy, /id: deployment2/);
+});
+
+test('privacy.html: pagina autonoma (niente script né risorse esterne), in italiano e in inglese', () => {
+  const p = readFileSync(path.join(root, 'privacy.html'), 'utf8');
+  assert.ok(!/<script|<link|<img|<iframe|@import|url\(/i.test(p), 'script o risorsa caricata');
+  assert.match(p, /<html lang="it">/);
+  assert.match(p, /id="english"/);
+  assert.match(p, /Contatto: in arrivo/);
 });
