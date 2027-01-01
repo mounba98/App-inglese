@@ -85,7 +85,7 @@ Altre dichiarazioni della console: nessun accesso con credenziali; non è un'app
 
 Ricontrollata il 1/1/2027 con `privacy.html`, `src/sync.js`, `src/online.js` e la guida ufficiale <https://support.google.com/googleplay/android-developer/answer/10787469>. Il modulo vero in console non è stato visto.
 
-Che cosa fa l'app: con il salvataggio acceso invia a Supabase il codice personale, le lezioni finite, le carte di ripasso (sigla della frase, livello, data), se gli argomenti sono aperti, il punto di partenza e il livello più avanti scelto. Il server aggiunge la data. Nome, impostazioni e risposte scritte non partono. Chi comincia adesso sceglie prima di qualsiasi invio (tranne se scrive un codice in «Ho già un codice»); chi usava già l'app tiene il salvataggio acceso e lo può spegnere.
+Che cosa fa l'app: con il salvataggio acceso invia a Supabase il codice personale, le lezioni finite, le carte di ripasso (sigla della frase, livello, data), il giorno dell'ultimo ripasso, se gli argomenti sono aperti, il punto di partenza e il livello più avanti scelto. Il server aggiunge la data. Nome, impostazioni e risposte scritte non partono. Chi comincia adesso sceglie prima di qualsiasi invio (tranne se scrive un codice in «Ho già un codice»); chi usava già l'app tiene il salvataggio acceso e lo può spegnere.
 
 | Domanda | Risposta proposta | Perché | Chi decide |
 |---|---|---|---|

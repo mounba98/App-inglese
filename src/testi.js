@@ -77,3 +77,20 @@ export function bentornato(genere, nome) {
 
 // Le parole da ripassare senza numeri che scoraggiano: oltre 20 si dice «20+».
 export const quante = (n) => (n > 20 ? '20+' : String(n));
+
+// «204 parole studiate · 31 lezioni fatte»; a zero non si dice niente.
+export function rigaTotali(parole, lezioni) {
+  return [
+    parole > 0 ? `${parole} ${parole === 1 ? 'parola studiata' : 'parole studiate'}` : null,
+    lezioni > 0 ? `${lezioni} ${lezioni === 1 ? 'lezione fatta' : 'lezioni fatte'}` : null,
+  ].filter(Boolean).join(' · ');
+}
+
+// Il pulsante in fondo al ripasso: quante parole avrà il prossimo giro.
+export function ripassaAltre(inAttesa, massimo) {
+  const n = Math.min(inAttesa, massimo);
+  return n === 1 ? 'Ripassa un\'altra parola' : `Ripassa altre ${n}`;
+}
+
+// Vero se oggi è già stato finito un ripasso (campo facoltativo «ripasso» dei progressi).
+export const ripassatoOggi = (stato, oggi) => stato?.ripasso === oggi;
