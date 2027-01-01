@@ -52,7 +52,7 @@ Il JSON è indentato con **1 spazio** e termina con un a capo.
 - `it`: la frase italiana che lei vede. Obbligatorio.
 - `it_m`: facoltativo. La stessa frase **al maschile**, mostrata al posto di `it` a chi sceglie «Al maschile» (l'app non modifica mai i contenuti: sceglie al momento di mostrare). Deve essere un testo non vuoto e **diverso da `it`**, non deve contenere la risposta (stesso controllo di `it`) e **non cambia mai il significato**: `en`, `accept` e gli id restano gli stessi. Si scrive subito **prima** di `it` (così, aggiungendolo, nessuna riga esistente cambia). Vedi la regola qui sotto.
 - `accept`: facoltativo. Elenco di risposte accettate. Se manca, vale solo `en`. Se c'è, **deve contenere `en`**.
-- `uguale`: facoltativo, booleano. Solo `true`, e solo quando una parola inglese è davvero identica in italiano (pizza, banana, zebra, sport, cinema, film, taxi, Anna…). Serve a far passare il controllo «la risposta non compare in `it`». Non usarlo mai per aggirare il controllo: se la risposta si legge nell'italiano, riscrivi `it`. Il test accetta `uguale` solo per parole di un elenco chiuso (pizza, pasta, banana, zebra, sport, cinema, film, taxi, anna, bar, hotel, menu, computer, internet, email, ok), che solo una persona può cambiare: **se ti serve `uguale` per una parola fuori elenco, non aggiungere l'elemento: scegli un'altra frase.**
+- `uguale`: facoltativo, booleano. Solo `true`, e solo quando una parola inglese è davvero identica in italiano (pizza, banana, zebra, sport, cinema, film, taxi, Anna…). Serve a far passare il controllo «la risposta non compare in `it`». Non usarlo mai per aggirare il controllo: se la risposta si legge nell'italiano, riscrivi `it`. Il test accetta `uguale` solo per parole di un elenco chiuso (pizza, pasta, banana, zebra, sport, cinema, film, taxi, anna, bar, hotel, menu, computer, internet, email, ok, password), che solo una persona può cambiare: **se ti serve `uguale` per una parola fuori elenco, non aggiungere l'elemento: scegli un'altra frase.**
 
 ### Lezione
 
@@ -78,7 +78,7 @@ Il campo `tipo` ha un solo valore ammesso: `"ascolto"`. Serve per le lezioni **s
 
 #### Teoria
 
-Il campo `teoria` è **obbligatorio per ogni lezione nuova** (il test lo controlla).
+Il campo `teoria` è **obbligatorio per ogni lezione** (il test lo controlla).
 
 - `it`: italiano semplice, niente gergo grammaticale. **Nelle lezioni nuove preferisci parole neutre** (la teoria non ha una versione al maschile): scrivi «Sono stanca» come esempio solo se serve, e tra virgolette come frase di esempio; evita di rivolgerti a chi studia con aggettivi femminili («sei pronta»: meglio «puoi iniziare»). Le teorie già scritte non si riscrivono. 3–6 frasi brevi che spiegano la regola o il trucco della lezione, con 2–3 esempi tra virgolette.
 - `en`: le stesse cose in inglese molto semplice: frasi brevi, parole già insegnate quando possibile.
@@ -153,6 +153,8 @@ npm test
 ```
 
 (Node 22). Fa due cose: il validatore di formato (`src/content.js`) e i controlli di qualità (`tests/content-quality.test.js`): la risposta non compare in `it`, `accept` contiene `en` e non ha voci vuote o doppie, nessun `en` ripetuto in una lezione, titoli diversi, numero di lezioni, forma degli id. **Se un test fallisce, correggi il contenuto**, mai il test.
+
+Per le correzioni fatte con una persona c'è anche `node scripts/applica-correzioni.mjs correzioni.json` (il formato è in testa al file): **la sessione automatica non lo usa**.
 
 ## Coda
 

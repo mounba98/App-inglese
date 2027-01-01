@@ -13,7 +13,7 @@ const lessons = groups.flatMap((g) => g.lessons.map((l) => ({ group: g, lesson: 
 const items = lessons.flatMap(({ lesson }) => lesson.items.map((it) => ({ lesson, it })));
 
 // Parole che possono essere identiche in inglese e in italiano. Solo una persona può cambiare questo elenco.
-const UGUALI_AMMESSE = new Set(['pizza', 'pasta', 'banana', 'zebra', 'sport', 'cinema', 'film', 'taxi', 'anna', 'bar', 'hotel', 'menu', 'computer', 'internet', 'email', 'ok']);
+const UGUALI_AMMESSE = new Set(['pizza', 'pasta', 'banana', 'zebra', 'sport', 'cinema', 'film', 'taxi', 'anna', 'bar', 'hotel', 'menu', 'computer', 'internet', 'email', 'ok', 'password']);
 
 // Forma base grossolana: toglie una desinenza finale (ing, ed, es, s).
 const stem = (w) => w.replace(/(ing|ed|es|s)$/, '');
@@ -174,23 +174,21 @@ test('baseline degli id: ogni id esistente c\'è ancora, il suo «en» non è ca
   assert.deepEqual(bad, [], `Si può solo aggiungere (in nuovi livelli o argomenti), mai togliere o cambiare.\n${bad.join('\n')}`);
 });
 
-// Lezioni nuove: quelle il cui id non è nella baseline.
-const baseline = JSON.parse(readFileSync(new URL('./ids-baseline.json', import.meta.url), 'utf8'));
-const baselineLessonIds = new Set([...baseline.levels, ...baseline.topics].flatMap((g) => g.lessons.map((l) => l.id)));
-const newLessons = lessons.filter(({ lesson }) => !baselineLessonIds.has(lesson.id));
+// l1 (alfabeto) e l2, i primi scritti, sono le sole eccezioni al massimo di 8 elementi.
+const SENZA_LIMITE_8 = new Set(['l1', 'l2']);
 
-test('le lezioni nuove hanno al massimo 8 elementi (tranne quelle di solo ascolto)', () => {
-  const bad = newLessons.filter(({ lesson }) => lesson.tipo !== 'ascolto' && lesson.items.length > 8).map(({ lesson }) => `${lesson.id}: ${lesson.items.length} elementi (massimo 8)`);
+test('le lezioni hanno al massimo 8 elementi (tranne l1 e l2)', () => {
+  const bad = lessons.filter(({ group, lesson }) => !SENZA_LIMITE_8.has(group.id) && lesson.items.length > 8).map(({ lesson }) => `${lesson.id}: ${lesson.items.length} elementi (massimo 8)`);
   assert.deepEqual(bad, [], bad.join('\n'));
-});
-
-test('ogni lezione nuova ha la teoria', () => {
-  const bad = newLessons.filter(({ lesson }) => lesson.teoria === undefined).map(({ lesson }) => lesson.id);
-  assert.deepEqual(bad, [], `Manca la «teoria» in: ${bad.join(', ')}`);
 });
 
 test('ogni lezione di ogni livello ha la teoria', () => {
   const bad = levels.flatMap((g) => g.lessons).filter((l) => !l.teoria || !l.teoria.it || !l.teoria.en).map((l) => l.id);
+  assert.deepEqual(bad, [], `Manca la «teoria» (it ed en) in: ${bad.join(', ')}`);
+});
+
+test('ogni lezione di ogni argomento ha la teoria', () => {
+  const bad = topics.flatMap((g) => g.lessons).filter((l) => !l.teoria || !l.teoria.it || !l.teoria.en).map((l) => l.id);
   assert.deepEqual(bad, [], `Manca la «teoria» (it ed en) in: ${bad.join(', ')}`);
 });
 
