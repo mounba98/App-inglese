@@ -405,6 +405,11 @@ function renderConfermaPartenza(lv) {
   );
 }
 
+// «Indietro» anche in cima, per le pagine lunghe.
+function indietroInAlto(onclick) {
+  return h('button', { class: 'exit secondary', onclick }, icona('indietro', { size: 22 }), 'Indietro');
+}
+
 function renderImpostazioni(messaggio = null, errore = false) {
   if (typeof messaggio !== 'string') messaggio = null;
   session = null;
@@ -429,6 +434,7 @@ function renderImpostazioni(messaggio = null, errore = false) {
     { valore: 'auto', etichetta: 'Auto', aria: 'Automatico' }, { valore: 'chiaro', etichetta: 'Chiaro' }, { valore: 'scuro', etichetta: 'Scuro' },
   ], leggiTema(st), (v) => { salvaTema(st, v); applicaTema(document, v); coloreBarra(v); }, { compatto: true });
   show(
+    indietroInAlto(renderHome),
     h('h1', {}, 'Impostazioni'),
     messaggio ? h('div', { class: 'card' }, h('p', { class: errore ? 'feedback retry' : 'feedback ok', role: 'status' }, messaggio)) : null,
     h('div', { class: 'card' }, h('label', { class: 'campo', for: 'nome' }, 'Il tuo nome', nome)),
@@ -708,25 +714,21 @@ function renderInfo(indietro = null, livello = 2) {
   schermata(livello, indietro);
   const nLez = levels.reduce((n, l) => n + l.lessons.length, 0);
   show(
+    indietroInAlto(indietro),
     h('h1', {}, 'Informazioni'),
     h('div', { class: 'card testo-lungo' },
       h('h2', {}, `Che cos'è`),
-      h('p', {}, `${corso.titolo} è un'app per studiare ${corso.nome} un po' alla volta, con lezioni brevi: ascolti, ripeti e scrivi. Oggi ci sono ${levels.length} livelli e ${nLez} lezioni, più gli argomenti e il ripasso.`),
+      h('p', {}, `Lezioni brevi di ${corso.nome}: ascolti, ripeti e scrivi. Ci sono ${levels.length} livelli e ${nLez} lezioni, più gli argomenti e il ripasso.`),
       h('h2', {}, 'I tuoi dati'),
-      h('p', {}, 'I progressi si salvano sul tuo telefono. Il tuo nome resta solo qui, sul telefono, e non viene mai mandato da nessuna parte.'),
-      sync ? h('p', {}, 'Il salvataggio online è facoltativo: chi comincia adesso sceglie se accenderlo. Quando è acceso si mandano a un server di Supabase, in Europa (Francoforte): il codice personale, le lezioni fatte, le parole da ripassare con la data del prossimo ripasso, se gli argomenti sono aperti e il punto di partenza. Il server registra anche la data dell\'ultimo salvataggio. Il nome non viene mandato e l\'app non chiede l\'email.') : null,
-      h('p', {}, 'Come per ogni sito, i fornitori che ospitano l\'app e la copia online ricevono dati tecnici, come l\'indirizzo IP.'),
-      sync ? h('p', {}, 'In Impostazioni puoi spegnere il salvataggio online e cancellare la copia che è già online. Il server può non rispondere: i progressi sul telefono restano al sicuro e in Impostazioni vedi la data dell\'ultimo salvataggio online.') : null,
-      h('p', {}, 'In Impostazioni puoi anche salvare una copia dei progressi in un file, senza internet e senza codice.'),
+      h('p', {}, 'I progressi stanno sul tuo telefono. Il tuo nome resta solo qui e non viene mai mandato.'),
+      sync ? h('p', {}, 'Il salvataggio online è facoltativo. Se è acceso, il codice personale e i progressi vanno a un server di Supabase, in Europa. In Impostazioni lo spegni e cancelli la copia.') : null,
       h('a', { class: 'link-privacy', href: './privacy.html' }, 'Informativa sulla privacy completa'),
       h('h2', {}, 'Senza internet'),
-      h('p', {}, 'Dopo la prima apertura l\'app funziona anche senza internet. Gli audio che hai ascoltato restano sul telefono, anche dopo gli aggiornamenti; se una frase cambia, il suo audio va preso di nuovo.'),
-      h('p', {}, 'Per avere pronti anche quelli mai ascoltati, scaricali da Impostazioni → «Usare l\'app senza internet». Dove l\'audio manca, l\'app usa la voce del telefono, se c\'è.'),
+      h('p', {}, 'L\'app funziona anche senza internet. Per avere tutti gli audio, scaricali da Impostazioni.'),
       h('h2', {}, 'La voce'),
-      h('p', {}, 'Le parole in inglese sono lette con Piper, un programma di sintesi vocale libero, con la voce «LJSpeech», di pubblico dominio. Dove l\'audio non c\'è, l\'app usa la voce del telefono.'),
+      h('p', {}, 'Le parole in inglese sono lette con Piper, un programma libero, con la voce «LJSpeech», di pubblico dominio. Dove l\'audio manca si usa la voce del telefono.'),
       h('h2', {}, 'Può sbagliare'),
-      h('p', {}, 'I contenuti sono preparati e controllati in modo automatico, quindi qualche errore è possibile. Se ne trovi uno, ci aiuti a migliorare.'),
-      h('p', { class: 'muted' }, 'Contatti: in arrivo'),
+      h('p', {}, 'I contenuti sono preparati e controllati in modo automatico: qualche errore è possibile.'),
     ),
     h('button', { onclick: indietro }, 'Indietro'),
   );
