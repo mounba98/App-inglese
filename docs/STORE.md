@@ -29,9 +29,10 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] In coda: animali, orari, feste, corpo, medico, «Chiedere e dare aiuto» (al posto di «Croce Rossa»: in un'app pubblica il nome farebbe pensare a un legame). (1/1)
 - [x] Ristorante, aeroporto, albergo, banca e posta, colloquio, affitto. (1/1)
 - [x] Scuola, sport, cucinare, computer, natura, amicizia, auto, bambini, musica film e libri: con un disegno ciascuno. (1/1)
-- [x] Livelli 13–33. (1/1)
+- [x] Livelli 13–36. (1/1)
 - [x] Aspetto e carattere, colori, mezzi pubblici, soldi, trasloco, parrucchiere, giardino, notizie. (1/1)
 - [x] Farmacia, dentista, riparazioni, mercato, vicini, invito a cena, dormire, progetti. (1/1)
+- [x] Cura, volontariato, mare, montagna, stagioni, palestra, comprare online, valigia, bar, oggetti smarriti, raccontare, complimenti, lamentele, faccende, musica, compleanno. (1/1)
 
 ## Store
 

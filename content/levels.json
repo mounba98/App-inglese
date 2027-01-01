@@ -17025,5 +17025,1656 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l34",
+  "title": "Avrei dovuto",
+  "lessons": [
+   {
+    "id": "l34-01",
+    "title": "Avrei dovuto",
+    "teoria": {
+     "it": "Per parlare di una cosa che era una buona idea ma non è stata fatta si usa \"should have\" e poi la forma del verbo che va con «have»: \"called\", \"left\", \"brought\". \"I should have called you\" vuol dire «Avrei dovuto chiamarti». Parlando si dice spesso \"should've\". Si sente quasi come \"should of\", ma si scrive sempre con «have».",
+     "en": "For something that was a good idea but did not happen, use \"should have\": \"I should have called you\". The verb takes the form that goes with \"have\": \"called\", \"left\", \"brought\". We often say \"should've\". Never write \"should of\"."
+    },
+    "items": [
+     {
+      "id": "l34-01-called",
+      "en": "I should have called you",
+      "it": "Avrei dovuto chiamarti",
+      "accept": [
+       "I should have called you",
+       "I should've called you",
+       "I ought to have called you",
+       "I should've phoned you",
+       "I ought to have phoned you",
+       "I should've rung you",
+       "I ought to have rung you",
+       "I should've given you a call",
+       "I ought to have given you a call",
+       "I should've given you a ring",
+       "I ought to have given you a ring",
+       "I was supposed to call you",
+       "I was supposed to phone you",
+       "I was supposed to give you a call"
+      ]
+     },
+     {
+      "id": "l34-01-left-earlier",
+      "en": "I should have left earlier",
+      "it": "Avrei dovuto partire prima",
+      "accept": [
+       "I should have left earlier",
+       "I should've left earlier",
+       "I ought to have left earlier",
+       "I should've left sooner",
+       "I ought to have left sooner",
+       "I should've set off earlier",
+       "I ought to have set off earlier",
+       "I should've set off sooner",
+       "I ought to have set off sooner",
+       "I should've left before",
+       "I was supposed to leave earlier",
+       "I was supposed to leave sooner",
+       "I should've gone earlier",
+       "I should've gone sooner",
+       "I should've headed out earlier",
+       "I should've headed out sooner",
+       "I should've gotten going earlier",
+       "I should've gotten going sooner",
+       "I ought to have gone earlier",
+       "I ought to have gone sooner",
+       "I ought to have headed out earlier",
+       "I ought to have headed out sooner",
+       "I ought to have gotten going earlier",
+       "I ought to have gotten going sooner"
+      ]
+     },
+     {
+      "id": "l34-01-umbrella",
+      "en": "I should have brought an umbrella",
+      "it": "Avrei dovuto portare un ombrello",
+      "accept": [
+       "I should have brought an umbrella",
+       "I should've brought an umbrella",
+       "I ought to have brought an umbrella",
+       "I should've taken an umbrella",
+       "I ought to have taken an umbrella",
+       "I should've brought an umbrella with me",
+       "I ought to have brought an umbrella with me",
+       "I should've taken an umbrella with me",
+       "I ought to have taken an umbrella with me",
+       "I should've carried an umbrella",
+       "I ought to have carried an umbrella",
+       "I was supposed to bring an umbrella",
+       "I was supposed to take an umbrella",
+       "I was supposed to bring my umbrella",
+       "I was supposed to take my umbrella",
+       "I should've brought my umbrella",
+       "I should've taken my umbrella",
+       "I ought to have brought my umbrella",
+       "I ought to have taken my umbrella"
+      ]
+     },
+     {
+      "id": "l34-01-booked",
+      "en": "We should have booked a table",
+      "it": "Avremmo dovuto prenotare un tavolo",
+      "accept": [
+       "We should have booked a table",
+       "We should've booked a table",
+       "We ought to have booked a table",
+       "We should've reserved a table",
+       "We ought to have reserved a table",
+       "We should've made a reservation",
+       "We ought to have made a reservation",
+       "We should've made a reservation for a table",
+       "We ought to have made a reservation for a table",
+       "We were supposed to book a table",
+       "We were supposed to reserve a table",
+       "We were supposed to make a reservation"
+      ]
+     },
+     {
+      "id": "l34-01-listened",
+      "en": "I should have listened to you",
+      "it": "Avrei dovuto darti ascolto",
+      "accept": [
+       "I should have listened to you",
+       "I should've listened to you",
+       "I ought to have listened to you",
+       "I should've listened to what you said",
+       "I ought to have listened to what you said",
+       "I should've taken your advice",
+       "I ought to have taken your advice",
+       "I should've followed your advice",
+       "I ought to have followed your advice",
+       "I should've paid attention to you",
+       "I ought to have paid attention to you",
+       "I was supposed to listen to you"
+      ]
+     },
+     {
+      "id": "l34-01-saved-number",
+      "en": "I should have saved the number",
+      "it": "Avrei dovuto salvare il numero",
+      "accept": [
+       "I should have saved the number",
+       "I should've saved the number",
+       "I ought to have saved the number",
+       "I should've stored the number",
+       "I ought to have stored the number",
+       "I should've saved that number",
+       "I ought to have saved that number",
+       "I should've stored that number",
+       "I ought to have stored that number",
+       "I was supposed to save the number",
+       "I was supposed to save that number",
+       "I should've saved the phone number",
+       "I ought to have saved the phone number"
+      ]
+     },
+     {
+      "id": "l34-01-checked-time",
+      "en": "I should have checked the time",
+      "it": "Avrei dovuto controllare l'ora",
+      "accept": [
+       "I should have checked the time",
+       "I should've checked the time",
+       "I ought to have checked the time",
+       "I should've looked at the time",
+       "I ought to have looked at the time",
+       "I should've checked what time it was",
+       "I ought to have checked what time it was",
+       "I should've looked at the clock",
+       "I ought to have looked at the clock",
+       "I was supposed to check the time",
+       "I should've checked the clock",
+       "I ought to have checked the clock"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l34-02",
+    "title": "Non avrei dovuto",
+    "teoria": {
+     "it": "Per dire che una cosa fatta era un errore si usa \"shouldn't have\": \"I shouldn't have said that\" è «Non avrei dovuto dirlo». Dopo «have» la forma del verbo è la stessa di prima: \"eaten\", \"waited\", \"gone\". Si può scrivere anche \"should not have\".",
+     "en": "When something you did was a mistake, use \"shouldn't have\": \"I shouldn't have said that\". The verb after \"have\" takes the same form: \"eaten\", \"waited\", \"gone\". You can also write \"should not have\"."
+    },
+    "items": [
+     {
+      "id": "l34-02-eaten",
+      "en": "I shouldn't have eaten so much",
+      "it": "Non avrei dovuto mangiare così tanto",
+      "accept": [
+       "I shouldn't have eaten so much",
+       "I ought not to have eaten so much",
+       "I shouldn't have eaten that much",
+       "I ought not to have eaten that much",
+       "I shouldn't have eaten so much food",
+       "I shouldn't have eaten that much food",
+       "I wasn't supposed to eat so much",
+       "I wasn't supposed to eat that much"
+      ]
+     },
+     {
+      "id": "l34-02-said",
+      "en": "I shouldn't have said that",
+      "it": "Non avrei dovuto dirlo",
+      "accept": [
+       "I shouldn't have said that",
+       "I ought not to have said that",
+       "I shouldn't have said it",
+       "I ought not to have said it",
+       "I shouldn't have said so",
+       "I ought not to have said so",
+       "I wasn't supposed to say that",
+       "I wasn't supposed to say it"
+      ]
+     },
+     {
+      "id": "l34-02-waited",
+      "en": "We shouldn't have waited so long",
+      "it": "Non avremmo dovuto aspettare così tanto",
+      "accept": [
+       "We shouldn't have waited so long",
+       "We ought not to have waited so long",
+       "We shouldn't have waited that long",
+       "We ought not to have waited that long",
+       "We shouldn't have waited so much",
+       "We ought not to have waited so much",
+       "We shouldn't have waited that much",
+       "We ought not to have waited that much",
+       "We shouldn't have waited such a long time",
+       "We ought not to have waited such a long time",
+       "We shouldn't have waited for so long",
+       "We ought not to have waited for so long",
+       "We weren't supposed to wait so long",
+       "We weren't supposed to wait that long"
+      ]
+     },
+     {
+      "id": "l34-02-bed-late",
+      "en": "I shouldn't have gone to bed so late",
+      "it": "Non avrei dovuto andare a letto così tardi",
+      "accept": [
+       "I shouldn't have gone to bed so late",
+       "I ought not to have gone to bed so late",
+       "I shouldn't have gone to bed that late",
+       "I ought not to have gone to bed that late",
+       "I shouldn't have gone to sleep so late",
+       "I ought not to have gone to sleep so late",
+       "I shouldn't have gone to sleep that late",
+       "I ought not to have gone to sleep that late",
+       "I wasn't supposed to go to bed so late",
+       "I wasn't supposed to go to bed that late"
+      ]
+     },
+     {
+      "id": "l34-02-money",
+      "en": "You shouldn't have spent all that money",
+      "it": "Non avresti dovuto spendere tutti quei soldi",
+      "accept": [
+       "You shouldn't have spent all that money",
+       "You ought not to have spent all that money",
+       "You shouldn't have spent all of that money",
+       "You ought not to have spent all of that money",
+       "You shouldn't have spent all that cash",
+       "You ought not to have spent all that cash",
+       "You shouldn't have spent all those euros",
+       "You ought not to have spent all those euros",
+       "You shouldn't have spent so much money",
+       "You shouldn't have spent that much money",
+       "You ought not to have spent so much money",
+       "You weren't supposed to spend all that money"
+      ]
+     },
+     {
+      "id": "l34-02-parked",
+      "en": "He shouldn't have parked there",
+      "it": "Lui non avrebbe dovuto parcheggiare lì",
+      "accept": [
+       "He shouldn't have parked there",
+       "He ought not to have parked there",
+       "He shouldn't have parked his car there",
+       "He ought not to have parked his car there",
+       "He shouldn't have parked the car there",
+       "He ought not to have parked the car there",
+       "He wasn't supposed to park there"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l34-03",
+    "title": "Avresti dovuto",
+    "teoria": {
+     "it": "\"Should have\" è uguale per tutte le persone: \"you\", \"she\", \"we\", \"they\". \"You should have told me\" vuol dire «Avresti dovuto dirmelo». Si usa anche per raccontare una cosa bella che un altro si è perso: \"You should have been there!\". Per qualcosa che era previsto e non è ancora successo: \"They should have arrived an hour ago\".",
+     "en": "\"Should have\" is the same for everyone: \"you\", \"she\", \"we\", \"they\". \"You should have told me\". You also use it for something good that a person missed: \"You should have been there!\". For something expected that has not happened yet: \"They should have arrived an hour ago\"."
+    },
+    "items": [
+     {
+      "id": "l34-03-told-me",
+      "en": "You should have told me",
+      "it": "Avresti dovuto dirmelo",
+      "accept": [
+       "You should have told me",
+       "You should've told me",
+       "You ought to have told me",
+       "You should've told me so",
+       "You ought to have told me so",
+       "You should've told me about it",
+       "You ought to have told me about it",
+       "You should've told me that",
+       "You ought to have told me that",
+       "You should've let me know",
+       "You ought to have let me know",
+       "You were supposed to tell me",
+       "You were supposed to tell me that",
+       "You were supposed to tell me about it",
+       "You were supposed to let me know"
+      ]
+     },
+     {
+      "id": "l34-03-asked-help",
+      "en": "She should have asked for help",
+      "it": "Lei avrebbe dovuto chiedere aiuto",
+      "accept": [
+       "She should have asked for help",
+       "She should've asked for help",
+       "She ought to have asked for help",
+       "She should've asked for some help",
+       "She ought to have asked for some help",
+       "She should've asked for a hand",
+       "She ought to have asked for a hand",
+       "She should've asked for assistance",
+       "She ought to have asked for assistance",
+       "She was supposed to ask for help"
+      ]
+     },
+     {
+      "id": "l34-03-arrived",
+      "en": "They should have arrived an hour ago",
+      "it": "Loro sarebbero dovuti arrivare un'ora fa",
+      "accept": [
+       "They should have arrived an hour ago",
+       "They should've arrived an hour ago",
+       "They ought to have arrived an hour ago",
+       "They should've gotten here an hour ago",
+       "They ought to have gotten here an hour ago",
+       "They should've got here an hour ago",
+       "They ought to have got here an hour ago",
+       "They should've been here an hour ago",
+       "They ought to have been here an hour ago",
+       "They should've gotten there an hour ago",
+       "They ought to have gotten there an hour ago",
+       "They should've got there an hour ago",
+       "They ought to have got there an hour ago",
+       "They should've been there an hour ago",
+       "They ought to have been there an hour ago",
+       "They should've come an hour ago",
+       "They ought to have come an hour ago",
+       "They were supposed to arrive an hour ago",
+       "They were supposed to get here an hour ago",
+       "They were supposed to be here an hour ago",
+       "They were supposed to get there an hour ago",
+       "They were supposed to be there an hour ago"
+      ]
+     },
+     {
+      "id": "l34-03-sister-face",
+      "en": "You should have seen my sister's face",
+      "it": "Avresti dovuto vedere la faccia di mia sorella",
+      "accept": [
+       "You should have seen my sister's face",
+       "You should've seen my sister's face",
+       "You ought to have seen my sister's face",
+       "You should've seen the face of my sister",
+       "You ought to have seen the face of my sister",
+       "You should've seen the look on my sister's face",
+       "You ought to have seen the look on my sister's face",
+       "You were supposed to see my sister's face"
+      ]
+     },
+     {
+      "id": "l34-03-invited",
+      "en": "We should have invited them",
+      "it": "Avremmo dovuto invitarli",
+      "accept": [
+       "We should have invited them",
+       "We should've invited them",
+       "We ought to have invited them",
+       "We should've invited them over",
+       "We ought to have invited them over",
+       "We were supposed to invite them"
+      ]
+     },
+     {
+      "id": "l34-03-been-there",
+      "en": "You should have been there",
+      "it": "Avresti dovuto esserci",
+      "accept": [
+       "You should have been there",
+       "You should've been there",
+       "You ought to have been there",
+       "You should've been here",
+       "You ought to have been here",
+       "You were supposed to be there"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l34-04",
+    "title": "Avrei potuto",
+    "teoria": {
+     "it": "Per una cosa che era possibile ma non è successa si usa \"could have\": \"We could have taken the train\" è «Avremmo potuto prendere il treno». A volte suona come un piccolo rimprovero: \"You could have told me\". Parlando di un rischio si sente anche \"might have\": \"You might have hurt yourself\".",
+     "en": "For something that was possible but did not happen, use \"could have\": \"We could have taken the train\". It can sound like you are a little upset: \"You could have told me\". For a risk you also hear \"might have\"."
+    },
+    "items": [
+     {
+      "id": "l34-04-could-told",
+      "en": "You could have told me",
+      "it": "Avresti potuto dirmelo",
+      "accept": [
+       "You could have told me",
+       "You could've told me",
+       "You might've told me",
+       "You could've told me so",
+       "You might've told me so",
+       "You could've told me about it",
+       "You might've told me about it",
+       "You could've told me that",
+       "You might've told me that",
+       "You could've let me know",
+       "You might've let me know"
+      ]
+     },
+     {
+      "id": "l34-04-could-train",
+      "en": "We could have taken the train",
+      "it": "Avremmo potuto prendere il treno",
+      "accept": [
+       "We could have taken the train",
+       "We could've taken the train",
+       "We could've caught the train",
+       "We could've gotten the train",
+       "We could've got the train",
+       "We could've taken a train"
+      ]
+     },
+     {
+      "id": "l34-04-could-help",
+      "en": "I could have helped you",
+      "it": "Avrei potuto aiutarti",
+      "accept": [
+       "I could have helped you",
+       "I could've helped you",
+       "I could've helped you out",
+       "I could've given you a hand",
+       "I could've lent you a hand",
+       "I might've helped you"
+      ]
+     },
+     {
+      "id": "l34-04-could-hurt",
+      "en": "You could have hurt yourself",
+      "it": "Avresti potuto farti male",
+      "accept": [
+       "You could have hurt yourself",
+       "You could've hurt yourself",
+       "You might've hurt yourself",
+       "You could've gotten hurt",
+       "You might've gotten hurt",
+       "You could've got hurt",
+       "You might've got hurt",
+       "You could've been hurt",
+       "You might've been hurt",
+       "You could've injured yourself",
+       "You might've injured yourself",
+       "You could've gotten injured",
+       "You might've gotten injured",
+       "You could've gotten yourself hurt"
+      ]
+     },
+     {
+      "id": "l34-04-could-worse",
+      "en": "It could have been worse",
+      "it": "Sarebbe potuta andare peggio",
+      "accept": [
+       "It could have been worse",
+       "It could've been worse",
+       "It could've gone worse",
+       "It might've been worse",
+       "It might've gone worse",
+       "Things could've been worse",
+       "Things could've gone worse",
+       "Things might've been worse",
+       "Things might've gone worse"
+      ]
+     },
+     {
+      "id": "l34-04-could-stay",
+      "en": "I could have stayed longer",
+      "it": "Avrei potuto fermarmi di più",
+      "accept": [
+       "I could have stayed longer",
+       "I could've stayed longer",
+       "I could've stayed more",
+       "I could've stayed a bit longer",
+       "I could've stayed for longer",
+       "I could've stayed a little longer",
+       "I could've stayed on longer",
+       "I might've stayed longer"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l34-05",
+    "title": "Che cosa avrei dovuto fare?",
+    "teoria": {
+     "it": "Nelle domande \"should\" va davanti alla persona, e «have» resta dopo: \"What should I have done?\" è «Che cosa avrei dovuto fare?». Per chiedere un sì o un no si comincia con \"Should\": \"Should I have called first?\". La risposta breve è \"Yes, you should have\" o \"No, that's OK\".",
+     "en": "In questions, \"should\" comes before the person, and \"have\" stays after: \"What should I have done?\". To ask yes or no, start with \"Should\": \"Should I have called first?\"."
+    },
+    "items": [
+     {
+      "id": "l34-05-what-done",
+      "en": "What should I have done?",
+      "it": "Che cosa avrei dovuto fare?",
+      "accept": [
+       "What should I have done?",
+       "What ought I to have done?",
+       "What was I supposed to do?"
+      ]
+     },
+     {
+      "id": "l34-05-called-first",
+      "en": "Should I have called first?",
+      "it": "Avrei dovuto telefonare prima?",
+      "accept": [
+       "Should I have called first?",
+       "Should I have called before?",
+       "Should I have called beforehand?",
+       "Should I have called earlier?",
+       "Should I have phoned first?",
+       "Should I have phoned before?",
+       "Should I have phoned beforehand?",
+       "Should I have phoned earlier?",
+       "Ought I to have called first?",
+       "Ought I to have called before?",
+       "Ought I to have called beforehand?",
+       "Ought I to have called earlier?",
+       "Ought I to have phoned first?",
+       "Ought I to have phoned before?",
+       "Ought I to have phoned beforehand?",
+       "Ought I to have phoned earlier?",
+       "Was I supposed to call first?",
+       "Was I supposed to phone first?",
+       "Was I supposed to call beforehand?",
+       "Should I have called ahead?"
+      ]
+     },
+     {
+      "id": "l34-05-what-brought",
+      "en": "What should we have brought?",
+      "it": "Che cosa avremmo dovuto portare?",
+      "accept": [
+       "What should we have brought?",
+       "What should we have taken?",
+       "What ought we to have brought?",
+       "What ought we to have taken?",
+       "What were we supposed to bring?",
+       "What were we supposed to take?"
+      ]
+     },
+     {
+      "id": "l34-05-who-asked",
+      "en": "Who should I have asked?",
+      "it": "A chi avrei dovuto chiedere?",
+      "accept": [
+       "Who should I have asked?",
+       "Whom should I have asked?",
+       "Who ought I to have asked?",
+       "Whom ought I to have asked?",
+       "Who was I supposed to ask?"
+      ]
+     },
+     {
+      "id": "l34-05-should-waited",
+      "en": "Should we have waited?",
+      "it": "Avremmo dovuto aspettare?",
+      "accept": [
+       "Should we have waited?",
+       "Ought we to have waited?",
+       "Were we supposed to wait?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l35",
+  "title": "Anche se, perciò, mentre",
+  "lessons": [
+   {
+    "id": "l35-01",
+    "title": "Anche se",
+    "teoria": {
+     "it": "Per dire «anche se» si usa \"although\": \"Although it was late, I called her\" è «Anche se era tardi, le ho telefonato». Vogliono dire lo stesso \"even though\" (un po' più forte) e \"though\". Le due parti si possono scambiare. Se si comincia con \"although\", tra le due parti si mette una virgola. Non si aggiunge «but»: ne basta una.",
+     "en": "Use \"although\" to join two facts that do not seem to go together: \"Although it was late, I called her\". \"Even though\" and \"though\" mean the same. You can change the order. Do not add \"but\"."
+    },
+    "items": [
+     {
+      "id": "l35-01-late-called",
+      "en": "Although it was late, I called her",
+      "it": "Anche se era tardi, le ho telefonato",
+      "accept": [
+       "Although it was late, I called her",
+       "I called her although it was late",
+       "I called her even though it was late",
+       "Even though it was late, I called her",
+       "I called her though it was late",
+       "Though it was late, I called her",
+       "I phoned her although it was late",
+       "Although it was late, I phoned her",
+       "I phoned her even though it was late",
+       "Even though it was late, I phoned her",
+       "I phoned her though it was late",
+       "Though it was late, I phoned her",
+       "I gave her a call although it was late",
+       "Although it was late, I gave her a call",
+       "I gave her a call even though it was late",
+       "Even though it was late, I gave her a call",
+       "I gave her a call though it was late",
+       "Though it was late, I gave her a call",
+       "I rang her although it was late",
+       "Although it was late, I rang her",
+       "I rang her even though it was late",
+       "Even though it was late, I rang her",
+       "I rang her though it was late",
+       "Though it was late, I rang her"
+      ]
+     },
+     {
+      "id": "l35-01-cold-outside",
+      "en": "Although it was cold, we ate outside",
+      "it": "Anche se faceva freddo, abbiamo mangiato fuori",
+      "accept": [
+       "Although it was cold, we ate outside",
+       "We ate outside although it was cold",
+       "We ate outside even though it was cold",
+       "Even though it was cold, we ate outside",
+       "We ate outside though it was cold",
+       "Though it was cold, we ate outside",
+       "We ate outdoors although it was cold",
+       "Although it was cold, we ate outdoors",
+       "We ate outdoors even though it was cold",
+       "Even though it was cold, we ate outdoors",
+       "We ate outdoors though it was cold",
+       "Though it was cold, we ate outdoors",
+       "We ate out although it was cold",
+       "Although it was cold, we ate out",
+       "We ate out even though it was cold",
+       "Even though it was cold, we ate out",
+       "We ate out though it was cold",
+       "Though it was cold, we ate out"
+      ]
+     },
+     {
+      "id": "l35-01-tired-cooked",
+      "en": "Although I was tired, I cooked",
+      "it_m": "Anche se ero stanco, ho cucinato",
+      "it": "Anche se ero stanca, ho cucinato",
+      "accept": [
+       "Although I was tired, I cooked",
+       "I cooked although I was tired",
+       "I cooked even though I was tired",
+       "Even though I was tired, I cooked",
+       "I cooked though I was tired",
+       "Though I was tired, I cooked"
+      ]
+     },
+     {
+      "id": "l35-01-studied",
+      "en": "Although I studied, I didn't pass the exam",
+      "it": "Anche se ho studiato, non ho superato l'esame",
+      "accept": [
+       "Although I studied, I didn't pass the exam",
+       "Although I studied, I didn't pass the test",
+       "I didn't pass the test although I studied",
+       "I didn't pass the test even though I studied",
+       "Even though I studied, I didn't pass the test",
+       "I didn't pass the test though I studied",
+       "Though I studied, I didn't pass the test",
+       "I didn't pass the exam although I studied",
+       "I didn't pass the exam even though I studied",
+       "Even though I studied, I didn't pass the exam",
+       "I didn't pass the exam though I studied",
+       "Though I studied, I didn't pass the exam",
+       "I failed the test although I studied",
+       "Although I studied, I failed the test",
+       "I failed the test even though I studied",
+       "Even though I studied, I failed the test",
+       "I failed the test though I studied",
+       "Though I studied, I failed the test",
+       "I failed the exam although I studied",
+       "Although I studied, I failed the exam",
+       "I failed the exam even though I studied",
+       "Even though I studied, I failed the exam",
+       "I failed the exam though I studied",
+       "Though I studied, I failed the exam",
+       "I didn't pass the exam although I had studied",
+       "Although I had studied, I didn't pass the exam",
+       "I didn't pass the exam even though I had studied",
+       "Even though I had studied, I didn't pass the exam",
+       "I didn't pass the exam though I had studied",
+       "Though I had studied, I didn't pass the exam",
+       "I didn't pass the test although I had studied",
+       "Although I had studied, I didn't pass the test",
+       "I didn't pass the test even though I had studied",
+       "Even though I had studied, I didn't pass the test",
+       "I didn't pass the test though I had studied",
+       "Though I had studied, I didn't pass the test",
+       "I failed the exam although I had studied",
+       "Although I had studied, I failed the exam",
+       "I failed the exam even though I had studied",
+       "Even though I had studied, I failed the exam",
+       "I failed the exam though I had studied",
+       "Though I had studied, I failed the exam",
+       "I failed the test although I had studied",
+       "Although I had studied, I failed the test",
+       "I failed the test even though I had studied",
+       "Even though I had studied, I failed the test",
+       "I failed the test though I had studied",
+       "Though I had studied, I failed the test"
+      ]
+     },
+     {
+      "id": "l35-01-expensive",
+      "en": "I bought it even though it was expensive",
+      "it": "L'ho comprato anche se era caro",
+      "accept": [
+       "I bought it even though it was expensive",
+       "I bought it although it was expensive",
+       "Although it was expensive, I bought it",
+       "Even though it was expensive, I bought it",
+       "I bought it though it was expensive",
+       "Though it was expensive, I bought it",
+       "I bought it although it was pricey",
+       "Although it was pricey, I bought it",
+       "I bought it even though it was pricey",
+       "Even though it was pricey, I bought it",
+       "I bought it though it was pricey",
+       "Though it was pricey, I bought it"
+      ]
+     },
+     {
+      "id": "l35-01-waited-us",
+      "en": "Even though we were late, they waited for us",
+      "it": "Anche se eravamo in ritardo, ci hanno aspettato",
+      "accept": [
+       "Even though we were late, they waited for us",
+       "They waited for us although we were late",
+       "Although we were late, they waited for us",
+       "They waited for us even though we were late",
+       "They waited for us though we were late",
+       "Though we were late, they waited for us",
+       "They waited for us although we were running late",
+       "Although we were running late, they waited for us",
+       "They waited for us even though we were running late",
+       "Even though we were running late, they waited for us",
+       "They waited for us though we were running late",
+       "Though we were running late, they waited for us",
+       "Even though we were late, they still waited for us"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l35-02",
+    "title": "Perciò, quindi",
+    "teoria": {
+     "it": "Per dire «perciò» o «quindi» si usa \"so\": \"It was hot, so I opened the window\". Prima viene il motivo, poi \"so\" e quello che succede. Si può dire anche \"that's why\", «ecco perché»: \"I was hungry, that's why I made a sandwich\".",
+     "en": "Use \"so\" to say what happens next: \"It was hot, so I opened the window\". First the reason, then \"so\" and the result. You can also say \"that's why\"."
+    },
+    "items": [
+     {
+      "id": "l35-02-hungry",
+      "en": "I was hungry, so I made a sandwich",
+      "it_m": "Avevo fame, perciò mi sono fatto un panino",
+      "it": "Avevo fame, perciò mi sono fatta un panino",
+      "accept": [
+       "I was hungry, so I made a sandwich",
+       "I was hungry, that's why I made a sandwich",
+       "I was hungry, and so I made a sandwich",
+       "I was hungry, and that's why I made a sandwich",
+       "I was hungry, therefore I made a sandwich",
+       "I was hungry, so I made myself a sandwich",
+       "I was hungry, that's why I made myself a sandwich",
+       "I was hungry, and so I made myself a sandwich",
+       "I was hungry, and that's why I made myself a sandwich",
+       "I was hungry, therefore I made myself a sandwich",
+       "I was hungry, so I fixed myself a sandwich",
+       "I was hungry, that's why I fixed myself a sandwich",
+       "I was hungry, and so I fixed myself a sandwich",
+       "I was hungry, and that's why I fixed myself a sandwich",
+       "I was hungry, therefore I fixed myself a sandwich"
+      ]
+     },
+     {
+      "id": "l35-02-hot-window",
+      "en": "It was hot, so I opened the window",
+      "it": "Faceva caldo, perciò ho aperto la finestra",
+      "accept": [
+       "It was hot, so I opened the window",
+       "It was hot, that's why I opened the window",
+       "It was hot, and so I opened the window",
+       "It was hot, and that's why I opened the window",
+       "It was hot, therefore I opened the window",
+       "It was warm, so I opened the window",
+       "It was warm, that's why I opened the window",
+       "It was warm, and so I opened the window",
+       "It was warm, and that's why I opened the window",
+       "It was warm, therefore I opened the window"
+      ]
+     },
+     {
+      "id": "l35-02-closed-back",
+      "en": "The store was closed, so I went back",
+      "it_m": "Il negozio era chiuso, perciò sono tornato indietro",
+      "it": "Il negozio era chiuso, perciò sono tornata indietro",
+      "accept": [
+       "The store was closed, so I went back",
+       "The store was closed, so I came back",
+       "The store was closed, that's why I came back",
+       "The store was closed, and so I came back",
+       "The store was closed, therefore I came back",
+       "The store was closed, that's why I went back",
+       "The store was closed, and so I went back",
+       "The store was closed, therefore I went back",
+       "The store was closed, so I turned back",
+       "The store was closed, that's why I turned back",
+       "The store was closed, and so I turned back",
+       "The store was closed, therefore I turned back",
+       "The shop was closed, so I came back",
+       "The shop was closed, that's why I came back",
+       "The shop was closed, and so I came back",
+       "The shop was closed, therefore I came back",
+       "The shop was closed, so I went back",
+       "The shop was closed, that's why I went back",
+       "The shop was closed, and so I went back",
+       "The shop was closed, therefore I went back",
+       "The shop was closed, so I turned back",
+       "The shop was closed, that's why I turned back",
+       "The shop was closed, and so I turned back",
+       "The shop was closed, therefore I turned back",
+       "The store was closed, so I turned around",
+       "The store was closed, so I headed back",
+       "The shop was closed, so I turned around",
+       "The shop was closed, so I headed back"
+      ]
+     },
+     {
+      "id": "l35-02-no-car",
+      "en": "I don't have a car, so I take the bus",
+      "it": "Non ho la macchina, perciò prendo l'autobus",
+      "accept": [
+       "I don't have a car, so I take the bus",
+       "I don't have a car, that's why I take the bus",
+       "I don't have a car, and so I take the bus",
+       "I don't have a car, and that's why I take the bus",
+       "I don't have a car, therefore I take the bus",
+       "I don't have a car, so I catch the bus",
+       "I don't have a car, that's why I catch the bus",
+       "I don't have a car, and so I catch the bus",
+       "I don't have a car, and that's why I catch the bus",
+       "I don't have a car, therefore I catch the bus",
+       "I don't have a car, so I get the bus",
+       "I don't have a car, that's why I get the bus",
+       "I don't have a car, and so I get the bus",
+       "I don't have a car, and that's why I get the bus",
+       "I don't have a car, therefore I get the bus",
+       "I haven't got a car, so I take the bus",
+       "I don't have a car, so I'm taking the bus"
+      ]
+     },
+     {
+      "id": "l35-02-phone-off",
+      "en": "My phone was off, so I didn't hear the call",
+      "it": "Avevo il telefono spento, quindi non ho sentito la chiamata",
+      "accept": [
+       "My phone was off, so I didn't hear the call",
+       "My phone was off, that's why I didn't hear the call",
+       "My phone was off, and so I didn't hear the call",
+       "My phone was off, and that's why I didn't hear the call",
+       "My phone was off, therefore I didn't hear the call",
+       "My phone was turned off, so I didn't hear the call",
+       "My phone was turned off, that's why I didn't hear the call",
+       "My phone was turned off, and so I didn't hear the call",
+       "My phone was turned off, and that's why I didn't hear the call",
+       "My phone was turned off, therefore I didn't hear the call",
+       "My phone was switched off, so I didn't hear the call",
+       "My phone was switched off, that's why I didn't hear the call",
+       "My phone was switched off, and so I didn't hear the call",
+       "My phone was switched off, and that's why I didn't hear the call",
+       "My phone was switched off, therefore I didn't hear the call",
+       "I had my phone off, so I didn't hear the call",
+       "I had my phone turned off, so I didn't hear the call",
+       "I had my phone switched off, so I didn't hear the call"
+      ]
+     },
+     {
+      "id": "l35-02-busy",
+      "en": "She was busy, so I didn't call",
+      "it": "Lei era occupata, quindi non ho chiamato",
+      "accept": [
+       "She was busy, so I didn't call",
+       "She was busy, that's why I didn't call",
+       "She was busy, and so I didn't call",
+       "She was busy, and that's why I didn't call",
+       "She was busy, therefore I didn't call",
+       "She was busy, so I didn't phone",
+       "She was busy, that's why I didn't phone",
+       "She was busy, and so I didn't phone",
+       "She was busy, and that's why I didn't phone",
+       "She was busy, therefore I didn't phone",
+       "She was busy, so I didn't call her",
+       "She was busy, that's why I didn't call her",
+       "She was busy, and so I didn't call her",
+       "She was busy, and that's why I didn't call her",
+       "She was busy, therefore I didn't call her"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l35-03",
+    "title": "Mentre",
+    "teoria": {
+     "it": "Per dire «mentre» si usa \"while\": \"The phone rang while I was cooking\". L'azione lunga, già in corso, si dice spesso con \"was\" o \"were\" e il verbo in \"-ing\". Quando nel frattempo succede una cosa breve si può usare anche \"when\". Le due parti si possono scambiare.",
+     "en": "Use \"while\" for two things at the same time: \"The phone rang while I was cooking\". The long action often has \"was\" or \"were\" and \"-ing\". For a short thing in the middle, \"when\" works too."
+    },
+    "items": [
+     {
+      "id": "l35-03-phone-rang",
+      "en": "The phone rang while I was cooking",
+      "it": "Il telefono ha squillato mentre cucinavo",
+      "accept": [
+       "The phone rang while I was cooking",
+       "While I was cooking, the phone rang",
+       "The phone rang when I was cooking",
+       "When I was cooking, the phone rang",
+       "The phone rang as I was cooking",
+       "As I was cooking, the phone rang",
+       "The phone rang while I cooked",
+       "While I cooked, the phone rang",
+       "The telephone rang while I was cooking",
+       "While I was cooking, the telephone rang",
+       "The telephone rang when I was cooking",
+       "When I was cooking, the telephone rang",
+       "The telephone rang as I was cooking",
+       "As I was cooking, the telephone rang",
+       "The telephone rang while I cooked",
+       "While I cooked, the telephone rang"
+      ]
+     },
+     {
+      "id": "l35-03-magazine",
+      "en": "While I was waiting, I read a magazine",
+      "it": "Mentre aspettavo, ho letto una rivista",
+      "accept": [
+       "While I was waiting, I read a magazine",
+       "I read a magazine while I was waiting",
+       "I read a magazine when I was waiting",
+       "When I was waiting, I read a magazine",
+       "I read a magazine as I was waiting",
+       "As I was waiting, I read a magazine",
+       "I read a magazine while I waited",
+       "While I waited, I read a magazine",
+       "I read a magazine as I waited",
+       "As I waited, I read a magazine",
+       "I read a magazine while waiting",
+       "While waiting, I read a magazine"
+      ]
+     },
+     {
+      "id": "l35-03-brother-called",
+      "en": "My brother called while you were out",
+      "it": "Mio fratello ha chiamato mentre eri fuori",
+      "accept": [
+       "My brother called while you were out",
+       "While you were out, my brother called",
+       "My brother called when you were out",
+       "When you were out, my brother called",
+       "My brother called while you were away",
+       "While you were away, my brother called",
+       "My brother called when you were away",
+       "When you were away, my brother called",
+       "My brother phoned while you were out",
+       "While you were out, my brother phoned",
+       "My brother phoned when you were out",
+       "When you were out, my brother phoned",
+       "My brother phoned while you were away",
+       "While you were away, my brother phoned",
+       "My brother phoned when you were away",
+       "When you were away, my brother phoned",
+       "My brother rang while you were out",
+       "While you were out, my brother rang",
+       "My brother rang when you were out",
+       "When you were out, my brother rang",
+       "My brother rang while you were away",
+       "While you were away, my brother rang",
+       "My brother rang when you were away",
+       "When you were away, my brother rang",
+       "My brother called while you were gone",
+       "While you were gone, my brother called",
+       "My brother called when you were gone"
+      ]
+     },
+     {
+      "id": "l35-03-music-drive",
+      "en": "I listen to music while I drive",
+      "it": "Ascolto la musica mentre guido",
+      "accept": [
+       "I listen to music while I drive",
+       "While I drive, I listen to music",
+       "I listen to music when I drive",
+       "When I drive, I listen to music",
+       "I listen to music while I'm driving",
+       "While I'm driving, I listen to music",
+       "I listen to music when I'm driving",
+       "When I'm driving, I listen to music",
+       "I listen to music while driving",
+       "While driving, I listen to music",
+       "I listen to music when driving",
+       "When driving, I listen to music",
+       "I listen to music as I drive",
+       "As I drive, I listen to music",
+       "I'm listening to music while I drive",
+       "I'm listening to music while I'm driving",
+       "I'm listening to music while driving"
+      ]
+     },
+     {
+      "id": "l35-03-set-table",
+      "en": "Set the table while I cook",
+      "it": "Apparecchia la tavola mentre cucino",
+      "accept": [
+       "Set the table while I cook",
+       "While I cook, set the table",
+       "Set the table as I cook",
+       "As I cook, set the table",
+       "Set the table while I'm cooking",
+       "While I'm cooking, set the table",
+       "Set the table as I'm cooking",
+       "As I'm cooking, set the table",
+       "Lay the table while I cook",
+       "While I cook, lay the table",
+       "Lay the table as I cook",
+       "As I cook, lay the table",
+       "Lay the table while I'm cooking",
+       "While I'm cooking, lay the table",
+       "Lay the table as I'm cooking",
+       "As I'm cooking, lay the table"
+      ]
+     },
+     {
+      "id": "l35-03-fell-asleep",
+      "en": "She fell asleep while she was reading",
+      "it": "Lei si è addormentata mentre leggeva",
+      "accept": [
+       "She fell asleep while she was reading",
+       "While she was reading, she fell asleep",
+       "She fell asleep when she was reading",
+       "When she was reading, she fell asleep",
+       "She fell asleep as she was reading",
+       "As she was reading, she fell asleep",
+       "She fell asleep while reading",
+       "While reading, she fell asleep",
+       "She fell asleep while she read",
+       "While she read, she fell asleep",
+       "She fell asleep reading",
+       "She dozed off while she was reading",
+       "She dozed off while reading"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l35-04",
+    "title": "Perché o a causa di?",
+    "teoria": {
+     "it": "Con \"because\" segue una frase intera: \"because it was noisy\". Con \"because of\" segue solo una cosa: \"because of the noise\", «per il rumore». Invece \"so\" va nell'altro senso e introduce quello che succede: \"The bus was late, so I walked\".",
+     "en": "After \"because\" comes a full idea: \"because it was noisy\". After \"because of\" comes only a thing: \"because of the noise\". \"So\" goes the other way and gives the result."
+    },
+    "items": [
+     {
+      "id": "l35-04-rain-canceled",
+      "en": "We canceled the trip because of the rain",
+      "it": "Abbiamo annullato la gita per la pioggia",
+      "accept": [
+       "We canceled the trip because of the rain",
+       "Because of the rain, we canceled the trip",
+       "We canceled the trip due to the rain",
+       "Due to the rain, we canceled the trip",
+       "We cancelled the trip because of the rain",
+       "Because of the rain, we cancelled the trip",
+       "We cancelled the trip due to the rain",
+       "Due to the rain, we cancelled the trip",
+       "We canceled our trip because of the rain",
+       "Because of the rain, we canceled our trip",
+       "We canceled our trip due to the rain",
+       "Due to the rain, we canceled our trip",
+       "We called off the trip because of the rain",
+       "Because of the rain, we called off the trip",
+       "We called off the trip due to the rain",
+       "Due to the rain, we called off the trip",
+       "We canceled the outing because of the rain",
+       "Because of the rain, we canceled the outing",
+       "We canceled the outing due to the rain",
+       "Due to the rain, we canceled the outing",
+       "We called the trip off because of the rain",
+       "Because of the rain, we called the trip off",
+       "We called the trip off due to the rain",
+       "Due to the rain, we called the trip off",
+       "We canceled the excursion because of the rain",
+       "We canceled the day trip because of the rain",
+       "We canceled the trip because of rain",
+       "We cancelled the outing because of the rain",
+       "We cancelled the excursion because of the rain",
+       "We cancelled the day trip because of the rain",
+       "We cancelled the trip because of rain",
+       "We cancelled the outing due to the rain",
+       "We called off the trip because of rain"
+      ]
+     },
+     {
+      "id": "l35-04-traffic",
+      "en": "I was late because of the traffic",
+      "it": "Ho fatto tardi per il traffico",
+      "accept": [
+       "I was late because of the traffic",
+       "Because of the traffic, I was late",
+       "I was late due to the traffic",
+       "Due to the traffic, I was late",
+       "I got there late because of the traffic",
+       "Because of the traffic, I got there late",
+       "I got there late due to the traffic",
+       "Due to the traffic, I got there late",
+       "I arrived late because of the traffic",
+       "Because of the traffic, I arrived late",
+       "I arrived late due to the traffic",
+       "Due to the traffic, I arrived late",
+       "I got here late because of the traffic",
+       "Because of the traffic, I got here late",
+       "I got here late due to the traffic",
+       "Due to the traffic, I got here late",
+       "I was late because of traffic",
+       "Because of traffic, I was late",
+       "I was late due to traffic",
+       "Due to traffic, I was late",
+       "I'm late because of the traffic",
+       "I'm late because of traffic",
+       "I'm late due to traffic",
+       "I'm late due to the traffic",
+       "I was running late because of the traffic",
+       "I got here late due to traffic"
+      ]
+     },
+     {
+      "id": "l35-04-noise",
+      "en": "I couldn't sleep because of the noise",
+      "it": "Non riuscivo a dormire per il rumore",
+      "accept": [
+       "I couldn't sleep because of the noise",
+       "Because of the noise, I couldn't sleep",
+       "I couldn't sleep due to the noise",
+       "Due to the noise, I couldn't sleep",
+       "I wasn't able to sleep because of the noise",
+       "Because of the noise, I wasn't able to sleep",
+       "I wasn't able to sleep due to the noise",
+       "Due to the noise, I wasn't able to sleep",
+       "I couldn't get to sleep because of the noise",
+       "I couldn't fall asleep because of the noise"
+      ]
+     },
+     {
+      "id": "l35-04-noisy",
+      "en": "I couldn't sleep because the street was noisy",
+      "it": "Non riuscivo a dormire perché la strada era rumorosa",
+      "accept": [
+       "I couldn't sleep because the street was noisy",
+       "Because the street was noisy, I couldn't sleep",
+       "I couldn't sleep because the street was loud",
+       "Because the street was loud, I couldn't sleep",
+       "I wasn't able to sleep because the street was noisy",
+       "Because the street was noisy, I wasn't able to sleep",
+       "I wasn't able to sleep because the street was loud",
+       "Because the street was loud, I wasn't able to sleep",
+       "I couldn't get to sleep because the street was noisy",
+       "Because the street was noisy, I couldn't get to sleep",
+       "I couldn't get to sleep because the street was loud",
+       "Because the street was loud, I couldn't get to sleep",
+       "I couldn't fall asleep because the street was noisy",
+       "Because the street was noisy, I couldn't fall asleep",
+       "I couldn't fall asleep because the street was loud",
+       "Because the street was loud, I couldn't fall asleep",
+       "I couldn't sleep because of the noisy street",
+       "I couldn't sleep because there was noise in the street",
+       "I couldn't sleep because there was noise on the street",
+       "I couldn't sleep because it was noisy on the street"
+      ]
+     },
+     {
+      "id": "l35-04-bus-walked",
+      "en": "The bus was late, so I walked",
+      "it_m": "L'autobus era in ritardo, perciò sono andato a piedi",
+      "it": "L'autobus era in ritardo, perciò sono andata a piedi",
+      "accept": [
+       "The bus was late, so I walked",
+       "The bus was late, that's why I walked",
+       "The bus was late, and so I walked",
+       "The bus was late, and that's why I walked",
+       "The bus was late, therefore I walked",
+       "The bus was late, so I went on foot",
+       "The bus was late, that's why I went on foot",
+       "The bus was late, and so I went on foot",
+       "The bus was late, and that's why I went on foot",
+       "The bus was late, therefore I went on foot",
+       "The bus was running late, so I walked",
+       "The bus was running late, that's why I walked",
+       "The bus was running late, and so I walked",
+       "The bus was running late, and that's why I walked",
+       "The bus was running late, therefore I walked",
+       "The bus was running late, so I went on foot",
+       "The bus was running late, that's why I went on foot",
+       "The bus was running late, and so I went on foot",
+       "The bus was running late, and that's why I went on foot",
+       "The bus was running late, therefore I went on foot",
+       "The bus was delayed, so I walked",
+       "The bus was delayed, so I walked there",
+       "The bus was late, so I walked there",
+       "The bus was delayed, so I went on foot"
+      ]
+     },
+     {
+      "id": "l35-04-late-open",
+      "en": "Although it was late, the store was open",
+      "it": "Anche se era tardi, il negozio era aperto",
+      "accept": [
+       "Although it was late, the store was open",
+       "The store was open although it was late",
+       "The store was open even though it was late",
+       "Even though it was late, the store was open",
+       "The store was open though it was late",
+       "Though it was late, the store was open",
+       "The shop was open although it was late",
+       "Although it was late, the shop was open",
+       "The shop was open even though it was late",
+       "Even though it was late, the shop was open",
+       "The shop was open though it was late",
+       "Though it was late, the shop was open",
+       "Although it was late, the store was still open",
+       "Even though it was late, the store was still open",
+       "The store was still open even though it was late",
+       "The store was still open although it was late",
+       "Although it was late, the shop was still open",
+       "Even though it was late, the shop was still open",
+       "The shop was still open even though it was late",
+       "The shop was still open although it was late"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l36",
+  "title": "Non è vero?",
+  "lessons": [
+   {
+    "id": "l36-01",
+    "title": "Fa freddo, vero?",
+    "teoria": {
+     "it": "Per chiedere conferma, in inglese si aggiunge in fondo una piccola domanda. Se la frase dice di sì, la domanda ha il \"not\": \"It's cold, isn't it?\". Se la frase ha il \"not\", la domanda non lo ha: \"They aren't here, are they?\". Con \"is\", \"are\", \"was\" si ripete la stessa parola. Nel parlare va bene anche \"right?\".",
+     "en": "To check something, add a short question at the end. A \"yes\" sentence takes \"not\": \"It's cold, isn't it?\". A \"not\" sentence does not: \"They aren't here, are they?\". You can also say \"right?\"."
+    },
+    "items": [
+     {
+      "id": "l36-01-cold",
+      "en": "It's cold today, isn't it?",
+      "it": "Oggi fa freddo, vero?",
+      "accept": [
+       "It's cold today, isn't it?",
+       "It's cold today, right?",
+       "Today it's cold, isn't it?",
+       "Today it's cold, right?",
+       "It's chilly today, isn't it?",
+       "It's chilly today, right?",
+       "Today it's chilly, isn't it?",
+       "Today it's chilly, right?",
+       "It's cold today, is it not?",
+       "It's cold out today, isn't it?",
+       "It's cold out today, right?"
+      ]
+     },
+     {
+      "id": "l36-01-tired",
+      "en": "You're tired, aren't you?",
+      "it_m": "Sei stanco, vero?",
+      "it": "Sei stanca, vero?",
+      "accept": [
+       "You're tired, aren't you?",
+       "You're tired, right?",
+       "You're tired, are you not?"
+      ]
+     },
+     {
+      "id": "l36-01-sister",
+      "en": "She's your sister, isn't she?",
+      "it": "Lei è tua sorella, vero?",
+      "accept": [
+       "She's your sister, isn't she?",
+       "She's your sister, right?",
+       "She's your sister, is she not?"
+      ]
+     },
+     {
+      "id": "l36-01-movie",
+      "en": "The movie was long, wasn't it?",
+      "it": "Il film era lungo, vero?",
+      "accept": [
+       "The movie was long, wasn't it?",
+       "The movie was long, right?",
+       "The film was long, wasn't it?",
+       "The film was long, right?",
+       "The movie was long, was it not?"
+      ]
+     },
+     {
+      "id": "l36-01-late",
+      "en": "We're late, aren't we?",
+      "it": "Siamo in ritardo, vero?",
+      "accept": [
+       "We're late, aren't we?",
+       "We're late, right?",
+       "We're running late, aren't we?",
+       "We're running late, right?",
+       "We're late, are we not?"
+      ]
+     },
+     {
+      "id": "l36-01-not-here",
+      "en": "They aren't here, are they?",
+      "it": "Loro non ci sono, vero?",
+      "accept": [
+       "They aren't here, are they?",
+       "They aren't here, right?",
+       "They're not here, are they?",
+       "They're not here, right?",
+       "They aren't there, are they?",
+       "They aren't there, right?",
+       "They're not there, are they?",
+       "They're not there, right?",
+       "They aren't around, are they?",
+       "They're not around, are they?",
+       "They're not in, are they?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l36-02",
+    "title": "Ti piace, no?",
+    "teoria": {
+     "it": "Con verbi come \"like\", \"work\" o \"live\" la domandina usa \"do\" o \"does\": \"You like coffee, don't you?\". Con \"he\" e \"she\" diventa \"doesn't\": \"He works here, doesn't he?\". Se la frase ha già \"don't\", in fondo si mette solo \"do\": \"You don't eat meat, do you?\". Allo stesso modo, dopo \"doesn't\" si mette \"does\".",
+     "en": "With verbs like \"like\" or \"work\", the short question uses \"do\" or \"does\": \"You like coffee, don't you?\", \"He works here, doesn't he?\". After \"doesn't\", use \"does\". After \"don't\", use \"do\": \"You don't eat meat, do you?\"."
+    },
+    "items": [
+     {
+      "id": "l36-02-coffee",
+      "en": "You like coffee, don't you?",
+      "it": "Ti piace il caffè, vero?",
+      "accept": [
+       "You like coffee, don't you?",
+       "You like coffee, right?",
+       "You like coffee, do you not?"
+      ]
+     },
+     {
+      "id": "l36-02-works",
+      "en": "He works here, doesn't he?",
+      "it": "Lui lavora qui, vero?",
+      "accept": [
+       "He works here, doesn't he?",
+       "He works here, right?",
+       "He works here, does he not?"
+      ]
+     },
+     {
+      "id": "l36-02-lives",
+      "en": "You live near here, don't you?",
+      "it": "Abiti qui vicino, vero?",
+      "accept": [
+       "You live near here, don't you?",
+       "You live near here, right?",
+       "You live nearby, don't you?",
+       "You live nearby, right?",
+       "You live close by, don't you?",
+       "You live close by, right?",
+       "You live around here, don't you?",
+       "You live around here, right?",
+       "You live close to here, don't you?",
+       "You live close to here, right?"
+      ]
+     },
+     {
+      "id": "l36-02-meat",
+      "en": "You don't eat meat, do you?",
+      "it": "Non mangi carne, vero?",
+      "accept": [
+       "You don't eat meat, do you?",
+       "You don't eat meat, right?",
+       "You don't eat any meat, do you?",
+       "You don't eat any meat, right?"
+      ]
+     },
+     {
+      "id": "l36-02-english",
+      "en": "She speaks English, doesn't she?",
+      "it": "Lei parla inglese, no?",
+      "accept": [
+       "She speaks English, doesn't she?",
+       "She speaks English, right?",
+       "She speaks English, does she not?",
+       "She can speak English, can't she?"
+      ]
+     },
+     {
+      "id": "l36-02-car",
+      "en": "You have a car, don't you?",
+      "it": "Hai la macchina, vero?",
+      "accept": [
+       "You have a car, don't you?",
+       "You have a car, right?",
+       "You've got a car, haven't you?",
+       "You've got a car, right?",
+       "You have a car, haven't you?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l36-03",
+    "title": "L'hai fatto, vero?",
+    "teoria": {
+     "it": "Per le cose passate la domandina usa \"did\": \"You called him, didn't you?\". Se la frase ha già \"didn't\", in fondo si mette \"did\": \"You didn't see my keys, did you?\". Se \"have\" o \"has\" serve a raccontare una cosa fatta, si ripete: \"You've forgotten, haven't you?\".",
+     "en": "For the past, use \"did\": \"You called him, didn't you?\". After \"didn't\", use \"did\". If \"have\" or \"has\" is used to tell what someone did, use it again: \"You've forgotten, haven't you?\"."
+    },
+    "items": [
+     {
+      "id": "l36-03-called-him",
+      "en": "You called him, didn't you?",
+      "it": "Lo hai chiamato, vero?",
+      "accept": [
+       "You called him, didn't you?",
+       "You called him, right?",
+       "You've called him, haven't you?",
+       "You've called him, right?",
+       "You phoned him, didn't you?",
+       "You phoned him, right?",
+       "You've phoned him, haven't you?",
+       "You've phoned him, right?",
+       "You rang him, didn't you?",
+       "You rang him, right?",
+       "You gave him a call, didn't you?",
+       "You gave him a call, right?",
+       "You've given him a call, haven't you?",
+       "You've given him a call, right?",
+       "You've rung him, haven't you?",
+       "You've rung him, right?"
+      ]
+     },
+     {
+      "id": "l36-03-left-early",
+      "en": "They left early, didn't they?",
+      "it": "Loro sono andati via presto, vero?",
+      "accept": [
+       "They left early, didn't they?",
+       "They left early, right?",
+       "They've left early, haven't they?",
+       "They've left early, right?",
+       "They went away early, didn't they?",
+       "They went away early, right?",
+       "They've gone away early, haven't they?",
+       "They've gone away early, right?"
+      ]
+     },
+     {
+      "id": "l36-03-house",
+      "en": "She bought a new house, didn't she?",
+      "it": "Lei ha comprato una casa nuova, vero?",
+      "accept": [
+       "She bought a new house, didn't she?",
+       "She bought a new house, right?",
+       "She's bought a new house, hasn't she?",
+       "She's bought a new house, right?",
+       "She bought a new home, didn't she?",
+       "She bought a new home, right?",
+       "She's bought a new home, hasn't she?"
+      ]
+     },
+     {
+      "id": "l36-03-keys",
+      "en": "You didn't see my keys, did you?",
+      "it": "Non hai visto le mie chiavi, vero?",
+      "accept": [
+       "You didn't see my keys, did you?",
+       "You didn't see my keys, right?",
+       "You haven't seen my keys, have you?",
+       "You haven't seen my keys, right?"
+      ]
+     },
+     {
+      "id": "l36-03-paid",
+      "en": "We paid the bill, didn't we?",
+      "it": "Abbiamo pagato il conto, vero?",
+      "accept": [
+       "We paid the bill, didn't we?",
+       "We paid the bill, right?",
+       "We've paid the bill, haven't we?",
+       "We've paid the bill, right?",
+       "We paid the check, didn't we?",
+       "We paid the check, right?",
+       "We've paid the check, haven't we?",
+       "We've paid the check, right?"
+      ]
+     },
+     {
+      "id": "l36-03-forgot",
+      "en": "You forgot, didn't you?",
+      "it_m": "Te ne sei dimenticato, vero?",
+      "it": "Te ne sei dimenticata, vero?",
+      "accept": [
+       "You forgot, didn't you?",
+       "You forgot, right?",
+       "You've forgotten, haven't you?",
+       "You've forgotten, right?",
+       "You forgot about it, didn't you?",
+       "You forgot about it, right?",
+       "You've forgotten about it, haven't you?",
+       "You've forgotten about it, right?",
+       "You forgot it, didn't you?",
+       "You forgot it, right?",
+       "You've forgotten it, haven't you?",
+       "You've forgotten it, right?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l36-04",
+    "title": "Sai nuotare, no?",
+    "teoria": {
+     "it": "Con \"can\" e \"will\" si ripete la stessa parola: \"You can swim, can't you?\", \"You can't come, can you?\". \"Will\" con il \"not\" diventa \"won't\": \"You'll help me, won't you?\". In italiano è sempre «vero?» o «no?», in inglese la domandina cambia. Con \"right?\" non c'è niente da cambiare.",
+     "en": "With \"can\" and \"will\", use the same word again: \"You can swim, can't you?\". \"Will not\" is \"won't\": \"You'll help me, won't you?\". \"Right?\" never changes."
+    },
+    "items": [
+     {
+      "id": "l36-04-swim",
+      "en": "You can swim, can't you?",
+      "it": "Sai nuotare, no?",
+      "accept": [
+       "You can swim, can't you?",
+       "You can swim, right?",
+       "You know how to swim, don't you?",
+       "You know how to swim, right?"
+      ]
+     },
+     {
+      "id": "l36-04-cant-come",
+      "en": "You can't come tomorrow, can you?",
+      "it": "Domani non puoi venire, vero?",
+      "accept": [
+       "You can't come tomorrow, can you?",
+       "You can't come tomorrow, right?",
+       "Tomorrow you can't come, can you?",
+       "Tomorrow you can't come, right?",
+       "You can't make it tomorrow, can you?",
+       "You can't make it tomorrow, right?",
+       "You won't be able to come tomorrow, will you?",
+       "You won't be able to come tomorrow, right?"
+      ]
+     },
+     {
+      "id": "l36-04-help-me",
+      "en": "You'll help me, won't you?",
+      "it": "Mi aiuterai, vero?",
+      "accept": [
+       "You'll help me, won't you?",
+       "You'll help me, right?",
+       "You're going to help me, aren't you?",
+       "You're going to help me, right?",
+       "You'll help me out, won't you?",
+       "You'll help me out, right?",
+       "You're going to help me out, aren't you?",
+       "You're going to help me out, right?",
+       "You'll give me a hand, won't you?",
+       "You'll give me a hand, right?",
+       "You're going to give me a hand, aren't you?",
+       "You're going to give me a hand, right?"
+      ]
+     },
+     {
+      "id": "l36-04-wont-forget",
+      "en": "You won't forget, will you?",
+      "it": "Non ti dimenticherai, vero?",
+      "accept": [
+       "You won't forget, will you?",
+       "You won't forget, right?",
+       "You're not going to forget, are you?",
+       "You're not going to forget, right?",
+       "You won't forget it, will you?",
+       "You won't forget it, right?",
+       "You're not going to forget it, are you?",
+       "You're not going to forget it, right?",
+       "You won't forget about it, will you?",
+       "You won't forget about it, right?",
+       "You're not going to forget about it, are you?",
+       "You're not going to forget about it, right?"
+      ]
+     },
+     {
+      "id": "l36-04-drive",
+      "en": "He can drive, can't he?",
+      "it": "Lui sa guidare, vero?",
+      "accept": [
+       "He can drive, can't he?",
+       "He can drive, right?",
+       "He knows how to drive, doesn't he?",
+       "He knows how to drive, right?"
+      ]
+     },
+     {
+      "id": "l36-04-come-us",
+      "en": "You're coming with us, aren't you?",
+      "it": "Vieni con noi, vero?",
+      "accept": [
+       "You're coming with us, aren't you?",
+       "You're coming with us, right?",
+       "You're going to come with us, aren't you?",
+       "You're going to come with us, right?",
+       "You'll come with us, won't you?",
+       "You'll come with us, right?",
+       "You're coming along with us, aren't you?",
+       "You're coming along with us, right?"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
