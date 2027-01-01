@@ -17,7 +17,7 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] Teoria in tutti gli argomenti. (1/1)
 - [x] Rilettura di tutte le lezioni pubblicate fino all'1/1: 12 livelli e 16 argomenti. (1/1)
 - [x] Pagina della privacy in italiano e in inglese. (1/1) Mancano il contatto e chi gestisce l'app.
-- [ ] Prova automatica nel browser del percorso principale, a ogni pull request.
+- [x] Prova automatica nel browser del percorso principale, a ogni pull request (`tests-browser/percorso.mjs`). (1/1)
 - [ ] Passato prossimo: accettare anche «I've called the doctor» dove l'italiano lo permette.
 
 ## Argomenti

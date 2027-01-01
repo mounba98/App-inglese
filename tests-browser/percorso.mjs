@@ -1,0 +1,278 @@
+// Prova del percorso principale in un browser vero (Chromium, schermo largo 360 px).
+// Uso: node tests-browser/percorso.mjs   (serve Playwright: nella CI lo installa il job «browser»)
+// Il server vero del salvataggio non viene mai contattato: le richieste sono simulate e contate qui.
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
+import { execSync } from 'node:child_process';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const leggi = (f) => JSON.parse(readFileSync(path.join(root, f), 'utf8'));
+const levels = leggi('content/levels.json');
+const topics = leggi('content/topics.json');
+const BACKEND = leggi('content/corso.json').salvataggio.url;
+
+// Playwright del progetto (o in NODE_PATH), altrimenti quello installato globalmente.
+function playwright() {
+  const require = createRequire(import.meta.url);
+  try { return require('playwright'); } catch {
+    return createRequire(path.join(execSync('npm root -g').toString().trim(), 'x.js'))('playwright');
+  }
+}
+
+// --- Server statico ---
+const TIPI = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png' };
+const server = createServer(async (req, res) => {
+  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  if (p.endsWith('/')) p += 'index.html';
+  try {
+    const file = path.join(root, path.normalize(p));
+    const dati = await readFile(file);
+    res.writeHead(200, { 'Content-Type': `${TIPI[path.extname(file)] ?? 'application/octet-stream'}; charset=utf-8` });
+    res.end(dati);
+  } catch {
+    res.writeHead(404);
+    res.end();
+  }
+});
+await new Promise((ok) => server.listen(0, '127.0.0.1', ok));
+const base = `http://127.0.0.1:${server.address().port}/`;
+
+const { chromium } = playwright();
+const browser = await chromium.launch();
+const errori = []; // errori della console e della pagina, di tutte le prove
+
+// Un telefono nuovo: memoria vuota, oppure quella indicata (scritta una sola volta).
+async function telefono({ memoria = null, serviceWorker = false } = {}) {
+  const context = await browser.newContext({
+    viewport: { width: 360, height: 740 }, locale: 'it-IT', hasTouch: true, isMobile: true,
+    reducedMotion: 'reduce', serviceWorkers: serviceWorker ? 'allow' : 'block',
+  });
+  context.setDefaultTimeout(8000);
+  const chiamate = []; // richieste al server del salvataggio
+  await context.route((url) => !url.href.startsWith(base), (route) => route.abort());
+  await context.route(`${BACKEND}/**`, (route) => {
+    const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' };
+    if (route.request().method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors });
+    const nome = route.request().url().split('/').pop();
+    chiamate.push(nome);
+    if (nome === 'carica_progressi') return route.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: 'null' });
+    return route.fulfill({ status: 204, headers: cors });
+  });
+  // L'audio si genera solo alla pubblicazione: qui l'indice è vuoto.
+  await context.route(`${base}audio/**`, (route) => route.fulfill({ contentType: 'application/json', body: '{}' }));
+  if (memoria) {
+    await context.addInitScript((m) => {
+      if (localStorage.getItem('prova-avviata')) return;
+      localStorage.setItem('prova-avviata', '1');
+      for (const [k, v] of Object.entries(m)) localStorage.setItem(k, v);
+    }, memoria);
+  }
+  const page = await context.newPage();
+  page.on('pageerror', (e) => errori.push(String(e)));
+  page.on('console', (m) => { if (m.type() === 'error') errori.push(m.text()); });
+  await page.goto(base);
+  return { context, page, chiamate };
+}
+
+const titolo = (page, nome) => page.getByRole('heading', { name: nome, exact: true }).waitFor();
+const tocca = (page, nome) => page.getByRole('button', { name: nome }).click();
+
+// Nessuno scorrimento orizzontale a 360 px.
+async function entraNelloSchermo(page, dove) {
+  const w = await page.evaluate(() => document.documentElement.scrollWidth);
+  assert.ok(w <= 360, `${dove}: la pagina è larga ${w}px`);
+}
+
+const memorizzati = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('inglese-v1')));
+
+// Utente nuovo: benvenuto, punto di partenza, salvataggio online «No».
+async function nuovoUtente(page, partenza) {
+  await page.getByLabel('Come ti chiami? (se vuoi)').fill('Anna');
+  await page.getByRole('radio', { name: 'Al femminile' }).click();
+  await entraNelloSchermo(page, 'benvenuto');
+  await tocca(page, 'Iniziamo');
+  await titolo(page, 'Da dove vuoi cominciare?');
+  await entraNelloSchermo(page, 'punto di partenza');
+  await tocca(page, partenza);
+  await titolo(page, 'Vuoi salvare i progressi anche online?');
+  await entraNelloSchermo(page, 'domanda sul salvataggio');
+  await tocca(page, /^No, solo su questo telefono/);
+  await page.locator('.hero').waitFor();
+}
+
+// Una lezione normale: al primo elemento una scelta sbagliata e due volte «Non lo so».
+async function lezioneNormale(page, lezione) {
+  await tocca(page, 'Inizia la lezione');
+  await page.locator('.teoria').waitFor();
+  await entraNelloSchermo(page, 'teoria');
+  await page.getByRole('button', { name: 'Inizia', exact: true }).click();
+  for (const [i, item] of lezione.items.entries()) {
+    const en = page.locator('.card p.en');
+    await en.filter({ hasText: item.en }).waitFor();
+    if (i === 0) await entraNelloSchermo(page, 'impara');
+    await tocca(page, 'Avanti');
+
+    const opzioni = page.locator('button.option');
+    await opzioni.first().waitFor();
+    const giusta = page.getByRole('button', { name: item.en, exact: true });
+    if (i === 0) {
+      await entraNelloSchermo(page, 'scegli');
+      const testi = await opzioni.allInnerTexts();
+      await page.getByRole('button', { name: testi.find((t) => t.trim() !== item.en).trim(), exact: true }).click();
+      await page.getByText(`La risposta giusta è: ${item.en}`).waitFor();
+      await tocca(page, 'Avanti');
+    } else await giusta.click();
+
+    const campo = page.locator('#risposta');
+    await campo.waitFor();
+    if (i === 0) {
+      await tocca(page, 'Non lo so');
+      await page.locator('.hint-text').waitFor();
+      await entraNelloSchermo(page, 'scrivi con aiuto');
+      await tocca(page, 'Non lo so');
+      await page.getByText(`La risposta è: ${item.en}`).waitFor();
+      await tocca(page, 'Avanti');
+    } else {
+      await campo.fill(item.en);
+      await tocca(page, 'Controlla');
+    }
+  }
+  await page.locator('.card.fine').waitFor();
+  await page.getByRole('heading', { name: 'Queste le ripassiamo ancora:' }).waitFor();
+  await entraNelloSchermo(page, 'fine lezione');
+}
+
+const prove = {
+  'utente nuovo, «Da zero» e «No»: alfabeto e una lezione, senza chiamate al server': async () => {
+    const { context, page, chiamate } = await telefono();
+    await nuovoUtente(page, /^Da zero/);
+    const [alfabeto, numeri] = [levels[0].lessons[0], levels[1].lessons[0]];
+    await page.locator('.hero h2').filter({ hasText: alfabeto.title }).waitFor();
+    await entraNelloSchermo(page, 'home');
+
+    await tocca(page, 'Inizia la lezione');
+    await page.locator('.teoria').waitFor();
+    await page.getByRole('button', { name: 'Inizia', exact: true }).click();
+    await titolo(page, 'Ascolta e ripeti');
+    assert.equal(await page.locator('.ascolto-riga').count(), alfabeto.items.length);
+    await entraNelloSchermo(page, 'alfabeto');
+    await tocca(page, 'Ho finito');
+    await page.locator('.card.fine').waitFor();
+    await tocca(page, 'Torna alla home');
+
+    // Il livello 1 può avere più lezioni di ascolto: la successiva è comunque la seconda del corso.
+    const tutte = levels.flatMap((l) => l.lessons);
+    assert.equal(tutte[1].id, numeri.id, 'la prova si aspetta che dopo l\'alfabeto vengano i numeri');
+    await page.locator('.hero h2').filter({ hasText: numeri.title }).waitFor();
+    await lezioneNormale(page, numeri);
+    await tocca(page, 'Torna alla home');
+    assert.deepEqual((await memorizzati(page)).completed, [alfabeto.id, numeri.id]);
+    assert.deepEqual(chiamate, [], 'con «No» non deve partire niente');
+    await context.close();
+  },
+
+  '«So le basi» comincia dal livello 5': async () => {
+    const { context, page, chiamate } = await telefono();
+    await nuovoUtente(page, /^So le basi/);
+    await page.locator('.hero').getByText(`Livello 5 di ${levels.length}`).waitFor();
+    await page.locator('.hero h2').filter({ hasText: levels[4].lessons[0].title }).waitFor();
+    assert.deepEqual(chiamate, []);
+    await context.close();
+  },
+
+  'chi usava già l\'app: progressi, lezione di oggi, argomenti e impostazioni': async () => {
+    const fatte = levels.slice(0, 4).flatMap((l) => l.lessons.map((x) => x.id));
+    const carta = levels[2].lessons[0].items[0].id;
+    const { context, page, chiamate } = await telefono({
+      memoria: {
+        'inglese-v1': JSON.stringify({ completed: fatte, cards: { [carta]: { box: 3, due: '2099-01-01' } }, topicsOpen: false }),
+        'inglese-v1-codice': 'ABCD-EFGH-JKLM',
+        'inglese-v1-codice-ok': '1',
+      },
+    });
+    // Niente benvenuto né domanda; il salvataggio resta acceso com'era.
+    const oggi = levels[4].lessons[0];
+    await page.locator('.hero h2').filter({ hasText: oggi.title }).waitFor();
+    const dopo = await memorizzati(page);
+    assert.deepEqual(dopo.completed, fatte);
+    assert.deepEqual(dopo.cards[carta], { box: 3, due: '2099-01-01' });
+    await page.waitForFunction(() => localStorage.getItem('inglese-v1-ultimo') !== null);
+    assert.ok(chiamate.includes('salva_progressi'), 'il salvataggio di chi c\'era già resta acceso');
+
+    await tocca(page, /^Argomenti/);
+    await titolo(page, 'Argomenti');
+    assert.equal(await page.locator('button.argomento').count(), topics.length);
+    assert.ok(await page.locator('.gruppo-argomenti h2').count() >= 2);
+    await entraNelloSchermo(page, 'argomenti');
+    const tema = topics[topics.length - 1];
+    const riga = page.getByRole('button', { name: new RegExp(`^${tema.title.replace(/[()]/g, '\\$&')}`) });
+    await riga.scrollIntoViewIfNeeded();
+    const y = await page.evaluate(() => window.scrollY);
+    await riga.click();
+    await titolo(page, tema.title);
+    await entraNelloSchermo(page, 'un argomento');
+    await tocca(page, new RegExp(`^${tema.lessons[0].title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`));
+    await page.locator('.teoria').waitFor();
+    await tocca(page, 'Esci');
+    await titolo(page, tema.title);
+    await tocca(page, 'Indietro');
+    await titolo(page, 'Argomenti');
+    assert.equal(await page.evaluate(() => window.scrollY), y, 'la pagina Argomenti torna dove era');
+    await tocca(page, 'Indietro');
+
+    await tocca(page, 'Impostazioni');
+    await titolo(page, 'Impostazioni');
+    await page.getByRole('radio', { name: 'Scuro' }).click();
+    await page.getByRole('radio', { name: 'Molto grande' }).click();
+    const aspetto = () => page.evaluate(() => [document.documentElement.getAttribute('data-tema'), document.documentElement.style.getPropertyValue('--scala')]);
+    assert.deepEqual(await aspetto(), ['scuro', '1.25']);
+    await entraNelloSchermo(page, 'impostazioni');
+    await page.reload();
+    await page.locator('.hero').waitFor();
+    assert.deepEqual(await aspetto(), ['scuro', '1.25'], 'tema e grandezza restano dopo la riapertura');
+    await entraNelloSchermo(page, 'home con testo molto grande');
+    await tocca(page, /^Argomenti/);
+    await titolo(page, 'Argomenti');
+    await entraNelloSchermo(page, 'argomenti con testo molto grande');
+    await context.close();
+  },
+
+  'la pagina della privacy si apre anche senza internet': async () => {
+    const { context, page } = await telefono({ serviceWorker: true });
+    await page.evaluate(() => navigator.serviceWorker.ready.then(() => true));
+    await context.setOffline(true);
+    await page.goto(`${base}privacy.html`);
+    await titolo(page, 'Privacy di «Imparo l\'inglese»');
+    await entraNelloSchermo(page, 'privacy');
+    await context.close();
+  },
+};
+
+let fallite = 0;
+const inizio = Date.now();
+try {
+  for (const [nome, prova] of Object.entries(prove)) {
+    const t = Date.now();
+    errori.length = 0;
+    try {
+      await prova();
+      assert.deepEqual(errori, [], 'errori nella console');
+      console.log(`ok      ${nome}  (${((Date.now() - t) / 1000).toFixed(1)} s)`);
+    } catch (e) {
+      fallite += 1;
+      console.error(`FALLITA ${nome}\n${e.stack ?? e}`);
+      if (errori.length) console.error(errori.join('\n'));
+      for (const c of browser.contexts()) await c.close();
+    }
+  }
+} finally {
+  await browser.close();
+  server.close();
+}
+console.log(`${Object.keys(prove).length - fallite}/${Object.keys(prove).length} prove in ${((Date.now() - inizio) / 1000).toFixed(1)} s`);
+process.exitCode = fallite ? 1 : 0;

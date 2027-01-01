@@ -67,3 +67,15 @@ test('privacy.html: pagina autonoma (niente script né risorse esterne), in ital
   assert.match(p, /id="english"/);
   assert.match(p, /Contatto: in arrivo/);
 });
+
+test('test.yml: la prova nel browser è un job a parte, con Playwright a versione fissa e fuori da package.json', () => {
+  const t = readFileSync(path.join(root, '.github/workflows/test.yml'), 'utf8');
+  assert.match(t, /^  browser:/m);
+  assert.match(t, /npm install --no-save --no-package-lock playwright@\d+\.\d+\.\d+/);
+  assert.match(t, /playwright install --with-deps chromium/);
+  assert.match(t, /node tests-browser\/percorso\.mjs/);
+  assert.match(t, /timeout-minutes: /);
+  const pkg = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8'));
+  assert.equal(pkg.dependencies, undefined);
+  assert.equal(pkg.devDependencies, undefined);
+});
