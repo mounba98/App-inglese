@@ -12,7 +12,7 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 
 - [x] Punto di partenza scelto da chi la usa. (1/1)
 - [x] Argomenti aperti dopo il livello 3, in una pagina «Argomenti». (1/1)
-- [ ] Argomenti divisi per gruppi, con icone diverse.
+- [x] Argomenti divisi per gruppi, con icone diverse. (1/1)
 - [x] Salvataggio online chiesto prima di inviare qualsiasi cosa. (1/1)
 - [x] Teoria in tutti gli argomenti. (1/1)
 - [x] Rilettura di tutte le lezioni pubblicate fino all'1/1: 12 livelli e 16 argomenti. (1/1)

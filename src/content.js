@@ -5,6 +5,26 @@ const MAX_ITEMS_ASCOLTO = 30; // lezioni di solo ascolto (l'alfabeto)
 const MAX_TEORIA = 1500;
 const ID_RE = /^[a-z0-9-]+$/;
 
+// Gruppi della pagina «Argomenti», in quest'ordine. L'elenco è chiuso: un valore nuovo si aggiunge qui.
+export const GRUPPI = Object.freeze([
+  { id: 'casa', title: 'Casa e famiglia' },
+  { id: 'cibo', title: 'Mangiare' },
+  { id: 'salute', title: 'Salute e aiuto' },
+  { id: 'persone', title: 'Persone e tempo libero' },
+  { id: 'lavoro', title: 'Lavoro e studio' },
+  { id: 'viaggi', title: 'In giro e in viaggio' },
+  { id: 'servizi', title: 'Negozi e servizi' },
+  { id: 'ogni-giorno', title: 'Ogni giorno' },
+]);
+const ID_GRUPPI = new Set(GRUPPI.map((g) => g.id));
+
+// Argomenti divisi per gruppo (senza gruppi vuoti); chi non ha «gruppo» finisce in «Altri argomenti».
+export function gruppiDiArgomenti(topics) {
+  return [...GRUPPI, { id: 'altri', title: 'Altri argomenti' }]
+    .map((g) => ({ ...g, topics: topics.filter((t) => (ID_GRUPPI.has(t.gruppo) ? t.gruppo : 'altri') === g.id) }))
+    .filter((g) => g.topics.length > 0);
+}
+
 const isObj = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 const blank = (s) => typeof s !== 'string' || s.trim() === '';
 
@@ -104,7 +124,12 @@ export function validateContent(levels, topics) {
     });
   }
   if (!Array.isArray(topics)) errors.push('Gli argomenti devono essere un elenco.');
-  else topics.forEach((t) => checkGroup(t, 'Argomento'));
+  else topics.forEach((t) => {
+    checkGroup(t, 'Argomento');
+    if (isObj(t) && t.gruppo !== undefined && !ID_GRUPPI.has(t.gruppo)) {
+      errors.push(`Argomento «${t.id}»: «gruppo» può essere solo ${[...ID_GRUPPI].join(', ')}.`);
+    }
+  });
 
   return errors;
 }

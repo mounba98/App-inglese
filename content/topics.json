@@ -2,6 +2,7 @@
  {
   "id": "casa",
   "title": "La casa",
+  "gruppo": "casa",
   "lessons": [
    {
     "id": "casa-01",
@@ -295,6 +296,7 @@
  {
   "id": "cibo",
   "title": "Il cibo",
+  "gruppo": "cibo",
   "lessons": [
    {
     "id": "cibo-01",
@@ -515,6 +517,7 @@
  {
   "id": "famiglia",
   "title": "La famiglia",
+  "gruppo": "casa",
   "lessons": [
    {
     "id": "famiglia-01",
@@ -711,6 +714,7 @@
  {
   "id": "tempo",
   "title": "Il tempo (meteo)",
+  "gruppo": "ogni-giorno",
   "lessons": [
    {
     "id": "tempo-01",
@@ -916,6 +920,7 @@
  {
   "id": "salute",
   "title": "La salute di ogni giorno",
+  "gruppo": "salute",
   "lessons": [
    {
     "id": "salute-01",
@@ -1124,6 +1129,7 @@
  {
   "id": "lavoro",
   "title": "Il lavoro",
+  "gruppo": "lavoro",
   "lessons": [
    {
     "id": "lavoro-01",
@@ -1346,6 +1352,7 @@
  {
   "id": "tempo-libero",
   "title": "Il tempo libero",
+  "gruppo": "persone",
   "lessons": [
    {
     "id": "tempo-libero-01",
@@ -1561,6 +1568,7 @@
  {
   "id": "vestiti",
   "title": "I vestiti",
+  "gruppo": "servizi",
   "lessons": [
    {
     "id": "vestiti-01",
@@ -1864,6 +1872,7 @@
  {
   "id": "negozi",
   "title": "I negozi",
+  "gruppo": "servizi",
   "lessons": [
    {
     "id": "negozi-01",
@@ -2195,6 +2204,7 @@
  {
   "id": "citta",
   "title": "La città e le indicazioni",
+  "gruppo": "viaggi",
   "lessons": [
    {
     "id": "citta-01",
@@ -2524,6 +2534,7 @@
  {
   "id": "viaggi",
   "title": "I viaggi",
+  "gruppo": "viaggi",
   "lessons": [
    {
     "id": "viaggi-01",
@@ -2809,6 +2820,7 @@
  {
   "id": "telefono",
   "title": "Il telefono",
+  "gruppo": "ogni-giorno",
   "lessons": [
    {
     "id": "telefono-01",
@@ -3118,6 +3130,7 @@
  {
   "id": "emozioni",
   "title": "Le emozioni",
+  "gruppo": "persone",
   "lessons": [
    {
     "id": "emozioni-01",
@@ -3448,6 +3461,7 @@
  {
   "id": "animali",
   "title": "Gli animali",
+  "gruppo": "casa",
   "lessons": [
    {
     "id": "animali-01",
@@ -3766,6 +3780,7 @@
  {
   "id": "orari",
   "title": "Orari e appuntamenti",
+  "gruppo": "ogni-giorno",
   "lessons": [
    {
     "id": "orari-01",
@@ -4136,6 +4151,7 @@
  {
   "id": "feste",
   "title": "Le feste",
+  "gruppo": "persone",
   "lessons": [
    {
     "id": "feste-01",
@@ -4439,6 +4455,7 @@
  {
   "id": "corpo",
   "title": "Il corpo",
+  "gruppo": "salute",
   "lessons": [
    {
     "id": "corpo-01",
@@ -4730,6 +4747,7 @@
  {
   "id": "medico",
   "title": "Dal medico",
+  "gruppo": "salute",
   "lessons": [
    {
     "id": "medico-01",
@@ -5049,6 +5067,7 @@
  {
   "id": "aiuto",
   "title": "Chiedere e dare aiuto",
+  "gruppo": "salute",
   "lessons": [
    {
     "id": "aiuto-01",
@@ -5324,6 +5343,7 @@
  {
   "id": "ristorante",
   "title": "Al ristorante",
+  "gruppo": "cibo",
   "lessons": [
    {
     "id": "ristorante-01",
@@ -5786,6 +5806,7 @@
  {
   "id": "aeroporto",
   "title": "In aeroporto",
+  "gruppo": "viaggi",
   "lessons": [
    {
     "id": "aeroporto-01",
@@ -6231,6 +6252,7 @@
  {
   "id": "albergo",
   "title": "In albergo",
+  "gruppo": "viaggi",
   "lessons": [
    {
     "id": "albergo-01",
@@ -6663,6 +6685,7 @@
  {
   "id": "banca-posta",
   "title": "In banca e in posta",
+  "gruppo": "servizi",
   "lessons": [
    {
     "id": "banca-posta-01",
@@ -7132,6 +7155,7 @@
  {
   "id": "colloquio",
   "title": "Il colloquio di lavoro",
+  "gruppo": "lavoro",
   "lessons": [
    {
     "id": "colloquio-01",
@@ -7588,6 +7612,7 @@
  {
   "id": "affitto",
   "title": "Affittare casa",
+  "gruppo": "casa",
   "lessons": [
    {
     "id": "affitto-01",

@@ -1,5 +1,5 @@
 // Interfaccia: Home, Lezione, Fine lezione.
-import { loadContent, CORSO_DEFAULT } from './content.js';
+import { loadContent, CORSO_DEFAULT, gruppiDiArgomenti } from './content.js';
 import { createProgress, TOPICS_AFTER_LEVELS } from './progress.js';
 import { PARTENZE, livelloEsistente } from './partenza.js';
 import { createLessonFlow, clearFeedback } from './lesson.js';
@@ -12,7 +12,7 @@ import { normalizzaCodice, unisciProgressi, createSync } from './sync.js';
 import { createOnline } from './online.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
 import { lessonStatus, STATUS_LABEL, paragraphs, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
-import { icona, marchio, festa } from './icone.js';
+import { icona, iconaArgomento, marchio, festa } from './icone.js';
 import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra } from './testi.js';
 import {
   leggiProfilo, salvaProfilo, haProgressi, leggiTema, salvaTema, leggiTesto, salvaTesto, applicaTema, applicaTesto, TEMI,
@@ -81,7 +81,7 @@ function h(tag, props = {}, ...kids) {
 function show(...nodes) {
   inHome = false;
   document.body.setAttribute('data-pronta', ''); // dice a index.html che l'app è partita
-  root.replaceChildren(...nodes.filter((n) => n));
+  root.replaceChildren(...nodes.flat().filter((n) => n));
   // Niente doppi tocchi durante la transizione.
   const buttons = [...root.querySelectorAll('button')].filter((b) => !b.disabled); // quelli già spenti (es. lezione bloccata) restano spenti
   // data-blocco: il blocco è solo tecnico, lo stile «spento» (sbiadito) non si applica; i pulsanti davvero spenti restano sbiaditi.
@@ -664,24 +664,27 @@ function lessonRow(lesson, state, unlocked, onclick, onBloccata = null) {
     STATUS_LABEL[st]));
 }
 
-// Pagina «Argomenti»: titolo, quante lezioni e quante fatte. «giu» = posizione a cui tornare.
+// Pagina «Argomenti», divisa per gruppi: titolo, quante lezioni e quante fatte. «giu» = posizione a cui tornare.
 function renderTopics(giu = 0) {
   session = null;
   stopAudio();
   const done = progress.get().completed;
+  const riga = (t) => {
+    const tot = t.lessons.length;
+    const fatte = fatteIn(t, done);
+    return h('button', { class: 'azione argomento', onclick: () => renderTopic(t, window.scrollY) },
+      h('span', { class: 'ico' }, icona(iconaArgomento(t), { size: 28 })),
+      h('span', { class: 'testi' },
+        h('span', { class: 'titolo' }, t.title),
+        h('span', { class: 'sotto' }, `${tot} ${tot === 1 ? 'lezione' : 'lezioni'} · fatto ${fatte} di ${tot}`),
+        h('span', { class: 'barra', 'aria-hidden': 'true' }, h('span', { style: `width:${Math.round((fatte / tot) * 100)}%` }))),
+      icona('avanti', { size: 22, classe: 'vai' }));
+  };
   show(
     h('h1', {}, 'Argomenti'),
-    h('div', { class: 'azioni argomenti' }, topics.map((t) => {
-      const tot = t.lessons.length;
-      const fatte = fatteIn(t, done);
-      return h('button', { class: 'azione argomento', onclick: () => renderTopic(t, window.scrollY) },
-        h('span', { class: 'ico' }, icona('argomenti', { size: 28 })),
-        h('span', { class: 'testi' },
-          h('span', { class: 'titolo' }, t.title),
-          h('span', { class: 'sotto' }, `${tot} ${tot === 1 ? 'lezione' : 'lezioni'} · fatto ${fatte} di ${tot}`),
-          h('span', { class: 'barra', 'aria-hidden': 'true' }, h('span', { style: `width:${Math.round((fatte / tot) * 100)}%` }))),
-        icona('avanti', { size: 22, classe: 'vai' }));
-    })),
+    gruppiDiArgomenti(topics).map((g) => h('section', { class: 'gruppo-argomenti', 'aria-labelledby': `gruppo-${g.id}` },
+      h('h2', { id: `gruppo-${g.id}` }, g.title),
+      h('div', { class: 'azioni argomenti' }, g.topics.map(riga)))),
     h('button', { onclick: renderHome }, 'Indietro'),
   );
   window.scrollTo(0, giu);

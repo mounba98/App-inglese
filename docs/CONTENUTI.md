@@ -100,9 +100,27 @@ Il campo `teoria` è **obbligatorio per ogni lezione** (il test lo controlla).
 {
   "id": "vestiti",
   "title": "I vestiti",
+  "gruppo": "servizi",
   "lessons": [ /* da 2 a 3 lezioni */ ]
 }
 ```
+
+#### Gruppo (obbligatorio per gli argomenti nuovi)
+
+La pagina «Argomenti» mostra gli argomenti divisi per gruppi, nell'ordine di questa tabella. `gruppo` ammette solo questi valori (l'elenco sta in `src/content.js`: aggiungerne uno richiede una persona).
+
+| `gruppo` | Titolo nella pagina | Per esempio |
+|---|---|---|
+| `casa` | Casa e famiglia | casa, famiglia, animali, affitto |
+| `cibo` | Mangiare | cibo, ristorante, cucinare |
+| `salute` | Salute e aiuto | salute, corpo, medico, aiuto |
+| `persone` | Persone e tempo libero | tempo libero, emozioni, feste, sport, natura, amicizia |
+| `lavoro` | Lavoro e studio | lavoro, colloquio, scuola, computer |
+| `viaggi` | In giro e in viaggio | città, viaggi, aeroporto, albergo |
+| `servizi` | Negozi e servizi | negozi, vestiti, banca e posta |
+| `ogni-giorno` | Ogni giorno | meteo, orari, telefono |
+
+Un test controlla che **ogni** argomento abbia il suo `gruppo`. L'icona di un argomento nuovo è quella del gruppo (un disegno tutto suo, in `src/icone.js`, lo aggiunge solo una persona).
 
 ## Regole
 
@@ -137,8 +155,8 @@ I livelli restano **in ordine**: si sbloccano uno dopo l'altro. Non inserire mai
 ## Come aggiungere un argomento
 
 1. Scegli uno slug nuovo, non già usato (guarda `content/topics.json`).
-2. Aggiungi in fondo un argomento con 2–3 lezioni `slug-01`, `slug-02`…
-3. Gli argomenti si sbloccano **per sempre** una volta completate tutte le lezioni dei primi 6 livelli: aggiungerne di nuovi li rende subito disponibili.
+2. Aggiungi in fondo un argomento con 2–3 lezioni `slug-01`, `slug-02`… e il suo `gruppo` (vedi «Gruppo»).
+3. Gli argomenti si sbloccano **per sempre** una volta completate tutte le lezioni dei primi 3 livelli (o scegliendo di partire più avanti): aggiungerne di nuovi li rende subito disponibili.
 
 ## Cose da non fare mai
 
