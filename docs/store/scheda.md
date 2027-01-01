@@ -44,7 +44,7 @@ Pensata per essere comoda
 • Nessun account e nessuna pubblicità.
 
 Senza internet
-Dopo la prima apertura l'app funziona anche senza internet. La prima volta che ascolti una frase serve la connessione.
+Dopo la prima apertura l'app funziona anche senza internet. Gli audio ascoltati restano sul telefono; quelli del tuo livello, o tutti, li puoi scaricare prima dalle Impostazioni. Per un audio mai ascoltato né scaricato serve la connessione.
 
 I tuoi progressi
 Restano sul telefono. Se vuoi ritrovarli quando cambi telefono puoi accendere il salvataggio online con un codice personale: è facoltativo, lo scegli tu prima che l'app invii qualcosa, si può spegnere e la copia online si può cancellare. Il tuo nome resta sul telefono. Puoi anche salvare i progressi in un file.

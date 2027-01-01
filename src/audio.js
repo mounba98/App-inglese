@@ -11,7 +11,7 @@ export async function loadAudioIndex(fetchFn = globalThis.fetch?.bind(globalThis
   }
 }
 
-export function createPlayer({ index, env = globalThis, speakFn, hasSpeechFn, basePath = 'audio/', safetyMs = 15000 }) {
+export function createPlayer({ index, env = globalThis, speakFn, hasSpeechFn, basePath = 'audio/', safetyMs = 15000, onMancante }) {
   const files = index && typeof index === 'object' ? index : {};
   let active = null; // { audio, finish }
 
@@ -47,9 +47,11 @@ export function createPlayer({ index, env = globalThis, speakFn, hasSpeechFn, ba
           resolve(ok);
         };
         let failing = false;
-        const failed = () => {
+        const failed = (errore) => {
           if (settled || failing) return;
           failing = true;
+          // «Blocco» del browser sulla riproduzione automatica: il file non c'entra.
+          if (!['NotAllowedError', 'AbortError'].includes(errore?.name)) onMancante?.(item, files[item.id]);
           if (active && active.finish === finish) active = null;
           fallback(item).then(finish);
         };

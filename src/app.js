@@ -8,6 +8,7 @@ import { numberItems } from './numbers.js';
 import { pickPractice, nextMode } from './practice.js';
 import { hasSpeech, whenVoicesReady, speak } from './speech.js';
 import { loadAudioIndex, createPlayer } from './audio.js';
+import { CACHE_AUDIO, chiaveAudio, testoPeso, idLivello, valoriDi, statoScaricati, scaricaAudio, cancellaScaricati } from './scarica.js';
 import { normalizzaCodice, unisciProgressi, createSync } from './sync.js';
 import { createOnline } from './online.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
@@ -35,6 +36,7 @@ const player = createPlayer({
   env: window,
   speakFn: (text) => speak(text, window, corso.lingua),
   hasSpeechFn: () => audioOk,
+  onMancante: (item, valore) => { avvisaAudioMancante(item, valore).catch(() => {}); },
 });
 let lastSlot = true; // alterna: prima una sessione scritta, poi una a dettato (vedi nextMode)
 let session = null; // { lesson, flow, feedback, recorded }
@@ -392,11 +394,123 @@ function renderImpostazioni(messaggio = null, errore = false) {
     h('div', { class: 'card' }, h('p', { class: 'gruppo-titolo' }, 'Come preferisci che l\'app ti parli?'), gen.box),
     h('div', { class: 'card' }, h('p', { class: 'gruppo-titolo' }, 'Grandezza del testo'), testo.box),
     h('div', { class: 'card' }, h('p', { class: 'gruppo-titolo' }, 'Tema'), tema.box),
+    sezioneOffline(),
     sezioneOnline(),
     sezioneCopia(),
     h('button', { class: 'secondary', onclick: () => renderInfo() }, icona('info', { size: 26 }), 'Informazioni'),
     h('button', { onclick: renderHome }, 'Indietro'),
   );
+}
+
+// «Usare l'app senza internet»: scarica gli audio (solo se lo si chiede) o li cancella.
+// Lo scaricamento continua anche uscendo da Impostazioni; tornando si ritrova l'avanzamento.
+let scaricamento = null; // { ferma, fatti, totale, mostra }
+let esitoScarico = null; // { testo, errore }
+
+const BASE_AUDIO = () => new URL('audio/', document.baseURI).href;
+
+const ESITI_SCARICO = {
+  ok: { testo: 'Fatto: gli audio sono sul telefono.' },
+  annullato: { testo: 'Fermato. Gli audio già scaricati restano sul telefono.' },
+  rete: { testo: 'La connessione si è interrotta. Gli audio già scaricati restano: riprova quando hai internet.', errore: true },
+  spazio: { testo: 'Non riesco a salvare altri audio: forse sul telefono non c\'è più spazio. Quelli già scaricati restano.', errore: true },
+  incompleto: { testo: 'Qualche audio non è arrivato. Riprova più tardi: quelli già scaricati restano.', errore: true },
+};
+
+async function avviaScarico(valori) {
+  if (scaricamento) return;
+  const stato = { ferma: new AbortController(), fatti: 0, totale: valori.length, mostra: null };
+  scaricamento = stato;
+  esitoScarico = null;
+  stato.mostra?.();
+  let esito = 'spazio';
+  try {
+    const cache = await window.caches.open(CACHE_AUDIO);
+    // Anche l'elenco: senza, gli audio non si ritrovano quando manca la rete.
+    await cache.put(`${BASE_AUDIO()}index.json`, new Response(JSON.stringify(audioIndex), { headers: { 'Content-Type': 'application/json' } }));
+    ({ esito } = await scaricaAudio({
+      valori, cache, base: BASE_AUDIO(), segnale: stato.ferma.signal,
+      onAvanzamento: (fatti) => { stato.fatti = fatti; stato.aggiorna?.(); },
+    }));
+  } catch { /* memoria non disponibile: «spazio» */ }
+  scaricamento = null;
+  esitoScarico = ESITI_SCARICO[esito];
+  document.getElementById('sez-offline')?.disegna();
+}
+
+function sezioneOffline() {
+  if (!window.caches) return null;
+  const corpo = h('div', { class: 'stack' });
+  const scheda = h('div', { class: 'card', id: 'sez-offline' },
+    h('p', { class: 'gruppo-titolo' }, 'Usare l\'app senza internet'),
+    h('p', { class: 'muted' }, 'Gli audio che ascolti restano sul telefono. Qui puoi scaricarne altri prima, per averli anche senza internet. Meglio con il Wi-Fi.'),
+    corpo);
+
+  const messaggio = () => (esitoScarico
+    ? h('p', { class: esitoScarico.errore ? 'feedback-piccolo retry' : 'feedback-piccolo ok', role: 'status' }, esitoScarico.testo) : null);
+
+  function disegnaAvanzamento(stato) {
+    const pieno = h('span', {});
+    const testo = h('span', { class: 'barra-testo' });
+    const barraEl = h('div', { class: 'barra', role: 'progressbar', 'aria-label': 'Scaricamento degli audio', 'aria-valuemin': '0', 'aria-valuemax': String(stato.totale) }, pieno);
+    stato.aggiorna = () => {
+      pieno.setAttribute('style', `width:${stato.totale ? Math.round((stato.fatti / stato.totale) * 100) : 0}%`);
+      testo.textContent = `${stato.fatti} di ${stato.totale} audio`;
+      barraEl.setAttribute('aria-valuenow', String(stato.fatti));
+    };
+    stato.aggiorna();
+    corpo.replaceChildren(h('div', { class: 'barra-wrap' }, barraEl, testo),
+      h('button', { class: 'secondary', onclick: () => stato.ferma.abort() }, 'Annulla'));
+  }
+
+  scheda.disegna = async () => {
+    if (scaricamento) {
+      scaricamento.mostra = scheda.disegna;
+      return disegnaAvanzamento(scaricamento);
+    }
+    const tutti = valoriDi(audioIndex);
+    if (tutti.length === 0) {
+      return corpo.replaceChildren(h('p', { class: 'note' }, 'L\'elenco degli audio non è ancora arrivato. Torna qui quando hai internet.'));
+    }
+    let cache;
+    let tuttiStato;
+    try {
+      cache = await window.caches.open(CACHE_AUDIO);
+      tuttiStato = await statoScaricati(cache, BASE_AUDIO(), tutti);
+    } catch {
+      return corpo.replaceChildren(h('p', { class: 'note' }, 'Su questo telefono non riesco a salvare gli audio.'));
+    }
+    const scelta = (titolo, valori, stato, prima, classe = 'secondary') => {
+      const completo = stato.presenti === stato.totale;
+      const peso = testoPeso(stato.byteMancanti);
+      return h('div', { class: 'scarico' },
+        h('button', { class: classe, disabled: completo, onclick: () => { avviaScarico(valori); scheda.disegna(); } }, titolo),
+        h('p', { class: 'muted' }, `${prima}${completo ? 'già sul telefono' : peso || `${stato.totale - stato.presenti} audio`}`));
+    };
+    const nodi = [];
+    const oggi = progress.lezioneDiOggi(levels);
+    if (oggi) {
+      const valori = valoriDi(audioIndex, idLivello(oggi.lv));
+      if (valori.length) {
+        nodi.push(scelta('Scarica gli audio di questo livello', valori, await statoScaricati(cache, BASE_AUDIO(), valori),
+          `Livello ${levels.indexOf(oggi.lv) + 1}: `));
+      }
+    }
+    nodi.push(scelta('Scarica tutti gli audio', tutti, tuttiStato, 'Livelli e argomenti: '));
+    if (tuttiStato.presenti > 0) {
+      nodi.push(h('button', {
+        class: 'secondary pericolo',
+        onclick: async () => {
+          await cancellaScaricati(cache).catch(() => {});
+          esitoScarico = { testo: 'Fatto: ho tolto gli audio dal telefono. I progressi restano.' };
+          scheda.disegna();
+        },
+      }, 'Cancella gli audio scaricati'));
+    }
+    if (!scaricamento && corpo.isConnected) corpo.replaceChildren(...nodi, ...[messaggio()].filter(Boolean));
+  };
+  scheda.disegna();
+  return scheda;
 }
 
 // Salvataggio online: acceso/spento, codice e data dell'ultimo salvataggio, cancellazione della copia.
@@ -558,7 +672,8 @@ function renderInfo(indietro = null) {
       h('p', {}, 'In Impostazioni puoi anche salvare una copia dei progressi in un file, senza internet e senza codice.'),
       h('a', { class: 'link-privacy', href: './privacy.html' }, 'Informativa sulla privacy completa'),
       h('h2', {}, 'Senza internet'),
-      h('p', {}, 'Dopo la prima apertura l\'app funziona anche senza internet; solo la prima volta che ascolti ogni frase serve internet.'),
+      h('p', {}, 'Dopo la prima apertura l\'app funziona anche senza internet. Gli audio che hai ascoltato restano sul telefono, anche dopo gli aggiornamenti; se una frase cambia, il suo audio va preso di nuovo.'),
+      h('p', {}, 'Per avere pronti anche quelli mai ascoltati, scaricali da Impostazioni → «Usare l\'app senza internet». Dove l\'audio manca, l\'app usa la voce del telefono, se c\'è.'),
       h('h2', {}, 'La voce'),
       h('p', {}, 'Le parole in inglese sono lette con Piper, un programma di sintesi vocale libero, con la voce «LJSpeech», di pubblico dominio. Dove l\'audio non c\'è, l\'app usa la voce del telefono.'),
       h('h2', {}, 'Può sbagliare'),
@@ -757,6 +872,26 @@ function exitButton(c = null) {
       h('span', { 'aria-hidden': 'true' }, passo(i, n)),
       h('div', { class: 'punti', 'aria-hidden': 'true' },
         session.lesson.items.map((_, k) => h('span', { class: `punto${k < i ? ' fatto' : k === i ? ' attuale' : ''}` })))));
+}
+
+// Un audio che non si riesce a prendere e non è salvato sul telefono: lo si dice, con il rimedio.
+async function avvisaAudioMancante(item, valore) {
+  const scheda = root.querySelector('.card');
+  if (!scheda) return;
+  try {
+    if (await (await window.caches.open(CACHE_AUDIO)).match(`audio/${chiaveAudio(valore)}`)) return;
+  } catch { /* niente cache: si avvisa comunque */ }
+  if (!scheda.isConnected) return;
+  root.querySelector('.senza-audio')?.remove();
+  const perche = navigator.onLine === false
+    ? 'Sei senza internet e questo audio non è ancora sul telefono.'
+    : 'Questo audio non arriva: forse la connessione è debole.';
+  const nota = h('p', { class: 'note senza-audio', role: 'status' },
+    `${perche} Quando hai internet puoi scaricare gli audio da Impostazioni → «Usare l'app senza internet».`);
+  const pulsante = [...scheda.querySelectorAll('button')].find((b) => b._item?.id === item.id);
+  if (pulsante) (pulsante.closest('.ascolto-riga') ?? pulsante).after(nota);
+  else scheda.append(nota);
+  nota.scrollIntoView?.({ block: 'nearest' });
 }
 
 function listenBlock(item, label = 'Ascolta') {
