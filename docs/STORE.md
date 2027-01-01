@@ -10,8 +10,8 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 
 ## App per chiunque
 
-- [ ] Punto di partenza: chi sa già un po' d'inglese non deve rifare l'alfabeto.
-- [ ] Argomenti aperti prima: oggi si sbloccano solo dopo il livello 6.
+- [x] Punto di partenza: chi sa già un po' d'inglese non deve rifare l'alfabeto. (1/1/2027)
+- [x] Argomenti aperti prima: dopo il livello 3, in una pagina «Argomenti». (1/1/2027)
 - [ ] Teoria nei 7 argomenti iniziali (casa, cibo, famiglia, tempo, salute, lavoro, tempo libero), che non ce l'hanno.
 - [ ] Rilettura di tutte le lezioni con occhi nuovi: errori, frasi innaturali, risposte giuste non accettate.
 - [ ] Pagina della privacy con un indirizzo pubblico proprio, in italiano e in inglese, e come cancellare i dati.

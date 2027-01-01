@@ -21,6 +21,7 @@ const ASSETS = [
   './src/lesson.js',
   './src/numbers.js',
   './src/online.js',
+  './src/partenza.js',
   './src/practice.js',
   './src/profilo.js',
   './src/progress.js',
