@@ -10,18 +10,23 @@ test('icone: ci sono tutte quelle usate nell\'interfaccia, con almeno un traccia
   }
 });
 
-test('icone degli argomenti: una per gruppo e una diversa per ogni argomento di oggi', () => {
-  const topics = JSON.parse(readFileSync(new URL('../content/topics.json', import.meta.url), 'utf8'));
+const topics = JSON.parse(readFileSync(new URL('../content/topics.json', import.meta.url), 'utf8'));
+
+test('icone degli argomenti: ognuno ha un disegno, il suo o quello del gruppo', () => {
   for (const g of [...GRUPPI.map((x) => x.id), 'altri']) assert.ok(ICONE[`gruppo-${g}`]?.length, g);
+  for (const t of topics) assert.ok(ICONE[iconaArgomento(t)]?.every((d) => /^M/.test(d)), t.id);
+});
+
+test('icone degli argomenti: quelle proprie sono tutte diverse', () => {
   const disegni = new Map();
-  for (const t of topics) {
-    const n = iconaArgomento(t);
-    assert.ok(ICONE[n]?.every((d) => /^M/.test(d)), t.id);
-    disegni.set(ICONE[n].join(), [...(disegni.get(ICONE[n].join()) ?? []), t.id]);
+  for (const [nome, d] of Object.entries(ICONE)) {
+    if (nome.startsWith('arg-')) disegni.set(d.join(), [...(disegni.get(d.join()) ?? []), nome]);
   }
-  // Un argomento nuovo senza icona propria usa quella del gruppo: è ammesso.
-  const doppie = [...disegni.values()].filter((ids) => ids.length > 1 && ids.some((id) => ICONE[`arg-${id}`]));
-  assert.deepEqual(doppie, []);
-  assert.equal(iconaArgomento({ id: 'nuovo', gruppo: 'cibo' }), 'gruppo-cibo');
+  assert.deepEqual([...disegni.values()].filter((nomi) => nomi.length > 1), []);
+});
+
+// La sessione automatica aggiunge argomenti ma non può toccare src/: senza icona propria va bene quella del gruppo.
+test('icone degli argomenti: un argomento nuovo usa l\'icona del gruppo', () => {
+  for (const g of GRUPPI) assert.equal(iconaArgomento({ id: 'nuovo', gruppo: g.id }), `gruppo-${g.id}`);
   assert.equal(iconaArgomento({ id: 'nuovo' }), 'gruppo-altri');
 });
