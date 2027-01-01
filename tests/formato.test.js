@@ -10,6 +10,10 @@ import { creaCopia, leggiCopia, MAX_BYTE_COPIA } from '../src/copia.js';
 const LIMITE_SERVER = 100_000; // docs/supabase-progressi.sql: pg_column_size(dati) < 100000
 const leggi = (f) => JSON.parse(readFileSync(new URL(`../content/${f}`, import.meta.url), 'utf8'));
 const lezioni = [...leggi('levels.json'), ...leggi('topics.json')].flatMap((g) => g.lessons);
+const QUANTE = lezioni.reduce((n, l) => n + l.items.length, 0);
+// Il margine promesso in docs/SALVATAGGIO.md: una quantità fissa, non un multiplo del contenuto,
+// altrimenti ogni argomento nuovo lo stringerebbe senza motivo.
+const CARTE_GARANTITE = 5590;
 const byte = (x) => new TextEncoder().encode(x).length;
 
 // Peso di un valore in jsonb (formato binario di PostgreSQL): 4 byte di intestazione, 4 di lunghezza
@@ -34,12 +38,11 @@ function pesoJsonb(valore) {
 
 const data = (giorni) => new Date(Date.UTC(2027, 0, 1) + giorni * 86_400_000).toISOString().slice(0, 10);
 
-// Tutto studiato, moltiplicato per «volte» (le copie hanno id lunghi uguali o di più).
+// «meta» carte studiate: gli id veri del corso, poi copie con id più lunghi.
 // «dataDi(i)» decide scadenza di ogni carta: di norma tutte diverse il più possibile.
-function tutto(volte, dataDi = (i) => ({ box: 1 + (i % 5), due: data(-((i * 7919) % 1500)) })) {
+function tutto(meta, dataDi = (i) => ({ box: 1 + (i % 5), due: data(-((i * 7919) % 1500)) })) {
   const completed = [];
   const cards = {};
-  const meta = Math.round(lezioni.reduce((n, l) => n + l.items.length, 0) * volte);
   let i = 0;
   for (let v = 0; i < meta; v++) {
     const pre = v ? `x${v}-` : '';
@@ -72,7 +75,7 @@ test('la soglia tiene la forma semplice ben sotto il limite anche in jsonb', () 
 });
 
 test('sopra la soglia: compatto con v=2, e il giro completo non perde nulla', () => {
-  const x = tutto(1);
+  const x = tutto(QUANTE);
   const c = perOnline(x);
   assert.equal(c.v, 2);
   assert.equal(typeof c.cards, 'string');
@@ -83,26 +86,26 @@ test('sopra la soglia: compatto con v=2, e il giro completo non perde nulla', ()
   assert.ok(!('v' in r.dati));
 });
 
-test('contenuto vero per 1 e 2,5 volte, con date sparse: sotto il limite del server', () => {
+test('tutto il contenuto di oggi, e 5.590 carte, con date sparse: sotto il limite del server', () => {
   const sparse = {
     'tutte diverse': undefined,
     'un giorno solo': () => ({ box: 5, due: data(0) }),
     'una data per carta': (i) => ({ box: 1 + (i % 5), due: data(-i) }),
     'uso quotidiano': (i) => ({ box: 1 + (i % 5), due: data(Math.floor(i / 10) - 200) }),
   };
-  for (const volte of [1, 2.5]) {
+  for (const meta of [QUANTE, CARTE_GARANTITE]) {
     for (const [nome, f] of Object.entries(sparse)) {
-      const x = tutto(volte, f);
-      assert.ok(Object.keys(x.cards).length >= 2236 * volte);
+      const x = tutto(meta, f);
+      assert.ok(Object.keys(x.cards).length >= meta);
       const peso = pesoJsonb(perOnline(x));
-      assert.ok(peso < LIMITE_SERVER, `${volte}× ${nome}: ${peso}`);
-      assert.deepEqual(giro(x).dati, x, `${volte}× ${nome}`);
+      assert.ok(peso < LIMITE_SERVER, `${meta} carte, ${nome}: ${peso}`);
+      assert.deepEqual(giro(x).dati, x, `${meta} carte, ${nome}`);
     }
   }
 });
 
 test('unione tra un telefono col formato vecchio e una copia compatta', () => {
-  const grande = tutto(1);
+  const grande = tutto(QUANTE);
   const vecchio = { completed: ['solo-mio'], cards: { 'l1-01-a': { box: 5, due: '2099-01-01' }, 'mio-01-x': { box: 1, due: '2027-01-01' } }, topicsOpen: false };
   const u = unisciProgressi(vecchio, giro(grande).dati);
   assert.deepEqual(u.cards['l1-01-a'], { box: 5, due: '2099-01-01' });
@@ -114,11 +117,11 @@ test('unione tra un telefono col formato vecchio e una copia compatta', () => {
 const compatto = (cards, completed = '') => ({ v: 2, completed, cards, topicsOpen: false });
 
 test('pezzi rovinati si ignorano, gli altri restano; chiavi del prototipo innocue', () => {
-  const buono = perOnline(tutto(1));
+  const buono = perOnline(tutto(QUANTE));
   const r = daOnline({ ...buono, cards: `senza-due-punti;CATTIVO:x;${buono.cards};zz-01-:a@@@ b;__proto__:xAAAA`, completed: `${buono.completed} __proto__ <x>` });
   assert.equal(r.ok, true);
-  assert.deepEqual(r.dati.cards, tutto(1).cards);
-  assert.deepEqual(r.dati.completed, tutto(1).completed);
+  assert.deepEqual(r.dati.cards, tutto(QUANTE).cards);
+  assert.deepEqual(r.dati.completed, tutto(QUANTE).completed);
   // Dopo un pezzo rovinato la data di prima non passa alle carte seguenti.
   const s = daOnline(compatto('l1-01-:aZZZZ b!!!! c'));
   assert.deepEqual(Object.keys(s.dati.cards), ['l1-01-a']);
@@ -162,7 +165,7 @@ function telefono({ remoto, stato, rifiuta = false, ultimo }) {
 }
 
 test('createSync: manda compatto solo se serve e rilegge entrambi i formati', async () => {
-  const grande = tutto(1);
+  const grande = tutto(QUANTE);
   const f = telefono({ remoto: perOnline(grande), stato: piccolo });
   await f.o.avvia();
   assert.equal(f.inviati.length, 1);
@@ -198,8 +201,8 @@ test('salvataggio rifiutato dal server (troppo grande): nessun successo, e si ve
   assert.equal(g.o.problema(), null);
 });
 
-test('2,5 volte il contenuto: telefono, copia in un file e tempi', () => {
-  const x = tutto(2.5);
+test('5.590 carte: telefono, copia in un file e tempi', () => {
+  const x = tutto(CARTE_GARANTITE);
   const m = new Map();
   const p = createProgress(memoria(m), 'p');
   p.sostituisci(x);
