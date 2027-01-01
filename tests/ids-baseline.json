@@ -958,7 +958,7 @@
       },
       {
        "id": "casa-01-flat",
-       "en": "I live in a flat"
+       "en": "I live in an apartment"
       }
      ]
     },
@@ -1028,7 +1028,7 @@
       },
       {
        "id": "casa-03-neighbour",
-       "en": "My neighbour is very kind"
+       "en": "My neighbor is very kind"
       }
      ]
     }
@@ -1249,7 +1249,7 @@
       },
       {
        "id": "tempo-02-season",
-       "en": "My favourite season is spring"
+       "en": "My favorite season is spring"
       },
       {
        "id": "tempo-02-summer",
@@ -1423,7 +1423,7 @@
       },
       {
        "id": "lavoro-02-holiday",
-       "en": "I am on holiday next week"
+       "en": "I am on vacation next week"
       }
      ]
     }
@@ -1465,7 +1465,7 @@
       },
       {
        "id": "tempo-libero-01-travel",
-       "en": "I love travelling"
+       "en": "I love traveling"
       }
      ]
     },
