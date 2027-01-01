@@ -1044,9 +1044,8 @@ function esitoPrima() {
   session.ultima = null;
   if (!u) return null;
   const en = h('span', { lang: langCode() }, u.en);
-  const testo = u.apostrofo ? ['Giusto! Si scrive: ', en, u.aiuto ? '. La ripassiamo.' : null]
-    : u.aiuto ? ['«', en, '»: giusto, con l\'aiuto: la ripassiamo']
-      : ['«', en, '»: giusto!'];
+  const testo = u.aiuto ? ['«', en, '»: giusto, con l\'aiuto: la ripassiamo', u.apostrofo ? '. Si scrive con l\'apostrofo.' : null]
+    : u.apostrofo ? ['Giusto! Si scrive: ', en] : ['«', en, '»: giusto!'];
   return h('p', { class: 'esito-prima', role: 'status' }, h('span', { 'aria-hidden': 'true' }, '✓ '), testo);
 }
 
