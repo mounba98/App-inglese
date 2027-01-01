@@ -220,7 +220,6 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Livello: Avrei dovuto (should have) (fatto 2027-01-01)
 - [x] Livello: Anche se, perciò, mentre (although, so, while) (fatto 2027-01-01)
 - [x] Livello: Non è vero? (le domande in fondo: isn't it?) (fatto 2027-01-01)
-- [ ] Livello: Prima vivevo a Roma (used to)
 - [ ] Livello: Sono abituata, mi sto abituando (be used to, get used to)
 - [ ] Livello: Qualcuno, niente, dappertutto (someone, nothing, everywhere)
 - [ ] Livello: Né l'uno né l'altro (both, either, neither)
