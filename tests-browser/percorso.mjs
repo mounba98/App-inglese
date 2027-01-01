@@ -252,8 +252,11 @@ const prove = {
     const tema = topics[topics.length - 1];
     const riga = page.getByRole('button', { name: new RegExp(`^${tema.title.replace(/[()]/g, '\\$&')}`) });
     await riga.scrollIntoViewIfNeeded();
-    const y = await page.evaluate(() => window.scrollY);
+    // La posizione si legge nell'istante del tocco: per toccare la riga Playwright può scorrere ancora.
+    await page.evaluate(() => addEventListener('click', () => { window.yAlTocco = window.scrollY; }, { capture: true, once: true }));
     await riga.click();
+    const y = await page.evaluate(() => window.yAlTocco);
+    assert.ok(y > 0, 'la riga toccata è in fondo alla pagina');
     await titolo(page, tema.title);
     await entraNelloSchermo(page, 'un argomento');
     await tocca(page, new RegExp(`^${tema.lessons[0].title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`));
