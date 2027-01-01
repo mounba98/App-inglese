@@ -28,7 +28,7 @@ Google sta introducendo la verifica degli sviluppatori anche per le app installa
 Queste prove **non sono ancora state fatte su un telefono**.
 
 - **Apertura:** icona «Inglese», schermata di avvio, poi l'app. La barra dell'indirizzo in alto è **prevista** (vedi sotto).
-- **Tasto indietro:** l'app oggi non usa la cronologia del browser, quindi ci si aspetta che «indietro» **chiuda l'app** anche dall'interno di una lezione. Se è così, va corretto nel sito prima di pubblicare (non serve rifare il pacchetto).
+- **Tasto indietro:** dalle pagine interne torna a quella di prima e solo dalla pagina iniziale chiude l'app. Dentro una lezione, un ripasso o un allenamento già cominciati chiede «Vuoi uscire…?»; con la domanda aperta, «indietro» fa continuare. È provato solo in un browser di prova (Chromium): sul telefono va controllato anche con il **gesto** di Android.
 - **Senza rete:** aprila una volta con la rete, poi attiva la modalità aereo e riaprila.
 - **Suono:** ascolta parole e frasi, con e senza rete.
 - **Testo grande:** in Impostazioni dell'app, e anche con il testo grande di Android.

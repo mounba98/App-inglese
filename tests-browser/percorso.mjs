@@ -191,7 +191,9 @@ const prove = {
     assert.equal(tutte[1].id, numeri.id, 'la prova si aspetta che dopo l\'alfabeto vengano i numeri');
     await page.locator('.hero h2').filter({ hasText: numeri.title }).waitFor();
     await lezioneNormale(page, numeri);
-    await tocca(page, 'Torna alla home');
+    await page.goBack(); // lezione finita: si va a casa, senza domande
+    await page.locator('.hero').waitFor();
+    assert.equal(await page.locator('dialog').count(), 0);
     assert.deepEqual((await memorizzati(page)).completed, [alfabeto.id, numeri.id]);
     assert.deepEqual(chiamate, [], 'con «No» non deve partire niente');
     await context.close();
@@ -240,6 +242,14 @@ const prove = {
     await tocca(page, new RegExp(`^${tema.lessons[0].title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`));
     await page.locator('.teoria').waitFor();
     await tocca(page, 'Esci');
+    await titolo(page, tema.title);
+    // Con il tasto del telefono: lezione di un argomento → argomento, chiedendo prima se si è già risposto.
+    await tocca(page, new RegExp(`^${tema.lessons[0].title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`));
+    await page.getByRole('button', { name: 'Inizia', exact: true }).click();
+    await tocca(page, 'Avanti');
+    await page.locator('button.option').first().waitFor();
+    await page.goBack();
+    await page.locator('dialog.conferma').getByRole('button', { name: 'Esci' }).click();
     await titolo(page, tema.title);
     await tocca(page, 'Indietro');
     await titolo(page, 'Argomenti');
@@ -332,6 +342,115 @@ const prove = {
     // Le richieste fallite apposta, senza rete, finiscono in console: sono attese.
     errori.splice(0, errori.length, ...errori.filter((e) => !/Failed to load resource|ERR_INTERNET_DISCONNECTED|status of 503/.test(e)));
     sito.audio = {};
+  },
+
+  'tasto indietro: benvenuto, pagine, lezione con domanda, avanti e ricarica': async () => {
+    const { context, page } = await telefono();
+    const inizio = page.url();
+    const indietro = () => page.goBack();
+    const home = () => page.locator('.hero').waitFor();
+    const domanda = page.locator('dialog.conferma');
+    const nellaDomanda = (nome) => domanda.getByRole('button', { name: nome }).click();
+    const voci = () => page.evaluate(() => [history.length, history.state]);
+
+    // Benvenuto: si torna al passo prima, e la domanda sul salvataggio non si salta.
+    await page.getByLabel('Come ti chiami? (se vuoi)').fill('Anna');
+    await page.getByRole('radio', { name: 'Al femminile' }).click();
+    await tocca(page, 'Come usiamo i dati');
+    await titolo(page, 'Informazioni');
+    await indietro();
+    assert.equal(await page.getByLabel('Come ti chiami? (se vuoi)').inputValue(), 'Anna');
+    await tocca(page, 'Iniziamo');
+    await titolo(page, 'Da dove vuoi cominciare?');
+    await tocca(page, /^Me la cavo/);
+    await titolo(page, 'Vuoi salvare i progressi anche online?');
+    await indietro();
+    await titolo(page, 'Da dove vuoi cominciare?');
+    await indietro();
+    await tocca(page, 'Iniziamo');
+    await page.getByRole('button', { name: /^Da zero/ }).click();
+    await titolo(page, 'Vuoi salvare i progressi anche online?');
+    await tocca(page, /^No, solo su questo telefono/);
+    await home();
+
+    // Pagine e sotto-pagine: ognuna torna a quella da cui si è aperta.
+    await tocca(page, 'Impostazioni');
+    for (const [apri, nome] of [['Informazioni', 'Informazioni'], ['Cambia punto di partenza', 'Da dove vuoi cominciare?']]) {
+      await tocca(page, apri);
+      await titolo(page, nome);
+      await indietro();
+      await titolo(page, 'Impostazioni');
+    }
+    await indietro();
+    await home();
+
+    // Avanti e indietro con i pulsanti a schermo: la cronologia non cresce.
+    await tocca(page, /^Tutte le lezioni/);
+    await tocca(page, 'Indietro');
+    await home();
+    const prima = (await voci())[0];
+    for (let i = 0; i < 10; i += 1) {
+      await tocca(page, /^Tutte le lezioni/);
+      await tocca(page, 'Indietro');
+      await home();
+    }
+    assert.deepEqual(await voci(), [prima, null]);
+    await page.goForward(); // non deve riaprire niente
+    await page.waitForFunction(() => history.state === null);
+    await home();
+
+    // Lezione: prima di rispondere si esce subito, dopo si chiede.
+    await tocca(page, /^Tutte le lezioni/);
+    await titolo(page, 'Tutte le lezioni');
+    const riga = page.getByRole('button', { name: new RegExp(`^${levels[0].lessons[0].title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`) });
+    await riga.click();
+    await page.locator('.teoria').waitFor();
+    await indietro();
+    await titolo(page, 'Tutte le lezioni');
+    await indietro();
+    await home();
+
+    await tocca(page, 'Impostazioni');
+    await tocca(page, 'Cambia punto di partenza');
+    await tocca(page, /^So le basi/);
+    await titolo(page, 'Impostazioni');
+    await indietro();
+    await home();
+    const oggi = levels[4].lessons[0];
+    await tocca(page, 'Inizia la lezione');
+    await page.getByRole('button', { name: 'Inizia', exact: true }).click();
+    await page.locator('.card p.en').filter({ hasText: oggi.items[0].en }).waitFor();
+    await tocca(page, 'Avanti');
+    await page.locator('button.option').first().waitFor();
+
+    const schermo = await page.locator('#app').innerText();
+    await indietro();
+    await domanda.getByRole('heading', { name: 'Vuoi uscire dalla lezione?' }).waitFor();
+    await entraNelloSchermo(page, 'domanda di uscita');
+    await page.waitForFunction(() => history.state?.livello === 1);
+    await indietro(); // con la domanda aperta vale «Continua»
+    await domanda.waitFor({ state: 'detached' });
+    await page.waitForFunction(() => history.state?.livello === 1);
+    assert.equal(await page.locator('#app').innerText(), schermo, 'la lezione resta dov\'era');
+    await tocca(page, 'Esci');
+    await nellaDomanda('Continua');
+    await domanda.waitFor({ state: 'detached' });
+    await indietro();
+    await nellaDomanda('Esci');
+    await home();
+    assert.deepEqual((await memorizzati(page)).completed, []);
+
+    // Dopo la ricarica si è a casa, senza voci sotto.
+    await tocca(page, /^Tutte le lezioni/);
+    await page.reload();
+    await home();
+    await page.waitForFunction(() => history.state === null);
+    assert.equal(page.url(), inizio, 'l\'indirizzo non cambia');
+
+    // Da casa «indietro» lascia l'app.
+    await page.goBack();
+    assert.equal(page.url(), 'about:blank');
+    await context.close();
   },
 
   'la pagina della privacy si apre anche senza internet': async () => {
