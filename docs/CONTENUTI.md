@@ -221,10 +221,12 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Livello: Anche se, perciò, mentre (although, so, while) (fatto 2027-01-01)
 - [x] Livello: Non è vero? (le domande in fondo: isn't it?) (fatto 2027-01-01)
 - [ ] Livello: Sono abituata, mi sto abituando (be used to, get used to)
-- [ ] Livello: Qualcuno, niente, dappertutto (someone, nothing, everywhere)
+- [x] Livello: Qualcuno, niente, dappertutto (someone, nothing, everywhere) (fatto 2027-01-02)
 - [ ] Livello: Né l'uno né l'altro (both, either, neither)
 - [ ] Livello: Lasciami andare, fammi vedere (let, make)
-- [ ] Livello: Finché, appena, prima di (until, as soon as, before)
+- [ ] Livello: Quanto è grande? Quanto è lontano? (how big, how far, how often)
+- [ ] Livello: Spero di sì, credo di no (I hope so, I don't think so)
+- [x] Livello: Finché, appena, prima di (until, as soon as, before) (fatto 2027-01-02)
 
 ### Argomenti
 
@@ -287,14 +289,18 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: Le faccende di casa (fatto 2027-01-01)
 - [x] Argomento: Gli strumenti e la musica (fatto 2027-01-01)
 - [x] Argomento: Il compleanno di un amico (fatto 2027-01-01)
-- [ ] Argomento: In biblioteca
+- [x] Argomento: In biblioteca (fatto 2027-01-02)
 - [ ] Argomento: In fila e agli sportelli
 - [ ] Argomento: Il condominio e gli ascensori
 - [ ] Argomento: Gli animali in viaggio
-- [ ] Argomento: Prendere un appuntamento
+- [x] Argomento: Prendere un appuntamento (fatto 2027-01-02)
 - [ ] Argomento: Fare domande su una città
-- [ ] Argomento: Mangiare sano
-- [ ] Argomento: Risparmiare energia in casa
+- [ ] Argomento: Al parco
+- [ ] Argomento: Il matrimonio
+- [ ] Argomento: Fotografie e ricordi
+- [ ] Argomento: La cucina italiana raccontata agli altri
+- [x] Argomento: Mangiare sano (fatto 2027-01-02)
+- [x] Argomento: Risparmiare energia in casa (fatto 2027-01-02)
 
 ## Procedura per la sessione automatica
 
