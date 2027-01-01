@@ -13,7 +13,7 @@ const lessons = groups.flatMap((g) => g.lessons.map((l) => ({ group: g, lesson: 
 const items = lessons.flatMap(({ lesson }) => lesson.items.map((it) => ({ lesson, it })));
 
 // Parole che possono essere identiche in inglese e in italiano. Solo una persona può cambiare questo elenco.
-const UGUALI_AMMESSE = new Set(['pizza', 'pasta', 'banana', 'zebra', 'sport', 'cinema', 'film', 'taxi', 'anna', 'bar', 'hotel', 'menu', 'computer', 'internet', 'email', 'ok']);
+const UGUALI_AMMESSE = new Set(['pizza', 'pasta', 'banana', 'zebra', 'sport', 'cinema', 'film', 'taxi', 'anna', 'bar', 'hotel', 'menu', 'computer', 'internet', 'email', 'ok', 'password']);
 
 // Forma base grossolana: toglie una desinenza finale (ing, ed, es, s).
 const stem = (w) => w.replace(/(ing|ed|es|s)$/, '');

@@ -459,14 +459,14 @@
      },
      {
       "id": "cibo-02-bill",
-      "en": "The bill, please",
+      "en": "The check, please",
       "it": "Il conto, per favore",
       "accept": [
+       "The check, please",
        "The bill please",
        "Can I have the bill please?",
        "Could we have the bill please?",
        "Can we have the bill please?",
-       "The check please",
        "Check please",
        "Could I have the bill please?",
        "Can I have the check please?",
@@ -1566,8 +1566,8 @@
     "id": "vestiti-01",
     "title": "Cosa mi metto?",
     "teoria": {
-     "it": "Per «mettersi» un vestito si dice «put on». Per «toglierselo» si dice «take off». Esempi: \"Put on your coat\" è «Mettiti il cappotto» e \"Take off your jacket\" è «Togliti la giacca». «Your» vuol dire «tuo, tua, tuoi, tue». Attenzione: «pants», «socks» e «shoes» sono sempre al plurale, quindi si dice \"These are my pants\" e \"Where are my shoes?\".",
-     "en": "Use \"put on\" when you wear something new. Use \"take off\" when you remove it. \"Put on your coat\". \"Take off your jacket\". Pants, socks and shoes are always plural: \"These are my pants\". \"Where are my shoes?\"."
+     "it": "Per «mettersi» un vestito si dice «put on». Per «toglierselo» si dice «take off». Esempi: \"Put on your coat\" è «Mettiti il cappotto» e \"Take off your jacket\" è «Togliti la giacca». «Your» vuol dire «tuo, tua, tuoi, tue». Attenzione: «pants» è sempre al plurale; «socks» e «shoes» si usano quasi sempre al plurale, perché vanno a coppie: \"These are my pants\", \"Where are my shoes?\".",
+     "en": "Use \"put on\" when you start to wear something. Use \"take off\" when you remove it. \"Put on your coat\". \"Take off your jacket\". \"Pants\" is always plural. \"Socks\" and \"shoes\" are usually plural because there are two: \"These are my pants\". \"Where are my shoes?\"."
     },
     "items": [
      {
@@ -1576,7 +1576,9 @@
       "it": "Mettiti il cappotto",
       "accept": [
        "Put on your coat",
-       "Put your coat on"
+       "Put your coat on",
+       "Put on the coat",
+       "Put the coat on"
       ]
      },
      {
@@ -1585,7 +1587,9 @@
       "it": "Togliti la giacca",
       "accept": [
        "Take off your jacket",
-       "Take your jacket off"
+       "Take your jacket off",
+       "Take off the jacket",
+       "Take the jacket off"
       ]
      },
      {
@@ -1638,7 +1642,11 @@
       "accept": [
        "Put on a scarf, it's cold",
        "Put on a scarf, it is cold",
-       "Put a scarf on, it's cold"
+       "Put a scarf on, it's cold",
+       "Put on a scarf, it's cold outside",
+       "Put your scarf on, it's cold",
+       "Put on your scarf, it's cold",
+       "Put a scarf on, it is cold"
       ]
      }
     ]
@@ -1647,8 +1655,8 @@
     "id": "vestiti-02",
     "title": "Aiutare a vestirsi",
     "teoria": {
-     "it": "Quando aiuti una persona a vestirsi, usa frasi brevi e gentili. \"Can I help you get dressed?\" è «Posso aiutarti a vestirti?». Con «too» si dice che qualcosa è «troppo»: \"Is it too tight?\" è «È troppo stretto?» e \"Is it too loose?\" è «È troppo largo?». In inglese ogni domanda come queste comincia con «Is it»: la risposta è un semplice «yes» o «no».",
-     "en": "When you help someone get dressed, use short and kind sentences. \"Can I help you get dressed?\". \"Too\" means \"more than you want\". \"Is it too tight?\" \"Is it too loose?\" These questions start with \"Is it\". The answer is \"yes\" or \"no\"."
+     "it": "Quando aiuti una persona a vestirsi, usa frasi brevi e gentili. \"Can I help you get dressed?\" è «Posso aiutarti a vestirti?». Con «too» si dice che qualcosa è «troppo»: \"Is it too tight?\" è «È troppo stretto?» e \"Is it too loose?\" è «È troppo largo?». Per chiedere di una cosa sola si comincia con «Is it»: a queste domande si risponde «yes» o «no».",
+     "en": "When you help someone get dressed, use short and kind sentences. \"Can I help you get dressed?\". \"Too\" means \"more than you want\". \"Is it too tight?\" \"Is it too loose?\" To ask about one thing, start with \"Is it\". The answer is \"yes\" or \"no\"."
     },
     "items": [
      {
@@ -1658,7 +1666,10 @@
       "accept": [
        "Can I help you get dressed?",
        "Can I help you dress?",
-       "Do you want me to help you get dressed?"
+       "Do you want me to help you get dressed?",
+       "Can I help you to get dressed?",
+       "May I help you get dressed?",
+       "Could I help you get dressed?"
       ]
      },
      {
@@ -1669,7 +1680,10 @@
        "Lift your arm, please",
        "Raise your arm, please",
        "Please lift your arm",
-       "Please raise your arm"
+       "Please raise your arm",
+       "Lift up your arm, please",
+       "Please lift up your arm",
+       "Lift your arm up, please"
       ]
      },
      {
@@ -1679,7 +1693,10 @@
       "accept": [
        "Put your arm in here",
        "Put your arm in here, please",
-       "Put your arm through here"
+       "Put your arm through here",
+       "Put your arm here",
+       "Please put your arm in here",
+       "Slide your arm in here"
       ]
      },
      {
@@ -1689,7 +1706,8 @@
       "accept": [
        "Is it too tight?",
        "Is it too tight for you?",
-       "Is this too tight?"
+       "Is this too tight?",
+       "Is that too tight?"
       ]
      },
      {
@@ -1710,7 +1728,7 @@
       "accept": [
        "Is it comfortable?",
        "Is this comfortable?",
-       "Are you comfortable?"
+       "Is it comfy?"
       ]
      },
      {
@@ -1720,7 +1738,9 @@
       "accept": [
        "Do you need help with the buttons?",
        "Do you need help with your buttons?",
-       "Do you need some help with the buttons?"
+       "Do you need some help with the buttons?",
+       "Do you need help with buttons?",
+       "Do you need help buttoning up?"
       ]
      },
      {
@@ -1730,7 +1750,10 @@
       "accept": [
        "Let me tie your shoes",
        "Let me do up your shoes",
-       "Can I tie your shoes?"
+       "Can I tie your shoes?",
+       "Let me tie your shoelaces",
+       "Let me tie your laces",
+       "Let me tie up your shoes"
       ]
      }
     ]
@@ -1757,12 +1780,17 @@
      {
       "id": "vestiti-03-medium",
       "en": "My size is medium",
-      "it": "La mia taglia è la media",
+      "it": "Porto la taglia media",
       "accept": [
        "My size is medium",
        "I'm a medium",
        "I am a medium",
-       "My size is M"
+       "My size is M",
+       "I wear a medium",
+       "I wear medium",
+       "I wear a size medium",
+       "My size is a medium",
+       "I take a medium"
       ]
      },
      {
@@ -1772,7 +1800,9 @@
       "accept": [
        "It's too small",
        "It is too small",
-       "This is too small"
+       "This is too small",
+       "That's too small",
+       "That is too small"
       ]
      },
      {
@@ -1795,7 +1825,7 @@
      {
       "id": "vestiti-03-change",
       "en": "Let's change your clothes",
-      "it": "Cambiamo i tuoi vestiti",
+      "it": "Dai, ti cambiamo i vestiti",
       "accept": [
        "Let's change your clothes",
        "Let us change your clothes",
@@ -1811,13 +1841,17 @@
        "What a nice jumper!",
        "What a lovely sweater!",
        "That's a nice sweater",
-       "That is a nice sweater"
+       "That is a nice sweater",
+       "Nice sweater!",
+       "What a beautiful sweater!",
+       "What a pretty sweater!",
+       "What a great sweater!"
       ]
      },
      {
       "id": "vestiti-03-warm",
       "en": "Are you warm enough?",
-      "it": "Hai abbastanza caldo?",
+      "it": "Sei abbastanza al caldo?",
       "accept": [
        "Are you warm enough?",
        "Do you feel warm enough?"
@@ -1835,8 +1869,8 @@
     "id": "negozi-01",
     "title": "In giro per negozi",
     "teoria": {
-     "it": "Per dire dove vai usa «to the»: \"I'm going to the store\" è «Vado al negozio». Per cercare qualcosa si dice \"I'm looking for\", che vuol dire «cerco». Per sapere se un negozio è aperto o chiuso usa «open» e «closed»: \"The pharmacy is open\" è «La farmacia è aperta». In America «store» è il negozio e «drugstore» è un altro nome per la farmacia.",
-     "en": "Use \"to the\" to say where you go: \"I'm going to the store\". Use \"I'm looking for\" when you want to find something. \"Open\" and \"closed\" tell you if a store is working now: \"The pharmacy is open\". In America, a drugstore is also a pharmacy."
+     "it": "Per dire che vai in un negozio usa «to the»: \"I'm going to the store\" è «Vado al negozio». Per cercare qualcosa si dice \"I'm looking for\", che vuol dire «cerco». Per sapere se un negozio è aperto o chiuso usa «open» e «closed»: \"The pharmacy is open\" è «La farmacia è aperta». In America «store» è il negozio e «drugstore» è un altro nome per la farmacia.",
+     "en": "Use \"to the\" to say you go to a store: \"I'm going to the store\". Use \"I'm looking for\" when you want to find something. \"Open\" and \"closed\" tell you if a store is working now: \"The pharmacy is open\". In America, a drugstore is also a pharmacy."
     },
     "items": [
      {
@@ -1847,7 +1881,8 @@
        "I'm going to the store",
        "I am going to the store",
        "I'm going to the shop",
-       "I am going to the shop"
+       "I am going to the shop",
+       "I go to the store"
       ]
      },
      {
@@ -1856,7 +1891,8 @@
       "it": "La farmacia è aperta",
       "accept": [
        "The pharmacy is open",
-       "The drugstore is open"
+       "The drugstore is open",
+       "The pharmacy's open"
       ]
      },
      {
@@ -1864,7 +1900,10 @@
       "en": "The supermarket is closed today",
       "it": "Il supermercato oggi è chiuso",
       "accept": [
-       "The supermarket is closed today"
+       "The supermarket is closed today",
+       "Today the supermarket is closed",
+       "The grocery store is closed today",
+       "Today the grocery store is closed"
       ]
      },
      {
@@ -1874,7 +1913,8 @@
       "accept": [
        "Where is the supermarket?",
        "Where's the supermarket?",
-       "Where is the grocery store?"
+       "Where is the grocery store?",
+       "Where's the grocery store?"
       ]
      },
      {
@@ -1896,7 +1936,11 @@
        "I need to buy some bread",
        "I have to buy some bread",
        "I need to buy bread",
-       "I have to buy bread"
+       "I have to buy bread",
+       "I need to get some bread",
+       "I need to get bread",
+       "I have to get some bread",
+       "I must buy some bread"
       ]
      },
      {
@@ -1906,7 +1950,10 @@
       "accept": [
        "The store opens at nine",
        "The store opens at 9",
-       "The shop opens at nine"
+       "The shop opens at nine",
+       "The shop opens at 9",
+       "The store opens at nine o'clock",
+       "The store opens at 9 o'clock"
       ]
      },
      {
@@ -1917,7 +1964,12 @@
        "I'm going grocery shopping",
        "I am going grocery shopping",
        "I'm going shopping for groceries",
-       "I am going shopping for groceries"
+       "I am going shopping for groceries",
+       "I'm going to buy groceries",
+       "I'm going to get groceries",
+       "I'm going to do the grocery shopping",
+       "I'm going to do the shopping",
+       "I go grocery shopping"
       ]
      }
     ]
@@ -1926,8 +1978,8 @@
     "id": "negozi-02",
     "title": "Quanto costa?",
     "teoria": {
-     "it": "Per chiedere il prezzo di una cosa sola si dice \"How much is it?\", cioè «Quanto costa?». Per più cose si dice \"How much are the apples?\", cioè «Quanto costano le mele?». Per rispondere si dice «It's» e poi il prezzo: \"It's five dollars\". Per pagare con la carta si chiede \"Can I pay by card?\". Con «too» si dice «troppo»: \"It's too expensive\".",
-     "en": "To ask the price of one thing, say \"How much is it?\". For many things, say \"How much are the apples?\". To answer, say \"It's\" and the price: \"It's five dollars\". To pay with a card, ask \"Can I pay by card?\". \"Too expensive\" means the price is more than you want."
+     "it": "Per chiedere il prezzo di una cosa sola si dice \"How much is it?\", cioè «Quanto costa?». Per più cose si dice \"How much are the apples?\", cioè «Quanto costano le mele?». Per una cosa sola si risponde con «It's» e il prezzo: \"It's five dollars\". Per pagare con la carta si chiede \"Can I pay by card?\". Con «too» si dice «troppo»: \"It's too expensive\".",
+     "en": "To ask the price of one thing, say \"How much is it?\". For many things, say \"How much are the apples?\". For one thing, answer with \"It's\" and the price: \"It's five dollars\". To pay with a card, ask \"Can I pay by card?\". \"Too expensive\" means the price is more than you want."
     },
     "items": [
      {
@@ -1937,7 +1989,10 @@
       "accept": [
        "How much is it?",
        "How much does it cost?",
-       "How much is that?"
+       "How much is that?",
+       "How much is this?",
+       "How much does this cost?",
+       "How much does that cost?"
       ]
      },
      {
@@ -1948,7 +2003,10 @@
        "It's five dollars",
        "It is five dollars",
        "It's 5 dollars",
-       "It costs five dollars"
+       "It costs five dollars",
+       "It's $5",
+       "It is 5 dollars",
+       "It costs 5 dollars"
       ]
      },
      {
@@ -1957,7 +2015,9 @@
       "it": "Quanto costano le mele?",
       "accept": [
        "How much are the apples?",
-       "How much do the apples cost?"
+       "How much do the apples cost?",
+       "How much are apples?",
+       "What do the apples cost?"
       ]
      },
      {
@@ -1967,7 +2027,10 @@
       "accept": [
        "It's too expensive",
        "It is too expensive",
-       "It's too pricey"
+       "It's too pricey",
+       "That's too expensive",
+       "That is too expensive",
+       "This is too expensive"
       ]
      },
      {
@@ -1977,7 +2040,9 @@
       "accept": [
        "Do you have milk?",
        "Do you have any milk?",
-       "Have you got milk?"
+       "Have you got milk?",
+       "Do you sell milk?",
+       "Have you got any milk?"
       ]
      },
      {
@@ -1988,7 +2053,11 @@
        "I'm sorry, we don't have it",
        "I am sorry, we don't have it",
        "Sorry, we don't have it",
-       "I'm sorry, we do not have it"
+       "I'm sorry, we do not have it",
+       "I'm sorry, we don't have that",
+       "Sorry, we don't have that",
+       "Sorry, we do not have it",
+       "I am sorry, we do not have it"
       ]
      },
      {
@@ -1999,7 +2068,10 @@
        "Can I pay by card?",
        "Can I pay with a card?",
        "Can I pay with my card?",
-       "Can I pay by credit card?"
+       "Can I pay by credit card?",
+       "May I pay by card?",
+       "Could I pay by card?",
+       "Can I use my card?"
       ]
      },
      {
@@ -2008,7 +2080,8 @@
       "it": "Contanti o carta?",
       "accept": [
        "Cash or card?",
-       "Cash or credit card?"
+       "Cash or credit card?",
+       "Cash or a card?"
       ]
      }
     ]
@@ -2017,7 +2090,7 @@
     "id": "negozi-03",
     "title": "Alla cassa",
     "teoria": {
-     "it": "Alla cassa si sentono frasi brevi. «Here is» vuol dire «ecco»: \"Here is your receipt\" è «Ecco il tuo scontrino». «Do you need…?» vuol dire «Ti serve…?»: \"Do you need a bag?\" è «Ti serve una busta?». Se compri qualcosa per una persona che assisti, usa «for»: \"I need medicine for a client\". Per salutare con calore si dice \"Have a nice day\".",
+     "it": "Alla cassa si sentono frasi brevi. «Here is» vuol dire «ecco»: \"Here is your receipt\" è «Ecco il tuo scontrino». «Do you need…?» vuol dire «Ti serve…?»: \"Do you need a bag?\" è «Ti serve un sacchetto?». Se compri qualcosa per una persona che assisti, usa «for»: \"I need medicine for a client\". Per salutare con calore si dice \"Have a nice day\".",
      "en": "At the register you hear short phrases. \"Here is\" is for giving something: \"Here is your receipt\". \"Do you need…?\" asks if someone wants something: \"Do you need a bag?\". Use \"for\" when you buy something for another person: \"I need medicine for a client\". To say goodbye with a smile, say \"Have a nice day\"."
     },
     "items": [
@@ -2028,13 +2101,15 @@
       "accept": [
        "Here is your receipt",
        "Here's your receipt",
-       "Here is the receipt"
+       "Here is the receipt",
+       "Here's the receipt",
+       "This is your receipt"
       ]
      },
      {
       "id": "negozi-03-bag",
       "en": "Do you need a bag?",
-      "it": "Ti serve una busta?",
+      "it": "Ti serve un sacchetto?",
       "accept": [
        "Do you need a bag?",
        "Do you want a bag?",
@@ -2047,7 +2122,9 @@
       "it": "Ecco il tuo resto",
       "accept": [
        "Here is your change",
-       "Here's your change"
+       "Here's your change",
+       "Here's the change",
+       "Here is the change"
       ]
      },
      {
@@ -2057,7 +2134,11 @@
       "accept": [
        "I need medicine for a client",
        "I need some medicine for a client",
-       "I need medicine for a customer"
+       "I need medicine for a customer",
+       "I need a medicine for a client",
+       "I need medication for a client",
+       "I need some medicine for a customer",
+       "I need a medicine for a customer"
       ]
      },
      {
@@ -2066,7 +2147,10 @@
       "it": "Scusi, può aiutarmi?",
       "accept": [
        "Excuse me, can you help me?",
-       "Excuse me, could you help me?"
+       "Excuse me, could you help me?",
+       "Excuse me, would you help me?",
+       "Sorry, can you help me?",
+       "Excuse me, can you help me please?"
       ]
      },
      {
@@ -2076,7 +2160,11 @@
       "accept": [
        "I'm just looking, thank you",
        "I am just looking, thank you",
-       "I'm just looking, thanks"
+       "I'm just looking, thanks",
+       "I'm only looking, thank you",
+       "I'm only looking, thanks",
+       "I'm just browsing, thank you",
+       "I'm just browsing, thanks"
       ]
      },
      {
@@ -2085,7 +2173,9 @@
       "it": "La farmacia è all'angolo",
       "accept": [
        "The pharmacy is on the corner",
-       "The drugstore is on the corner"
+       "The drugstore is on the corner",
+       "The pharmacy is at the corner",
+       "The pharmacy's on the corner"
       ]
      },
      {
@@ -2111,7 +2201,7 @@
     "title": "Dove si trova?",
     "teoria": {
      "it": "Per chiedere dove si trova un posto, comincia con «Excuse me», che vuol dire «Scusi». Poi dici \"Where is…?\", cioè «Dov'è…?»: \"Where is the train station?\". Per chiedere se c'è qualcosa qui intorno usa \"Is there a…?\", cioè «C'è un…?». Con \"next to\" dici «accanto a»: \"The bank is next to the pharmacy\". Con \"across the street\" dici «dall'altra parte della strada».",
-     "en": "Start with \"Excuse me\" to ask politely. Then say \"Where is…?\": \"Where is the train station?\". To ask if something is near, say \"Is there a…?\". Use \"next to\" for «accanto a»: \"The bank is next to the pharmacy\". Use \"across the street\" for the other side of the street."
+     "en": "Start with \"Excuse me\" to ask politely. Then say \"Where is…?\": \"Where is the train station?\". To ask if something is near, say \"Is there a…?\". Use \"next to\" when two places are side by side. Use \"across the street\" for the other side of the street."
     },
     "items": [
      {
@@ -2120,7 +2210,8 @@
       "it": "Scusi, dov'è la fermata dell'autobus?",
       "accept": [
        "Excuse me, where is the bus stop?",
-       "Excuse me, where's the bus stop?"
+       "Excuse me, where's the bus stop?",
+       "Sorry, where is the bus stop?"
       ]
      },
      {
@@ -2130,7 +2221,9 @@
       "accept": [
        "Where is the train station?",
        "Where's the train station?",
-       "Where is the railway station?"
+       "Where is the railway station?",
+       "Where is the station?",
+       "Where is the rail station?"
       ]
      },
      {
@@ -2140,7 +2233,9 @@
       "accept": [
        "Is there a hospital near here?",
        "Is there a hospital nearby?",
-       "Is there a hospital close by?"
+       "Is there a hospital close by?",
+       "Is there a hospital around here?",
+       "Is there a hospital close to here?"
       ]
      },
      {
@@ -2150,7 +2245,9 @@
       "accept": [
        "The post office is across the street",
        "The post office is across the street from here",
-       "The post office is on the other side of the street"
+       "The post office is on the other side of the street",
+       "The post office is across the road",
+       "The post office is on the other side of the road"
       ]
      },
      {
@@ -2160,7 +2257,8 @@
       "accept": [
        "The market is in the main square",
        "The market is in the main square of town",
-       "The market is in the central square"
+       "The market is in the central square",
+       "The market is on the main square"
       ]
      },
      {
@@ -2190,7 +2288,9 @@
        "Where is the nearest pharmacy?",
        "Where's the nearest pharmacy?",
        "Where is the closest pharmacy?",
-       "Where is the nearest drugstore?"
+       "Where is the nearest drugstore?",
+       "Where's the closest pharmacy?",
+       "Where is the closest drugstore?"
       ]
      }
     ]
@@ -2211,7 +2311,11 @@
        "Go straight ahead",
        "Go straight",
        "Keep going straight",
-       "Go straight on"
+       "Go straight on",
+       "Continue straight",
+       "Continue straight ahead",
+       "Keep straight ahead",
+       "Keep going straight ahead"
       ]
      },
      {
@@ -2221,7 +2325,10 @@
       "accept": [
        "Turn left at the corner",
        "Turn left at the corner of the street",
-       "Take a left at the corner"
+       "Take a left at the corner",
+       "Make a left at the corner",
+       "Go left at the corner",
+       "At the corner, turn left"
       ]
      },
      {
@@ -2231,7 +2338,12 @@
       "accept": [
        "Turn right at the traffic light",
        "Turn right at the lights",
-       "Take a right at the traffic light"
+       "Take a right at the traffic light",
+       "Turn right at the stoplight",
+       "Turn right at the light",
+       "Turn right at the traffic lights",
+       "Make a right at the traffic light",
+       "Take a right at the light"
       ]
      },
      {
@@ -2241,7 +2353,10 @@
       "accept": [
        "It's on the right",
        "It is on the right",
-       "It's on your right"
+       "It's on your right",
+       "It's to the right",
+       "It is to the right",
+       "It's to your right"
       ]
      },
      {
@@ -2251,7 +2366,9 @@
       "accept": [
        "It's on your left",
        "It is on your left",
-       "It's on the left"
+       "It's on the left",
+       "It's to your left",
+       "It's to the left"
       ]
      },
      {
@@ -2273,17 +2390,20 @@
        "Take the second street on the right",
        "Take the second right",
        "Take the second road on the right",
-       "Take the second street on your right"
+       "Take the second street on your right",
+       "Take the second street to the right"
       ]
      },
      {
       "id": "citta-02-cant-miss",
       "en": "You can't miss it",
-      "it": "Lo vedrai subito",
+      "it": "Non puoi non vederlo",
       "accept": [
        "You can't miss it",
        "You cannot miss it",
-       "You can not miss it"
+       "You can not miss it",
+       "It's impossible to miss",
+       "It's impossible to miss it"
       ]
      }
     ]
@@ -2303,7 +2423,9 @@
       "accept": [
        "Is it far from here?",
        "Is it far?",
-       "Is it a long way from here?"
+       "Is it a long way from here?",
+       "Is it far away?",
+       "Is it far away from here?"
       ]
      },
      {
@@ -2314,7 +2436,10 @@
        "It's not far from here",
        "It is not far from here",
        "It isn't far from here",
-       "It's not far"
+       "It's not far",
+       "It isn't far",
+       "It is not far",
+       "It's not far away from here"
       ]
      },
      {
@@ -2327,7 +2452,12 @@
        "It's a 5-minute walk",
        "It's a five minute walk",
        "It is a five minute walk",
-       "It's five minutes on foot"
+       "It's five minutes on foot",
+       "It's a 5 minute walk",
+       "It takes five minutes on foot",
+       "It takes 5 minutes on foot",
+       "It takes five minutes to walk there",
+       "It's five minutes walking"
       ]
      },
      {
@@ -2358,7 +2488,8 @@
       "it": "Scendi alla seconda fermata",
       "accept": [
        "Get off at the second stop",
-       "Get off at the second bus stop"
+       "Get off at the second bus stop",
+       "Get off at the 2nd stop"
       ]
      },
      {
@@ -2369,7 +2500,10 @@
        "You can walk, it's close",
        "You can walk, it is close",
        "You can walk, it's near",
-       "You can walk, it's very close"
+       "You can walk, it's very close",
+       "You can walk, it's nearby",
+       "You can go on foot, it's close",
+       "You can go on foot, it's near"
       ]
      },
      {
@@ -2379,7 +2513,8 @@
       "accept": [
        "I'll show you the way",
        "I will show you the way",
-       "Let me show you the way"
+       "Let me show you the way",
+       "I'll show you how to get there"
       ]
      }
     ]
@@ -2403,7 +2538,8 @@
       "en": "Where do you come from?",
       "it": "Da dove vieni?",
       "accept": [
-       "Where do you come from?"
+       "Where do you come from?",
+       "Where are you from?"
       ]
      },
      {
@@ -2412,7 +2548,9 @@
       "it": "Di che paese sei?",
       "accept": [
        "Which country are you from?",
-       "What country are you from?"
+       "What country are you from?",
+       "What country do you come from?",
+       "Which country do you come from?"
       ]
      },
      {
@@ -2439,7 +2577,11 @@
       "it": "È la prima volta che sei in Italia?",
       "accept": [
        "Is this your first time in Italy?",
-       "Is it your first time in Italy?"
+       "Is it your first time in Italy?",
+       "Is this the first time you're in Italy?",
+       "Is this the first time you've been to Italy?",
+       "Is it the first time you've been to Italy?",
+       "Is this the first time you have been to Italy?"
       ]
      },
      {
@@ -2447,7 +2589,9 @@
       "en": "When did you arrive?",
       "it": "Quando siete arrivati?",
       "accept": [
-       "When did you arrive?"
+       "When did you arrive?",
+       "When did you get here?",
+       "When did you all arrive?"
       ]
      },
      {
@@ -2455,7 +2599,8 @@
       "en": "My family is in Syria",
       "it": "La mia famiglia è in Siria",
       "accept": [
-       "My family is in Syria"
+       "My family is in Syria",
+       "My family's in Syria"
       ]
      }
     ]
@@ -2464,8 +2609,8 @@
     "id": "viaggi-02",
     "title": "Com'è andato il viaggio?",
     "teoria": {
-     "it": "Per chiedere come è andato un viaggio si dice \"How was your trip?\", cioè «Com'è andato il viaggio?». Per dire con che cosa hai viaggiato usa «by» e il mezzo: \"I traveled by train\", cioè «Ho viaggiato in treno». Per chiedere lo stesso a una persona usa \"Did you come by plane?\". Per rispondere si dice \"I came by bus\". Il passato di «come» è «came».",
-     "en": "To ask about a journey, say \"How was your trip?\". Use \"by\" and the type of transport: \"I traveled by train\". To ask a person the same thing, say \"Did you come by plane?\". To answer, say \"I came by bus\". The past of \"come\" is \"came\"."
+     "it": "Per chiedere come è andato un viaggio si dice \"How was your trip?\", cioè «Com'è andato il viaggio?». Per dire con che cosa hai viaggiato usa «by» e il mezzo: \"I traveled by train\", cioè «Ho viaggiato in treno». Per chiedere a una persona se ha volato si dice \"Did you come by plane?\". Per rispondere si può dire \"I came by bus\". Il passato di «come» è «came».",
+     "en": "To ask about a journey, say \"How was your trip?\". Use \"by\" and the type of transport: \"I traveled by train\". To ask if a person used a plane, say \"Did you come by plane?\". You can answer \"I came by bus\". The past of \"come\" is \"came\"."
     },
     "items": [
      {
@@ -2475,7 +2620,8 @@
       "accept": [
        "How was your trip?",
        "How was the trip?",
-       "How was your journey?"
+       "How was your journey?",
+       "How was the journey?"
       ]
      },
      {
@@ -2484,7 +2630,9 @@
       "it": "È stato un viaggio lungo",
       "accept": [
        "It was a long trip",
-       "It was a long journey"
+       "It was a long journey",
+       "The trip was long",
+       "The journey was long"
       ]
      },
      {
@@ -2494,7 +2642,10 @@
       "accept": [
        "I traveled by train",
        "I travelled by train",
-       "I took the train"
+       "I took the train",
+       "I traveled on the train",
+       "I traveled on a train",
+       "I went by train"
       ]
      },
      {
@@ -2504,7 +2655,10 @@
       "accept": [
        "Did you come by plane?",
        "Did you travel by plane?",
-       "Did you fly here?"
+       "Did you fly here?",
+       "Did you come here by plane?",
+       "Did you come on a plane?",
+       "Did you fly?"
       ]
      },
      {
@@ -2516,7 +2670,9 @@
        "I came by bus",
        "I traveled by bus",
        "I travelled by bus",
-       "I took the bus"
+       "I took the bus",
+       "I came on the bus",
+       "I came here by bus"
       ]
      },
      {
@@ -2526,7 +2682,11 @@
       "accept": [
        "Was the trip difficult?",
        "Was your trip difficult?",
-       "Was the journey difficult?"
+       "Was the journey difficult?",
+       "Was the trip hard?",
+       "Was the journey hard?",
+       "Was it a difficult trip?",
+       "Was it a hard trip?"
       ]
      },
      {
@@ -2535,7 +2695,10 @@
       "it": "Siete stanchi dopo il viaggio?",
       "accept": [
        "Are you tired after the trip?",
-       "Are you tired after the journey?"
+       "Are you tired after the journey?",
+       "Are you tired from the trip?",
+       "Are you tired from your trip?",
+       "Are you tired after your trip?"
       ]
      }
     ]
@@ -2545,7 +2708,7 @@
     "title": "Valigie, biglietti e vacanze",
     "teoria": {
      "it": "Per parlare di un viaggio servono poche parole: «suitcase» è la valigia, «ticket» è il biglietto, «passport» è il passaporto e «luggage» sono i bagagli. Per dire che cosa ti piacerebbe fare usa \"I'd like to\": \"I'd like to visit your country\", cioè «Mi piacerebbe visitare il tuo Paese». Per chiedere se qualcuno è in vacanza si dice \"Are you here on vacation?\". Per salutare chi parte si dice \"Have a good trip!\", cioè «Buon viaggio!».",
-     "en": "A few words are useful for a journey: \"suitcase\", \"ticket\", \"passport\" and \"luggage\". Use \"I'd like to\" for something you want to do: \"I'd like to visit your country\". To ask if someone is on a vacation, say \"Are you here on vacation?\". To say goodbye to a person who is leaving, say \"Have a good trip!\"."
+     "en": "A few words are useful for a journey: \"suitcase\", \"ticket\", \"passport\" and \"luggage\". Use \"I'd like to\" for something you want to do: \"I'd like to visit your country\". To ask if someone is on vacation, say \"Are you here on vacation?\". To say goodbye to a person who is leaving, say \"Have a good trip!\"."
     },
     "items": [
      {
@@ -2562,7 +2725,11 @@
       "en": "I lost my passport",
       "it": "Ho perso il passaporto",
       "accept": [
-       "I lost my passport"
+       "I lost my passport",
+       "I've lost my passport",
+       "I have lost my passport",
+       "I lost the passport",
+       "I've lost the passport"
       ]
      },
      {
@@ -2580,7 +2747,10 @@
       "it": "L'aeroporto è lontano da qui",
       "accept": [
        "The airport is far from here",
-       "The airport is far away"
+       "The airport is far away",
+       "The airport's far from here",
+       "The airport is a long way from here",
+       "The airport is far away from here"
       ]
      },
      {
@@ -2590,7 +2760,10 @@
       "accept": [
        "Do you have any luggage?",
        "Do you have luggage?",
-       "Do you have any bags?"
+       "Do you have any bags?",
+       "Do you have any baggage?",
+       "Do you have bags?",
+       "Have you got any luggage?"
       ]
      },
      {
@@ -2600,7 +2773,10 @@
       "accept": [
        "Have a good trip!",
        "Have a nice trip!",
-       "Have a great trip!"
+       "Have a great trip!",
+       "Have a safe trip!",
+       "Have a good journey!",
+       "Bon voyage!"
       ]
      },
      {
@@ -2610,7 +2786,9 @@
       "accept": [
        "I'd like to visit your country",
        "I would like to visit your country",
-       "I want to visit your country"
+       "I want to visit your country",
+       "I'd love to visit your country",
+       "I would love to visit your country"
       ]
      },
      {
@@ -2620,7 +2798,8 @@
       "accept": [
        "Are you here on vacation?",
        "Are you here on holiday?",
-       "Are you here for vacation?"
+       "Are you here for vacation?",
+       "Are you on vacation here?"
       ]
      }
     ]
@@ -2635,8 +2814,8 @@
     "id": "telefono-01",
     "title": "Batteria e rete",
     "teoria": {
-     "it": "Quando il telefono è scarico si dice \"My phone is dead\". Se invece c'è ancora poca carica: \"My battery is low\". Il caricabatterie è \"charger\": \"Do you have a charger?\". Per accendere si usa \"turn on\", per spegnere \"turn off\". Con «it» la parolina va in mezzo: \"Turn it off\" vuol dire «Spegnilo».",
-     "en": "When your phone has no power, say \"My phone is dead\". When it has only a little, say \"My battery is low\". You need a \"charger\": \"Do you have a charger?\". Use \"turn on\" to start the phone and \"turn off\" to stop it. With \"it\", say \"Turn it off\"."
+     "it": "Quando il telefono è scarico si dice \"My phone is dead\". Se invece c'è ancora poca carica: \"My battery is low\". Il caricabatterie è \"charger\": \"Do you have a charger?\". Per accendere si usa \"turn on\", per spegnere \"turn off\". Con «it», le parole «on» e «off» vanno dopo: \"Turn it off\" vuol dire «Spegnilo».",
+     "en": "When your phone has no power, say \"My phone is dead\". When it has only a little, say \"My battery is low\". You need a \"charger\": \"Do you have a charger?\". Use \"turn on\" to start the phone and \"turn off\" to stop it. With \"it\", put \"on\" or \"off\" after it: \"Turn it off\"."
     },
     "items": [
      {
@@ -2648,7 +2827,10 @@
        "My phone's dead",
        "My phone died",
        "My phone is out of battery",
-       "My phone's out of battery"
+       "My phone's out of battery",
+       "My battery is dead",
+       "My phone's battery is dead",
+       "My phone has no battery"
       ]
      },
      {
@@ -2659,7 +2841,11 @@
        "My battery is low",
        "My battery's low",
        "My phone battery is low",
-       "My phone is low on battery"
+       "My phone is low on battery",
+       "I'm low on battery",
+       "I am low on battery",
+       "I have low battery",
+       "My phone's battery is low"
       ]
      },
      {
@@ -2679,20 +2865,26 @@
       "accept": [
        "Can I charge my phone here?",
        "Could I charge my phone here?",
-       "May I charge my phone here?"
+       "May I charge my phone here?",
+       "Can I charge the phone here?",
+       "Could I charge the phone here?",
+       "Can I charge my cell phone here?"
       ]
      },
      {
       "id": "telefono-01-password",
       "en": "What's the Wi-Fi password?",
-      "it": "Qual è la chiave della rete senza fili?",
+      "it": "Qual è la password del Wi-Fi?",
       "accept": [
        "What's the Wi-Fi password?",
        "What is the Wi-Fi password?",
        "What's the wifi password?",
        "What is the wifi password?",
-       "What's the password for the Wi-Fi?"
-      ]
+       "What's the password for the Wi-Fi?",
+       "What's the internet password?",
+       "What is the internet password?"
+      ],
+      "uguale": true
      },
      {
       "id": "telefono-01-turn-off",
@@ -2704,7 +2896,11 @@
        "Please turn off your phone",
        "Please turn your phone off",
        "Switch off your phone, please",
-       "Please switch off your phone"
+       "Please switch off your phone",
+       "Turn off the phone, please",
+       "Turn the phone off, please",
+       "Please turn off the phone",
+       "Please turn the phone off"
       ]
      },
      {
@@ -2716,7 +2912,10 @@
        "Can you turn your phone on?",
        "Could you turn on your phone?",
        "Can you switch on your phone?",
-       "Can you switch your phone on?"
+       "Can you switch your phone on?",
+       "Can you turn on the phone?",
+       "Can you turn the phone on?",
+       "Could you turn the phone on?"
       ]
      },
      {
@@ -2725,7 +2924,9 @@
       "it": "Dov'è il mio telefono?",
       "accept": [
        "Where is my phone?",
-       "Where's my phone?"
+       "Where's my phone?",
+       "Where's my cell phone?",
+       "Where is my cell phone?"
       ]
      }
     ]
@@ -2746,7 +2947,8 @@
        "Send me a message",
        "Send me a text",
        "Send me a text message",
-       "Please send me a message"
+       "Please send me a message",
+       "Text me"
       ]
      },
      {
@@ -2759,7 +2961,11 @@
        "I'll message you tonight",
        "I'll send you a message tonight",
        "I will send you a message tonight",
-       "I'll send you a text tonight"
+       "I'll send you a text tonight",
+       "I'll text you this evening",
+       "I'll message you this evening",
+       "I'll send you a message this evening",
+       "I'll send you a text message tonight"
       ]
      },
      {
@@ -2770,7 +2976,10 @@
        "Did you get my message?",
        "Did you receive my message?",
        "Did you get my text?",
-       "Have you received my message?"
+       "Have you received my message?",
+       "Did you receive my text?",
+       "Have you gotten my message?",
+       "Have you got my message?"
       ]
      },
      {
@@ -2781,7 +2990,10 @@
        "I sent you a photo",
        "I sent you a picture",
        "I've sent you a photo",
-       "I have sent you a photo"
+       "I have sent you a photo",
+       "I sent a photo to you",
+       "I've sent you a picture",
+       "I have sent you a picture"
       ]
      },
      {
@@ -2792,7 +3004,10 @@
        "Can you take a picture of us?",
        "Can you take a photo of us?",
        "Could you take a picture of us?",
-       "Could you take a photo of us?"
+       "Could you take a photo of us?",
+       "Can you take our picture?",
+       "Can you take our photo?",
+       "Could you take our picture?"
       ]
      },
      {
@@ -2803,7 +3018,9 @@
        "I didn't see your message",
        "I did not see your message",
        "I didn't see your text",
-       "I haven't seen your message"
+       "I haven't seen your message",
+       "I haven't seen your text",
+       "I have not seen your message"
       ]
      }
     ]
@@ -2835,7 +3052,8 @@
        "Here is my number",
        "Here's my number",
        "Here is my phone number",
-       "Here's my phone number"
+       "Here's my phone number",
+       "This is my number"
       ]
      },
      {
@@ -2857,7 +3075,8 @@
        "Can I call you?",
        "Could I call you?",
        "May I call you?",
-       "Can I phone you?"
+       "Can I phone you?",
+       "Can I give you a call?"
       ]
      },
      {
@@ -2876,7 +3095,9 @@
       "it": "Non ti sento",
       "accept": [
        "I can't hear you",
-       "I cannot hear you"
+       "I cannot hear you",
+       "I don't hear you",
+       "I can not hear you"
       ]
      },
      {
@@ -2902,7 +3123,7 @@
     "id": "emozioni-01",
     "title": "Come mi sento",
     "teoria": {
-     "it": "Per dire un'emozione si usa \"I'm\" oppure \"I feel\". \"I'm sad\" dice come sei. \"I feel sad\" dice che cosa senti dentro: il significato è quasi lo stesso. Con \"a little\" diventa più leggera: \"I'm a little nervous\". Per parlare di qualcuno che ti rende fiero o fiera si usa \"of\": \"I'm proud of you\".",
+     "it": "Per dire un'emozione si usa \"I'm\" oppure \"I feel\". \"I'm sad\" dice come stai. \"I feel sad\" dice che cosa senti dentro: il significato è quasi lo stesso. Con \"a little\" l'emozione diventa più leggera: \"I'm a little nervous\". Con «proud», prima della persona si mette «of»: \"I'm proud of you\".",
      "en": "To talk about a feeling, use \"I'm\" or \"I feel\". \"I'm sad\" says how you are. \"I feel sad\" says what you have inside: it means almost the same. With \"a little\" the feeling is not so big: \"I'm a little nervous\". With \"proud\", use \"of\" before the person: \"I'm proud of you\"."
     },
     "items": [
@@ -2914,7 +3135,9 @@
       "accept": [
        "I'm worried",
        "I am worried",
-       "I feel worried"
+       "I feel worried",
+       "I'm concerned",
+       "I am concerned"
       ]
      },
      {
@@ -2927,7 +3150,9 @@
        "I'm sad today",
        "I am sad today",
        "I'm feeling sad today",
-       "I am feeling sad today"
+       "I am feeling sad today",
+       "Today I'm sad",
+       "Today I am sad"
       ]
      },
      {
@@ -2940,7 +3165,8 @@
        "I'm lonely",
        "I am lonely",
        "I'm feeling lonely",
-       "I feel alone"
+       "I feel alone",
+       "I am feeling lonely"
       ]
      },
      {
@@ -2952,7 +3178,9 @@
        "I am scared",
        "I'm afraid",
        "I am afraid",
-       "I feel scared"
+       "I feel scared",
+       "I'm frightened",
+       "I am frightened"
       ]
      },
      {
@@ -2978,7 +3206,10 @@
        "I'm a bit nervous",
        "I am a bit nervous",
        "I feel a little nervous",
-       "I feel a bit nervous"
+       "I feel a bit nervous",
+       "I'm a little anxious",
+       "I'm a bit anxious",
+       "I'm a little agitated"
       ]
      },
      {
@@ -2992,7 +3223,9 @@
        "I feel so relieved",
        "I'm really relieved",
        "I am really relieved",
-       "I feel really relieved"
+       "I feel really relieved",
+       "I'm very relieved",
+       "I am very relieved"
       ]
      },
      {
@@ -3011,8 +3244,8 @@
     "id": "emozioni-02",
     "title": "Che cosa c'è?",
     "teoria": {
-     "it": "Se vedi che qualcosa non va, chiedi \"What's wrong?\". \"How do you feel?\" chiede come sta la persona adesso. Per le domande si mette \"Are you\" o \"Do you\" all'inizio: \"Are you scared?\", \"Do you feel lonely?\". \"Worried about\" vuol dire in pensiero per qualcosa: \"Are you worried about something?\". Poi puoi offrire ascolto: \"Do you want to talk about it?\".",
-     "en": "When you see that something is not good, ask \"What's wrong?\". \"How do you feel?\" asks about now. Questions start with \"Are you\" or \"Do you\": \"Are you scared?\", \"Do you feel lonely?\". Use \"worried about\" for the thing on your mind: \"Are you worried about something?\". Then you can ask: \"Do you want to talk about it?\"."
+     "it": "Se vedi che qualcosa non va, chiedi \"What's wrong?\". \"How do you feel?\" chiede come sta la persona adesso. Quando la risposta è sì o no, la domanda comincia spesso con \"Are you\" o \"Do you\": \"Are you scared?\", \"Do you feel lonely?\". \"Worried about\" vuol dire in pensiero per qualcosa: \"Are you worried about something?\". Poi puoi offrire ascolto: \"Do you want to talk about it?\".",
+     "en": "When you see that something is not good, ask \"What's wrong?\". \"How do you feel?\" asks about now. Yes or no questions often start with \"Are you\" or \"Do you\": \"Are you scared?\", \"Do you feel lonely?\". Use \"worried about\" for the thing on your mind: \"Are you worried about something?\". Then you can ask: \"Do you want to talk about it?\"."
     },
     "items": [
      {
@@ -3023,7 +3256,8 @@
        "What's wrong?",
        "What is wrong?",
        "What's the matter?",
-       "What is the matter?"
+       "What is the matter?",
+       "What's the problem?"
       ]
      },
      {
@@ -3034,7 +3268,11 @@
        "Are you worried about something?",
        "Are you worried about anything?",
        "Is something worrying you?",
-       "Is anything worrying you?"
+       "Is anything worrying you?",
+       "Is there something worrying you?",
+       "Is there anything worrying you?",
+       "Is there something you're worried about?",
+       "Is something bothering you?"
       ]
      },
      {
@@ -3083,7 +3321,8 @@
       "it": "Ti va di parlarne?",
       "accept": [
        "Do you want to talk about it?",
-       "Would you like to talk about it?"
+       "Would you like to talk about it?",
+       "Do you feel like talking about it?"
       ]
      },
      {
@@ -3094,7 +3333,9 @@
        "Do you feel a little better?",
        "Are you feeling a little better?",
        "Do you feel a bit better?",
-       "Are you feeling a bit better?"
+       "Are you feeling a bit better?",
+       "Do you feel a little bit better?",
+       "Are you feeling a little bit better?"
       ]
      }
     ]
@@ -3134,7 +3375,10 @@
       "accept": [
        "Take your time",
        "There's no rush",
-       "There is no rush"
+       "There is no rush",
+       "No rush",
+       "No hurry",
+       "There's no hurry"
       ]
      },
      {
@@ -3148,7 +3392,12 @@
        "It is OK to cry",
        "It's all right to cry",
        "It is all right to cry",
-       "It's alright to cry"
+       "It's alright to cry",
+       "If you want to cry, it's okay",
+       "If you want to cry, it's OK",
+       "If you want to cry, that's okay",
+       "It's okay if you want to cry",
+       "It's OK if you want to cry"
       ]
      },
      {
@@ -3179,7 +3428,8 @@
       "it": "Respira piano insieme a me",
       "accept": [
        "Breathe slowly with me",
-       "Breathe with me slowly"
+       "Breathe with me slowly",
+       "Breathe slowly together with me"
       ]
      },
      {

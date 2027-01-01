@@ -12,14 +12,14 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 
 - [ ] Punto di partenza: chi sa già un po' d'inglese non deve rifare l'alfabeto.
 - [ ] Argomenti aperti prima: oggi si sbloccano solo dopo il livello 6.
-- [ ] Teoria nei 7 argomenti iniziali (casa, cibo, famiglia, tempo, salute, lavoro, tempo libero), che non ce l'hanno.
-- [ ] Rilettura di tutte le lezioni con occhi nuovi: errori, frasi innaturali, risposte giuste non accettate.
+- [x] Teoria nei 7 argomenti iniziali (1/1).
+- [ ] Rilettura di tutte le lezioni con occhi nuovi. Fatti livelli 1–6 e tutti i 16 argomenti online (1/1); mancano i livelli 7–12.
 - [ ] Pagina della privacy con un indirizzo pubblico proprio, in italiano e in inglese, e come cancellare i dati.
 - [ ] Prova automatica nel browser del percorso principale, a ogni pull request.
 
 ## Argomenti nuovi
 
-- [ ] I 6 già in coda: Il corpo, Dal medico, Croce Rossa, Gli animali, Orari e appuntamenti, Le feste.
+- [ ] I 6 già in coda. Online: animali, orari, feste. In rilettura: corpo, medico, «Chiedere e dare aiuto» (il nome Croce Rossa non si usa in un'app pubblica: farebbe pensare a un legame).
 - [ ] Argomenti di interesse generale: al ristorante, in aeroporto, in albergo, in banca e in posta, scuola e studio, sport, cucinare, tecnologia, il meteo e la natura, conoscersi, colloquio di lavoro, affittare casa.
 - [ ] I 6 livelli in coda.
 
