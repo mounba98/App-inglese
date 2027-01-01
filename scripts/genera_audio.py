@@ -3,6 +3,9 @@
 e, per ogni lezione con «teoria», audio/<idLezione>-teoria.mp3 (testo inglese).
 
 Uso: genera_audio.py OUT_DIR VOICE_ONNX [--cache DIR]
+audio/index.json: id → «<id>.mp3?v=<impronta>&b=<byte>». L'impronta è quella della cache
+(testo, voce, generatore, codifica): un testo cambiato ha un indirizzo nuovo, gli altri restano
+validi sui telefoni che li hanno salvati. L'app fa «audio/» + valore (la query è ignorata dal sito).
 Con --cache i file già generati (stesso testo, voce, generatore e codifica) si copiano
 invece di risintetizzarli; alla fine si eliminano dalla cache quelli non più usati.
 Un item che fallisce è saltato; esce con codice != 0 solo se non si genera nessun file.
@@ -65,11 +68,11 @@ def genera(items, synth, out_dir, cache_dir=None, voce="", conteggi=None):
     for iid, en in items:
         try:
             testo, mp3 = testo_da_leggere(en), out_dir / f"{iid}.mp3"
+            chiave = chiave_cache(voce, testo)
             if not cache_dir:
                 synth(iid, testo, mp3)
                 generated += 1
             else:
-                chiave = chiave_cache(voce, testo)
                 salvato = cache_dir / f"{chiave}.mp3"
                 usati.add(salvato.name)
                 nuovo = not (salvato.is_file() and salvato.stat().st_size > 0)
@@ -86,7 +89,7 @@ def genera(items, synth, out_dir, cache_dir=None, voce="", conteggi=None):
                 shutil.copyfile(salvato, mp3)
                 generated += nuovo
                 reused += not nuovo
-            index[iid] = f"{iid}.mp3"
+            index[iid] = f"{iid}.mp3?v={chiave[:16]}&b={mp3.stat().st_size}"
         except Exception as e:  # noqa: BLE001
             failed.append(iid)
             print(f"ATTENZIONE: {iid} saltato ({e}); l'app userà la voce del telefono", file=sys.stderr)

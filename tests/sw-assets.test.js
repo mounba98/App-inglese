@@ -96,8 +96,8 @@ test('sw.js: senza rete la navigazione a privacy.html risponde con privacy.html 
   }
 });
 
-test('sw.js: un aggiornamento non lascia audio vecchio (cache per versione, audio senza cache HTTP)', () => {
-  // I file audio stanno nella cache con il numero di versione, eliminata all'attivazione successiva.
-  assert.match(sw, /keys\.filter\(\(k\) => k !== CACHE\)\.map\(\(k\) => caches\.delete\(k\)\)/);
-  assert.match(sw, /new Request\(url\.href, \{ cache: 'no-cache' \}\)/);
+test('sw.js: gli audio hanno una cache loro, che gli aggiornamenti non cancellano', () => {
+  assert.match(sw, /const CACHE_AUDIO = 'inglese-audio-v1';/);
+  assert.match(sw, /k !== CACHE && k !== CACHE_AUDIO/);
+  assert.match(sw, /cache: 'no-cache'/);
 });
