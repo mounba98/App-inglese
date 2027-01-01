@@ -217,9 +217,15 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Livello: Mi piace fare, voglio fare (-ing oppure to) (fatto 2027-01-01)
 - [x] Livello: Accendi, spegni, togliti (turn on, turn off, take off) (fatto 2027-01-01)
 - [x] Livello: Se fossi in te (frasi con if e would) (fatto 2027-01-01)
-- [ ] Livello: Avrei dovuto (should have)
-- [ ] Livello: Anche se, perciò, mentre (although, so, while)
-- [ ] Livello: Non è vero? (le domande in fondo: isn't it?)
+- [x] Livello: Avrei dovuto (should have) (fatto 2027-01-01)
+- [x] Livello: Anche se, perciò, mentre (although, so, while) (fatto 2027-01-01)
+- [x] Livello: Non è vero? (le domande in fondo: isn't it?) (fatto 2027-01-01)
+- [ ] Livello: Prima vivevo a Roma (used to)
+- [ ] Livello: Sono abituata, mi sto abituando (be used to, get used to)
+- [ ] Livello: Qualcuno, niente, dappertutto (someone, nothing, everywhere)
+- [ ] Livello: Né l'uno né l'altro (both, either, neither)
+- [ ] Livello: Lasciami andare, fammi vedere (let, make)
+- [ ] Livello: Finché, appena, prima di (until, as soon as, before)
 
 ### Argomenti
 
@@ -278,10 +284,18 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: Gli oggetti smarriti (fatto 2027-01-01)
 - [x] Argomento: Raccontare una storia (fatto 2027-01-01)
 - [x] Argomento: Fare un complimento (fatto 2027-01-01)
-- [ ] Argomento: Lamentarsi con gentilezza
-- [ ] Argomento: Le faccende di casa
-- [ ] Argomento: Gli strumenti e la musica
-- [ ] Argomento: Il compleanno di un amico
+- [x] Argomento: Lamentarsi con gentilezza (fatto 2027-01-01)
+- [x] Argomento: Le faccende di casa (fatto 2027-01-01)
+- [x] Argomento: Gli strumenti e la musica (fatto 2027-01-01)
+- [x] Argomento: Il compleanno di un amico (fatto 2027-01-01)
+- [ ] Argomento: In biblioteca
+- [ ] Argomento: In fila e agli sportelli
+- [ ] Argomento: Il condominio e gli ascensori
+- [ ] Argomento: Gli animali in viaggio
+- [ ] Argomento: Prendere un appuntamento
+- [ ] Argomento: Fare domande su una città
+- [ ] Argomento: Mangiare sano
+- [ ] Argomento: Risparmiare energia in casa
 
 ## Procedura per la sessione automatica
 

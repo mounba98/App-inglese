@@ -23054,5 +23054,1772 @@
     ]
    }
   ]
+ },
+ {
+  "id": "lamentele",
+  "title": "Lamentarsi con gentilezza",
+  "gruppo": "servizi",
+  "lessons": [
+   {
+    "id": "lamentele-01",
+    "title": "Dire che c'è un problema",
+    "teoria": {
+     "it": "Prima di lamentarsi, in inglese si addolcisce la frase. \"I'm sorry to bother you\" vuol dire «Scusi il disturbo». \"I'm afraid there's a problem\" presenta una brutta notizia con gentilezza: qui \"I'm afraid\" non parla di paura. Con \"I think\" l'osservazione suona meno dura: \"I think there's been a misunderstanding\".",
+     "en": "Soften a complaint before you make it. \"I'm sorry to bother you\" is a polite way to start. \"I'm afraid there's a problem\" gives bad news gently: here \"I'm afraid\" is not about fear. \"I think\" makes it sound less strong: \"I think there's been a misunderstanding\"."
+    },
+    "items": [
+     {
+      "id": "lamentele-01-bother",
+      "en": "I'm sorry to bother you",
+      "it": "Mi scusi se La disturbo",
+      "accept": [
+       "I'm sorry to bother you",
+       "Sorry to bother you",
+       "I am sorry for bothering you",
+       "Sorry for bothering you",
+       "I'm sorry to disturb you",
+       "Sorry to disturb you",
+       "Sorry for disturbing you",
+       "Excuse me for bothering you",
+       "Excuse me for disturbing you",
+       "Forgive me for bothering you",
+       "I'm sorry for disturbing you",
+       "Sorry if I'm disturbing you",
+       "Sorry to trouble you",
+       "Excuse me if I'm bothering you"
+      ]
+     },
+     {
+      "id": "lamentele-01-problem",
+      "en": "I'm afraid there's a problem",
+      "it": "Purtroppo c'è un problema",
+      "accept": [
+       "I'm afraid there's a problem",
+       "Unfortunately there's a problem",
+       "There's a problem, unfortunately",
+       "I'm afraid there is an issue",
+       "Unfortunately there's an issue",
+       "I'm sorry, but there's a problem",
+       "I'm afraid we have a problem",
+       "Unfortunately we have a problem"
+      ]
+     },
+     {
+      "id": "lamentele-01-misunderstanding",
+      "en": "I think there's been a misunderstanding",
+      "it": "Credo che ci sia stato un malinteso",
+      "accept": [
+       "I think there's been a misunderstanding",
+       "I think there was a misunderstanding",
+       "I believe there's been a misunderstanding",
+       "I believe there was a misunderstanding",
+       "I think there has been some misunderstanding",
+       "I think there was some misunderstanding",
+       "I think we've had a misunderstanding",
+       "I think there's been a mix-up",
+       "I think there was a mix-up"
+      ]
+     },
+     {
+      "id": "lamentele-01-lukewarm",
+      "en": "This soup is lukewarm",
+      "it": "Questa zuppa è tiepida",
+      "accept": [
+       "This soup is lukewarm",
+       "This soup is tepid",
+       "The soup is lukewarm",
+       "This soup is only lukewarm",
+       "This soup is barely warm"
+      ]
+     },
+     {
+      "id": "lamentele-01-waiting",
+      "en": "I've been waiting for over half an hour",
+      "it": "Aspetto da più di mezz'ora",
+      "accept": [
+       "I've been waiting for over half an hour",
+       "I've been waiting for more than half an hour",
+       "I've been waiting over half an hour",
+       "I've been waiting more than half an hour",
+       "I have been waiting for more than thirty minutes",
+       "I've been waiting for over thirty minutes",
+       "I've been waiting over thirty minutes",
+       "I've been waiting more than thirty minutes",
+       "I've been waiting for over a half hour",
+       "I've been waiting for more than a half hour"
+      ]
+     },
+     {
+      "id": "lamentele-01-charged",
+      "en": "I was charged twice",
+      "it": "Mi hanno fatto pagare due volte",
+      "accept": [
+       "I was charged twice",
+       "I've been charged twice",
+       "They charged me twice",
+       "They've charged me twice",
+       "I got charged twice",
+       "They made me pay twice",
+       "I've been charged two times",
+       "They made me pay two times"
+      ]
+     },
+     {
+      "id": "lamentele-01-agreed",
+      "en": "This isn't what we agreed on",
+      "it": "Non è quello che avevamo concordato",
+      "accept": [
+       "This isn't what we agreed on",
+       "This is not what we agreed",
+       "That isn't what we agreed on",
+       "That's not what we agreed",
+       "It's not what we agreed on",
+       "It isn't what we agreed",
+       "This isn't what we had agreed on",
+       "This isn't what we had agreed",
+       "That's not what we had agreed on",
+       "This isn't what we agreed upon",
+       "It's not what we agreed upon",
+       "That's not what we had agreed",
+       "This isn't what we agreed to",
+       "That's not what we agreed to"
+      ]
+     },
+     {
+      "id": "lamentele-01-glass",
+      "en": "This glass isn't very clean",
+      "it": "Questo bicchiere non è molto pulito",
+      "accept": [
+       "This glass isn't very clean",
+       "This glass isn't really clean",
+       "This glass isn't too clean"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "lamentele-02",
+    "title": "Chiedere una soluzione",
+    "teoria": {
+     "it": "Per chiedere qualcosa con gentilezza si comincia con \"Could you\": \"Could you check it, please?\". \"I'd like\" è più morbido di «voglio»: \"I'd like my money back\". Per capire che cosa si può fare, prova \"Is there anything you can do?\".",
+     "en": "Use \"Could you\" to ask politely: \"Could you check it, please?\". \"I'd like\" is softer than \"I want\": \"I'd like my money back\". To find a way out, try \"Is there anything you can do?\"."
+    },
+    "items": [
+     {
+      "id": "lamentele-02-check",
+      "en": "Could you check, please?",
+      "it": "Potrebbe controllare, per favore?",
+      "accept": [
+       "Could you check, please?",
+       "Could you check it?",
+       "Can you check?",
+       "Can you check it?",
+       "Would you check?",
+       "Would you check it?",
+       "Could you have a look?",
+       "Could you take a look?",
+       "Could you check that?",
+       "Can you check that?",
+       "Could you check this?",
+       "Would you mind checking?",
+       "Could you check?"
+      ]
+     },
+     {
+      "id": "lamentele-02-anything",
+      "en": "Is there anything you can do?",
+      "it": "C'è qualcosa che può fare?",
+      "accept": [
+       "Is there anything you can do?",
+       "Is there something you can do?",
+       "Is there anything you could do?",
+       "Is there something you could do?",
+       "Can you do anything?",
+       "Can you do something?",
+       "Could you do anything?",
+       "Could you do something?",
+       "Is there anything that you can do?",
+       "Is there anything you can do about it?",
+       "Is there anything that you could do?"
+      ]
+     },
+     {
+      "id": "lamentele-02-replace",
+      "en": "Could you replace it?",
+      "it": "Potrebbe sostituirmelo? (un oggetto)",
+      "accept": [
+       "Could you replace it?",
+       "Can you replace it?",
+       "Could you replace it for me?",
+       "Can you replace it for me?",
+       "Would you replace it?",
+       "Could you exchange it?",
+       "Can you exchange it?",
+       "Could you exchange it for me?",
+       "Could you give me a replacement?",
+       "Could I get a replacement?",
+       "Can I get a replacement?"
+      ]
+     },
+     {
+      "id": "lamentele-02-money-back",
+      "en": "I'd like my money back",
+      "it": "Vorrei i miei soldi indietro",
+      "accept": [
+       "I'd like my money back",
+       "I would like to get my money back",
+       "I'd like to have my money back",
+       "I'd like a refund",
+       "I would like to get a refund",
+       "I'd like to be refunded",
+       "I would like my money refunded",
+       "I'd like to have a refund"
+      ]
+     },
+     {
+      "id": "lamentele-02-discount",
+      "en": "Could you give me a discount?",
+      "it": "Potrebbe farmi uno sconto?",
+      "accept": [
+       "Could you give me a discount?",
+       "Can you give me a discount?",
+       "Would you give me a discount?",
+       "Could you offer me a discount?",
+       "Can you offer me a discount?",
+       "Could I get a discount?",
+       "Can I get a discount?",
+       "Could I have a discount?",
+       "Can I have a discount?"
+      ]
+     },
+     {
+      "id": "lamentele-02-about-it",
+      "en": "What can we do about it?",
+      "it": "Che cosa possiamo fare per risolvere la cosa?",
+      "accept": [
+       "What can we do about it?",
+       "What can we do to fix it?",
+       "What can we do to solve it?",
+       "What can we do to sort it out?",
+       "What can we do to resolve it?",
+       "What can we do about this?",
+       "What can we do to fix this?",
+       "What can we do to solve this?",
+       "What can we do to solve the problem?",
+       "What can we do to fix the problem?",
+       "What can we do to resolve this?",
+       "What can we do to sort this out?",
+       "What can we do to solve the issue?",
+       "How can we fix this?",
+       "How can we solve this?",
+       "How can we solve the problem?"
+      ]
+     },
+     {
+      "id": "lamentele-02-someone",
+      "en": "Could you send someone to take a look?",
+      "it": "Potrebbe mandare qualcuno a dare un'occhiata?",
+      "accept": [
+       "Could you send someone to take a look?",
+       "Can you send someone to take a look?",
+       "Could you send somebody to take a look?",
+       "Could you send someone to have a look?",
+       "Can you send someone to have a look?",
+       "Could you send someone to check?",
+       "Can you send someone to check?",
+       "Could you send someone to check it?",
+       "Would you send someone to take a look?",
+       "Could you send someone over to take a look?",
+       "Could you send someone to look at it?",
+       "Can you send somebody to have a look?",
+       "Could you send somebody to check it out?",
+       "Could you send somebody to have a look?",
+       "Can you send someone to have a look at it?"
+      ]
+     },
+     {
+      "id": "lamentele-02-off-bill",
+      "en": "Can you take it off the bill, please?",
+      "it": "Può toglierlo dal conto, per favore?",
+      "accept": [
+       "Can you take it off the bill, please?",
+       "Could you take it off the bill?",
+       "Can you take it off the bill?",
+       "Can you remove it from the bill?",
+       "Could you remove it from the bill?",
+       "Can you take it off the check?",
+       "Could you take it off the check?",
+       "Can you remove it from the check?",
+       "Could you remove it from the check?",
+       "Can you take that off the bill?",
+       "Can you take that off the check?",
+       "Can you take this off the bill?",
+       "Can you take it off my bill?",
+       "Can you take it off my check?",
+       "Can you take this off my check?",
+       "Could you take it off my bill?",
+       "Could you take it off my check?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "lamentele-03",
+    "title": "Chiudere bene e ringraziare",
+    "teoria": {
+     "it": "Un reclamo si chiude meglio con un grazie. \"Thank you for\" è seguito da una cosa o da una parola che finisce in \"-ing\": \"Thank you for your patience\", \"Thanks for fixing it\". \"It's not your fault\" ricorda che chi risponde spesso non ha colpa. \"These things happen\" è un modo gentile per dire che può capitare.",
+     "en": "End a complaint with thanks. After \"Thank you for\", use a thing or a word ending in \"-ing\": \"Thank you for your patience\", \"Thanks for fixing it\". \"It's not your fault\" shows that you are not angry with the person. \"These things happen\" is a kind way to say it is OK."
+    },
+    "items": [
+     {
+      "id": "lamentele-03-fault",
+      "en": "I know it's not your fault",
+      "it": "So che non è colpa Sua",
+      "accept": [
+       "I know it's not your fault",
+       "I know this isn't your fault",
+       "I know that it isn't your fault",
+       "I know you're not to blame",
+       "I know that you are not to blame"
+      ]
+     },
+     {
+      "id": "lamentele-03-patience",
+      "en": "Thank you for your patience",
+      "it": "Grazie per la pazienza",
+      "accept": [
+       "Thank you for your patience",
+       "Thanks for your patience",
+       "Thank you for being patient",
+       "Thanks for being patient",
+       "Thank you for being so patient",
+       "Thanks for being so patient"
+      ]
+     },
+     {
+      "id": "lamentele-03-appreciate",
+      "en": "I really appreciate your help",
+      "it": "Apprezzo davvero il Suo aiuto",
+      "accept": [
+       "I really appreciate your help",
+       "I truly appreciate your help",
+       "I really do appreciate your help",
+       "I do appreciate your help",
+       "I really appreciate the help",
+       "I'm really grateful for your help",
+       "I'm truly grateful for your help",
+       "I really appreciate your assistance",
+       "I appreciate your help very much"
+      ]
+     },
+     {
+      "id": "lamentele-03-sorting",
+      "en": "Thanks for sorting it out so quickly",
+      "it": "Grazie per aver risolto così in fretta",
+      "accept": [
+       "Thanks for sorting it out so quickly",
+       "Thank you for sorting it out so quickly",
+       "Thanks for fixing it so quickly",
+       "Thank you for fixing it so quickly",
+       "Thanks for solving it so quickly",
+       "Thank you for solving it so quickly",
+       "Thanks for taking care of it so quickly",
+       "Thank you for taking care of it so quickly",
+       "Thanks for resolving it so quickly",
+       "Thank you for resolving it so quickly",
+       "Thanks for fixing it so fast",
+       "Thanks for solving the problem so quickly",
+       "Thank you for fixing the problem so quickly",
+       "Thanks for sorting it out so fast",
+       "Thank you for fixing it so fast"
+      ]
+     },
+     {
+      "id": "lamentele-03-great",
+      "en": "That would be great",
+      "it": "Sarebbe fantastico",
+      "accept": [
+       "That would be great",
+       "That'd be great",
+       "That would be fantastic",
+       "That would be wonderful",
+       "That would be awesome",
+       "It would be great",
+       "It would be fantastic",
+       "That would be perfect",
+       "That would be lovely",
+       "It would be wonderful",
+       "That would be brilliant",
+       "That'd be amazing"
+      ]
+     },
+     {
+      "id": "lamentele-03-happen",
+      "en": "Don't worry, these things happen",
+      "it": "Non si preoccupi, sono cose che capitano",
+      "accept": [
+       "Don't worry, these things happen",
+       "No worries, these things happen",
+       "Don't worry, those things happen",
+       "Don't worry, it happens",
+       "No worries, it happens",
+       "Don't worry, things like this happen",
+       "Don't worry, these things can happen",
+       "Don't worry, that happens",
+       "No problem, these things happen",
+       "No worries, that happens",
+       "Don't worry, things happen",
+       "Don't worry, it can happen"
+      ]
+     },
+     {
+      "id": "lamentele-03-insist",
+      "en": "I'm sorry to insist",
+      "it": "Mi dispiace insistere",
+      "accept": [
+       "I'm sorry to insist",
+       "Sorry to insist",
+       "I'm sorry for insisting",
+       "Sorry for insisting",
+       "Sorry to keep insisting",
+       "I'm sorry to keep insisting",
+       "I'm sorry to be so insistent",
+       "Sorry for being so insistent",
+       "I'm sorry for being so insistent",
+       "I hate to insist",
+       "I'm sorry to be insistent"
+      ]
+     },
+     {
+      "id": "lamentele-03-solves",
+      "en": "That solves the problem",
+      "it": "Così il problema è risolto",
+      "accept": [
+       "That solves the problem",
+       "That solves my problem",
+       "This solves the problem",
+       "That way the problem is solved",
+       "So the problem is solved",
+       "Now the problem is solved",
+       "That fixes the problem",
+       "This fixes the problem",
+       "That takes care of the problem",
+       "Then the problem is solved",
+       "This way the problem is solved",
+       "That solves the issue",
+       "So the problem is fixed"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "faccende",
+  "title": "Le faccende di casa",
+  "gruppo": "casa",
+  "lessons": [
+   {
+    "id": "faccende-01",
+    "title": "Pulire le stanze",
+    "teoria": {
+     "it": "Per dire che una faccenda va fatta si usa \"I need to\" o \"I have to\": \"I need to vacuum the living room\". In inglese spesso una parola sola è tutta l'azione: \"to vacuum\" è passare l'aspirapolvere, \"to sweep\" è spazzare, \"to mop\" è lavare per terra, \"to dust\" è spolverare. Per rimettere in ordine si dice \"tidy up\" oppure \"clean up\".",
+     "en": "Use \"I need to\" or \"I have to\" for jobs at home: \"I need to vacuum the living room\". One word can be the whole job: \"vacuum\", \"sweep\", \"mop\", \"dust\". To put things back in order, say \"tidy up\" or \"clean up\"."
+    },
+    "items": [
+     {
+      "id": "faccende-01-vacuum",
+      "en": "I need to vacuum the living room",
+      "it": "Devo passare l'aspirapolvere in soggiorno",
+      "accept": [
+       "I need to vacuum the living room",
+       "I have to vacuum the living room",
+       "I've got to vacuum the living room",
+       "I must vacuum the living room",
+       "I need to hoover the living room",
+       "I have to hoover the living room",
+       "I need to vacuum in the living room",
+       "I have to vacuum in the living room",
+       "I need to vacuum the lounge",
+       "I need to vacuum the sitting room"
+      ]
+     },
+     {
+      "id": "faccende-01-sweep",
+      "en": "I'm going to sweep the floor now",
+      "it": "Adesso spazzo il pavimento",
+      "accept": [
+       "I'm going to sweep the floor now",
+       "I'll sweep the floor now",
+       "I'm sweeping the floor now",
+       "I'll sweep the floor right now",
+       "I'm going to sweep the floor right now"
+      ]
+     },
+     {
+      "id": "faccende-01-mop",
+      "en": "Can you mop the kitchen floor?",
+      "it": "Puoi lavare il pavimento della cucina?",
+      "accept": [
+       "Can you mop the kitchen floor?",
+       "Could you mop the kitchen floor?",
+       "Will you mop the kitchen floor?",
+       "Can you mop the floor in the kitchen?",
+       "Could you mop the floor in the kitchen?",
+       "Can you wash the kitchen floor?",
+       "Could you wash the kitchen floor?",
+       "Will you wash the kitchen floor?",
+       "Can you mop the kitchen?",
+       "Could you mop the kitchen?",
+       "Can you wash the floor in the kitchen?",
+       "Can you mop the floor of the kitchen?",
+       "Can you wash the floor of the kitchen?"
+      ]
+     },
+     {
+      "id": "faccende-01-dust",
+      "en": "I have to dust the shelves",
+      "it": "Devo spolverare le mensole",
+      "accept": [
+       "I have to dust the shelves",
+       "I need to dust the shelves",
+       "I've got to dust the shelves",
+       "I must dust the shelves",
+       "I have to dust off the shelves",
+       "I need to dust off the shelves"
+      ]
+     },
+     {
+      "id": "faccende-01-tidy",
+      "en": "Let's tidy up before the guests arrive",
+      "it": "Mettiamo in ordine prima che arrivino gli ospiti",
+      "accept": [
+       "Let's tidy up before the guests arrive",
+       "Let's clean up before the guests arrive",
+       "Let's tidy up before the guests get here",
+       "Let's clean up before the guests get here",
+       "Let's tidy up before the guests come",
+       "Let's clean up before the guests come",
+       "Let's tidy things up before the guests arrive",
+       "Let's tidy up before our guests arrive",
+       "Let's straighten up before the guests arrive",
+       "Let's pick up before the guests arrive",
+       "Let's tidy up before our guests get here",
+       "Let's clean up before our guests arrive",
+       "Let's tidy up the house before the guests arrive",
+       "Let's tidy up before the guests are here"
+      ]
+     },
+     {
+      "id": "faccende-01-windows",
+      "en": "The windows need cleaning",
+      "it": "I vetri delle finestre vanno puliti",
+      "accept": [
+       "The windows need cleaning",
+       "The windows need to be cleaned",
+       "The windows need a clean",
+       "The windows need a cleaning",
+       "The windows have to be cleaned",
+       "The windows need washing",
+       "The windows need to be washed",
+       "The windows must be cleaned",
+       "The windows should be cleaned",
+       "The window panes need cleaning",
+       "The window panes need to be cleaned",
+       "We need to clean the windows",
+       "We have to clean the windows"
+      ]
+     },
+     {
+      "id": "faccende-01-still-wet",
+      "en": "Don't walk there, the floor is still wet",
+      "it": "Non camminare lì, il pavimento è ancora bagnato",
+      "accept": [
+       "Don't walk there, the floor is still wet",
+       "Don't walk there, the floor's still wet",
+       "Don't step there, the floor is still wet",
+       "Don't walk on there, the floor is still wet",
+       "Don't walk over there, the floor is still wet",
+       "Don't walk there because the floor is still wet",
+       "Don't step there because the floor is still wet"
+      ]
+     },
+     {
+      "id": "faccende-01-soap",
+      "en": "We're out of dish soap",
+      "it": "È finito il detersivo per i piatti",
+      "accept": [
+       "We're out of dish soap",
+       "We've run out of dish soap",
+       "We ran out of dish soap",
+       "We are out of dishwashing liquid",
+       "We've run out of dishwashing liquid",
+       "The dish soap is finished",
+       "The dish soap is all gone",
+       "There's no dish soap left",
+       "We have no dish soap left",
+       "We've run out of washing-up liquid",
+       "We're out of dish detergent",
+       "We've run out of dish detergent",
+       "The dish soap has run out",
+       "The dish soap ran out",
+       "The dish soap is gone",
+       "There's no more dish soap"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "faccende-02",
+    "title": "Bucato e piatti",
+    "teoria": {
+     "it": "Il bucato è \"the laundry\" e i piatti sono \"the dishes\". \"Hang up\" vuol dire stendere o appendere, \"fold\" piegare, \"iron\" stirare. La parola \"dry\" vale sia «asciutto» sia «asciugare»: \"The towels are dry\", \"I'll dry the dishes\". \"Won't\" può dire che qualcosa proprio non ne vuole sapere: \"This stain won't come out\".",
+     "en": "We say \"the laundry\" for clothes to wash and \"the dishes\" for plates and cups. \"Hang up\", \"fold\" and \"iron\" are common jobs. \"Dry\" can be a description or an action: \"The towels are dry\", \"I'll dry the dishes\". \"Won't\" can mean that something does not work, even if you try: \"This stain won't come out\"."
+    },
+    "items": [
+     {
+      "id": "faccende-02-hang",
+      "en": "Can you hang up the laundry?",
+      "it": "Puoi stendere il bucato?",
+      "accept": [
+       "Can you hang up the laundry?",
+       "Could you hang up the laundry?",
+       "Can you hang the laundry?",
+       "Could you hang the laundry?",
+       "Can you hang out the laundry?",
+       "Could you hang out the laundry?",
+       "Can you hang the laundry out?",
+       "Can you hang the laundry up?",
+       "Will you hang up the laundry?",
+       "Can you hang out the washing?",
+       "Can you hang the clothes out to dry?",
+       "Can you hang the laundry out to dry?",
+       "Can you hang up the washing?",
+       "Can you hang the washing out?",
+       "Could you hang the laundry out to dry?",
+       "Can you hang the laundry up to dry?"
+      ]
+     },
+     {
+      "id": "faccende-02-towels",
+      "en": "The towels aren't dry yet",
+      "it": "Gli asciugamani non sono ancora asciutti",
+      "accept": [
+       "The towels aren't dry yet",
+       "The towels still aren't dry",
+       "The towels are still not dry",
+       "The towels haven't dried yet",
+       "The towels haven't dried",
+       "The towels are not yet dry",
+       "The towels are still wet"
+      ]
+     },
+     {
+      "id": "faccende-02-iron",
+      "en": "I need to iron this shirt",
+      "it": "Devo stirare questa camicia",
+      "accept": [
+       "I need to iron this shirt",
+       "I have to iron this shirt",
+       "I've got to iron this shirt",
+       "I must iron this shirt",
+       "I need to press this shirt",
+       "I have to press this shirt"
+      ]
+     },
+     {
+      "id": "faccende-02-fold",
+      "en": "Can you help me fold the sheets?",
+      "it": "Mi aiuti a piegare le lenzuola?",
+      "accept": [
+       "Can you help me fold the sheets?",
+       "Could you help me fold the sheets?",
+       "Will you help me fold the sheets?",
+       "Can you help me to fold the sheets?",
+       "Could you help me to fold the sheets?",
+       "Will you help me to fold the sheets?",
+       "Would you help me fold the sheets?",
+       "Can you help me fold up the sheets?",
+       "Can you help me with folding the sheets?",
+       "Can you help me fold the bed sheets?"
+      ]
+     },
+     {
+      "id": "faccende-02-dishwasher",
+      "en": "Can you empty the dishwasher?",
+      "it": "Puoi svuotare la lavastoviglie?",
+      "accept": [
+       "Can you empty the dishwasher?",
+       "Could you empty the dishwasher?",
+       "Will you empty the dishwasher?",
+       "Would you empty the dishwasher?",
+       "Can you unload the dishwasher?",
+       "Could you unload the dishwasher?",
+       "Will you unload the dishwasher?"
+      ]
+     },
+     {
+      "id": "faccende-02-dry-dishes",
+      "en": "I'll dry the dishes",
+      "it": "I piatti li asciugo io",
+      "accept": [
+       "I'll dry the dishes",
+       "I will dry the dishes myself",
+       "I'm going to dry the dishes",
+       "Let me dry the dishes",
+       "I'll do the drying",
+       "I'll dry the plates"
+      ]
+     },
+     {
+      "id": "faccende-02-stain",
+      "en": "This stain won't come out",
+      "it": "Questa macchia non va via",
+      "accept": [
+       "This stain won't come out",
+       "This stain won't go away",
+       "This stain doesn't come out",
+       "This stain isn't coming out",
+       "This stain doesn't go away",
+       "This stain isn't going away",
+       "This stain won't come off",
+       "This stain isn't coming off",
+       "This stain won't go",
+       "This stain doesn't come off"
+      ]
+     },
+     {
+      "id": "faccende-02-dryer",
+      "en": "Don't put this sweater in the dryer",
+      "it": "Non mettere questo maglione nell'asciugatrice",
+      "accept": [
+       "Don't put this sweater in the dryer",
+       "Do not put this sweater into the dryer",
+       "Don't put this sweater in the tumble dryer",
+       "Don't put this sweater into the tumble dryer",
+       "Don't put this jumper in the dryer",
+       "Don't put this jumper in the tumble dryer",
+       "Don't put this pullover in the dryer",
+       "Don't put this sweater in the drier"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "faccende-03",
+    "title": "Dividersi i compiti",
+    "teoria": {
+     "it": "Per sapere a chi tocca si chiede \"Whose turn is it?\". \"It's my turn\" vuol dire «Tocca a me». \"We take turns\" vuol dire «facciamo a turno». Per offrirti di fare qualcosa usa \"I'll\": \"I'll take care of it\".",
+     "en": "Ask \"Whose turn is it?\" to know who does the job. \"It's my turn\" means it is me now. \"We take turns\" means first one person, then the other. Use \"I'll\" to offer: \"I'll take care of it\"."
+    },
+    "items": [
+     {
+      "id": "faccende-03-whose",
+      "en": "Whose turn is it to take out the trash?",
+      "it": "A chi tocca portare fuori la spazzatura?",
+      "accept": [
+       "Whose turn is it to take out the trash?",
+       "Whose turn is it to take the trash out?",
+       "Whose turn is it to take out the garbage?",
+       "Whose turn is it to take the garbage out?",
+       "Whose turn is it to take out the rubbish?",
+       "Whose turn is it to take the rubbish out?",
+       "Who has to take out the trash this time?",
+       "Whose turn is it to throw out the trash?",
+       "Who has to take out the trash?",
+       "Who has to take out the garbage?"
+      ]
+     },
+     {
+      "id": "faccende-03-my-turn",
+      "en": "It's my turn to cook today",
+      "it": "Oggi tocca a me cucinare",
+      "accept": [
+       "It's my turn to cook today",
+       "Today is my turn to cook",
+       "It is my turn to do the cooking today"
+      ]
+     },
+     {
+      "id": "faccende-03-care",
+      "en": "I'll take care of it",
+      "it": "Ci penso io",
+      "accept": [
+       "I'll take care of it",
+       "I'll take care of that",
+       "I'll take care of this",
+       "I'll handle it",
+       "I'll handle that",
+       "I'll see to it",
+       "I'll deal with it",
+       "Leave it to me",
+       "Leave that to me",
+       "I'll do it",
+       "I'll sort it out",
+       "I've got it",
+       "I got it",
+       "Let me take care of it"
+      ]
+     },
+     {
+      "id": "faccende-03-hand",
+      "en": "Can you give me a hand making the bed?",
+      "it": "Mi dai una mano a rifare il letto?",
+      "accept": [
+       "Can you give me a hand making the bed?",
+       "Could you give me a hand making the bed?",
+       "Will you give me a hand making the bed?",
+       "Can you give me a hand to make the bed?",
+       "Can you give me a hand with making the bed?",
+       "Can you help me make the bed?",
+       "Could you help me make the bed?",
+       "Will you help me make the bed?",
+       "Can you help me to make the bed?",
+       "Could you help me to make the bed?",
+       "Would you give me a hand making the bed?",
+       "Can you lend me a hand making the bed?",
+       "Will you give me a hand to make the bed?"
+      ]
+     },
+     {
+      "id": "faccende-03-take-turns",
+      "en": "We take turns cooking at home",
+      "it": "A casa nostra cuciniamo a turno",
+      "accept": [
+       "We take turns cooking at home",
+       "At home we take turns cooking",
+       "We take turns to cook at home",
+       "At home we take turns to cook",
+       "At our house we take turns cooking",
+       "In our house we take turns cooking",
+       "At our place we take turns cooking",
+       "We take turns cooking at our house",
+       "At home, we take turns doing the cooking",
+       "We take turns doing the cooking at home",
+       "In our home we take turns cooking",
+       "We take it in turns to cook at home",
+       "At our house we take turns to cook",
+       "In our house we take turns to cook"
+      ]
+     },
+     {
+      "id": "faccende-03-set-table",
+      "en": "Can you set the table?",
+      "it": "Puoi apparecchiare la tavola?",
+      "accept": [
+       "Can you set the table?",
+       "Could you set the table?",
+       "Will you set the table?",
+       "Would you set the table?",
+       "Can you lay the table?",
+       "Could you lay the table?",
+       "Will you lay the table?",
+       "Would you lay the table?"
+      ]
+     },
+     {
+      "id": "faccende-03-no-time",
+      "en": "I haven't had time to clean yet",
+      "it": "Non ho ancora avuto tempo di fare le pulizie",
+      "accept": [
+       "I haven't had time to clean yet",
+       "I still haven't had time to clean",
+       "I haven't had time to clean up yet",
+       "I haven't had the time to clean yet",
+       "I haven't had time to do the cleaning yet",
+       "I still haven't had time to do the cleaning",
+       "I haven't had time to do the housework yet",
+       "I haven't had time to do the chores yet",
+       "I haven't had the chance to clean yet",
+       "I didn't have time to clean yet",
+       "I still haven't had the time to clean",
+       "I haven't yet had time to clean",
+       "I haven't had time to clean the house yet"
+      ]
+     },
+     {
+      "id": "faccende-03-plants",
+      "en": "Did you water the plants?",
+      "it": "Hai dato l'acqua alle piante?",
+      "accept": [
+       "Did you water the plants?",
+       "Have you watered the plants?",
+       "Did you give the plants some water?",
+       "Have you given the plants water?",
+       "Did you give water to the plants?",
+       "Have you given water to the plants?",
+       "Did you give the plants water?",
+       "Have you given the plants some water?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "musica",
+  "title": "Gli strumenti e la musica",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "musica-01",
+    "title": "Imparare uno strumento",
+    "teoria": {
+     "it": "Con gli strumenti, dopo \"play\" di solito si mette \"the\": \"play the piano\", \"play the drums\". Per chiedere se una persona suona si dice \"Do you play an instrument?\". Per una cosa cominciata in passato che continua ancora si usa \"I've been\" con la parola in \"-ing\": \"I've been taking piano lessons for a year\".",
+     "en": "With instruments, we usually say \"the\" after \"play\": \"play the piano\", \"play the drums\". To ask about music, say \"Do you play an instrument?\". For something that started in the past and still goes on, use \"I've been\" and an \"-ing\" word: \"I've been taking piano lessons for a year\"."
+    },
+    "items": [
+     {
+      "id": "musica-01-instrument",
+      "en": "Do you play an instrument?",
+      "it": "Suoni qualche strumento?",
+      "accept": [
+       "Do you play an instrument?",
+       "Do you play any instrument?",
+       "Do you play any instruments?",
+       "Do you play a musical instrument?",
+       "Do you play any musical instruments?",
+       "Do you play any musical instrument?",
+       "Do you play an instrument at all?",
+       "Can you play an instrument?",
+       "Can you play any instrument?",
+       "Can you play any instruments?",
+       "Can you play a musical instrument?"
+      ]
+     },
+     {
+      "id": "musica-01-drums",
+      "en": "My brother plays the drums",
+      "it": "Mio fratello suona la batteria",
+      "accept": [
+       "My brother plays the drums",
+       "My brother plays drums",
+       "My brother is a drummer",
+       "My brother plays the drum kit"
+      ]
+     },
+     {
+      "id": "musica-01-lessons",
+      "en": "I've been taking piano lessons for a year",
+      "it": "Prendo lezioni di pianoforte da un anno",
+      "accept": [
+       "I've been taking piano lessons for a year",
+       "I've been taking piano lessons for one year",
+       "I have been having piano lessons for a year",
+       "I've been having piano lessons for one year",
+       "For a year I've been taking piano lessons",
+       "I've been taking piano lessons for a year now",
+       "I've been taking piano lessons for the past year",
+       "I've been studying piano for a year",
+       "I've been taking lessons on the piano for a year",
+       "I've been taking piano classes for a year",
+       "I've had piano lessons for a year",
+       "I have taken piano lessons for a year"
+      ]
+     },
+     {
+      "id": "musica-01-flute",
+      "en": "My daughter plays the flute very well",
+      "it": "Mia figlia suona molto bene il flauto",
+      "accept": [
+       "My daughter plays the flute very well",
+       "My daughter plays the flute really well",
+       "My daughter plays flute very well",
+       "My daughter plays flute really well",
+       "My daughter is very good at playing the flute",
+       "My daughter is very good at the flute",
+       "My daughter is a very good flute player",
+       "My daughter plays the flute beautifully"
+      ]
+     },
+     {
+      "id": "musica-01-always",
+      "en": "I've always wanted to learn to play the saxophone",
+      "it": "Ho sempre voluto imparare a suonare il sassofono",
+      "accept": [
+       "I've always wanted to learn to play the saxophone",
+       "I've always wanted to learn how to play the saxophone",
+       "I have always wanted to learn to play the sax",
+       "I've always wanted to learn how to play the sax",
+       "I always wanted to learn to play the saxophone",
+       "I always wanted to learn how to play the saxophone",
+       "I've always wanted to learn the saxophone",
+       "I always wanted to learn to play the sax",
+       "I've always wanted to learn to play saxophone"
+      ]
+     },
+     {
+      "id": "musica-01-tune",
+      "en": "This guitar is out of tune",
+      "it": "Questa chitarra è scordata",
+      "accept": [
+       "This guitar is out of tune",
+       "This guitar isn't in tune",
+       "This guitar is not tuned",
+       "This guitar has gone out of tune"
+      ]
+     },
+     {
+      "id": "musica-01-string",
+      "en": "A guitar string broke",
+      "it": "Si è rotta una corda della chitarra",
+      "accept": [
+       "A guitar string broke",
+       "A guitar string has broken",
+       "A string on the guitar broke",
+       "A string on the guitar has broken",
+       "One of the guitar strings broke",
+       "One of the guitar strings has broken",
+       "A string broke on the guitar",
+       "A string has broken on the guitar",
+       "One of the strings on the guitar broke",
+       "A string of the guitar broke",
+       "A string of the guitar has broken",
+       "A string on my guitar broke",
+       "A guitar string snapped",
+       "A string on the guitar snapped"
+      ]
+     },
+     {
+      "id": "musica-01-practice",
+      "en": "I try to practice every day",
+      "it": "Cerco di esercitarmi tutti i giorni",
+      "accept": [
+       "I try to practice every day",
+       "I try to practice each day",
+       "I try and practice every day",
+       "I try practicing every day",
+       "I try to practice daily",
+       "I try to practise every day",
+       "I try to practice every single day",
+       "I'm trying to practice every day"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "musica-02",
+    "title": "Cantare e suonare insieme",
+    "teoria": {
+     "it": "Chi canta in un coro dice \"I sing in a choir\". Le prove sono \"rehearsals\" e provare insieme è \"to rehearse\". Le parole di una canzone sono \"the words\" oppure \"the lyrics\". \"By ear\" vuol dire «a orecchio», cioè senza leggere le note.",
+     "en": "Say \"I sing in a choir\". When a group practices together, they \"rehearse\". The words of a song are also called \"the lyrics\". \"By ear\" means without reading music."
+    },
+    "items": [
+     {
+      "id": "musica-02-choir",
+      "en": "I sing in a choir",
+      "it": "Canto in un coro",
+      "accept": [
+       "I sing in a choir",
+       "I sing in a chorus",
+       "I'm in a choir",
+       "I'm a member of a choir",
+       "I'm part of a choir",
+       "I sing with a choir"
+      ]
+     },
+     {
+      "id": "musica-02-rehearse",
+      "en": "We rehearse on Thursday evenings",
+      "it": "Facciamo le prove il giovedì sera",
+      "accept": [
+       "We rehearse on Thursday evenings",
+       "We rehearse on Thursday nights",
+       "We practice on Thursday evenings",
+       "We practice on Thursday nights",
+       "We rehearse Thursday evenings",
+       "We rehearse Thursday nights",
+       "We have rehearsals on Thursday evenings",
+       "We have rehearsals on Thursday nights",
+       "We have rehearsal on Thursday nights",
+       "We practice Thursday nights",
+       "We rehearse on Thursdays in the evening",
+       "Every Thursday evening we rehearse",
+       "We rehearse on Thursday evening",
+       "We practice Thursday evenings"
+      ]
+     },
+     {
+      "id": "musica-02-read",
+      "en": "Can you read music?",
+      "it": "Sai leggere la musica?",
+      "accept": [
+       "Can you read music?",
+       "Do you know how to read music?",
+       "Are you able to read music?",
+       "Do you read music?",
+       "Can you read sheet music?",
+       "Do you know how to read sheet music?"
+      ]
+     },
+     {
+      "id": "musica-02-ear",
+      "en": "I play by ear",
+      "it": "Suono a orecchio",
+      "accept": [
+       "I play by ear",
+       "I play music by ear"
+      ]
+     },
+     {
+      "id": "musica-02-together",
+      "en": "Let's play something together",
+      "it": "Suoniamo qualcosa insieme",
+      "accept": [
+       "Let's play something together",
+       "Let's play a little something together",
+       "Let's play some music together",
+       "Let's play a song together"
+      ]
+     },
+     {
+      "id": "musica-02-words",
+      "en": "Do you know the words to this song?",
+      "it": "Conosci le parole di questa canzone?",
+      "accept": [
+       "Do you know the words to this song?",
+       "Do you know the words of this song?",
+       "Do you know the lyrics to this song?",
+       "Do you know the lyrics of this song?",
+       "Do you know the words for this song?",
+       "Do you know this song's lyrics?",
+       "Do you know this song's words?"
+      ]
+     },
+     {
+      "id": "musica-02-singing",
+      "en": "I always sing out of tune",
+      "it": "Canto sempre fuori tono",
+      "accept": [
+       "I always sing out of tune",
+       "I always sing off key",
+       "I'm always out of tune when I sing",
+       "I always sing off pitch",
+       "I'm always off key when I sing",
+       "I'm always singing out of tune"
+      ]
+     },
+     {
+      "id": "musica-02-beginning",
+      "en": "Let's start again from the beginning",
+      "it": "Ricominciamo dall'inizio",
+      "accept": [
+       "Let's start again from the beginning",
+       "Let's start over from the beginning",
+       "Let's start from the beginning again",
+       "Let's start over",
+       "Let's begin again from the beginning",
+       "Let's begin again",
+       "Let's start again from the top",
+       "Let's take it from the top",
+       "Let's restart from the beginning",
+       "Let's go back to the beginning",
+       "Let's start from the top again",
+       "Let's do it again from the beginning"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "musica-03",
+    "title": "Suonare in pubblico",
+    "teoria": {
+     "it": "Per un impegno già deciso si usa la forma in \"-ing\": \"We're giving a concert on Saturday\". \"Are you coming to hear us?\" è un invito semplice. Dopo un'esibizione si parla di quello che è successo: \"I made a mistake\", \"Everybody clapped\".",
+     "en": "For a fixed plan, use the \"-ing\" form: \"We're giving a concert on Saturday\". \"Are you coming to hear us?\" is a simple way to invite someone. After a show, you talk about what happened: \"I made a mistake\", \"Everybody clapped\"."
+    },
+    "items": [
+     {
+      "id": "musica-03-concert",
+      "en": "We're giving a concert on Saturday",
+      "it": "Sabato facciamo un concerto",
+      "accept": [
+       "We're giving a concert on Saturday",
+       "We're doing a concert on Saturday",
+       "We're playing a concert on Saturday",
+       "We're putting on a concert on Saturday",
+       "We're having a concert on Saturday",
+       "We've got a concert on Saturday",
+       "We're going to give a concert on Saturday",
+       "We're going to do a concert on Saturday",
+       "We're performing in a concert on Saturday",
+       "We're going to have a concert on Saturday",
+       "We'll give a concert on Saturday",
+       "We'll be giving a concert on Saturday",
+       "We're holding a concert on Saturday",
+       "We have a concert on Saturday"
+      ]
+     },
+     {
+      "id": "musica-03-nervous",
+      "en": "I'm a little nervous about tonight",
+      "it_m": "Sono un po' agitato per stasera",
+      "it": "Sono un po' agitata per stasera",
+      "accept": [
+       "I'm a little nervous about tonight",
+       "I'm a bit nervous about tonight",
+       "I'm kind of nervous about tonight",
+       "I'm a little bit nervous about tonight",
+       "I'm slightly nervous about tonight",
+       "I'm a little anxious about tonight",
+       "I'm a bit anxious about tonight",
+       "I feel a little nervous about tonight",
+       "I feel a bit nervous about tonight",
+       "I'm a little nervous for tonight",
+       "I'm a bit nervous for tonight",
+       "I'm a bit anxious for tonight",
+       "I'm a little nervous about this evening",
+       "I'm a bit nervous about this evening",
+       "I'm a little anxious about this evening",
+       "I'm kind of nervous for tonight"
+      ]
+     },
+     {
+      "id": "musica-03-hear",
+      "en": "Are you coming to hear us?",
+      "it": "Vieni a sentirci?",
+      "accept": [
+       "Are you coming to hear us?",
+       "Are you coming to listen to us?",
+       "Will you come to hear us?",
+       "Will you come and hear us?",
+       "Will you come to listen to us?",
+       "Will you come and listen to us?",
+       "Are you going to come and hear us?",
+       "Are you going to come to hear us?",
+       "Are you coming to hear us play?",
+       "Will you come to hear us play?",
+       "Are you coming to listen to us play?",
+       "Do you want to come and hear us?",
+       "Would you like to come and hear us?",
+       "Will you come hear us?"
+      ]
+     },
+     {
+      "id": "musica-03-bring",
+      "en": "Don't forget to bring your instrument",
+      "it": "Non dimenticare di portare il tuo strumento",
+      "accept": [
+       "Don't forget to bring your instrument",
+       "Do not forget to take your instrument",
+       "Remember to bring your instrument",
+       "Don't forget to bring your instrument with you",
+       "Don't forget your instrument",
+       "Don't forget to take your instrument with you",
+       "Remember to take your instrument"
+      ]
+     },
+     {
+      "id": "musica-03-mistake",
+      "en": "I made a mistake in the middle of the piece",
+      "it": "Ho fatto un errore a metà del brano",
+      "accept": [
+       "I made a mistake in the middle of the piece",
+       "I made a mistake halfway through the piece",
+       "I made an error in the middle of the piece",
+       "I made a mistake in the middle of the song",
+       "I made a mistake halfway through the song",
+       "I made an error halfway through the piece",
+       "In the middle of the piece I made a mistake",
+       "I've made a mistake in the middle of the piece",
+       "Halfway through the piece I made a mistake",
+       "I got something wrong in the middle of the piece",
+       "I made a mistake midway through the piece"
+      ]
+     },
+     {
+      "id": "musica-03-audience",
+      "en": "The audience clapped for a long time",
+      "it": "Il pubblico ha applaudito a lungo",
+      "accept": [
+       "The audience clapped for a long time",
+       "The audience applauded for a long time",
+       "The audience applauded a long time",
+       "The audience clapped a long time",
+       "The crowd clapped for a long time",
+       "The crowd applauded for a long time",
+       "The audience has applauded for a long time",
+       "The audience gave a long round of applause",
+       "The audience clapped for ages",
+       "The audience applauded at length"
+      ]
+     },
+     {
+      "id": "musica-03-again",
+      "en": "Can you play it one more time?",
+      "it": "Puoi suonarlo ancora una volta? (un brano)",
+      "accept": [
+       "Can you play it one more time?",
+       "Could you play it one more time?",
+       "Can you play it again?",
+       "Could you play it again?",
+       "Can you play it once more?",
+       "Could you play it once more?",
+       "Will you play it again?",
+       "Would you play it again?",
+       "Can you play it once again?",
+       "Will you play it one more time?",
+       "Would you play it one more time?"
+      ]
+     },
+     {
+      "id": "musica-03-did-it",
+      "en": "We did it, it went really well!",
+      "it": "Ce l'abbiamo fatta, è andata benissimo!",
+      "accept": [
+       "We did it, it went really well!",
+       "We made it, it went really well",
+       "We did it, it went very well",
+       "We did it, it went great",
+       "We made it, it went great",
+       "We did it, it went so well",
+       "We did it, it went perfectly",
+       "We did it! It went beautifully",
+       "We made it, it went very well",
+       "We've done it, it went really well",
+       "We managed it, it went really well"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "compleanno",
+  "title": "Il compleanno di un amico",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "compleanno-01",
+    "title": "Organizzare la festa",
+    "teoria": {
+     "it": "Per organizzare una festa si dice \"throw a party\": \"Let's throw a surprise party\". \"Let's\" serve a proporre di fare qualcosa insieme. Per chiedere chi fa una cosa già in programma si usa \"Who's\" con la parola in \"-ing\": \"Who's bringing the cake?\".",
+     "en": "We say \"throw a party\" when we organize one: \"Let's throw a surprise party\". Use \"Let's\" to suggest doing something together. To ask about a plan, use \"Who's\" and an \"-ing\" word: \"Who's bringing the cake?\"."
+    },
+    "items": [
+     {
+      "id": "compleanno-01-surprise",
+      "en": "Let's throw a surprise party!",
+      "it": "Organizziamo una festa a sorpresa!",
+      "accept": [
+       "Let's throw a surprise party!",
+       "Let's organize a surprise party",
+       "Let's have a surprise party",
+       "Let's plan a surprise party",
+       "Let's arrange a surprise party",
+       "Let's give a surprise party",
+       "Let's do a surprise party",
+       "Let's set up a surprise party"
+      ]
+     },
+     {
+      "id": "compleanno-01-secret",
+      "en": "Don't tell anyone, it's a secret",
+      "it": "Non dirlo a nessuno, è un segreto",
+      "accept": [
+       "Don't tell anyone, it's a secret",
+       "Don't tell anybody, it's a secret",
+       "Do not tell it to anyone, it's a secret",
+       "Don't tell anyone about it, it's a secret",
+       "Don't tell anyone because it's a secret"
+      ]
+     },
+     {
+      "id": "compleanno-01-who-cake",
+      "en": "Who's bringing the cake?",
+      "it": "Chi porta la torta?",
+      "accept": [
+       "Who's bringing the cake?",
+       "Who is going to bring the cake?",
+       "Who'll bring the cake?",
+       "Who brings the cake?"
+      ]
+     },
+     {
+      "id": "compleanno-01-balloons",
+      "en": "Can you help me blow up the balloons?",
+      "it": "Mi aiuti a gonfiare i palloncini?",
+      "accept": [
+       "Can you help me blow up the balloons?",
+       "Could you help me blow up the balloons?",
+       "Will you help me blow up the balloons?",
+       "Can you help me to blow up the balloons?",
+       "Can you help me inflate the balloons?",
+       "Could you help me inflate the balloons?",
+       "Will you help me inflate the balloons?",
+       "Would you help me blow up the balloons?",
+       "Can you help me blow the balloons up?",
+       "Can you help me pump up the balloons?"
+      ]
+     },
+     {
+      "id": "compleanno-01-how-many",
+      "en": "How many people are coming?",
+      "it": "Quante persone vengono?",
+      "accept": [
+       "How many people are coming?",
+       "How many people are going to come?",
+       "How many people will come?",
+       "How many people will be coming?",
+       "How many people come?",
+       "How many are coming?"
+      ]
+     },
+     {
+      "id": "compleanno-01-my-place",
+      "en": "Let's meet at my place at seven",
+      "it": "Vediamoci a casa mia alle sette",
+      "accept": [
+       "Let's meet at my place at seven",
+       "Let's meet at my house at seven",
+       "Let's meet up at my place at seven",
+       "Let's meet up at my house at seven",
+       "Let's meet at mine at seven",
+       "Let's meet at my home at seven",
+       "Let's get together at my place at seven",
+       "Let's get together at my house at seven",
+       "Let's meet at my place at seven o'clock",
+       "Let's meet at my house at seven o'clock"
+      ]
+     },
+     {
+      "id": "compleanno-01-guests",
+      "en": "I'll make the guest list",
+      "it": "Faccio io la lista degli invitati",
+      "accept": [
+       "I'll make the guest list",
+       "I will make the guest list myself",
+       "I'll make the list of guests",
+       "I'll make a list of the guests",
+       "I'll write the guest list",
+       "I'll do the guest list",
+       "I'm going to make the guest list",
+       "I'll draw up the guest list",
+       "Let me make the guest list",
+       "I'll write the list of guests",
+       "I'll put together the guest list",
+       "I'll make the list of the guests",
+       "I'm making the guest list"
+      ]
+     },
+     {
+      "id": "compleanno-01-candles",
+      "en": "We still have to buy the candles",
+      "it": "Dobbiamo ancora comprare le candeline",
+      "accept": [
+       "We still have to buy the candles",
+       "We still need to buy the candles",
+       "We still need to get the candles",
+       "We still have to get the candles",
+       "We've still got to buy the candles",
+       "We have yet to buy the candles",
+       "We still have to buy candles",
+       "We still need to buy candles",
+       "We haven't bought the candles yet",
+       "We still need to get candles",
+       "We still have to get candles"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "compleanno-02",
+    "title": "Il regalo",
+    "teoria": {
+     "it": "Per parlare di regali si usa molto \"get\", che qui vuol dire «prendere»: \"What should we get her?\". \"Her\" è per una donna, \"him\" per un uomo. \"Chip in\" vuol dire mettere una parte dei soldi insieme agli altri. \"I hope\" presenta un augurio: \"I hope you like it\".",
+     "en": "\"Get\" is very common for presents: \"What should we get her?\". Use \"her\" for a woman and \"him\" for a man. \"Chip in\" means that everyone gives some money. \"I hope\" starts a wish: \"I hope you like it\"."
+    },
+    "items": [
+     {
+      "id": "compleanno-02-get-her",
+      "en": "What should we get her?",
+      "it": "Che cosa le regaliamo? (a lei)",
+      "accept": [
+       "What should we get her?",
+       "What shall we get her?",
+       "What should we give her?",
+       "What shall we give her?",
+       "What are we going to get her?",
+       "What are we going to give her?",
+       "What are we getting her?",
+       "What are we giving her?",
+       "What do we get her?",
+       "What should we buy her?",
+       "What are we buying her?",
+       "What should we get for her?",
+       "What do we give her?",
+       "What gift should we get her?"
+      ]
+     },
+     {
+      "id": "compleanno-02-chip-in",
+      "en": "Let's all chip in for a present",
+      "it": "Facciamo un regalo tutti insieme",
+      "accept": [
+       "Let's all chip in for a present",
+       "Let's all chip in for a gift",
+       "Let's chip in for a present together",
+       "Let's all pitch in for a present",
+       "Let's all pitch in for a gift",
+       "Let's get a present all together",
+       "Let's get a gift all together",
+       "Let's all get a present together",
+       "Let's buy a present together",
+       "Let's buy a gift together",
+       "Let's get a joint present",
+       "Let's get a present together",
+       "Let's get a group gift"
+      ]
+     },
+     {
+      "id": "compleanno-02-how-much",
+      "en": "How much are you putting in for the present?",
+      "it": "Quanto metti per il regalo?",
+      "accept": [
+       "How much are you putting in for the present?",
+       "How much are you putting in for the gift?",
+       "How much will you put in for the present?",
+       "How much are you chipping in for the present?",
+       "How much are you chipping in for the gift?",
+       "How much are you going to put in for the present?",
+       "How much are you pitching in for the present?",
+       "How much are you pitching in for the gift?",
+       "How much are you contributing to the present?",
+       "How much are you contributing to the gift?",
+       "How much are you giving for the present?",
+       "How much are you putting towards the present?",
+       "How much will you chip in for the gift?"
+      ]
+     },
+     {
+      "id": "compleanno-02-no-idea",
+      "en": "I have no idea what to get him",
+      "it": "Non so proprio cosa regalargli (a lui)",
+      "accept": [
+       "I have no idea what to get him",
+       "I have no idea what to give him",
+       "I don't have any idea what to get him",
+       "I don't have a clue what to get him",
+       "I have no clue what to get him",
+       "I have no clue what to give him",
+       "I don't know what to get him at all",
+       "I have no idea what to buy him",
+       "I've no idea what to get him",
+       "I haven't got any idea what to give him",
+       "I have no idea what present to get him",
+       "I really don't know what to get him",
+       "I just don't know what to give him",
+       "I really don't know what to give him"
+      ]
+     },
+     {
+      "id": "compleanno-02-love",
+      "en": "I think she'd love a good book",
+      "it": "Secondo me un bel libro le piacerebbe tantissimo",
+      "accept": [
+       "I think she'd love a good book",
+       "I think she would really love a good book",
+       "I think she'd really like a good book",
+       "In my opinion, she'd love a good book",
+       "I think she would like a good book very much",
+       "I think she'd love a nice book",
+       "In my opinion she would really like a good book",
+       "I think she'd really love a nice book",
+       "I think she'd really enjoy a good book",
+       "In my opinion she would really like a nice book"
+      ]
+     },
+     {
+      "id": "compleanno-02-wrap",
+      "en": "I still have to wrap the present",
+      "it": "Devo ancora incartare il regalo",
+      "accept": [
+       "I still have to wrap the present",
+       "I still need to wrap the present",
+       "I still have to wrap the gift",
+       "I still need to wrap the gift",
+       "I've still got to wrap the present",
+       "I still have to wrap up the present",
+       "I still need to wrap up the present",
+       "I haven't wrapped the present yet",
+       "I haven't wrapped the gift yet",
+       "I have yet to wrap the present",
+       "I've still got to wrap the gift"
+      ]
+     },
+     {
+      "id": "compleanno-02-receipt",
+      "en": "I kept the receipt in case you want to exchange it",
+      "it": "Ho tenuto lo scontrino, se vuoi cambiarlo",
+      "accept": [
+       "I kept the receipt in case you want to exchange it",
+       "I've kept the receipt in case you want to exchange it",
+       "I kept the receipt if you want to exchange it",
+       "I saved the receipt in case you want to exchange it",
+       "I saved the receipt if you want to exchange it",
+       "I've saved the receipt in case you want to exchange it",
+       "I kept the receipt in case you'd like to exchange it",
+       "I kept the receipt in case you want to swap it"
+      ]
+     },
+     {
+      "id": "compleanno-02-hope",
+      "en": "I hope you like it",
+      "it": "Spero che ti piaccia (un regalo)",
+      "accept": [
+       "I hope you like it",
+       "I hope you'll like it",
+       "I hope that you like it",
+       "I hope you enjoy it",
+       "I hope you'll enjoy it",
+       "I hope you love it",
+       "I hope you'll love it"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "compleanno-03",
+    "title": "Alla festa e gli auguri",
+    "teoria": {
+     "it": "\"Happy belated birthday\" si dice per gli auguri in ritardo. \"Make a toast\" vuol dire fare un brindisi. Dopo \"Thank you all for\" la parola finisce in \"-ing\": \"Thank you all for coming\". Per un augurio si può dire \"I hope you have a wonderful day\".",
+     "en": "Say \"Happy belated birthday\" when your wishes are late. \"Make a toast\" means lifting your glass and saying a few kind words. After \"Thank you all for\", use an \"-ing\" word: \"Thank you all for coming\". For a wish, say \"I hope you have a wonderful day\"."
+    },
+    "items": [
+     {
+      "id": "compleanno-03-wonderful",
+      "en": "I hope you have a wonderful day",
+      "it": "Ti auguro una splendida giornata",
+      "accept": [
+       "I hope you have a wonderful day",
+       "I hope you have a lovely day",
+       "I hope you'll have a wonderful day",
+       "Have a wonderful day",
+       "Have a lovely day",
+       "Have a great day",
+       "I wish you a wonderful day",
+       "I wish you a lovely day",
+       "I wish you a great day",
+       "I hope you have a great day",
+       "I hope you have an amazing day",
+       "Have an amazing day",
+       "I wish you a beautiful day",
+       "Have a fantastic day",
+       "Have a splendid day",
+       "I wish you a splendid day"
+      ]
+     },
+     {
+      "id": "compleanno-03-belated",
+      "en": "Happy belated birthday!",
+      "it": "Auguri di compleanno, anche se in ritardo!",
+      "accept": [
+       "Happy belated birthday!",
+       "Belated happy birthday",
+       "Happy birthday, even if it's late",
+       "Happy birthday, even though it's late",
+       "Happy birthday, although it's late",
+       "Happy birthday, even if late",
+       "Happy late birthday",
+       "Belated birthday wishes",
+       "Happy birthday, even if I'm late",
+       "Happy birthday, even though I'm late"
+      ]
+     },
+     {
+      "id": "compleanno-03-age",
+      "en": "You don't look your age",
+      "it": "Non dimostri la tua età",
+      "accept": [
+       "You don't look your age",
+       "You don't seem your age",
+       "You don't show your age",
+       "You don't look as old as you are"
+      ]
+     },
+     {
+      "id": "compleanno-03-sing",
+      "en": "Let's all sing Happy Birthday!",
+      "it": "Cantiamo tutti «Tanti auguri a te»!",
+      "accept": [
+       "Let's all sing Happy Birthday!",
+       "Let's sing Happy Birthday all together",
+       "Let's all sing Happy Birthday to you",
+       "Let's sing Happy Birthday together",
+       "Let's all sing the birthday song"
+      ]
+     },
+     {
+      "id": "compleanno-03-toast",
+      "en": "Let's make a toast!",
+      "it": "Facciamo un brindisi!",
+      "accept": [
+       "Let's make a toast!",
+       "Let's have a toast",
+       "Let's raise a toast",
+       "Let's drink a toast",
+       "Let's do a toast",
+       "Let's propose a toast",
+       "Let's toast"
+      ]
+     },
+     {
+      "id": "compleanno-03-ever",
+      "en": "This is the best birthday of my life",
+      "it": "È il compleanno più bello della mia vita",
+      "accept": [
+       "This is the best birthday of my life",
+       "It's the best birthday of my life",
+       "This is the best birthday ever",
+       "It's the best birthday ever",
+       "This is the best birthday I've ever had",
+       "It's the best birthday I've ever had",
+       "This is the nicest birthday of my life",
+       "This is the most beautiful birthday of my life",
+       "This is the best birthday I have had in my life",
+       "It's the nicest birthday I've ever had"
+      ]
+     },
+     {
+      "id": "compleanno-03-all",
+      "en": "Thank you all for coming",
+      "it": "Grazie a tutti di essere venuti",
+      "accept": [
+       "Thank you all for coming",
+       "Thanks everyone for coming",
+       "Thank you everyone for coming",
+       "Thanks to everyone for coming",
+       "Thank you, everybody, for coming",
+       "Thanks, everybody, for coming",
+       "Thanks all for coming",
+       "Thank you for coming, everyone",
+       "Thanks for coming, everyone",
+       "Thank you all for being here",
+       "Thanks everyone for being here",
+       "Thank you to everyone for coming",
+       "Thanks for coming, all of you",
+       "Thank you, all of you, for coming"
+      ]
+     },
+     {
+      "id": "compleanno-03-more-cake",
+      "en": "Who wants another piece of cake?",
+      "it": "Chi vuole un'altra fetta di torta?",
+      "accept": [
+       "Who wants another piece of cake?",
+       "Who would like another piece of cake?",
+       "Who wants another slice of cake?",
+       "Who'd like another slice of cake?",
+       "Who wants one more piece of cake?",
+       "Who wants one more slice of cake?",
+       "Anyone want another piece of cake?",
+       "Does anyone want another slice of cake?",
+       "Would anyone like another piece of cake?",
+       "Who wants some more cake?",
+       "Who wants more cake?"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
