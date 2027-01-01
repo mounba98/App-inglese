@@ -189,6 +189,12 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: Gli animali (fatto 2027-01-01)
 - [x] Argomento: Orari e appuntamenti (fatto 2027-01-01)
 - [x] Argomento: Le feste (fatto 2027-01-01)
+- [x] Argomento: Al ristorante (fatto 2027-01-01)
+- [x] Argomento: In aeroporto (fatto 2027-01-01)
+- [x] Argomento: In albergo (fatto 2027-01-01)
+- [x] Argomento: In banca e in posta (fatto 2027-01-01)
+- [x] Argomento: Il colloquio di lavoro (fatto 2027-01-01)
+- [x] Argomento: Affittare casa (fatto 2027-01-01)
 
 ## Procedura per la sessione automatica
 
