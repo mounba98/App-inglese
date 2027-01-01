@@ -60,6 +60,7 @@ const itT = (item) => testoItaliano(item, profilo?.genere);
 let sync = null;
 let online = null;
 let inHome = false;
+let giornoHome = null; // il giorno per cui è stata disegnata la home
 
 // Versione nuova (aggiornamento.js): si offre solo nella home.
 const conServiceWorker = 'serviceWorker' in navigator && (window.isSecureContext || location.hostname === 'localhost');
@@ -309,6 +310,7 @@ function renderHome() {
   }
   show(...nodes);
   inHome = true;
+  giornoHome = todayLocal();
 }
 
 // Corso finito: complimenti, e che cosa resta da fare.
@@ -1608,6 +1610,10 @@ async function main() {
       else if (document.visibilityState === 'visible') online.riprova();
     });
   }
+  // App lasciata aperta: se al ritorno è un altro giorno, la home si rifà (ripasso, saluto, «per oggi»).
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && inHome && todayLocal() !== giornoHome) ridisegna(renderHome);
+  });
   // Profilo: chi ha già dei progressi non vede il benvenuto, solo le domande che mancano.
   profilo = leggiProfilo(safeStorage());
   renderHome();
