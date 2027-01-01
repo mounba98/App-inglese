@@ -31,6 +31,7 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] Scuola, sport, cucinare, computer, natura, amicizia, auto, bambini, musica film e libri: con un disegno ciascuno. (1/1)
 - [x] Livelli 13–24. (1/1)
 - [x] Aspetto e carattere, colori, mezzi pubblici, soldi, trasloco, parrucchiere, giardino, notizie. (1/1)
+- [x] Farmacia, dentista, riparazioni, mercato, vicini, invito a cena, dormire, progetti. (1/1)
 
 ## Store
 

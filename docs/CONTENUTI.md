@@ -245,14 +245,22 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: I mezzi pubblici (fatto 2027-01-01)
 - [x] Argomento: Le notizie (fatto 2027-01-01)
 - [x] Argomento: I soldi di tutti i giorni (fatto 2027-01-01)
-- [ ] Argomento: In farmacia
-- [ ] Argomento: Dal dentista
-- [ ] Argomento: Riparazioni in casa
-- [ ] Argomento: Al mercato
-- [ ] Argomento: I vicini di casa
-- [ ] Argomento: Un invito a cena
-- [ ] Argomento: Dormire e riposare
-- [ ] Argomento: Progetti e sogni
+- [x] Argomento: In farmacia (fatto 2027-01-01)
+- [x] Argomento: Dal dentista (fatto 2027-01-01)
+- [x] Argomento: Riparazioni in casa (fatto 2027-01-01)
+- [x] Argomento: Al mercato (fatto 2027-01-01)
+- [x] Argomento: I vicini di casa (fatto 2027-01-01)
+- [x] Argomento: Un invito a cena (fatto 2027-01-01)
+- [x] Argomento: Dormire e riposare (fatto 2027-01-01)
+- [x] Argomento: Progetti e sogni (fatto 2027-01-01)
+- [ ] Argomento: Prendersi cura di qualcuno
+- [ ] Argomento: Il volontariato
+- [ ] Argomento: Al mare
+- [ ] Argomento: In montagna e sulla neve
+- [ ] Argomento: Le stagioni e i mesi
+- [ ] Argomento: In palestra
+- [ ] Argomento: Comprare online
+- [ ] Argomento: Fare la valigia
 
 ## Procedura per la sessione automatica
 
