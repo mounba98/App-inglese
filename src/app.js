@@ -3,7 +3,7 @@ import { loadContent, CORSO_DEFAULT, gruppiDiArgomenti } from './content.js';
 import { createProgress, TOPICS_AFTER_LEVELS } from './progress.js';
 import { PARTENZE, livelloEsistente } from './partenza.js';
 import { createLessonFlow, clearFeedback } from './lesson.js';
-import { dueCards, todayLocal } from './srs.js';
+import { dueCards, todayLocal, giorniFermi } from './srs.js';
 import { numberItems } from './numbers.js';
 import { pickPractice, nextMode } from './practice.js';
 import { hasSpeech, whenVoicesReady, speak } from './speech.js';
@@ -18,12 +18,13 @@ import { createCronologia } from './cronologia.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
 import { lessonStatus, STATUS_LABEL, paragraphs, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
 import { icona, iconaArgomento, marchio, festa } from './icone.js';
-import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra } from './testi.js';
+import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra, bentornato, quante } from './testi.js';
 import {
   leggiProfilo, salvaProfilo, haProgressi, leggiTema, salvaTema, leggiTesto, salvaTesto, applicaTema, applicaTesto, TEMI,
 } from './profilo.js';
 
 const REVIEW_MAX = 8;
+const GIORNI_PAUSA = 3; // dopo tanti giorni fermi, con molte parole in attesa, si ricomincia dal ripasso
 // Blocco dei pulsanti dopo ogni cambio schermata: è questa la guardia anti doppio tocco
 // che conta nell'app (quella in lesson.js è solo una difesa in più). Non portarlo a 0.
 const LOCK_MS = 300;
@@ -144,11 +145,19 @@ function renderHome() {
   const today = progress.lezioneDiOggi(levels);
   const review = reviewItems();
   const done = progress.get().completed;
-  const nodes = [testata(), h('h1', { class: 'saluto' }, saluto(profilo.nome))];
+  const fermi = giorniFermi(progress.get().cards, todayLocal());
+  const rientro = fermi !== null && fermi >= GIORNI_PAUSA && review.length >= REVIEW_MAX;
+  const ripassa = () => startLesson({ id: 'ripasso', title: 'Ripasso', isReview: true, items: review.slice(0, REVIEW_MAX) });
+  const nodes = [testata(), h('h1', { class: 'saluto' }, rientro ? bentornato(profilo.genere, profilo.nome) : saluto(profilo.nome))];
   const total = levels.length;
-  if (online?.mostraCardCodice()) nodes.push(codiceCard());
 
-  if (today) {
+  if (rientro) {
+    nodes.push(h('section', { class: 'hero', 'aria-label': 'Ripasso' },
+      h('p', { class: 'etichetta' }, 'Con calma'),
+      h('h2', {}, `Ricominciamo con ${REVIEW_MAX} parole`),
+      h('button', { onclick: ripassa }, 'Inizia il ripasso'),
+    ));
+  } else if (today) {
     const levelNo = levels.indexOf(today.lv) + 1;
     nodes.push(h('section', { class: 'hero', 'aria-label': 'Lezione di oggi' },
       h('p', { class: 'etichetta' }, 'Lezione di oggi'),
@@ -163,14 +172,19 @@ function renderHome() {
       h('p', {}, `Presto arriveranno cose nuove. Intanto puoi ripassare quando vuoi: ${pronto(profilo.genere) === 'pronta' ? 'sei pronta' : 'sei pronto'} per un allenamento?`),
     ));
   }
+  // Il codice si mostra dopo la prima lezione finita, sotto la lezione del giorno.
+  if (done.length > 0 && online?.mostraCardCodice()) nodes.push(codiceCard());
 
   const azioni = [];
-  if (review.length > 0) {
+  if (rientro && today) {
+    azioni.push(azione({ ico: 'lezione', titolo: 'Lezione di oggi', testo: today.lesson.title, onclick: () => startLesson(today.lesson) }));
+  }
+  if (!rientro && review.length > 0) {
     const n = review.length;
     azioni.push(azione({
-      ico: 'ripasso', titolo: 'Ripasso', evidenza: true, contatore: n,
-      testo: n === 1 ? 'C\'è 1 parola da ripassare.' : `Ci sono ${n} parole da ripassare.`,
-      onclick: () => startLesson({ id: 'ripasso', title: 'Ripasso', isReview: true, items: review.slice(0, REVIEW_MAX) }),
+      ico: 'ripasso', titolo: 'Ripasso', evidenza: true, contatore: quante(n),
+      testo: n === 1 ? 'C\'è 1 parola da ripassare.' : `Ci sono ${n > 20 ? 'più di 20' : n} parole da ripassare.`,
+      onclick: ripassa,
     }));
   }
   if (pickPractice(progress.get(), { levels, topics }, Math.random, 1).length > 0) { // ci sono parole studiate (l'alfabeto da ascoltare non conta)
