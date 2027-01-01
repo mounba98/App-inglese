@@ -49,7 +49,8 @@ export async function scaricaAudio({ valori, cache, base, fetchFn = globalThis.f
     try {
       // «scarica=1»: il service worker lascia passare, così gli errori di spazio arrivano qui.
       const res = await fetchFn(`${chiave}${chiave.includes('?') ? '&' : '?'}scarica=1`, { cache: 'no-cache', signal: ferma.signal });
-      if (res.status !== 200) return false;
+      // Una pagina (errore, Wi-Fi da accettare) al posto dell'audio non si salva.
+      if (res.status !== 200 || res.headers.get('Content-Type')?.includes('text/html')) return false;
       tipo = res.headers.get('Content-Type') || 'audio/mpeg';
       corpo = await res.arrayBuffer();
     } catch {

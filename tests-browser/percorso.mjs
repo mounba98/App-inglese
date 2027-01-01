@@ -331,6 +331,9 @@ const prove = {
     // Nuova pubblicazione: la versione dell'app cambia, l'audio già sentito no.
     sito.versione = 'prova-2';
     await page.evaluate(() => navigator.serviceWorker.getRegistration().then((r) => r.update()));
+    await tocca(page, 'Esci');
+    await tocca(page, 'Aggiorna'); // la versione nuova parte solo a richiesta (vedi anche rete.mjs)
+    await page.locator('.hero').waitFor();
     await page.waitForFunction(async () => (await caches.keys()).sort().join() === 'inglese-audio-v1,inglese-prova-2');
     await senzaRete(true);
     await page.reload();

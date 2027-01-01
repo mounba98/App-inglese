@@ -15,6 +15,7 @@ import { tipoErrore, messaggioErrore, confronto, vocabolario } from './errore.js
 import { forma, senzaApostrofo } from './lingua.js';
 import { rango } from './partenza.js';
 import { createCronologia } from './cronologia.js';
+import { creaAggiornamento } from './aggiornamento.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
 import { lessonStatus, STATUS_LABEL, paragrafiTeoria, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
 import { icona, iconaArgomento, marchio, festa } from './icone.js';
@@ -59,6 +60,51 @@ const itT = (item) => testoItaliano(item, profilo?.genere);
 let sync = null;
 let online = null;
 let inHome = false;
+
+// Versione nuova (aggiornamento.js): si offre solo nella home.
+const conServiceWorker = 'serviceWorker' in navigator && (window.isSecureContext || location.hostname === 'localhost');
+const aggiornamento = creaAggiornamento({ sw: conServiceWorker ? navigator.serviceWorker : undefined, onNovita: () => offriAggiornamento() });
+
+// Memoria del telefono piena o negata (navigazione privata): l'app va, ma va detto.
+let memoriaOk = true;
+function provaMemoria() {
+  try {
+    window.localStorage.setItem('inglese-prova', '1');
+    window.localStorage.removeItem('inglese-prova');
+    return true;
+  } catch {
+    return false;
+  }
+}
+const avvisoMemoria = () => (memoriaOk ? null : h('p', { class: 'card avviso-memoria' },
+  'Su questo telefono non riesco a salvare: se chiudi l\'app, i progressi si perdono. Succede se lo spazio è finito o con la navigazione privata.'));
+
+// Se la memoria non va, ricaricare farebbe perdere i progressi: l'aggiornamento non si offre.
+function cartaAggiornamento() {
+  if (!memoriaOk || !aggiornamento.pronta()) return null;
+  const btn = h('button', {
+    class: 'secondary',
+    onclick: () => {
+      btn.disabled = true;
+      btn.textContent = 'Aggiorno…';
+      if (!aggiornamento.applica()) location.reload();
+    },
+  }, 'Aggiorna');
+  return h('div', { class: 'card versione-nuova' }, h('p', {}, 'C\'è una versione nuova.'), btn);
+}
+
+// La versione arriva con la home già aperta: si aggiunge senza ridisegnare, così il fuoco non si muove.
+function offriAggiornamento() {
+  if (!inHome || root.querySelector('.versione-nuova')) return;
+  const carta = cartaAggiornamento();
+  if (!carta) return;
+  const btn = carta.querySelector('button');
+  btn.disabled = true;
+  btn.setAttribute('data-blocco', '');
+  setTimeout(() => { btn.removeAttribute('data-blocco'); btn.disabled = false; }, LOCK_MS);
+  root.querySelector('.testata').after(carta);
+  annuncia('C\'è una versione nuova.');
+}
 
 // Codice breve della lingua per gli attributi lang (es. «en-US» → «en»).
 const langCode = () => String(corso.lingua).split('-')[0];
@@ -191,7 +237,7 @@ function renderHome() {
   const fermi = giorniFermi(progress.get().cards, todayLocal());
   const rientro = fermi !== null && fermi >= GIORNI_PAUSA && review.length >= REVIEW_MAX;
   const basta = review.length > 0 && ripassatoOggi(progress.get(), todayLocal()); // un ripasso oggi è già stato fatto
-  const nodes = [testata(), h('h1', { class: 'saluto' }, rientro ? bentornato(profilo.genere, profilo.nome) : saluto(profilo.nome))];
+  const nodes = [testata(), cartaAggiornamento(), avvisoMemoria(), h('h1', { class: 'saluto' }, rientro ? bentornato(profilo.genere, profilo.nome) : saluto(profilo.nome))];
   const { parole, lezioni } = totali(progress.get(), [...levels, ...topics]);
   if (rigaTotali(parole, lezioni)) nodes.push(h('p', { class: 'muted totali' }, rigaTotali(parole, lezioni)));
   const allenabile = pickPractice(progress.get(), { levels, topics }, Math.random, 1).length > 0; // ci sono parole studiate (l'alfabeto da ascoltare non conta)
@@ -258,7 +304,7 @@ function renderHome() {
   if (online?.mostraCambioTelefono()) {
     nodes.push(h('div', { class: 'azioni' }, azione({ ico: 'codice', titolo: 'Cambi telefono?', testo: online.ultimo() ? 'Il tuo codice per ritrovare i progressi.' : 'Il tuo codice personale.', onclick: () => renderImpostazioni() })));
   }
-  if (!isStandalone()) {
+  if (!isStandalone() && memoriaOk) {
     nodes.push(h('p', { class: 'hint' }, 'Consiglio: aggiungi l\'app alla schermata Home, così i progressi restano salvati.'));
   }
   show(...nodes);
@@ -384,9 +430,10 @@ function renderBenvenuto(errore = false, stato = {}) {
     h('div', { class: 'stack benvenuto' },
       marchio(72),
       h('h1', {}, corso.titolo),
+      avvisoMemoria(),
       h('div', { class: 'intro' },
         h('p', {}, 'Lezioni brevi, un po\' alla volta: ascolti, ripeti e scrivi.'),
-        h('p', { class: 'intro-piccolo' }, sync
+        memoriaOk && h('p', { class: 'intro-piccolo' }, sync
           ? 'I progressi si salvano sul telefono e, se vuoi, anche online con un codice personale. Il tuo nome resta sul telefono.'
           : 'I tuoi progressi si salvano sul tuo telefono. Il tuo nome resta solo sul telefono.'),
         h('button', {
@@ -1500,6 +1547,7 @@ function renderDone() {
         h('p', {}, 'Hai fatto tutte le lezioni. Restano gli argomenti e il ripasso, quando vuoi.'),
       ] : h('p', { class: 'muted' }, 'Puoi fermarti qui o continuare.'),
     ),
+    avvisoMemoria(),
     esitoPrima(),
     weak.length > 0 ? h('div', { class: 'card' },
       h('h2', {}, 'Queste le ripassiamo ancora:'),
@@ -1529,7 +1577,8 @@ async function main() {
     coloreBarra(leggiTema(st));
   } catch (err) {
     console.error(err);
-    show(h('p', { class: 'error' }, 'Non riesco a caricare le lezioni. Controlla la connessione e riapri la pagina.'));
+    show(h('p', { class: 'error' }, 'Non riesco a caricare le lezioni. Controlla la connessione e riprova.'),
+      h('button', { onclick: () => window.riprova() }, 'Riprova'));
     return;
   }
   paroleCorso = vocabolario([...levels, ...topics]);
@@ -1538,7 +1587,11 @@ async function main() {
     const campo = document.activeElement;
     if (campo?.id === 'risposta') campo.form.scrollIntoView({ block: 'nearest' });
   });
-  progress = createProgress(safeStorage(), corso.chiave_progressi, { onChange: () => online?.programma() });
+  memoriaOk = provaMemoria();
+  progress = createProgress(safeStorage(), corso.chiave_progressi, {
+    onChange: () => online?.programma(),
+    onErrore: () => { memoriaOk = false; },
+  });
   try {
     sync = corso.salvataggio ? createSync({ url: corso.salvataggio.url, chiave: corso.salvataggio.chiave }) : null;
     online = sync ? createOnline({
@@ -1558,6 +1611,8 @@ async function main() {
   // Profilo: chi ha già dei progressi non vede il benvenuto, solo le domande che mancano.
   profilo = leggiProfilo(safeStorage());
   renderHome();
+  // Dopo la prima schermata: la copia per l'uso senza internet non ruba banda al primo avvio.
+  aggiornamento.avvia();
   // Un utente nuovo (benvenuto) non carica nulla finché non preme «Iniziamo».
   if (profilo || haProgressi(progress.get())) iniziaOnline();
   try { navigator.storage?.persist?.(); } catch { /* ignora */ }

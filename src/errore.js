@@ -39,15 +39,16 @@ const unaInPiu = (lunga, corta) => lunga.length === corta.length + 1
 
 // Tutte le parole inglesi del corso: se chi scrive ne ha usata una vera, non è un errore di battitura.
 export function vocabolario(groups) {
-  const out = new Set();
+  // Le parole si ripetono tantissimo: ognuna si lavora una volta sola (all'avvio, su telefoni lenti, conta).
+  const scritte = new Set();
   for (const g of groups) {
     for (const l of g.lessons) {
       for (const it of l.items) {
-        for (const frase of it.accept ?? [it.en]) for (const k of chiavi(frase)) out.add(k);
+        for (const frase of it.accept ?? [it.en]) for (const w of String(frase).trim().split(/[\s-]+/)) scritte.add(w);
       }
     }
   }
-  return out;
+  return new Set([...scritte].map(chiave).filter(Boolean));
 }
 
 function lettera(a, b, voc) {

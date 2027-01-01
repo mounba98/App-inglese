@@ -1,8 +1,8 @@
 // Aggiornamenti atomici: tutti i file stanno in una cache con il numero di versione,
 // riempita in blocco (addAll) all'installazione; l'app risponde sempre da lì.
 // La versione si riempie da sola alla pubblicazione, a partire dal commit:
-// non c'è nulla da cambiare a mano. Il nuovo service worker si installa,
-// poi skipWaiting, e la versione nuova parte al lancio successivo dell'app.
+// non c'è nulla da cambiare a mano. Il nuovo service worker si installa e resta in attesa:
+// parte quando l'app viene chiusa, o quando si tocca «Aggiorna» (src/aggiornamento.js).
 // Nessun file dell'app viene mai riscritto nella cache attiva in background.
 // Gli audio stanno invece in una cache loro (CACHE_AUDIO), che resta tra un aggiornamento e l'altro.
 importScripts('./src/range.js');
@@ -13,6 +13,7 @@ const ASSETS = [
   './index.html',
   './privacy.html',
   './styles.css',
+  './src/aggiornamento.js',
   './src/app.js',
   './src/audio.js',
   './src/check.js',
@@ -50,8 +51,38 @@ const ASSETS = [
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  event.waitUntil(installa());
 });
+
+// «Aggiorna», toccato nella home: la versione in attesa parte subito.
+self.addEventListener('message', (event) => {
+  if (event.data === 'aggiorna') self.skipWaiting();
+});
+
+// O tutti i file, quelli veri, o niente: la versione in uso resta dov'è.
+async function installa() {
+  const cache = await caches.open(CACHE);
+  try {
+    // no-cache: il server conferma ogni file; quelli appena scaricati dalla pagina (304) non si pagano due volte.
+    await cache.addAll(ASSETS.map((u) => new Request(u, { cache: 'no-cache' })));
+    for (const u of ASSETS) {
+      const res = await cache.match(u);
+      if (res && !(await genuina(u, res))) throw new Error(`Risposta sbagliata per ${u}`);
+    }
+  } catch (e) {
+    await caches.delete(CACHE);
+    throw e;
+  }
+}
+
+// Una pagina d'errore o del Wi-Fi arriva anche con «200»: si guarda che cosa c'è dentro.
+const eUnaPagina = (res) => (res.headers.get('Content-Type') || '').includes('text/html');
+async function genuina(u, res) {
+  if (u === './' || u.endsWith('.html')) return (await res.text()).includes('name="app" content="inglese"');
+  if (eUnaPagina(res)) return false;
+  if (u.endsWith('.json')) await res.json(); // un file a metà o rotto fa fallire l'installazione
+  return true;
+}
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(attiva().then(() => self.clients.claim()));
@@ -156,24 +187,23 @@ async function handleAudio(event, req, url) {
     try {
       const res = await fetch(new Request(url.href, { cache: 'no-cache' }));
       if (res.ok && res.type === 'basic') {
+        const indice = await res.clone().json(); // non è un elenco (pagina del Wi-Fi): vale la copia salvata
         const copia = res.clone();
-        const dati = res.clone();
-        event.waitUntil(cache.put(url.pathname, copia).then(() => dati.json()).then((indice) => potaAudio(cache, indice)).catch(() => {}));
+        event.waitUntil(cache.put(url.pathname, copia).then(() => potaAudio(cache, indice)).catch(() => {}));
+        return res;
       }
-      return res;
-    } catch {
-      const cached = await cache.match(url.pathname);
-      return cached || new Response('{}', { status: 503, headers: { 'Content-Type': 'application/json' } });
-    }
+    } catch { /* senza rete */ }
+    const cached = await cache.match(url.pathname);
+    return cached || new Response('{}', { status: 503, headers: { 'Content-Type': 'application/json' } });
   }
   const chiave = url.search ? chiaveAudio(url.pathname.slice(AUDIO_PATH.length) + url.search) : await chiaveDaIndice(cache, url);
   let full = await cache.match(chiave);
-  if (!full) {
+  if (!full || eUnaPagina(full)) {
     // Richiesta intera (senza Range) così il file si può mettere in cache; poi si risponde a misura.
     // no-cache: la cache HTTP (GitHub Pages: 10 minuti) potrebbe dare l'audio di prima
     // dell'aggiornamento, che resterebbe poi salvato.
     const res = await fetch(new Request(url.href, { cache: 'no-cache' }));
-    if (!(res.ok && res.status === 200 && res.type === 'basic')) return res;
+    if (!(res.ok && res.status === 200 && res.type === 'basic') || eUnaPagina(res)) return res;
     try { await cache.put(chiave, res.clone()); } catch { /* spazio finito: si sente lo stesso */ }
     full = res;
   }

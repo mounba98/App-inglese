@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#176356" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1a1b" media="(prefers-color-scheme: dark)">
   <meta name="color-scheme" content="light dark">
+  <meta name="app" content="inglese">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Inglese">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -33,35 +34,49 @@
   <main id="app"><p class="msg">Caricamento…</p></main>
   <script type="module" src="src/app.js"></script>
   <script>
-    // Rete di sicurezza: se l'app non parte, niente «Caricamento…» infinito.
+    // Rete di sicurezza: se l'app non parte, niente «Caricamento…» infinito e niente pagina bianca.
     // app.js imposta data-pronta sul body appena ha disegnato qualcosa.
     (function () {
-      function fallisci() {
-        if (document.body.hasAttribute('data-pronta')) return;
+      var fallita = false;
+      var partita = function () { return document.body.hasAttribute('data-pronta'); };
+      function scrivi(testo) {
         var m = document.querySelector('#app .msg');
-        if (m) m.textContent = "Non riesco ad avviare l'app. Chiudila e riaprila.";
+        if (m) m.textContent = testo;
       }
-      window.addEventListener('error', fallisci);
-      setTimeout(fallisci, 8000);
+      function pulsante() {
+        if (document.getElementById('riprova')) return;
+        var b = document.createElement('button');
+        b.id = 'riprova';
+        b.type = 'button';
+        b.textContent = 'Riprova';
+        b.onclick = window.riprova;
+        document.getElementById('app').appendChild(b);
+      }
+      // Ricarica; se intanto è arrivata una versione nuova, parte quella.
+      window.riprova = function () {
+        var ricarica = function () { location.reload(); };
+        var sw = navigator.serviceWorker;
+        if (!sw) return ricarica();
+        sw.getRegistration().then(function (r) {
+          if (!r || !r.waiting) return ricarica();
+          sw.addEventListener('controllerchange', ricarica);
+          r.waiting.postMessage('aggiorna');
+          setTimeout(ricarica, 8000);
+        }).catch(ricarica);
+      };
+      // Un file dell'app che non arriva (errore sullo <script>) o un errore prima di partire.
+      window.addEventListener('error', function (e) {
+        if (partita() || (e.target !== window && e.target.tagName !== 'SCRIPT')) return;
+        fallita = true;
+        scrivi("Non riesco ad avviare l'app. Controlla la connessione e riprova.");
+        pulsante();
+      }, true);
+      // Rete lenta: non è un guasto, si dice che sta lavorando.
+      setTimeout(function () {
+        if (!partita() && !fallita) scrivi('La connessione è lenta: sto ancora caricando. La prima volta ci vuole di più.');
+      }, 8000);
+      setTimeout(function () { if (!partita()) pulsante(); }, 30000);
     })();
-  </script>
-  <script>
-    // Uso offline: solo in contesto sicuro (https o localhost); un errore non rompe l'app.
-    if ('serviceWorker' in navigator && (window.isSecureContext || location.hostname === 'localhost')) {
-      window.addEventListener('load', () => {
-        try { navigator.serviceWorker.register('./sw.js').catch(() => {}); } catch (e) { /* ignora */ }
-      });
-      // App rimasta aperta: al ritorno in primo piano cerca una versione nuova (al massimo una volta l'ora).
-      let ultimoControllo = Date.now();
-      document.addEventListener('visibilitychange', () => {
-        try {
-          if (document.visibilityState !== 'visible') return;
-          if (Date.now() - ultimoControllo < 60 * 60 * 1000) return;
-          ultimoControllo = Date.now();
-          navigator.serviceWorker.getRegistration().then((r) => r && r.update()).catch(() => {});
-        } catch (e) { /* ignora */ }
-      });
-    }
   </script>
 </body>
 </html>
