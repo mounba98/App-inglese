@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- icons/icon.svg come disegno Android. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:pathData="M112,0h288a112,112 0,0 1,112 112v288a112,112 0,0 1,-112 112H112a112,112 0,0 1,-112 -112V112a112,112 0,0 1,112 -112z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startColor="#11493F"
+                android:endColor="#1D7B69"
+                android:startX="0"
+                android:startY="0"
+                android:endX="512"
+                android:endY="512" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFFFFF" android:pathData="M146,150h220a44,44 0,0 1,44 44v110a44,44 0,0 1,-44 44H276l-76,66v-66h-54a44,44 0,0 1,-44 -44V194a44,44 0,0 1,44 -44z" />
+    <path android:fillColor="#F6B93B" android:pathData="M202,249a54,54 0,1 0,108 0a54,54 0,1 0,-108 0z" />
+</vector>

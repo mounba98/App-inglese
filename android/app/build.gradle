@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Numero di versione: quello dell'esecuzione su GitHub (cresce da solo), 1 in locale.
+def numero = (System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int
+
+android {
+    namespace 'io.github.mounba98.imparoinglese'
+    compileSdk 36
+
+    defaultConfig {
+        // DA CONFERMARE: dopo la prima pubblicazione su Play non si può più cambiare.
+        applicationId 'io.github.mounba98.imparoinglese'
+        minSdk 24 // Android 7.0: il minimo di androidbrowserhelper 2.8.0.
+        targetSdk 36
+        versionCode numero
+        versionName "0.${numero}-prova"
+    }
+
+    // Nessuna firma di pubblicazione qui: debug con la chiave di prova, release non firmata.
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+}

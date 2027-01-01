@@ -3,9 +3,11 @@
 // La versione si riempie da sola alla pubblicazione, a partire dal commit:
 // non c'è nulla da cambiare a mano. Il nuovo service worker si installa,
 // poi skipWaiting, e la versione nuova parte al lancio successivo dell'app.
-// Nessun file viene mai riscritto nella cache attiva in background.
+// Nessun file dell'app viene mai riscritto nella cache attiva in background.
+// Gli audio stanno invece in una cache loro (CACHE_AUDIO), che resta tra un aggiornamento e l'altro.
 importScripts('./src/range.js');
 const CACHE = 'inglese-__VERSIONE__';
+const CACHE_AUDIO = 'inglese-audio-v1'; // stessa di src/scarica.js
 const ASSETS = [
   './',
   './index.html',
@@ -27,6 +29,7 @@ const ASSETS = [
   './src/profilo.js',
   './src/progress.js',
   './src/range.js',
+  './src/scarica.js',
   './src/speech.js',
   './src/srs.js',
   './src/sync.js',
@@ -48,50 +51,141 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim()),
-  );
+  event.waitUntil(attiva().then(() => self.clients.claim()));
 });
+
+async function attiva() {
+  const vecchie = (await caches.keys()).filter((k) => k.startsWith('inglese-') && k !== CACHE && k !== CACHE_AUDIO);
+  try {
+    const cache = await caches.open(CACHE_AUDIO);
+    const indice = await scaricaIndice(cache);
+    if (indice) {
+      await migraAudio(vecchie, cache, indice);
+      await potaAudio(cache, indice);
+    }
+  } catch { /* gli audio non devono mai fermare l'aggiornamento dell'app */ }
+  await Promise.all(vecchie.map((k) => caches.delete(k)));
+}
+
+// L'elenco audio appena pubblicato; null se non arriva in fretta (l'attivazione non resta appesa).
+async function scaricaIndice(cache) {
+  const ferma = new AbortController();
+  const timer = setTimeout(() => ferma.abort(), 4000);
+  try {
+    const url = new URL('audio/index.json', self.registration.scope).href;
+    const res = await fetch(new Request(url, { cache: 'no-cache', signal: ferma.signal }));
+    if (!(res.ok && res.type === 'basic')) return null;
+    const indice = await res.clone().json();
+    await cache.put(url, res);
+    return indice;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// «nome.mp3?v=impronta&b=byte» → percorso della chiave in cache (senza il peso).
+const chiaveAudio = (valore) => AUDIO_PATH + String(valore).replace(/&b=\d+$/, '');
+
+// Toglie gli audio che l'elenco non nomina più. Con un elenco vuoto o senza impronte non tocca nulla.
+async function potaAudio(cache, indice) {
+  const valori = Object.values(indice || {}).filter((v) => typeof v === 'string' && v.includes('?v='));
+  if (!valori.length) return;
+  const buone = new Set(valori.map((v) => new URL(chiaveAudio(v), self.location.origin).href));
+  buone.add(new URL(AUDIO_PATH + 'index.json', self.location.origin).href);
+  for (const r of await cache.keys()) if (!buone.has(r.url)) await cache.delete(r);
+}
+
+// id → testo letto, dai contenuti salvati in una cache di versione.
+async function testiDi(cache) {
+  const testi = new Map();
+  for (const f of ['./content/levels.json', './content/topics.json']) {
+    const res = await cache.match(f);
+    if (!res) continue;
+    for (const gruppo of await res.json()) {
+      for (const lezione of gruppo.lessons) {
+        for (const item of lezione.items) testi.set(item.id, item.en);
+        if (lezione.teoria) testi.set(`${lezione.id}-teoria`, lezione.teoria.en);
+      }
+    }
+  }
+  return testi;
+}
+
+// Dalle cache delle versioni di prima (chiave senza impronta) a quella degli audio:
+// si tiene un file solo se il testo è lo stesso e pesa quanto quello pubblicato adesso.
+async function migraAudio(vecchie, cache, indice) {
+  const nuovi = await testiDi(await caches.open(CACHE));
+  for (const nome of vecchie) {
+    const vecchia = await caches.open(nome);
+    const prima = await testiDi(vecchia);
+    for (const [id, valore] of Object.entries(indice)) {
+      const peso = Number(/&b=(\d+)$/.exec(valore)?.[1]);
+      if (!peso || !prima.has(id) || prima.get(id) !== nuovi.get(id)) continue;
+      const file = AUDIO_PATH + valore.split('?')[0];
+      const res = await vecchia.match(file);
+      if (!res || (await res.clone().arrayBuffer()).byteLength !== peso) continue;
+      await cache.put(chiaveAudio(valore), res);
+      await vecchia.delete(file); // per non occupare lo spazio due volte
+    }
+  }
+}
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (url.searchParams.has('scarica')) return; // «Scarica gli audio»: salva la pagina (src/scarica.js)
   event.respondWith(
     handle(event, req).catch(() => fetch(req).catch(() => new Response('Offline', { status: 503, statusText: 'Offline' }))),
   );
 });
 
-// Audio: fuori dal precache (crescerebbe all'infinito). Si mette in cache al primo ascolto;
-// l'indice va sempre dalla rete, con ripiego sulla cache.
+// Audio: fuori dal precache. Si salva al primo ascolto (o con «Scarica gli audio»), con l'impronta
+// del contenuto nella chiave; l'indice va sempre dalla rete, con ripiego sulla copia salvata.
 const AUDIO_PATH = new URL('audio/', self.registration.scope).pathname;
 
-async function handleAudio(req, url) {
-  const cache = await caches.open(CACHE);
+async function handleAudio(event, req, url) {
+  const cache = await caches.open(CACHE_AUDIO);
   if (url.pathname === AUDIO_PATH + 'index.json') {
     try {
-      const res = await fetch(req);
-      if (res.ok && res.type === 'basic') await cache.put(req, res.clone());
+      const res = await fetch(new Request(url.href, { cache: 'no-cache' }));
+      if (res.ok && res.type === 'basic') {
+        const copia = res.clone();
+        const dati = res.clone();
+        event.waitUntil(cache.put(url.pathname, copia).then(() => dati.json()).then((indice) => potaAudio(cache, indice)).catch(() => {}));
+      }
       return res;
     } catch {
-      const cached = await cache.match(req, { ignoreSearch: true });
+      const cached = await cache.match(url.pathname);
       return cached || new Response('{}', { status: 503, headers: { 'Content-Type': 'application/json' } });
     }
   }
-  let full = await cache.match(url.pathname);
+  const chiave = url.search ? chiaveAudio(url.pathname.slice(AUDIO_PATH.length) + url.search) : await chiaveDaIndice(cache, url);
+  let full = await cache.match(chiave);
   if (!full) {
     // Richiesta intera (senza Range) così il file si può mettere in cache; poi si risponde a misura.
     // no-cache: la cache HTTP (GitHub Pages: 10 minuti) potrebbe dare l'audio di prima
-    // dell'aggiornamento, che resterebbe poi salvato fino alla versione successiva.
+    // dell'aggiornamento, che resterebbe poi salvato.
     const res = await fetch(new Request(url.href, { cache: 'no-cache' }));
     if (!(res.ok && res.status === 200 && res.type === 'basic')) return res;
-    await cache.put(url.pathname, res.clone());
+    try { await cache.put(chiave, res.clone()); } catch { /* spazio finito: si sente lo stesso */ }
     full = res;
   }
   return rangeResponse(req, full);
+}
+
+// Una pagina aperta da prima dell'aggiornamento chiede il file senza impronta: la si cerca nell'elenco.
+async function chiaveDaIndice(cache, url) {
+  try {
+    const indice = await (await cache.match(AUDIO_PATH + 'index.json')).json();
+    const nome = url.pathname.slice(AUDIO_PATH.length);
+    const valore = Object.values(indice).find((v) => String(v).split('?')[0] === nome);
+    if (valore) return chiaveAudio(valore);
+  } catch { /* nessun elenco salvato */ }
+  return url.pathname;
 }
 
 // Safari chiede i file audio con Range e vuole un 206 (parseRange: src/range.js).
@@ -113,7 +207,7 @@ async function rangeResponse(req, res) {
 
 async function handle(event, req) {
   const url = new URL(req.url);
-  if (url.pathname.startsWith(AUDIO_PATH)) return handleAudio(req, url);
+  if (url.pathname.startsWith(AUDIO_PATH)) return handleAudio(event, req, url);
   const cache = await caches.open(CACHE);
   const cached = await cache.match(req, { ignoreSearch: true });
   if (cached) return cached;

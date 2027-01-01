@@ -231,14 +231,14 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: In macchina (fatto 2027-01-01)
 - [x] Argomento: Con i bambini (fatto 2027-01-01)
 - [x] Argomento: Musica, film e libri (fatto 2027-01-01)
-- [ ] Argomento: Le persone: aspetto e carattere
-- [ ] Argomento: I colori e le forme
-- [ ] Argomento: Traslocare
-- [ ] Argomento: Dal parrucchiere
-- [ ] Argomento: Il giardino di casa
-- [ ] Argomento: I mezzi pubblici
-- [ ] Argomento: Le notizie
-- [ ] Argomento: I soldi di tutti i giorni
+- [x] Argomento: Le persone: aspetto e carattere (fatto 2027-01-01)
+- [x] Argomento: I colori e le forme (fatto 2027-01-01)
+- [x] Argomento: Traslocare (fatto 2027-01-01)
+- [x] Argomento: Dal parrucchiere (fatto 2027-01-01)
+- [x] Argomento: Il giardino di casa (fatto 2027-01-01)
+- [x] Argomento: I mezzi pubblici (fatto 2027-01-01)
+- [x] Argomento: Le notizie (fatto 2027-01-01)
+- [x] Argomento: I soldi di tutti i giorni (fatto 2027-01-01)
 
 ## Procedura per la sessione automatica
 
