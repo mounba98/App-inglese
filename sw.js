@@ -9,6 +9,7 @@ const CACHE = 'inglese-__VERSIONE__';
 const ASSETS = [
   './',
   './index.html',
+  './privacy.html',
   './styles.css',
   './src/app.js',
   './src/audio.js',

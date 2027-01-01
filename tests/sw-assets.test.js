@@ -65,3 +65,33 @@ test('sw.js: la navigazione a privacy.html va in rete, non risponde con index.ht
   ascolti.fetch({ request: { method: 'GET', mode: 'navigate', url: 'https://esempio.it/app/privacy.html' }, respondWith: (p) => { risposta = p; } });
   assert.equal(await risposta, rete);
 });
+
+test('sw.js: privacy.html è in precache, per il link anche senza internet', () => {
+  assert.ok(listed.includes('./privacy.html'));
+});
+
+// Con la cache piena (anche senza rete) la navigazione a privacy.html risponde con la sua pagina, non con l'app.
+test('sw.js: senza rete la navigazione a privacy.html risponde con privacy.html dalla cache', async () => {
+  const ascolti = {};
+  const scope = 'https://esempio.it/app/';
+  const cache = new Map(listed.map((p) => [new URL(p, scope).href, { nome: p }]));
+  const cerca = async (k, { ignoreSearch } = {}) => {
+    const u = new URL(typeof k === 'string' ? k : k.url, scope);
+    u.hash = '';
+    if (ignoreSearch) u.search = '';
+    return cache.get(u.href);
+  };
+  const ctx = vm.createContext({
+    URL, Request, Response, Promise,
+    importScripts() {},
+    self: { location: { origin: 'https://esempio.it' }, registration: { scope }, addEventListener: (n, f) => { ascolti[n] = f; } },
+    caches: { open: async () => ({ match: cerca }) },
+    fetch: async () => { throw new Error('senza rete'); },
+  });
+  vm.runInContext(sw, ctx);
+  for (const url of [`${scope}privacy.html`, `${scope}privacy.html#english`]) {
+    let risposta;
+    ascolti.fetch({ request: { method: 'GET', mode: 'navigate', url }, respondWith: (p) => { risposta = p; } });
+    assert.equal((await risposta).nome, './privacy.html', url);
+  }
+});
