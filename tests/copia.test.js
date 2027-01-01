@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA, FORMATO_COPIA } from '../src/copia.js';
+import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA, MAX_ELEMENTI, FORMATO_COPIA } from '../src/copia.js';
 import { unisciProgressi } from '../src/sync.js';
 
 const stato = { completed: ['l1-01', 'l3-01'], cards: { 'l3-01-hello': { box: 2, due: '2026-12-25' } }, topicsOpen: true };
@@ -51,7 +51,7 @@ test('leggiCopia: troppo grande', () => {
 });
 
 test('leggiCopia: troppi elementi o id enormi sono respinti', () => {
-  const molti = Array.from({ length: 5001 }, (_, i) => `x${i}`);
+  const molti = Array.from({ length: MAX_ELEMENTI + 1 }, (_, i) => `x${i}`);
   assert.equal(leggiCopia(JSON.stringify({ formato: FORMATO_COPIA, versione: 1, completed: molti, cards: {} })).ok, false);
   assert.equal(leggiCopia(JSON.stringify({ formato: FORMATO_COPIA, versione: 1, completed: ['a'.repeat(500)], cards: {} })).ok, false);
 });
