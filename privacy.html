@@ -19,7 +19,8 @@
     p, ul { margin: 0.75rem 0; }
     ul { padding-left: 1.25rem; }
     li { margin-bottom: 0.375rem; }
-    a { color: var(--primary); }
+    a { color: var(--primary); padding: 0.8125rem 0; } /* area da toccare di almeno 44px */
+    .nav a { display: inline-block; min-width: 44px; }
     .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 0.25rem 1.125rem; margin: 1rem 0; }
     .muted { color: var(--muted); font-size: 1rem; }
     hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0 1rem; }
@@ -31,7 +32,7 @@
      chi gestisce l'app (titolare del trattamento: nome o ragione sociale) e un indirizzo di contatto pubblico,
      sia qui in italiano sia nella parte in inglese. Non scrivere dati inventati. -->
 
-<p><a href="./">← Torna all'app</a> · <a href="#english">English</a></p>
+<p class="nav"><a href="./">← Torna all'app</a> · <a href="#english">English</a></p>
 <h1>Privacy di «Imparo l'inglese»</h1>
 <p class="muted">Ultimo aggiornamento: 1 gennaio 2027</p>
 
@@ -109,7 +110,7 @@
 
 <section lang="en" id="english">
 <h1>Privacy of “Imparo l'inglese”</h1>
-<p class="muted">Last updated: 1 January 2027 · <a href="#" lang="it">Italiano</a></p>
+<p class="muted nav">Last updated: 1 January 2027 · <a href="#" lang="it">Italiano</a></p>
 
 <div class="card">
   <p><strong>In short.</strong> No account is needed. There are no ads and no analytics. Your name stays on your phone. Online saving is optional: new users choose whether to turn it on before the app sends anything. If it is on, a copy of your progress is stored on a server in Europe together with a personal code. You can switch it off and delete the copy.</p>
