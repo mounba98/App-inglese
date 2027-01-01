@@ -137,6 +137,7 @@ async function apri(scuro = false) {
 async function scatta(page, nome, testo, scuro = false) {
   await page.waitForTimeout(600); // fine del blocco anti doppio tocco
   await page.evaluate(() => document.activeElement?.blur());
+  await page.mouse.move(0, 0); // niente bordo da «passaggio del mouse» sulla riga sotto il puntatore
   const schermo = (await page.screenshot()).toString('base64');
   const c = await browser.newPage({ viewport: { width: LARGHEZZA, height: ALTEZZA + DIDASCALIA }, deviceScaleFactor: DPR });
   await c.setContent(`<body style="margin:0;width:${LARGHEZZA}px;background:${scuro ? '#1f6a5b' : '#11493f'}">
@@ -167,10 +168,9 @@ try {
   await context.close();
 
   ({ context, page } = await apri());
-  await page.getByRole('button', { name: /Tutte le lezioni/ }).click();
-  await page.locator('.livello').nth(3).waitFor();
-  await page.evaluate(() => { const l = document.querySelectorAll('.livello')[3]; window.scrollTo(0, l.getBoundingClientRect().top + window.scrollY - 12); });
-  await scatta(page, '5-tutte-le-lezioni.png', 'Vedi i tuoi progressi');
+  await page.getByRole('button', { name: /^Argomenti/ }).click();
+  await page.locator('.gruppo-argomenti').first().waitFor();
+  await scatta(page, '5-argomenti.png', 'Argomenti di ogni giorno');
   await context.close();
 
   ({ context, page } = await apri(true));
