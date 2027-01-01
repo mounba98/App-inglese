@@ -24,8 +24,8 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 
 - [x] In coda: animali, orari, feste, corpo, medico, «Chiedere e dare aiuto» (al posto di «Croce Rossa»: in un'app pubblica il nome farebbe pensare a un legame). (1/1)
 - [x] Ristorante, aeroporto, albergo, banca e posta, colloquio, affitto. (1/1)
-- [ ] Scuola, sport, cucinare (scritti, in rilettura). Computer, natura, amicizia (in scrittura).
-- [ ] Livelli 13–15 (in scrittura), poi 16–18.
+- [x] Scuola, sport, cucinare, computer, natura, amicizia, auto, bambini, musica film e libri: con un disegno ciascuno. (1/1)
+- [x] Livelli 13–18. (1/1)
 
 ## Store
 
