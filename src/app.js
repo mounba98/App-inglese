@@ -1,6 +1,7 @@
 // Interfaccia: Home, Lezione, Fine lezione.
 import { loadContent, CORSO_DEFAULT } from './content.js';
 import { createProgress, TOPICS_AFTER_LEVELS } from './progress.js';
+import { PARTENZE, livelloEsistente } from './partenza.js';
 import { createLessonFlow, clearFeedback } from './lesson.js';
 import { dueCards, todayLocal } from './srs.js';
 import { numberItems } from './numbers.js';
@@ -89,13 +90,6 @@ function show(...nodes) {
   window.scrollTo(0, 0);
 }
 
-const allLessons = () => levels.flatMap((lv) => lv.lessons.map((lesson) => ({ lv, lesson })));
-
-function todaysLesson() {
-  const done = progress.get().completed;
-  return allLessons().find(({ lesson }) => progress.isLessonUnlocked(lesson.id, levels) && !done.includes(lesson.id)) ?? null;
-}
-
 function reviewItems() {
   const ids = dueCards(progress.get().cards, todayLocal());
   return reviewableItems(ids, [...levels, ...topics]);
@@ -130,9 +124,10 @@ function testata() {
 
 function renderHome() {
   if (!profilo) return renderBenvenuto();
+  if (online?.daChiedere()) return renderDomandaOnline();
   session = null;
   stopAudio();
-  const today = todaysLesson();
+  const today = progress.lezioneDiOggi(levels);
   const review = reviewItems();
   const done = progress.get().completed;
   const nodes = [testata(), h('h1', { class: 'saluto' }, saluto(profilo.nome))];
@@ -167,12 +162,18 @@ function renderHome() {
   if (pickPractice(progress.get(), { levels, topics }, Math.random, 1).length > 0) { // ci sono parole studiate (l'alfabeto da ascoltare non conta)
     azioni.push(azione({ ico: 'allenamento', titolo: 'Allenamento libero', testo: '8 parole già studiate, scelte a caso.', onclick: startTraining }));
   }
-  if (level2Complete()) {
+  if (numeriAperti()) {
     azioni.push(azione({ ico: 'numeri', titolo: 'Numeri senza fine', testo: `Scrivi in ${corso.nome} numeri sempre nuovi.`, onclick: startNumbers }));
   }
-  azioni.push(azione({ ico: 'elenco', titolo: 'Tutte le lezioni', testo: 'Rivedi o ripeti qualsiasi lezione.', onclick: renderAll }));
+  azioni.push(azione({ ico: 'elenco', titolo: 'Tutte le lezioni', testo: 'Rivedi o ripeti qualsiasi lezione.', onclick: () => renderAll() }));
+  const argomentiAperti = progress.topicsUnlocked(levels) && topics.length > 0;
+  if (argomentiAperti) {
+    azioni.push(azione({ ico: 'argomenti', titolo: 'Argomenti', testo: `Casa, cibo, viaggi e altro: ${topics.length} in tutto.`, onclick: () => renderTopics() }));
+  }
   nodes.push(h('div', { class: 'azioni' }, azioni));
-  nodes.push(topicsBlock());
+  if (!argomentiAperti) {
+    nodes.push(h('p', { class: 'muted topics-locked' }, `Argomenti: si sbloccano quando finisci il livello ${Math.min(TOPICS_AFTER_LEVELS, levels.length)}`));
+  }
   if (online?.mostraCambioTelefono()) {
     nodes.push(h('div', { class: 'azioni' }, azione({ ico: 'codice', titolo: 'Cambi telefono?', testo: online.ultimo() ? 'Il tuo codice per ritrovare i progressi.' : 'Il tuo codice personale.', onclick: () => renderImpostazioni() })));
   }
@@ -248,7 +249,7 @@ function renderBenvenuto(errore = false, stato = {}) {
       h('div', { class: 'intro' },
         h('p', {}, 'Lezioni brevi, un po\' alla volta: ascolti, ripeti e scrivi.'),
         h('p', { class: 'intro-piccolo' }, sync
-          ? 'I progressi si salvano sul telefono e, con un codice personale, anche online. Il tuo nome resta sul telefono.'
+          ? 'I progressi si salvano sul telefono e, se vuoi, anche online con un codice personale. Il tuo nome resta sul telefono.'
           : 'I tuoi progressi si salvano sul tuo telefono. Il tuo nome resta solo sul telefono.'),
         h('button', {
           type: 'button', class: 'link-btn',
@@ -262,7 +263,11 @@ function renderBenvenuto(errore = false, stato = {}) {
           if (!genere) return renderBenvenutoErrore(nome.value);
           profilo = { nome: pulisciNome(nome.value), genere };
           salvaProfilo(safeStorage(), profilo);
-          renderHome();
+          const stato = progress.get();
+          const nuovo = !haProgressi(stato);
+          if (nuovo) online?.sospendi(); // chi è nuovo decide prima che parta qualsiasi cosa (chi ha un codice resta com'è)
+          if (nuovo && !stato.partenza) renderPartenza();
+          else renderHome(); // progressi ritrovati col codice: si va dritti a casa
           iniziaOnline(); // solo adesso, dopo «Iniziamo», può partire il salvataggio online
         },
       }, 'Iniziamo'),
@@ -275,6 +280,86 @@ function renderBenvenutoErrore(nomeScritto) {
   renderBenvenuto(true);
   const n = document.getElementById('nome');
   if (n) n.value = nomeScritto;
+}
+
+// Per chi è nuovo, una volta sola: due risposte uguali, nessuna già scelta.
+function renderDomandaOnline() {
+  session = null;
+  stopAudio();
+  const rispondi = (si) => {
+    online.imposta(si).catch(() => {}); // prima la risposta (subito registrata), poi la home
+    renderHome();
+  };
+  show(
+    h('h1', {}, 'Vuoi salvare i progressi anche online?'),
+    h('div', { class: 'azioni domanda' },
+      azione({ ico: 'codice', titolo: 'Sì, con un codice personale', testo: 'Se cambi telefono li ritrovi. Si salvano solo il codice e i progressi.', onclick: () => rispondi(true) }),
+      azione({ ico: 'lucchetto', titolo: 'No, solo su questo telefono', testo: 'Puoi cambiare idea quando vuoi, da Impostazioni.', onclick: () => rispondi(false) }),
+    ),
+    h('button', { class: 'link-btn', onclick: () => renderInfo(renderDomandaOnline) }, 'Come usiamo i dati'),
+  );
+}
+
+const SCELTE_PARTENZA = [
+  { id: PARTENZE.zero, ico: 'ascolto', titolo: 'Da zero', testo: 'Comincio dall\'alfabeto.' },
+  { id: PARTENZE.basi, ico: 'allenamento', titolo: 'So le basi', testo: 'So numeri, saluti, essere e avere.' },
+  { id: PARTENZE.cavo, ico: 'elenco', titolo: 'Me la cavo', testo: 'Comincio dal passato.' },
+];
+
+const numeroLivello = (id) => levels.findIndex((l) => l.id === id) + 1;
+const nomeLivello = (id) => `livello ${numeroLivello(id)} · ${levels[numeroLivello(id) - 1].title}`;
+const livelloDiPartenza = () => livelloEsistente(levels, progress.get().partenza);
+
+// «Da dove vuoi cominciare?»: dopo il benvenuto, oppure da Impostazioni (con «Indietro»).
+function renderPartenza(daImpostazioni = false) {
+  session = null;
+  stopAudio();
+  const scelta = daImpostazioni ? livelloDiPartenza() : null;
+  show(
+    h('h1', {}, 'Da dove vuoi cominciare?'),
+    h('p', { class: 'muted' }, daImpostazioni
+      ? 'Le lezioni fatte e le parole da ripassare restano.'
+      : 'Puoi cambiare quando vuoi, da Impostazioni.'),
+    h('div', { class: 'azioni partenze' }, SCELTE_PARTENZA.map((o) => {
+      const id = livelloEsistente(levels, o.id);
+      const attuale = id !== null && id === scelta;
+      return azione({
+        ico: o.ico, titolo: o.titolo, evidenza: attuale,
+        testo: `${o.testo}${attuale ? ' È la tua scelta di adesso.' : ''}`,
+        onclick: () => {
+          progress.impostaPartenza(id);
+          if (!daImpostazioni) return renderHome();
+          renderImpostazioni(`Fatto: ora cominci dal ${nomeLivello(id)}.`);
+        },
+      });
+    })),
+    daImpostazioni ? h('button', { class: 'secondary', onclick: () => renderImpostazioni() }, 'Indietro') : null,
+  );
+}
+
+function sezionePartenza() {
+  const id = livelloDiPartenza();
+  return h('div', { class: 'card', id: 'sez-partenza' },
+    h('p', { class: 'gruppo-titolo' }, 'Punto di partenza'),
+    h('p', { class: 'muted' }, id ? `Adesso: ${nomeLivello(id)}.` : 'Adesso: dall\'inizio.'),
+    h('button', { class: 'secondary', onclick: () => renderPartenza(true) }, 'Cambia punto di partenza'),
+  );
+}
+
+// Lezione bloccata toccata in «Tutte le lezioni»: si può spostare lì il punto di partenza.
+function renderConfermaPartenza(lv) {
+  session = null;
+  stopAudio();
+  const y = window.scrollY;
+  show(
+    h('h1', {}, 'Vuoi cominciare da qui?'),
+    h('div', { class: 'card testo-lungo' },
+      h('p', {}, `Si aprono il ${nomeLivello(lv.id)} e tutti quelli prima.`),
+      h('p', {}, 'Le lezioni fatte e le parole da ripassare restano. Quelle che salti le puoi fare quando vuoi.'),
+    ),
+    h('button', { onclick: () => { progress.impostaPartenza(lv.id); renderHome(); } }, 'Sì, comincio da qui'),
+    h('button', { class: 'secondary', onclick: () => renderAll(y) }, 'No, torna indietro'),
+  );
 }
 
 function renderImpostazioni(messaggio = null, errore = false) {
@@ -303,6 +388,7 @@ function renderImpostazioni(messaggio = null, errore = false) {
     h('h1', {}, 'Impostazioni'),
     messaggio ? h('div', { class: 'card' }, h('p', { class: errore ? 'feedback retry' : 'feedback ok', role: 'status' }, messaggio)) : null,
     h('div', { class: 'card' }, h('label', { class: 'campo', for: 'nome' }, 'Il tuo nome', nome)),
+    sezionePartenza(),
     h('div', { class: 'card' }, h('p', { class: 'gruppo-titolo' }, 'Come preferisci che l\'app ti parli?'), gen.box),
     h('div', { class: 'card' }, h('p', { class: 'gruppo-titolo' }, 'Grandezza del testo'), testo.box),
     h('div', { class: 'card' }, h('p', { class: 'gruppo-titolo' }, 'Tema'), tema.box),
@@ -466,9 +552,11 @@ function renderInfo(indietro = null) {
       h('p', {}, `${corso.titolo} è un'app per studiare ${corso.nome} un po' alla volta, con lezioni brevi: ascolti, ripeti e scrivi. Oggi ci sono ${levels.length} livelli e ${nLez} lezioni, più gli argomenti e il ripasso.`),
       h('h2', {}, 'I tuoi dati'),
       h('p', {}, 'I progressi si salvano sul tuo telefono. Il tuo nome resta solo qui, sul telefono, e non viene mai mandato da nessuna parte.'),
-      sync ? h('p', {}, 'Se il salvataggio online è acceso, con il codice personale una copia dei progressi (le lezioni fatte e le parole da ripassare) è salvata anche su un server di Supabase, in Europa (Francoforte), insieme al codice. Nient\'altro: niente nome, niente email, niente dati personali.') : null,
+      sync ? h('p', {}, 'Il salvataggio online funziona solo se lo accendi. In quel caso si mandano a un server di Supabase, in Europa (Francoforte): il codice personale, le lezioni fatte, le parole da ripassare con la data del prossimo ripasso, se gli argomenti sono aperti e il punto di partenza. Il server registra anche la data dell\'ultimo salvataggio. Il nome non viene mandato e l\'app non chiede l\'email.') : null,
+      h('p', {}, 'Come per ogni sito, i fornitori che ospitano l\'app e la copia online ricevono dati tecnici, come l\'indirizzo IP.'),
       sync ? h('p', {}, 'In Impostazioni puoi spegnere il salvataggio online e cancellare la copia che è già online. Il server può non rispondere: i progressi sul telefono restano al sicuro e in Impostazioni vedi la data dell\'ultimo salvataggio online.') : null,
       h('p', {}, 'In Impostazioni puoi anche salvare una copia dei progressi in un file, senza internet e senza codice.'),
+      h('a', { class: 'link-privacy', href: './privacy.html' }, 'Informativa sulla privacy completa'),
       h('h2', {}, 'Senza internet'),
       h('p', {}, 'Dopo la prima apertura l\'app funziona anche senza internet; solo la prima volta che ascolti ogni frase serve internet.'),
       h('h2', {}, 'La voce'),
@@ -533,10 +621,11 @@ function iniziaOnline() {
   if (online) online.avvia().catch(() => {});
 }
 
-function level2Complete() {
+// «Numeri senza fine»: dopo il livello 2, o per chi è partito più avanti.
+function numeriAperti() {
   const lv = levels.find((l) => l.id === 'l2');
   const done = progress.get().completed;
-  return !!lv && lv.lessons.every((l) => done.includes(l.id));
+  return !!lv && (progress.oltre(2) || lv.lessons.every((l) => done.includes(l.id)));
 }
 
 // Sessione di numeri casuali: non entra nel ripasso e non completa nessuna lezione.
@@ -562,40 +651,55 @@ function isStandalone() {
   }
 }
 
-function topicsBlock() {
-  if (!progress.topicsUnlocked(levels) || topics.length === 0) {
-    return h('p', { class: 'muted topics-locked' }, `Argomenti: si sbloccano dopo il livello ${Math.min(TOPICS_AFTER_LEVELS, levels.length)}`);
-  }
-  return h('div', { class: 'azioni' },
-    h('p', { class: 'sezione-titolo' }, 'Scegli un argomento'),
-    topics.map((t) => azione({ ico: 'argomenti', titolo: t.title, onclick: () => renderTopic(t) })));
-}
-
-function lessonRow(lesson, state, unlocked, onclick) {
+function lessonRow(lesson, state, unlocked, onclick, onBloccata = null) {
   const st = lessonStatus(lesson, state, unlocked);
+  const bloccata = st === 'bloccata';
   return h('button', {
     class: `secondary lesson-btn st-${st}`,
-    disabled: st === 'bloccata',
-    onclick,
+    disabled: bloccata && !onBloccata,
+    onclick: bloccata ? onBloccata : onclick,
   }, h('span', {}, lesson.title),
   h('span', { class: `tag tag-${st}` },
-    st === 'fatta' ? icona('spunta', { size: 16 }) : st === 'bloccata' ? icona('lucchetto', { size: 16 }) : null,
+    st === 'fatta' ? icona('spunta', { size: 16 }) : bloccata ? icona('lucchetto', { size: 16 }) : null,
     STATUS_LABEL[st]));
 }
 
-function renderTopic(topic) {
+// Pagina «Argomenti»: titolo, quante lezioni e quante fatte. «giu» = posizione a cui tornare.
+function renderTopics(giu = 0) {
+  session = null;
+  stopAudio();
+  const done = progress.get().completed;
+  show(
+    h('h1', {}, 'Argomenti'),
+    h('div', { class: 'azioni argomenti' }, topics.map((t) => {
+      const tot = t.lessons.length;
+      const fatte = fatteIn(t, done);
+      return h('button', { class: 'azione argomento', onclick: () => renderTopic(t, window.scrollY) },
+        h('span', { class: 'ico' }, icona('argomenti', { size: 28 })),
+        h('span', { class: 'testi' },
+          h('span', { class: 'titolo' }, t.title),
+          h('span', { class: 'sotto' }, `${tot} ${tot === 1 ? 'lezione' : 'lezioni'} · fatto ${fatte} di ${tot}`),
+          h('span', { class: 'barra', 'aria-hidden': 'true' }, h('span', { style: `width:${Math.round((fatte / tot) * 100)}%` }))),
+        icona('avanti', { size: 22, classe: 'vai' }));
+    })),
+    h('button', { onclick: renderHome }, 'Indietro'),
+  );
+  window.scrollTo(0, giu);
+}
+
+function renderTopic(topic, giu = 0) {
   session = null;
   stopAudio();
   const state = progress.get();
   show(
     h('h1', {}, topic.title),
     h('div', { class: 'elenco' },
-      topic.lessons.map((lesson) => lessonRow(lesson, state, true, () => startLesson(lesson, topic)))),
-    h('button', { onclick: renderHome }, 'Indietro'),
+      topic.lessons.map((lesson) => lessonRow(lesson, state, true, () => startLesson(lesson, topic, false, giu)))),
+    h('button', { onclick: () => renderTopics(giu) }, 'Indietro'),
   );
 }
 
-function renderAll() {
+function renderAll(giu = 0) {
   session = null;
   stopAudio();
   const state = progress.get();
@@ -606,10 +710,12 @@ function renderAll() {
         h('h2', {}, `Livello ${i + 1} — ${lv.title}`),
         barra(fatteIn(lv, state.completed), lv.lessons.length)),
       h('div', { class: 'elenco' },
-        lv.lessons.map((lesson) => lessonRow(lesson, state, progress.isLessonUnlocked(lesson.id, levels), () => startLesson(lesson, null, true))))));
+        lv.lessons.map((lesson) => lessonRow(lesson, state, progress.isLessonUnlocked(lesson.id, levels),
+          () => startLesson(lesson, null, true), () => renderConfermaPartenza(lv))))));
   });
   nodes.push(h('button', { onclick: renderHome }, 'Indietro'));
   show(...nodes);
+  window.scrollTo(0, giu);
 }
 
 // Le opzioni sbagliate della scelta multipla vengono solo da parole già viste (vedi distractorPool).
@@ -618,10 +724,10 @@ function poolFor(lesson, topic) {
   return distractorPool(lesson, group);
 }
 
-function startLesson(lesson, topic = null, fromAll = false) {
+function startLesson(lesson, topic = null, fromAll = false, giu = 0) {
   const special = lesson.isReview || lesson.isPractice || lesson.isTraining;
   const opts = special ? { startAt: 'write', dictation: !!lesson.dictation } : { pool: poolFor(lesson, topic) };
-  session = { lesson, topic, fromAll, flow: createLessonFlow(lesson, { ...opts, regole: corso.regole }), feedback: null, recorded: false, lastAnswer: '', teoriaLang: 'it' };
+  session = { lesson, topic, fromAll, giu, flow: createLessonFlow(lesson, { ...opts, regole: corso.regole }), feedback: null, recorded: false, lastAnswer: '', teoriaLang: 'it' };
   renderLesson();
 }
 
@@ -633,7 +739,7 @@ function stopAudio() {
 function leave() {
   stopAudio();
   if (session && session.fromAll) renderAll();
-  else if (session && session.topic) renderTopic(session.topic);
+  else if (session && session.topic) renderTopic(session.topic, session.giu);
   else renderHome();
 }
 
@@ -887,8 +993,8 @@ function renderDone() {
     ) : null,
     lesson.isPractice ? h('button', { onclick: startNumbers }, 'Altri numeri') : null,
     lesson.isTraining ? h('button', { onclick: startTraining }, 'Ancora') : null,
-    session.fromAll ? h('button', { onclick: renderAll }, 'Torna alle lezioni') : null,
-    session.topic ? h('button', { onclick: () => renderTopic(session.topic) }, 'Torna all\'argomento') : null,
+    session.fromAll ? h('button', { onclick: () => renderAll() }, 'Torna alle lezioni') : null,
+    session.topic ? h('button', { onclick: () => renderTopic(session.topic, session.giu) }, 'Torna all\'argomento') : null,
     h('button', { class: (session.topic || session.fromAll || lesson.isPractice || lesson.isTraining) ? 'secondary' : '', onclick: renderHome }, (lesson.isPractice || lesson.isTraining) ? 'Torna all\'inizio' : 'Torna alla home'),
   );
 }

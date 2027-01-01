@@ -216,3 +216,65 @@ test('recupera(): codice sconosciuto, rete assente, riuscito (unisce, conferma i
   assert.equal(f3.o.codice(), CODICE);
   assert.equal(f3.o.confermato(), true);
 });
+
+// Utente nuovo: niente online (né codice né chiamate) finché non dice «Sì».
+test('sospendi(): in attesa della risposta non parte nulla, nemmeno dopo un riavvio', async () => {
+  const f = fabbrica();
+  f.o.sospendi();
+  await f.o.avvia();
+  f.o.programma();
+  await f.o.salvaOra();
+  await f.o.riprova();
+  assert.deepEqual(f.chiamate, []);
+  assert.equal(f.o.codice(), null);
+  assert.equal(f.o.daChiedere(), true);
+  const dopo = fabbrica({ storage: f.storage });
+  await dopo.o.avvia();
+  assert.deepEqual(dopo.chiamate, []);
+  assert.equal(dopo.o.daChiedere(), true);
+});
+
+test('risposta «Sì»: nasce il codice e si salva; «No»: resta tutto sul telefono', async () => {
+  const si = fabbrica();
+  si.o.sospendi();
+  await si.o.avvia();
+  await si.o.imposta(true);
+  assert.equal(si.o.daChiedere(), false);
+  assert.deepEqual(si.chiamate, [['salva', 'AAAA-AAAA-AAAA']]);
+
+  const no = fabbrica();
+  no.o.sospendi();
+  await no.o.avvia();
+  await no.o.imposta(false);
+  assert.equal(no.o.daChiedere(), false);
+  assert.equal(no.o.acceso(), false);
+  assert.equal(no.o.codice(), null);
+  assert.deepEqual(no.chiamate, []);
+});
+
+test('chi ha già un codice non viene sospeso; «Ho già un codice» vale come sì', async () => {
+  const vecchio = fabbrica({ storage: memoria({ [`${CHIAVE}-codice`]: CODICE }) });
+  vecchio.o.sospendi();
+  assert.equal(vecchio.o.daChiedere(), false);
+  assert.equal(vecchio.o.acceso(), true);
+
+  const nuovo = fabbrica({ sync: { carica: async () => ({ ok: true, dati: { completed: ['l1-01'], cards: {} } }) } });
+  nuovo.o.sospendi();
+  assert.equal(await nuovo.o.recupera(CODICE), 'ok');
+  assert.equal(nuovo.o.daChiedere(), false);
+  assert.equal(nuovo.o.acceso(), true);
+});
+
+test('telefono che non lascia scrivere: la sospensione vale lo stesso e non si carica nulla', async () => {
+  const chiuso = { getItem: () => null, setItem() { throw new Error('pieno'); }, removeItem() {} };
+  for (const storage of [chiuso, null]) {
+    const f = fabbrica({ storage });
+    f.o.sospendi();
+    await f.o.avvia();
+    assert.deepEqual(f.chiamate, []);
+    assert.equal(f.o.daChiedere(), true);
+    await f.o.imposta(false);
+    assert.deepEqual(f.chiamate, []);
+    assert.equal(f.o.acceso(), false);
+  }
+});

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -45,4 +46,22 @@ test('sw.js: src/audio.js in precache; audio/ in cache al primo uso, index dalla
   assert.match(sw, /audio\/index\.json|'index\.json'/);
   assert.match(sw, /res\.ok && res\.status === 200 && res\.type === 'basic'/);
   assert.match(sw, /status: 206/);
+});
+
+// privacy.html è una pagina a sé: con la rete non deve arrivare index.html al suo posto.
+test('sw.js: la navigazione a privacy.html va in rete, non risponde con index.html', async () => {
+  const ascolti = {};
+  const index = { nome: 'index' };
+  const rete = { nome: 'privacy dalla rete' };
+  const ctx = vm.createContext({
+    URL, Request, Response, Promise,
+    importScripts() {},
+    self: { location: { origin: 'https://esempio.it' }, registration: { scope: 'https://esempio.it/app/' }, addEventListener: (n, f) => { ascolti[n] = f; } },
+    caches: { open: async () => ({ match: async (k) => (k === './index.html' ? index : undefined) }) },
+    fetch: async () => rete,
+  });
+  vm.runInContext(sw, ctx);
+  let risposta;
+  ascolti.fetch({ request: { method: 'GET', mode: 'navigate', url: 'https://esempio.it/app/privacy.html' }, respondWith: (p) => { risposta = p; } });
+  assert.equal(await risposta, rete);
 });
