@@ -9147,5 +9147,3173 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l19",
+  "title": "Ho già fatto, non ho ancora",
+  "lessons": [
+   {
+    "id": "l19-01",
+    "title": "Già fatto",
+    "teoria": {
+     "it": "Per dire che una cosa è già successa si usa «have» e poi il verbo in una forma particolare: «eat» diventa «eaten», «pay» diventa «paid». Per esempio \"I have eaten\", spesso accorciato in \"I've eaten\". Con «he» e «she» si usa «has». La parola «already» vuol dire «già» e di solito va in mezzo: \"I've already eaten\". Negli Stati Uniti è molto comune anche il passato semplice: \"I already ate\". Vanno bene tutte e due.",
+     "en": "To say something is done, use \"have\" or \"has\" and a special form of the verb: \"I've eaten\". \"Already\" usually goes in the middle: \"I've already eaten\". In the United States \"I already ate\" is also very common. Both are fine."
+    },
+    "items": [
+     {
+      "id": "l19-01-eaten",
+      "en": "I've already eaten",
+      "it": "Ho già mangiato",
+      "accept": [
+       "I've already eaten",
+       "I have already eaten",
+       "I already ate",
+       "I've eaten already",
+       "I have eaten already",
+       "I ate already"
+      ]
+     },
+     {
+      "id": "l19-01-paid",
+      "en": "I've already paid",
+      "it": "Ho già pagato",
+      "accept": [
+       "I've already paid",
+       "I have already paid",
+       "I already paid",
+       "I've paid already",
+       "I have paid already",
+       "I paid already",
+       "I've already paid for it",
+       "I already paid for it"
+      ]
+     },
+     {
+      "id": "l19-01-booked",
+      "en": "I've already booked",
+      "it": "Ho già prenotato",
+      "accept": [
+       "I've already booked",
+       "I have already booked",
+       "I already booked",
+       "I've booked already",
+       "I have booked already",
+       "I booked already",
+       "I've already reserved",
+       "I have already reserved",
+       "I already reserved",
+       "I've reserved already",
+       "I have reserved already",
+       "I reserved already",
+       "I've already made a reservation",
+       "I have already made a reservation",
+       "I already made a reservation",
+       "I've made a reservation already",
+       "I have made a reservation already",
+       "I made a reservation already",
+       "I've already made a booking",
+       "I already made a booking",
+       "I've already booked it",
+       "I already booked it"
+      ]
+     },
+     {
+      "id": "l19-01-done",
+      "en": "We've already done it",
+      "it": "Lo abbiamo già fatto",
+      "accept": [
+       "We've already done it",
+       "We have already done it",
+       "We already did it",
+       "We've done it already",
+       "We have done it already",
+       "We did it already",
+       "We've already done that",
+       "We have already done that",
+       "We already did that",
+       "We've done that already",
+       "We have done that already",
+       "We did that already"
+      ]
+     },
+     {
+      "id": "l19-01-train",
+      "en": "The train has already left",
+      "it": "Il treno è già partito",
+      "accept": [
+       "The train has already left",
+       "The train's already left",
+       "The train already left",
+       "The train's left already",
+       "The train has left already",
+       "The train left already",
+       "The train's already gone",
+       "The train has already gone",
+       "The train already went",
+       "The train's gone already",
+       "The train has gone already",
+       "The train's already departed",
+       "The train has already departed",
+       "The train already departed",
+       "The train's departed already",
+       "The train has departed already",
+       "The train departed already",
+       "The train is already gone",
+       "The train is gone already"
+      ]
+     },
+     {
+      "id": "l19-01-finished",
+      "en": "Have you already finished?",
+      "it": "Hai già finito?",
+      "accept": [
+       "Have you already finished?",
+       "Have you finished already",
+       "Have you finished yet",
+       "Did you already finish",
+       "Did you finish already",
+       "Did you finish yet",
+       "Are you already done",
+       "Are you done already",
+       "Are you done yet",
+       "Are you already finished",
+       "Are you finished already",
+       "Are you finished yet",
+       "You've already finished",
+       "You have already finished",
+       "You already finished",
+       "You finished already"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l19-02",
+    "title": "Non ancora",
+    "teoria": {
+     "it": "La parola «yet» si mette di solito alla fine della frase. Con «not» vuol dire «non ancora»: \"I haven't finished yet\". Nelle domande vuol dire «già»: \"Have you called yet?\". Per rispondere basta \"Not yet\". Negli Stati Uniti si sente spesso anche \"I didn't finish yet\" e \"Did you call yet?\".",
+     "en": "\"Yet\" usually goes at the end. With \"not\": \"I haven't finished yet\". In questions: \"Have you called yet?\". A short answer is \"Not yet\". In the United States people also say \"Did you call yet?\"."
+    },
+    "items": [
+     {
+      "id": "l19-02-not-finished",
+      "en": "I haven't finished yet",
+      "it": "Non ho ancora finito",
+      "accept": [
+       "I haven't finished yet",
+       "I have not finished yet",
+       "I've not finished yet",
+       "I didn't finish yet",
+       "I did not finish yet",
+       "I still haven't finished",
+       "I still have not finished",
+       "I haven't yet finished",
+       "I have not yet finished",
+       "I'm not done yet",
+       "I'm not finished yet",
+       "I am not done yet",
+       "I am not finished yet",
+       "I'm still not done",
+       "I'm still not finished",
+       "I am still not done",
+       "I am still not finished",
+       "I've not yet finished"
+      ]
+     },
+     {
+      "id": "l19-02-not-arrived",
+      "en": "She hasn't arrived yet",
+      "it": "Lei non è ancora arrivata",
+      "accept": [
+       "She hasn't arrived yet",
+       "She has not arrived yet",
+       "She's not arrived yet",
+       "She didn't arrive yet",
+       "She did not arrive yet",
+       "She still hasn't arrived",
+       "She still has not arrived",
+       "She hasn't yet arrived",
+       "She hasn't gotten here yet",
+       "She has not yet arrived",
+       "She has not gotten here yet",
+       "She isn't here yet",
+       "She is not here yet",
+       "She's not here yet",
+       "She still isn't here",
+       "She's still not here",
+       "She is still not here",
+       "She didn't get here yet",
+       "She hasn't come yet",
+       "She has not come yet",
+       "She didn't come yet",
+       "She still hasn't gotten here"
+      ]
+     },
+     {
+      "id": "l19-02-breakfast",
+      "en": "I haven't had breakfast yet",
+      "it": "Non ho ancora fatto colazione",
+      "accept": [
+       "I haven't had breakfast yet",
+       "I haven't eaten breakfast yet",
+       "I have not had breakfast yet",
+       "I have not eaten breakfast yet",
+       "I've not had breakfast yet",
+       "I've not eaten breakfast yet",
+       "I didn't have breakfast yet",
+       "I didn't eat breakfast yet",
+       "I did not have breakfast yet",
+       "I did not eat breakfast yet",
+       "I still haven't had breakfast",
+       "I still haven't eaten breakfast",
+       "I still have not had breakfast",
+       "I still have not eaten breakfast",
+       "I haven't yet had breakfast",
+       "I haven't yet eaten breakfast",
+       "I have not yet had breakfast",
+       "I have not yet eaten breakfast"
+      ]
+     },
+     {
+      "id": "l19-02-called",
+      "en": "Have you called yet?",
+      "it": "Hai già chiamato?",
+      "accept": [
+       "Have you called yet?",
+       "Have you called already",
+       "Have you phoned yet",
+       "Have you phoned already",
+       "Have you already called",
+       "Have you already phoned",
+       "Did you call yet",
+       "Did you call already",
+       "Did you phone yet",
+       "Did you phone already",
+       "Did you already call",
+       "Did you already phone",
+       "You've already called",
+       "You have already called",
+       "You already called",
+       "You called already"
+      ]
+     },
+     {
+      "id": "l19-02-not-yet",
+      "en": "Not yet",
+      "it": "Non ancora",
+      "accept": [
+       "Not yet",
+       "No, not yet",
+       "Not just yet"
+      ]
+     },
+     {
+      "id": "l19-02-bus",
+      "en": "Has the bus come yet?",
+      "it": "È già arrivato l'autobus?",
+      "accept": [
+       "Has the bus come yet?",
+       "Has the bus come already",
+       "Has the bus arrived yet",
+       "Has the bus arrived already",
+       "Has the bus already come",
+       "Has the bus already arrived",
+       "Did the bus come yet",
+       "Did the bus come already",
+       "Did the bus arrive yet",
+       "Did the bus arrive already",
+       "Did the bus already come",
+       "Did the bus already arrive",
+       "Is the bus here yet",
+       "Is the bus here already",
+       "Is the bus already here",
+       "Has the bus gotten here yet",
+       "Did the bus get here yet",
+       "Did the bus get here already"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l19-03",
+    "title": "Appena successo",
+    "teoria": {
+     "it": "Per una cosa successa pochissimo tempo fa si usa «just», che qui vuol dire «appena». Va prima del verbo: \"I've just arrived\", cioè \"I have just arrived\". Negli Stati Uniti si dice molto anche \"I just arrived\" o \"I just got here\". Con «he», «she» e «it» si usa «has»: \"The movie has just started\".",
+     "en": "For something that happened a moment ago, use \"just\". It goes before the verb: \"I've just arrived\". In the United States \"I just arrived\" is also common. With \"he\", \"she\" and \"it\", use \"has\"."
+    },
+    "items": [
+     {
+      "id": "l19-03-arrived",
+      "en": "I've just arrived",
+      "it_m": "Sono appena arrivato",
+      "it": "Sono appena arrivata",
+      "accept": [
+       "I've just arrived",
+       "I have just arrived",
+       "I just arrived",
+       "I've just gotten here",
+       "I've just got here",
+       "I have just gotten here",
+       "I have just got here",
+       "I just got here",
+       "I only just arrived",
+       "I've only just arrived",
+       "I have only just arrived",
+       "I only just got here",
+       "I've just got in",
+       "I just got in",
+       "I arrived just now",
+       "I got here just now",
+       "I've just gotten in"
+      ]
+     },
+     {
+      "id": "l19-03-he-called",
+      "en": "He just called",
+      "it": "Lui ha appena chiamato",
+      "accept": [
+       "He just called",
+       "He just phoned",
+       "He's just called",
+       "He's just phoned",
+       "He has just called",
+       "He has just phoned",
+       "He only just called",
+       "He only just phoned",
+       "He's only just called",
+       "He's only just phoned",
+       "He has only just called",
+       "He has only just phoned",
+       "He called just now",
+       "He phoned just now"
+      ]
+     },
+     {
+      "id": "l19-03-lunch",
+      "en": "We've just finished lunch",
+      "it": "Abbiamo appena finito di pranzare",
+      "accept": [
+       "We've just finished lunch",
+       "We've just finished having lunch",
+       "We've just finished eating lunch",
+       "We have just finished lunch",
+       "We have just finished having lunch",
+       "We have just finished eating lunch",
+       "We just finished lunch",
+       "We just finished having lunch",
+       "We just finished eating lunch",
+       "We've just had lunch",
+       "We have just had lunch",
+       "We just had lunch",
+       "We've just eaten lunch",
+       "We have just eaten lunch",
+       "We finished lunch just now"
+      ]
+     },
+     {
+      "id": "l19-03-movie",
+      "en": "The movie has just started",
+      "it": "Il film è appena cominciato",
+      "accept": [
+       "The movie has just started",
+       "The movie has just begun",
+       "The film has just started",
+       "The film has just begun",
+       "The movie's just started",
+       "The movie's just begun",
+       "The film's just started",
+       "The film's just begun",
+       "The movie just started",
+       "The movie just began",
+       "The film just started",
+       "The film just began",
+       "The movie started just now",
+       "The film started just now",
+       "The movie has only just started",
+       "The movie only just started"
+      ]
+     },
+     {
+      "id": "l19-03-heard",
+      "en": "I've just heard",
+      "it": "L'ho appena saputo",
+      "accept": [
+       "I've just heard",
+       "I've just heard it",
+       "I've just heard about it",
+       "I have just heard",
+       "I have just heard it",
+       "I have just heard about it",
+       "I just heard",
+       "I just heard it",
+       "I just heard about it",
+       "I've just found out",
+       "I have just found out",
+       "I just found out",
+       "I only just found out",
+       "I've only just heard",
+       "I just learned",
+       "I've just learned",
+       "I just found out about it",
+       "I've just found out about it",
+       "I heard just now"
+      ]
+     },
+     {
+      "id": "l19-03-gone-out",
+      "en": "She has just gone out",
+      "it": "Lei è appena uscita",
+      "accept": [
+       "She has just gone out",
+       "She's just gone out",
+       "She's just left",
+       "She's just stepped out",
+       "She has just left",
+       "She has just stepped out",
+       "She just went out",
+       "She just left",
+       "She just stepped out",
+       "She's just gone",
+       "She has just gone",
+       "She went out just now",
+       "She left just now",
+       "She's only just left",
+       "She only just left"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l19-04",
+    "title": "Hai mai…?",
+    "teoria": {
+     "it": "Per chiedere se una cosa è successa almeno una volta nella vita si usa «ever»: \"Have you ever been to London?\". «Never» vuol dire «mai» e basta da solo, senza «not»: \"I've never seen snow\". «Been to» si usa per un posto visitato: \"I've been to Japan\". «Gone to» invece dice che la persona è andata e non è ancora tornata: \"She has gone to London\".",
+     "en": "To ask if something happened at least once, use \"ever\": \"Have you ever been to London?\". \"Never\" does not need \"not\": \"I've never seen snow\". \"Been to\" means you visited a place. \"Gone to\" means the person is still away."
+    },
+    "items": [
+     {
+      "id": "l19-04-london",
+      "en": "Have you ever been to London?",
+      "it_m": "Sei mai stato a Londra?",
+      "it": "Sei mai stata a Londra?",
+      "accept": [
+       "Have you ever been to London?",
+       "Have you ever been in London",
+       "Have you ever visited London",
+       "Have you ever traveled to London",
+       "Did you ever go to London",
+       "Did you ever visit London",
+       "Were you ever in London",
+       "Have you ever been to London before"
+      ]
+     },
+     {
+      "id": "l19-04-japan",
+      "en": "I've never been to Japan",
+      "it_m": "Non sono mai stato in Giappone",
+      "it": "Non sono mai stata in Giappone",
+      "accept": [
+       "I've never been to Japan",
+       "I've never been in Japan",
+       "I've never visited Japan",
+       "I have never been to Japan",
+       "I have never been in Japan",
+       "I have never visited Japan",
+       "I never went to Japan",
+       "I never visited Japan",
+       "I was never in Japan",
+       "I haven't ever been to Japan",
+       "I have not ever been to Japan",
+       "I have never traveled to Japan",
+       "I've never been to Japan before"
+      ]
+     },
+     {
+      "id": "l19-04-indian",
+      "en": "Have you ever tried Indian food?",
+      "it": "Hai mai assaggiato la cucina indiana?",
+      "accept": [
+       "Have you ever tried Indian food?",
+       "Have you ever eaten Indian food",
+       "Have you ever had Indian food",
+       "Have you ever tasted Indian food",
+       "Did you ever try Indian food",
+       "Did you ever eat Indian food",
+       "Did you ever have Indian food",
+       "Did you ever taste Indian food",
+       "Have you ever tried Indian cuisine",
+       "Have you ever tasted Indian cuisine",
+       "Did you ever try Indian cuisine",
+       "Did you ever taste Indian cuisine"
+      ]
+     },
+     {
+      "id": "l19-04-snow",
+      "en": "I've never seen snow",
+      "it": "Non ho mai visto la neve",
+      "accept": [
+       "I've never seen snow",
+       "I've never seen the snow",
+       "I've never seen any snow",
+       "I have never seen snow",
+       "I have never seen the snow",
+       "I have never seen any snow",
+       "I never saw snow",
+       "I never saw the snow",
+       "I never saw any snow",
+       "I haven't ever seen snow",
+       "I have not ever seen snow",
+       "I've never seen snow before"
+      ]
+     },
+     {
+      "id": "l19-04-horse",
+      "en": "Have you ever ridden a horse?",
+      "it_m": "Sei mai andato a cavallo?",
+      "it": "Sei mai andata a cavallo?",
+      "accept": [
+       "Have you ever ridden a horse?",
+       "Have you ever ridden on a horse",
+       "Have you ever been horseback riding",
+       "Have you ever gone horseback riding",
+       "Have you ever been horse riding",
+       "Have you ever gone horse riding",
+       "Have you ever been on a horse",
+       "Did you ever ride a horse",
+       "Did you ever go horseback riding",
+       "Did you ever go horse riding",
+       "Were you ever on a horse",
+       "Have you ever ridden horses"
+      ]
+     },
+     {
+      "id": "l19-04-no-never",
+      "en": "No, never",
+      "it": "No, mai",
+      "accept": [
+       "No, never",
+       "Never",
+       "No, I never have",
+       "No, I haven't ever"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l20",
+  "title": "Da quanto tempo",
+  "lessons": [
+   {
+    "id": "l20-01",
+    "title": "Da dieci anni: for",
+    "teoria": {
+     "it": "In italiano si dice «vivo qui da dieci anni», con il presente. In inglese si usa «have» (o «has»), perché è una cosa cominciata prima e che continua: \"I've lived here for ten years\". Va bene anche \"I've been living here\". Davanti a una durata (ore, giorni, anni) si mette «for». Con «know» (conoscere), «have» (avere) e «be» (essere) di solito non si usa la forma in -ing: \"I've known her for years\".",
+     "en": "Something started in the past and still true uses \"have\" or \"has\": \"I've lived here for ten years\". \"I've been living here\" is fine too. Use \"for\" with a length of time. With \"know\", \"have\" and \"be\", do not use -ing: \"I've known her for years\"."
+    },
+    "items": [
+     {
+      "id": "l20-01-lived",
+      "en": "I've lived here for ten years",
+      "it": "Vivo qui da dieci anni",
+      "accept": [
+       "I've lived here for ten years",
+       "I've lived here ten years",
+       "I've lived here for 10 years",
+       "I've been living here for ten years",
+       "I've been living here ten years",
+       "I've been living here for 10 years",
+       "I have lived here for ten years",
+       "I have lived here ten years",
+       "I have lived here for 10 years",
+       "I have been living here for ten years",
+       "I have been living here ten years",
+       "I have been living here for 10 years",
+       "I've been living here 10 years",
+       "I've lived here 10 years"
+      ]
+     },
+     {
+      "id": "l20-01-married",
+      "en": "We've been married for five years",
+      "it": "Siamo sposati da cinque anni",
+      "accept": [
+       "We've been married for five years",
+       "We've been married five years",
+       "We've been married for 5 years",
+       "We've been married 5 years",
+       "We have been married for five years",
+       "We have been married five years",
+       "We have been married for 5 years",
+       "We have been married 5 years",
+       "We've been married for five years now",
+       "We have been married for five years now"
+      ]
+     },
+     {
+      "id": "l20-01-known",
+      "en": "I've known her for a long time",
+      "it": "La conosco da tanto tempo",
+      "accept": [
+       "I've known her for a long time",
+       "I've known her a long time",
+       "I've known her for ages",
+       "I've known her for a long while",
+       "I've known her for so long",
+       "I've known her for a very long time",
+       "I have known her for a long time",
+       "I have known her a long time",
+       "I have known her for ages",
+       "I have known her for a long while",
+       "I have known her for so long",
+       "I have known her for a very long time"
+      ]
+     },
+     {
+      "id": "l20-01-worked",
+      "en": "She has worked here for two months",
+      "it": "Lei lavora qui da due mesi",
+      "accept": [
+       "She has worked here for two months",
+       "She's worked here for two months",
+       "She's worked here two months",
+       "She's worked here for 2 months",
+       "She's worked here 2 months",
+       "She's been working here for two months",
+       "She's been working here two months",
+       "She's been working here for 2 months",
+       "She's been working here 2 months",
+       "She has worked here two months",
+       "She has worked here for 2 months",
+       "She has worked here 2 months",
+       "She has been working here for two months",
+       "She has been working here two months",
+       "She has been working here for 2 months",
+       "She has been working here 2 months"
+      ]
+     },
+     {
+      "id": "l20-01-waiting",
+      "en": "I've been waiting for an hour",
+      "it": "Aspetto da un'ora",
+      "accept": [
+       "I've been waiting for an hour",
+       "I've been waiting an hour",
+       "I've been waiting for one hour",
+       "I've been waiting one hour",
+       "I've waited for an hour",
+       "I've waited an hour",
+       "I've waited for one hour",
+       "I've waited one hour",
+       "I have been waiting for an hour",
+       "I have been waiting an hour",
+       "I have been waiting for one hour",
+       "I have been waiting one hour",
+       "I have waited for an hour",
+       "I have waited an hour",
+       "I have waited for one hour",
+       "I have waited one hour",
+       "I've been waiting for an hour now",
+       "I've been waiting for 1 hour",
+       "I have been waiting for an hour now",
+       "I have been waiting for 1 hour"
+      ]
+     },
+     {
+      "id": "l20-01-car",
+      "en": "He's had that car for years",
+      "it": "Lui ha quella macchina da anni",
+      "accept": [
+       "He's had that car for years",
+       "He's had that car for many years",
+       "He's had that car for several years",
+       "He's owned that car for years",
+       "He's owned that car for many years",
+       "He's owned that car for several years",
+       "He has had that car for years",
+       "He has had that car for many years",
+       "He has had that car for several years",
+       "He has owned that car for years",
+       "He has owned that car for many years",
+       "He has owned that car for several years",
+       "He's had that car for ages",
+       "He has had that car for ages"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l20-02",
+    "title": "Da lunedì: since",
+    "teoria": {
+     "it": "«Since» si usa per dire quando è cominciata una cosa: un giorno, un mese, un'ora, un momento. \"I've been here since Monday\" vuol dire «Sono qui da lunedì». Invece «for» dice quanto dura: \"for three days\". Anche qui l'italiano usa il presente e l'inglese usa «have» o «has»: \"It has been raining since this morning\".",
+     "en": "Use \"since\" for the starting point: \"since Monday\", \"since this morning\". Use \"for\" for how long: \"for three days\". The verb takes \"have\" or \"has\": \"I've been here since Monday\"."
+    },
+    "items": [
+     {
+      "id": "l20-02-monday",
+      "en": "I've been here since Monday",
+      "it": "Sono qui da lunedì",
+      "accept": [
+       "I've been here since Monday",
+       "I have been here since Monday",
+       "Since Monday I've been here",
+       "Since Monday I have been here",
+       "I've been here ever since Monday"
+      ]
+     },
+     {
+      "id": "l20-02-sick",
+      "en": "She's been sick since yesterday",
+      "it": "Lei sta male da ieri",
+      "accept": [
+       "She's been sick since yesterday",
+       "She's been ill since yesterday",
+       "She's been unwell since yesterday",
+       "She's been feeling sick since yesterday",
+       "She's been feeling ill since yesterday",
+       "She's been feeling bad since yesterday",
+       "She's been feeling unwell since yesterday",
+       "She's felt sick since yesterday",
+       "She's felt ill since yesterday",
+       "She's felt bad since yesterday",
+       "She has been sick since yesterday",
+       "She has been ill since yesterday",
+       "She has been unwell since yesterday",
+       "She has been feeling sick since yesterday",
+       "She has been feeling ill since yesterday",
+       "She has been feeling bad since yesterday",
+       "She has been feeling unwell since yesterday",
+       "She has felt sick since yesterday",
+       "She has felt ill since yesterday",
+       "She has felt bad since yesterday",
+       "She hasn't been well since yesterday",
+       "She has not been well since yesterday",
+       "She has felt unwell since yesterday",
+       "She hasn't felt well since yesterday",
+       "She hasn't been feeling well since yesterday"
+      ]
+     },
+     {
+      "id": "l20-02-raining",
+      "en": "It has been raining since this morning",
+      "it": "Piove da stamattina",
+      "accept": [
+       "It has been raining since this morning",
+       "It's been raining since this morning",
+       "It's been raining since morning",
+       "It's rained since this morning",
+       "It's rained since morning",
+       "It has been raining since morning",
+       "It has rained since this morning",
+       "It has rained since morning",
+       "Since this morning it's been raining",
+       "Since this morning it has been raining"
+      ]
+     },
+     {
+      "id": "l20-02-work-may",
+      "en": "I've worked there since May",
+      "it": "Lavoro lì da maggio",
+      "accept": [
+       "I've worked there since May",
+       "I've been working there since May",
+       "I have worked there since May",
+       "I have been working there since May",
+       "Since May I've worked there",
+       "Since May I've been working there",
+       "Since May I have worked there",
+       "Since May I have been working there"
+      ]
+     },
+     {
+      "id": "l20-02-school",
+      "en": "We've known each other since school",
+      "it": "Ci conosciamo dai tempi della scuola",
+      "accept": [
+       "We've known each other since school",
+       "We've known each other since our school days",
+       "We've known each other since we were at school",
+       "We've known each other since we were in school",
+       "We have known each other since school",
+       "We have known each other since our school days",
+       "We have known each other since we were at school",
+       "We have known each other since we were in school",
+       "We've known one another since school",
+       "We have known one another since school"
+      ]
+     },
+     {
+      "id": "l20-02-phone",
+      "en": "He has been on the phone since eight",
+      "it": "Lui è al telefono dalle otto",
+      "accept": [
+       "He has been on the phone since eight",
+       "He's been on the phone since eight",
+       "He's been on the phone since 8",
+       "He's been on the phone since eight o'clock",
+       "He's been on the phone since 8 o'clock",
+       "He's been on the phone since 8:00",
+       "He has been on the phone since 8",
+       "He has been on the phone since eight o'clock",
+       "He has been on the phone since 8 o'clock",
+       "He has been on the phone since 8:00",
+       "He's been talking on the phone since eight",
+       "He's been talking on the phone since 8",
+       "He's been talking on the phone since eight o'clock",
+       "He has been talking on the phone since eight",
+       "He has been talking on the phone since 8",
+       "He has been talking on the phone since eight o'clock"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l20-03",
+    "title": "How long…?",
+    "teoria": {
+     "it": "Per chiedere da quanto tempo si usa \"How long\", seguito da «have» o «has» e poi dalla persona: \"How long have you been here?\". Con «he» e «she»: \"How long has he worked here?\". Per rispondere si usa «for» con una durata (\"For about three weeks\") oppure «since» con un inizio (\"Since last summer\").",
+     "en": "To ask about time up to now, say \"How long\" + \"have\" or \"has\" + the person: \"How long have you been here?\". Answer with \"for\" (a length of time) or \"since\" (a starting point)."
+    },
+    "items": [
+     {
+      "id": "l20-03-here",
+      "en": "How long have you been here?",
+      "it": "Da quanto tempo sei qui?",
+      "accept": [
+       "How long have you been here?",
+       "How long have you been here for",
+       "For how long have you been here",
+       "Since when have you been here",
+       "How long have you been around here"
+      ]
+     },
+     {
+      "id": "l20-03-waiting",
+      "en": "How long have you been waiting?",
+      "it": "Da quanto tempo aspetti?",
+      "accept": [
+       "How long have you been waiting?",
+       "How long have you been waiting for",
+       "How long have you waited",
+       "How long have you waited for",
+       "For how long have you been waiting",
+       "For how long have you waited",
+       "Since when have you been waiting"
+      ]
+     },
+     {
+      "id": "l20-03-he-works",
+      "en": "How long has he worked here?",
+      "it": "Da quanto tempo lui lavora qui?",
+      "accept": [
+       "How long has he worked here?",
+       "How long has he worked here for",
+       "How long has he been working here",
+       "How long has he been working here for",
+       "For how long has he worked here",
+       "For how long has he been working here",
+       "Since when has he worked here",
+       "Since when has he been working here"
+      ]
+     },
+     {
+      "id": "l20-03-each-other",
+      "en": "How long have you known each other?",
+      "it": "Da quanto tempo vi conoscete?",
+      "accept": [
+       "How long have you known each other?",
+       "How long have you known each other for",
+       "For how long have you known each other",
+       "Since when have you known each other",
+       "How long have you known one another",
+       "How long have you two known each other",
+       "How long have you two known each other for"
+      ]
+     },
+     {
+      "id": "l20-03-about-weeks",
+      "en": "For about three weeks",
+      "it": "Da circa tre settimane",
+      "accept": [
+       "For about three weeks",
+       "For about 3 weeks",
+       "About three weeks",
+       "About 3 weeks",
+       "For around three weeks",
+       "For around 3 weeks",
+       "Around three weeks",
+       "Around 3 weeks",
+       "For roughly three weeks",
+       "For roughly 3 weeks",
+       "Roughly three weeks",
+       "Roughly 3 weeks",
+       "It's been about three weeks",
+       "It has been about three weeks",
+       "Since about three weeks ago"
+      ]
+     },
+     {
+      "id": "l20-03-summer",
+      "en": "Since last summer",
+      "it": "Dall'estate scorsa",
+      "accept": [
+       "Since last summer",
+       "Ever since last summer"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l20-04",
+    "title": "Da tanto tempo non…",
+    "teoria": {
+     "it": "Per dire che una cosa non succede da un po' si usa «haven't» o «hasn't»: \"I haven't eaten since noon\". Con «since» si dice da quando, con «for» da quanto: \"It hasn't rained for weeks\". Nelle frasi con «not», negli Stati Uniti si sente spesso anche «in» al posto di «for»: \"I haven't seen you in ages\". \"For ages\" vuol dire «da una vita».",
+     "en": "To say something has not happened for some time, use \"haven't\" or \"hasn't\": \"I haven't eaten since noon\". Use \"since\" for the start and \"for\" for how long. In these sentences you can also use \"in\" instead of \"for\": \"in ages\"."
+    },
+    "items": [
+     {
+      "id": "l20-04-ages",
+      "en": "I haven't seen you for ages",
+      "it": "Non ti vedo da una vita",
+      "accept": [
+       "I haven't seen you for ages",
+       "I haven't seen you in ages",
+       "I haven't seen you for a long time",
+       "I haven't seen you in a long time",
+       "I haven't seen you in forever",
+       "I have not seen you for ages",
+       "I have not seen you in ages",
+       "I have not seen you for a long time",
+       "I have not seen you in a long time",
+       "I have not seen you in forever",
+       "I haven't seen you for so long",
+       "I haven't seen you in so long",
+       "I have not seen you for so long",
+       "I have not seen you in so long",
+       "It's been ages since I saw you",
+       "It has been ages since I saw you",
+       "It's been ages since I've seen you",
+       "It's been forever since I saw you",
+       "It's been ages",
+       "Long time no see"
+      ]
+     },
+     {
+      "id": "l20-04-christmas",
+      "en": "We haven't talked since Christmas",
+      "it": "Non ci parliamo da Natale",
+      "accept": [
+       "We haven't talked since Christmas",
+       "We haven't spoken since Christmas",
+       "We have not talked since Christmas",
+       "We have not spoken since Christmas",
+       "We've not talked since Christmas",
+       "We've not spoken since Christmas",
+       "We haven't talked to each other since Christmas",
+       "We haven't spoken to each other since Christmas",
+       "We have not talked to each other since Christmas",
+       "We have not spoken to each other since Christmas"
+      ]
+     },
+     {
+      "id": "l20-04-noon",
+      "en": "I haven't eaten since noon",
+      "it": "Non mangio da mezzogiorno",
+      "accept": [
+       "I haven't eaten since noon",
+       "I haven't eaten since midday",
+       "I haven't eaten anything since noon",
+       "I haven't eaten anything since midday",
+       "I haven't had anything to eat since noon",
+       "I haven't had anything to eat since midday",
+       "I have not eaten since noon",
+       "I have not eaten since midday",
+       "I have not eaten anything since noon",
+       "I have not eaten anything since midday",
+       "I have not had anything to eat since noon",
+       "I have not had anything to eat since midday",
+       "I've not eaten since noon",
+       "I've not eaten since midday",
+       "I've not eaten anything since noon",
+       "I've not eaten anything since midday",
+       "I've not had anything to eat since noon",
+       "I've not had anything to eat since midday"
+      ]
+     },
+     {
+      "id": "l20-04-rain",
+      "en": "It hasn't rained for weeks",
+      "it": "Non piove da settimane",
+      "accept": [
+       "It hasn't rained for weeks",
+       "It hasn't rained in weeks",
+       "It has not rained for weeks",
+       "It has not rained in weeks",
+       "It's not rained for weeks",
+       "It's not rained in weeks",
+       "It hasn't rained for several weeks",
+       "It hasn't rained in several weeks",
+       "It hasn't rained for many weeks",
+       "It has not rained for several weeks",
+       "It has not rained in several weeks",
+       "It has not rained for many weeks"
+      ]
+     },
+     {
+      "id": "l20-04-drive",
+      "en": "I haven't driven for a long time",
+      "it": "Non guido da molto tempo",
+      "accept": [
+       "I haven't driven for a long time",
+       "I haven't driven in a long time",
+       "I haven't driven for ages",
+       "I haven't driven in ages",
+       "I haven't driven for a very long time",
+       "I have not driven for a long time",
+       "I have not driven in a long time",
+       "I have not driven for ages",
+       "I have not driven in ages",
+       "I have not driven for a very long time",
+       "I've not driven for a long time",
+       "I've not driven in a long time",
+       "I've not driven for ages",
+       "I've not driven in ages",
+       "I've not driven for a very long time",
+       "I haven't driven in a very long time",
+       "I haven't driven for so long",
+       "I haven't driven in so long",
+       "I haven't driven in a while",
+       "I haven't driven in a long while",
+       "It's been a long time since I drove",
+       "It's been a long time since I've driven"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l21",
+  "title": "Se piove…",
+  "lessons": [
+   {
+    "id": "l21-01",
+    "title": "Se succede questo…",
+    "teoria": {
+     "it": "«If» vuol dire «se». Per parlare di una cosa possibile nel futuro, dopo «if» si usa il presente: \"If it rains\". Nell'altra parte si usa «will» (spesso accorciato in «'ll»): \"I'll stay home\". Insieme: \"If it rains, I'll stay home\". Le due parti si possono scambiare: \"I'll stay home if it rains\". La virgola serve quando «if» è all'inizio.",
+     "en": "\"If\" talks about something possible. After \"if\", use the present: \"If it rains\". In the other part, use \"will\": \"I'll stay home\". You can change the order: \"I'll stay home if it rains\"."
+    },
+    "items": [
+     {
+      "id": "l21-01-rain",
+      "en": "If it rains, I'll stay home",
+      "it": "Se piove, resterò a casa",
+      "accept": [
+       "If it rains, I'll stay home",
+       "I'll stay home if it rains",
+       "If it rains, I'll stay at home",
+       "I'll stay at home if it rains",
+       "If it rains, I will stay home",
+       "I will stay home if it rains",
+       "If it rains, I will stay at home",
+       "I will stay at home if it rains",
+       "If it rains, I'm going to stay home",
+       "I'm going to stay home if it rains",
+       "If it rains, I'm going to stay at home",
+       "I'm going to stay at home if it rains",
+       "If it rains, I am going to stay home",
+       "I am going to stay home if it rains",
+       "If it rains, I am going to stay at home",
+       "I am going to stay at home if it rains",
+       "If it rains, I'll stay in",
+       "I'll stay in if it rains",
+       "If it's raining, I'll stay home",
+       "I'll stay home if it's raining",
+       "If it's raining, I'll stay at home",
+       "I'll stay at home if it's raining"
+      ]
+     },
+     {
+      "id": "l21-01-sunny",
+      "en": "If it's sunny, we'll go to the beach",
+      "it": "Se c'è il sole, andremo in spiaggia",
+      "accept": [
+       "If it's sunny, we'll go to the beach",
+       "We'll go to the beach if it's sunny",
+       "If it's sunny, we will go to the beach",
+       "We will go to the beach if it's sunny",
+       "If it's sunny, we're going to go to the beach",
+       "We're going to go to the beach if it's sunny",
+       "If it is sunny, we'll go to the beach",
+       "We'll go to the beach if it is sunny",
+       "If it is sunny, we will go to the beach",
+       "We will go to the beach if it is sunny",
+       "If it is sunny, we're going to go to the beach",
+       "We're going to go to the beach if it is sunny",
+       "If the sun is out, we'll go to the beach",
+       "We'll go to the beach if the sun is out",
+       "If the sun is shining, we'll go to the beach",
+       "We'll go to the beach if the sun is shining",
+       "If the sun shines, we'll go to the beach",
+       "We'll go to the beach if the sun shines",
+       "If it's sunny, we're going to the beach",
+       "We're going to the beach if it's sunny",
+       "If it's a sunny day, we'll go to the beach",
+       "We'll go to the beach if it's a sunny day"
+      ]
+     },
+     {
+      "id": "l21-01-time",
+      "en": "If I have time, I'll call you",
+      "it": "Se ho tempo, ti chiamerò",
+      "accept": [
+       "If I have time, I'll call you",
+       "I'll call you if I have time",
+       "If I have time, I'll phone you",
+       "I'll phone you if I have time",
+       "If I have time, I'll give you a call",
+       "I'll give you a call if I have time",
+       "If I have time, I will call you",
+       "I will call you if I have time",
+       "If I have time, I will phone you",
+       "I will phone you if I have time",
+       "If I have time, I will give you a call",
+       "I will give you a call if I have time",
+       "If I have time, I'm going to call you",
+       "I'm going to call you if I have time",
+       "If I have time, I'm going to phone you",
+       "I'm going to phone you if I have time",
+       "If I have time, I am going to call you",
+       "I am going to call you if I have time",
+       "If I have time, I am going to phone you",
+       "I am going to phone you if I have time",
+       "If I've got time, I'll call you"
+      ]
+     },
+     {
+      "id": "l21-01-train",
+      "en": "If you leave now, you'll catch the train",
+      "it": "Se parti adesso, prenderai il treno",
+      "accept": [
+       "If you leave now, you'll catch the train",
+       "You'll catch the train if you leave now",
+       "If you leave now, you'll make the train",
+       "You'll make the train if you leave now",
+       "If you leave now, you'll get the train",
+       "You'll get the train if you leave now",
+       "If you leave now, you will catch the train",
+       "You will catch the train if you leave now",
+       "If you leave now, you will make the train",
+       "You will make the train if you leave now",
+       "If you leave now, you will get the train",
+       "You will get the train if you leave now",
+       "If you leave now, you're going to catch the train",
+       "You're going to catch the train if you leave now",
+       "If you leave right now, you'll catch the train",
+       "If you go now, you'll catch the train",
+       "You'll catch the train if you go now",
+       "If you go now, you'll make the train",
+       "You'll make the train if you go now"
+      ]
+     },
+     {
+      "id": "l21-01-late",
+      "en": "If it's too late, we'll go tomorrow",
+      "it": "Se è troppo tardi, ci andremo domani",
+      "accept": [
+       "If it's too late, we'll go tomorrow",
+       "We'll go tomorrow if it's too late",
+       "If it's too late, we will go tomorrow",
+       "We will go tomorrow if it's too late",
+       "If it's too late, we're going to go tomorrow",
+       "We're going to go tomorrow if it's too late",
+       "If it's too late, we are going to go tomorrow",
+       "We are going to go tomorrow if it's too late",
+       "If it is too late, we'll go tomorrow",
+       "We'll go tomorrow if it is too late",
+       "If it is too late, we will go tomorrow",
+       "We will go tomorrow if it is too late",
+       "If it is too late, we're going to go tomorrow",
+       "We're going to go tomorrow if it is too late",
+       "If it is too late, we are going to go tomorrow",
+       "We are going to go tomorrow if it is too late",
+       "If it's too late, we'll go there tomorrow",
+       "We'll go there tomorrow if it's too late",
+       "If it is too late, we will go there tomorrow",
+       "We will go there tomorrow if it is too late"
+      ]
+     },
+     {
+      "id": "l21-01-ask",
+      "en": "If she asks me, I'll say yes",
+      "it": "Se lei me lo chiede, dirò di sì",
+      "accept": [
+       "If she asks me, I'll say yes",
+       "I'll say yes if she asks me",
+       "If she asks me, I'll tell her yes",
+       "I'll tell her yes if she asks me",
+       "If she asks me, I will say yes",
+       "I will say yes if she asks me",
+       "If she asks me, I will tell her yes",
+       "I will tell her yes if she asks me",
+       "If she asks me, I'm going to say yes",
+       "I'm going to say yes if she asks me",
+       "If she asks, I'll say yes",
+       "I'll say yes if she asks",
+       "If she asks, I'll tell her yes",
+       "I'll tell her yes if she asks",
+       "If she asks, I will say yes",
+       "I will say yes if she asks",
+       "If she asks, I will tell her yes",
+       "I will tell her yes if she asks",
+       "If she asks, I'm going to say yes",
+       "I'm going to say yes if she asks",
+       "If she asks me to, I'll say yes",
+       "I'll say yes if she asks me to"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l21-02",
+    "title": "Se puoi, se vuoi",
+    "teoria": {
+     "it": "Dopo «if» si può usare «can» (potere): \"If you can, come with us\" è «Se puoi, vieni con noi». «Can» può stare anche nell'altra parte: \"If you want, I can help you\". Per invitare o dare un'istruzione si comincia dal verbo: \"come with us\", \"don't worry\". \"If you want\" e \"If you like\" servono a offrire qualcosa con gentilezza.",
+     "en": "You can use \"can\" after \"if\": \"If you can, come with us\". It can also go in the other part: \"If you want, I can help you\". \"If you want\" is a kind way to offer something."
+    },
+    "items": [
+     {
+      "id": "l21-02-come",
+      "en": "If you can, come with us",
+      "it": "Se puoi, vieni con noi",
+      "accept": [
+       "If you can, come with us",
+       "Come with us if you can",
+       "If you can, come along with us",
+       "Come along with us if you can",
+       "If you can, please come with us",
+       "If you're able to, come with us",
+       "Come with us if you're able to"
+      ]
+     },
+     {
+      "id": "l21-02-help",
+      "en": "If you want, I can help you",
+      "it": "Se vuoi, posso aiutarti",
+      "accept": [
+       "If you want, I can help you",
+       "I can help you if you want",
+       "If you like, I can help you",
+       "I can help you if you like",
+       "If you'd like, I can help you",
+       "I can help you if you'd like",
+       "If you would like, I can help you",
+       "I can help you if you would like",
+       "If you want, I can give you a hand",
+       "I can give you a hand if you want",
+       "If you like, I can give you a hand",
+       "I can give you a hand if you like"
+      ]
+     },
+     {
+      "id": "l21-02-saturday",
+      "en": "If I can, I'll come on Saturday",
+      "it": "Se posso, sabato verrò",
+      "accept": [
+       "If I can, I'll come on Saturday",
+       "I'll come on Saturday if I can",
+       "If I can, I'll come Saturday",
+       "I'll come Saturday if I can",
+       "If I can, I will come on Saturday",
+       "I will come on Saturday if I can",
+       "If I can, I will come Saturday",
+       "I will come Saturday if I can",
+       "If I can, I'm going to come on Saturday",
+       "I'm going to come on Saturday if I can",
+       "If I can, I'm going to come Saturday",
+       "I'm going to come Saturday if I can",
+       "If I can, I am going to come on Saturday",
+       "I am going to come on Saturday if I can",
+       "If I can, I am going to come Saturday",
+       "I am going to come Saturday if I can"
+      ]
+     },
+     {
+      "id": "l21-02-outside",
+      "en": "If it's nice, we can eat outside",
+      "it": "Se fa bello, possiamo mangiare fuori",
+      "accept": [
+       "If it's nice, we can eat outside",
+       "We can eat outside if it's nice",
+       "If it is nice, we can eat outside",
+       "We can eat outside if it is nice",
+       "If the weather is nice, we can eat outside",
+       "We can eat outside if the weather is nice",
+       "If the weather's nice, we can eat outside",
+       "We can eat outside if the weather's nice",
+       "If the weather is good, we can eat outside",
+       "We can eat outside if the weather is good",
+       "If it's nice out, we can eat outside",
+       "We can eat outside if it's nice out",
+       "If it's nice, we can eat outdoors",
+       "We can eat outdoors if it's nice",
+       "If the weather is nice, we can eat outdoors",
+       "We can eat outdoors if the weather is nice",
+       "If the weather is fine, we can eat outside",
+       "If the weather's good, we can eat outside",
+       "We can eat outside if the weather's good"
+      ]
+     },
+     {
+      "id": "l21-02-tired",
+      "en": "If you're tired, you can rest here",
+      "it_m": "Se sei stanco, puoi riposare qui",
+      "it": "Se sei stanca, puoi riposare qui",
+      "accept": [
+       "If you're tired, you can rest here",
+       "You can rest here if you're tired",
+       "If you're tired, you can get some rest here",
+       "You can get some rest here if you're tired",
+       "If you're tired, you can have a rest here",
+       "You can have a rest here if you're tired",
+       "If you're tired, you can take a rest here",
+       "You can take a rest here if you're tired",
+       "If you are tired, you can rest here",
+       "You can rest here if you are tired",
+       "If you are tired, you can get some rest here",
+       "You can get some rest here if you are tired",
+       "If you are tired, you can have a rest here",
+       "You can have a rest here if you are tired",
+       "If you are tired, you can take a rest here",
+       "You can take a rest here if you are tired",
+       "If you're tired, you can have some rest here",
+       "You can have some rest here if you're tired"
+      ]
+     },
+     {
+      "id": "l21-02-cannot",
+      "en": "If you can't, don't worry",
+      "it": "Se non puoi, non preoccuparti",
+      "accept": [
+       "If you can't, don't worry",
+       "Don't worry if you can't",
+       "If you can't, do not worry",
+       "Do not worry if you can't",
+       "If you cannot, don't worry",
+       "Don't worry if you cannot",
+       "If you cannot, do not worry",
+       "Do not worry if you cannot",
+       "If you can't, no worries",
+       "If you can't, don't worry about it"
+      ]
+     },
+     {
+      "id": "l21-02-need",
+      "en": "If you need anything, you can call me",
+      "it": "Se ti serve qualcosa, puoi chiamarmi",
+      "accept": [
+       "If you need anything, you can call me",
+       "You can call me if you need anything",
+       "If you need anything, you can phone me",
+       "You can phone me if you need anything",
+       "If you need anything, you can give me a call",
+       "You can give me a call if you need anything",
+       "If you need something, you can call me",
+       "You can call me if you need something",
+       "If you need something, you can phone me",
+       "You can phone me if you need something",
+       "If you need something, you can give me a call",
+       "You can give me a call if you need something"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l21-03",
+    "title": "Se non…",
+    "teoria": {
+     "it": "Per dire «se non» si usa «if» con «don't» o «doesn't»: \"If you don't hurry, you'll be late\". Con «he», «she» e «it» si usa «doesn't»: \"If the bus doesn't come, we'll walk\". Per dire «non farò» nell'altra parte si usa «won't»: \"If I don't feel well, I won't go to work\".",
+     "en": "For \"if not\", use \"if\" with \"don't\" or \"doesn't\": \"If you don't hurry, you'll be late\". Use \"doesn't\" with \"he\", \"she\" and \"it\". For the future with \"not\", use \"won't\"."
+    },
+    "items": [
+     {
+      "id": "l21-03-hurry",
+      "en": "If you don't hurry, you'll be late",
+      "it": "Se non ti sbrighi, farai tardi",
+      "accept": [
+       "If you don't hurry, you'll be late",
+       "You'll be late if you don't hurry",
+       "If you don't hurry, you will be late",
+       "You will be late if you don't hurry",
+       "If you don't hurry, you're going to be late",
+       "You're going to be late if you don't hurry",
+       "If you don't hurry up, you'll be late",
+       "You'll be late if you don't hurry up",
+       "If you don't hurry up, you will be late",
+       "You will be late if you don't hurry up",
+       "If you don't hurry up, you're going to be late",
+       "You're going to be late if you don't hurry up",
+       "If you do not hurry, you'll be late",
+       "You'll be late if you do not hurry",
+       "If you do not hurry, you will be late",
+       "You will be late if you do not hurry"
+      ]
+     },
+     {
+      "id": "l21-03-walk",
+      "en": "If the bus doesn't come, we'll walk",
+      "it": "Se l'autobus non arriva, andremo a piedi",
+      "accept": [
+       "If the bus doesn't come, we'll walk",
+       "We'll walk if the bus doesn't come",
+       "If the bus doesn't come, we will walk",
+       "We will walk if the bus doesn't come",
+       "If the bus doesn't come, we're going to walk",
+       "We're going to walk if the bus doesn't come",
+       "If the bus doesn't come, we'll go on foot",
+       "We'll go on foot if the bus doesn't come",
+       "If the bus does not come, we'll walk",
+       "We'll walk if the bus does not come",
+       "If the bus does not come, we will walk",
+       "We will walk if the bus does not come",
+       "If the bus does not come, we'll go on foot",
+       "We'll go on foot if the bus does not come",
+       "If the bus doesn't arrive, we'll walk",
+       "We'll walk if the bus doesn't arrive",
+       "If the bus doesn't arrive, we will walk",
+       "We will walk if the bus doesn't arrive",
+       "If the bus doesn't come, we will go on foot",
+       "We will go on foot if the bus doesn't come",
+       "If the bus doesn't show up, we'll walk",
+       "We'll walk if the bus doesn't show up",
+       "If the bus doesn't arrive, we'll go on foot",
+       "We'll go on foot if the bus doesn't arrive"
+      ]
+     },
+     {
+      "id": "l21-03-unwell",
+      "en": "If I don't feel well, I won't go to work",
+      "it": "Se non mi sento bene, non andrò al lavoro",
+      "accept": [
+       "If I don't feel well, I won't go to work",
+       "I won't go to work if I don't feel well",
+       "If I don't feel well, I will not go to work",
+       "I will not go to work if I don't feel well",
+       "If I don't feel well, I'm not going to go to work",
+       "I'm not going to go to work if I don't feel well",
+       "If I do not feel well, I won't go to work",
+       "I won't go to work if I do not feel well",
+       "If I do not feel well, I will not go to work",
+       "I will not go to work if I do not feel well",
+       "If I do not feel well, I'm not going to go to work",
+       "I'm not going to go to work if I do not feel well",
+       "If I don't feel good, I won't go to work",
+       "I won't go to work if I don't feel good",
+       "If I don't feel good, I will not go to work",
+       "I will not go to work if I don't feel good",
+       "If I don't feel well, I'm not going to work",
+       "I'm not going to work if I don't feel well",
+       "If I'm not feeling well, I won't go to work",
+       "I won't go to work if I'm not feeling well",
+       "If I don't feel good, I'm not going to work",
+       "I'm not going to work if I don't feel good",
+       "If I'm not feeling well, I'm not going to work",
+       "I'm not going to work if I'm not feeling well"
+      ]
+     },
+     {
+      "id": "l21-03-change",
+      "en": "If you don't like it, you can change it",
+      "it": "Se non ti piace, lo puoi cambiare",
+      "accept": [
+       "If you don't like it, you can change it",
+       "You can change it if you don't like it",
+       "If you don't like it, you can exchange it",
+       "You can exchange it if you don't like it",
+       "If you do not like it, you can change it",
+       "You can change it if you do not like it",
+       "If you do not like it, you can exchange it",
+       "You can exchange it if you do not like it"
+      ]
+     },
+     {
+      "id": "l21-03-walk-rain",
+      "en": "If it doesn't rain, we'll go for a walk",
+      "it": "Se non piove, faremo una passeggiata",
+      "accept": [
+       "If it doesn't rain, we'll go for a walk",
+       "We'll go for a walk if it doesn't rain",
+       "If it doesn't rain, we'll take a walk",
+       "We'll take a walk if it doesn't rain",
+       "If it doesn't rain, we will go for a walk",
+       "We will go for a walk if it doesn't rain",
+       "If it doesn't rain, we will take a walk",
+       "We will take a walk if it doesn't rain",
+       "If it doesn't rain, we're going to go for a walk",
+       "We're going to go for a walk if it doesn't rain",
+       "If it doesn't rain, we're going to take a walk",
+       "We're going to take a walk if it doesn't rain",
+       "If it does not rain, we'll go for a walk",
+       "We'll go for a walk if it does not rain",
+       "If it does not rain, we will go for a walk",
+       "We will go for a walk if it does not rain"
+      ]
+     },
+     {
+      "id": "l21-03-not-go",
+      "en": "If you don't come, I won't go",
+      "it": "Se tu non vieni, non ci andrò",
+      "accept": [
+       "If you don't come, I won't go",
+       "I won't go if you don't come",
+       "If you don't come, I will not go",
+       "I will not go if you don't come",
+       "If you don't come, I'm not going to go",
+       "I'm not going to go if you don't come",
+       "If you don't come, I'm not going",
+       "I'm not going if you don't come",
+       "If you don't come, I won't go there",
+       "I won't go there if you don't come",
+       "If you do not come, I won't go",
+       "I won't go if you do not come",
+       "If you do not come, I will not go",
+       "I will not go if you do not come",
+       "If you do not come, I'm not going to go",
+       "I'm not going to go if you do not come",
+       "If you do not come, I'm not going",
+       "I'm not going if you do not come",
+       "If you do not come, I won't go there",
+       "I won't go there if you do not come",
+       "If you're not coming, I'm not going",
+       "I'm not going if you're not coming",
+       "If you're not coming, I won't go",
+       "I won't go if you're not coming"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l21-04",
+    "title": "Che cosa farai se…?",
+    "teoria": {
+     "it": "Nelle domande la regola non cambia: «will» va nella domanda e dopo «if» resta il presente. \"What will you do if it rains?\" vuol dire «Che cosa farai se piove?». Per chiedere un favore si usa «can»: \"If I miss the bus, can you pick me up?\". Anche qui le due parti si possono scambiare.",
+     "en": "Questions work the same way: use \"will\" in the question and the present after \"if\": \"What will you do if it rains?\". To ask for help, use \"can\": \"If I miss the bus, can you pick me up?\"."
+    },
+    "items": [
+     {
+      "id": "l21-04-what-rain",
+      "en": "What will you do if it rains?",
+      "it": "Che cosa farai se piove?",
+      "accept": [
+       "What will you do if it rains?",
+       "If it rains, what will you do",
+       "If it rains, what are you going to do",
+       "What are you going to do if it rains",
+       "If it rains, what'll you do",
+       "What'll you do if it rains"
+      ]
+     },
+     {
+      "id": "l21-04-call-late",
+      "en": "Will you call me if you're late?",
+      "it": "Mi chiamerai se fai tardi?",
+      "accept": [
+       "Will you call me if you're late?",
+       "If you're late, will you call me",
+       "If you're late, will you phone me",
+       "Will you phone me if you're late",
+       "If you're late, are you going to call me",
+       "Are you going to call me if you're late",
+       "If you are late, will you call me",
+       "Will you call me if you are late",
+       "If you are late, will you phone me",
+       "Will you phone me if you are late",
+       "If you are late, are you going to call me",
+       "Are you going to call me if you are late",
+       "If you're running late, will you call me",
+       "Will you call me if you're running late",
+       "If you're running late, will you phone me",
+       "Will you phone me if you're running late",
+       "Will you give me a call if you're late",
+       "Will you call me if you're going to be late",
+       "If you're going to be late, will you call me",
+       "Will you call me if you run late",
+       "If you run late, will you call me"
+      ]
+     },
+     {
+      "id": "l21-04-pick-up",
+      "en": "If I miss the bus, can you pick me up?",
+      "it": "Se perdo l'autobus, puoi venire a prendermi?",
+      "accept": [
+       "If I miss the bus, can you pick me up?",
+       "Can you pick me up if I miss the bus",
+       "If I miss the bus, can you come and get me",
+       "Can you come and get me if I miss the bus",
+       "If I miss the bus, can you come get me",
+       "Can you come get me if I miss the bus",
+       "If I miss the bus, can you come pick me up",
+       "Can you come pick me up if I miss the bus",
+       "If I miss the bus, can you come and pick me up",
+       "Can you come and pick me up if I miss the bus",
+       "If I miss the bus, could you pick me up",
+       "Could you pick me up if I miss the bus",
+       "If I miss the bus, could you come and get me",
+       "Could you come and get me if I miss the bus",
+       "If I miss the bus, could you come and pick me up",
+       "Could you come and pick me up if I miss the bus",
+       "If I miss the bus, will you be able to pick me up",
+       "Will you be able to pick me up if I miss the bus"
+      ]
+     },
+     {
+      "id": "l21-04-store",
+      "en": "What will we eat if the store is closed?",
+      "it": "Che cosa mangeremo se il negozio è chiuso?",
+      "accept": [
+       "What will we eat if the store is closed?",
+       "If the store is closed, what will we eat",
+       "If the store is closed, what are we going to eat",
+       "What are we going to eat if the store is closed",
+       "If the shop is closed, what will we eat",
+       "What will we eat if the shop is closed",
+       "If the shop is closed, what are we going to eat",
+       "What are we going to eat if the shop is closed",
+       "If the store's closed, what will we eat",
+       "What will we eat if the store's closed",
+       "If the store's closed, what are we going to eat",
+       "What are we going to eat if the store's closed",
+       "If the shop's closed, what will we eat",
+       "What will we eat if the shop's closed",
+       "If the shop's closed, what are we going to eat",
+       "What are we going to eat if the shop's closed",
+       "If the store is closed, what'll we eat",
+       "What'll we eat if the store is closed"
+      ]
+     },
+     {
+      "id": "l21-04-dog",
+      "en": "If I come, can I bring my dog?",
+      "it": "Se vengo, posso portare il cane?",
+      "accept": [
+       "If I come, can I bring my dog?",
+       "Can I bring my dog if I come",
+       "If I come, can I bring the dog",
+       "Can I bring the dog if I come",
+       "If I come, may I bring my dog",
+       "May I bring my dog if I come",
+       "If I come, may I bring the dog",
+       "May I bring the dog if I come",
+       "If I come, could I bring my dog",
+       "Could I bring my dog if I come",
+       "If I come, could I bring the dog",
+       "Could I bring the dog if I come"
+      ]
+     },
+     {
+      "id": "l21-04-answer",
+      "en": "If she doesn't answer, I'll send her a message",
+      "it": "Se lei non risponde, le manderò un messaggio",
+      "accept": [
+       "If she doesn't answer, I'll send her a message",
+       "I'll send her a message if she doesn't answer",
+       "If she doesn't answer, I'll text her",
+       "I'll text her if she doesn't answer",
+       "If she doesn't answer, I will send her a message",
+       "I will send her a message if she doesn't answer",
+       "If she doesn't answer, I will text her",
+       "I will text her if she doesn't answer",
+       "If she doesn't reply, I'll send her a message",
+       "I'll send her a message if she doesn't reply",
+       "If she doesn't reply, I'll text her",
+       "I'll text her if she doesn't reply",
+       "If she doesn't reply, I will send her a message",
+       "I will send her a message if she doesn't reply",
+       "If she doesn't reply, I will text her",
+       "I will text her if she doesn't reply",
+       "If she does not answer, I'll send her a message",
+       "I'll send her a message if she does not answer",
+       "If she doesn't answer, I'm going to send her a message",
+       "I'm going to send her a message if she doesn't answer",
+       "If she doesn't answer, I'll message her",
+       "I'll message her if she doesn't answer",
+       "If she doesn't answer, I'll send her a text",
+       "I'll send her a text if she doesn't answer",
+       "If she doesn't answer, I will message her",
+       "I will message her if she doesn't answer"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l22",
+  "title": "Vorrei e preferirei",
+  "lessons": [
+   {
+    "id": "l22-01",
+    "title": "Vorrei fare una cosa",
+    "teoria": {
+     "it": "Per dire in modo gentile che cosa vorresti fare usa «I'd like to» e poi il verbo: \"I'd like to see the sea\" è «Vorrei vedere il mare». «I'd» è la forma corta di «I would». Per chiedere a qualcuno si dice \"What would you like to do?\". «I'd love to» è più entusiasta: vuol dire che ti piacerebbe tantissimo.",
+     "en": "To say in a kind way what you want to do, use \"I'd like to\" and the verb: \"I'd like to see the sea\". \"I'd\" is the short form of \"I would\". To ask someone, say \"What would you like to do?\". \"I'd love to\" is stronger: you want it very much."
+    },
+    "items": [
+     {
+      "id": "l22-01-learn-cook",
+      "en": "I'd like to learn to cook",
+      "it": "Vorrei imparare a cucinare",
+      "accept": [
+       "I'd like to learn to cook",
+       "I'd like to learn how to cook",
+       "I'd love to learn to cook",
+       "I'd love to learn how to cook",
+       "I would like to learn to cook",
+       "I would like to learn how to cook",
+       "I would love to learn to cook",
+       "I would love to learn how to cook"
+      ]
+     },
+     {
+      "id": "l22-01-sleep-more",
+      "en": "I'd like to sleep a little more",
+      "it": "Vorrei dormire un po' di più",
+      "accept": [
+       "I'd like to sleep a little more",
+       "I'd like to sleep a little longer",
+       "I'd like to sleep a bit more",
+       "I'd like to sleep a bit longer",
+       "I'd love to sleep a little more",
+       "I'd love to sleep a little longer",
+       "I'd love to sleep a bit more",
+       "I'd love to sleep a bit longer",
+       "I would like to sleep a little more",
+       "I would like to sleep a little longer",
+       "I would like to sleep a bit more",
+       "I would like to sleep a bit longer",
+       "I would love to sleep a little more",
+       "I would love to sleep a little longer",
+       "I would love to sleep a bit more",
+       "I would love to sleep a bit longer",
+       "I'd like to get a little more sleep",
+       "I'd like to get a bit more sleep",
+       "I'd love to get a little more sleep",
+       "I'd love to get a bit more sleep",
+       "I would like to get a little more sleep",
+       "I would like to get a bit more sleep",
+       "I'd like to sleep a little bit more",
+       "I'd like to sleep a little bit longer",
+       "I would like to sleep a little bit more",
+       "I would like to sleep a little bit longer"
+      ]
+     },
+     {
+      "id": "l22-01-see-sea",
+      "en": "I'd like to see the sea",
+      "it": "Vorrei vedere il mare",
+      "accept": [
+       "I'd like to see the sea",
+       "I'd like to see the ocean",
+       "I'd love to see the sea",
+       "I'd love to see the ocean",
+       "I would like to see the sea",
+       "I would like to see the ocean",
+       "I would love to see the sea",
+       "I would love to see the ocean"
+      ]
+     },
+     {
+      "id": "l22-01-live-country",
+      "en": "I'd like to live in the country",
+      "it": "Vorrei vivere in campagna",
+      "accept": [
+       "I'd like to live in the country",
+       "I'd like to live in the countryside",
+       "I'd love to live in the country",
+       "I'd love to live in the countryside",
+       "I would like to live in the country",
+       "I would like to live in the countryside",
+       "I would love to live in the country",
+       "I would love to live in the countryside"
+      ]
+     },
+     {
+      "id": "l22-01-ask-question",
+      "en": "I'd like to ask you a question",
+      "it": "Vorrei farti una domanda",
+      "accept": [
+       "I'd like to ask you a question",
+       "I would like to ask you a question"
+      ]
+     },
+     {
+      "id": "l22-01-what-tonight",
+      "en": "What would you like to do tonight?",
+      "it": "Che cosa ti piacerebbe fare stasera?",
+      "accept": [
+       "What would you like to do tonight?",
+       "What would you like to do this evening?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l22-02",
+    "title": "Vuoi che lo faccia io?",
+    "teoria": {
+     "it": "Per offrirti di fare qualcosa usa «Would you like me to…?» e poi il verbo: \"Would you like me to help you?\" è «Vuoi che ti aiuti?». In questa domanda «me» va subito dopo «like»: è la persona che farà la cosa. Nel parlare di ogni giorno si sente anche «Do you want me to…?», un po' meno formale.",
+     "en": "To offer to do something, use \"Would you like me to…?\" and the verb: \"Would you like me to help you?\". In this question \"me\" comes after \"like\": it is the person who will do it. In everyday talk you also hear \"Do you want me to…?\". It is a bit less formal."
+    },
+    "items": [
+     {
+      "id": "l22-02-help-you",
+      "en": "Would you like me to help you?",
+      "it": "Vuoi che ti aiuti?",
+      "accept": [
+       "Would you like me to help you?",
+       "Do you want me to help you?",
+       "Shall I help you?",
+       "Should I help you?",
+       "Would you like some help?",
+       "Do you want some help?",
+       "Would you like me to help?",
+       "Do you want me to help?",
+       "Want me to help you?",
+       "Want me to help?",
+       "Would you like a hand?",
+       "Do you want a hand?",
+       "Do you want me to give you a hand?",
+       "Would you like me to give you a hand?"
+      ]
+     },
+     {
+      "id": "l22-02-open-window",
+      "en": "Would you like me to open the window?",
+      "it": "Vuoi che apra la finestra?",
+      "accept": [
+       "Would you like me to open the window?",
+       "Do you want me to open the window?",
+       "Shall I open the window?",
+       "Should I open the window?",
+       "Want me to open the window?"
+      ]
+     },
+     {
+      "id": "l22-02-call-tomorrow",
+      "en": "Would you like me to call you tomorrow?",
+      "it": "Vuoi che ti chiami domani?",
+      "accept": [
+       "Would you like me to call you tomorrow?",
+       "Would you like me to phone you tomorrow?",
+       "Would you like me to ring you tomorrow?",
+       "Do you want me to call you tomorrow?",
+       "Do you want me to phone you tomorrow?",
+       "Do you want me to ring you tomorrow?",
+       "Shall I call you tomorrow?",
+       "Shall I phone you tomorrow?",
+       "Shall I ring you tomorrow?",
+       "Should I call you tomorrow?",
+       "Should I phone you tomorrow?",
+       "Should I ring you tomorrow?",
+       "Would you like me to give you a call tomorrow?",
+       "Do you want me to give you a call tomorrow?",
+       "Shall I give you a call tomorrow?",
+       "Should I give you a call tomorrow?",
+       "Want me to call you tomorrow?"
+      ]
+     },
+     {
+      "id": "l22-02-make-coffee",
+      "en": "Would you like me to make coffee?",
+      "it": "Vuoi che prepari il caffè?",
+      "accept": [
+       "Would you like me to make coffee?",
+       "Would you like me to make the coffee?",
+       "Would you like me to make some coffee?",
+       "Do you want me to make coffee?",
+       "Do you want me to make the coffee?",
+       "Do you want me to make some coffee?",
+       "Shall I make coffee?",
+       "Shall I make the coffee?",
+       "Shall I make some coffee?",
+       "Should I make coffee?",
+       "Should I make the coffee?",
+       "Should I make some coffee?",
+       "Would you like me to prepare the coffee?",
+       "Do you want me to prepare the coffee?",
+       "Shall I prepare the coffee?",
+       "Should I prepare the coffee?",
+       "Want me to make coffee?",
+       "Want me to make some coffee?",
+       "Want me to make the coffee?"
+      ]
+     },
+     {
+      "id": "l22-02-come-with",
+      "en": "Would you like me to come with you?",
+      "it": "Vuoi che venga con te?",
+      "accept": [
+       "Would you like me to come with you?",
+       "Do you want me to come with you?",
+       "Shall I come with you?",
+       "Should I come with you?",
+       "Would you like me to come along with you?",
+       "Do you want me to come along with you?",
+       "Shall I come along with you?",
+       "Should I come along with you?",
+       "Would you like me to go with you?",
+       "Do you want me to go with you?",
+       "Want me to come with you?",
+       "Want me to go with you?",
+       "Shall I go with you?",
+       "Should I go with you?"
+      ]
+     },
+     {
+      "id": "l22-02-walk-home",
+      "en": "Would you like me to take you home?",
+      "it": "Vuoi che ti accompagni a casa?",
+      "accept": [
+       "Would you like me to take you home?",
+       "Would you like me to walk you home?",
+       "Would you like me to drive you home?",
+       "Would you like me to accompany you home?",
+       "Do you want me to take you home?",
+       "Do you want me to walk you home?",
+       "Do you want me to drive you home?",
+       "Do you want me to accompany you home?",
+       "Shall I take you home?",
+       "Shall I walk you home?",
+       "Shall I drive you home?",
+       "Should I take you home?",
+       "Should I walk you home?",
+       "Should I drive you home?",
+       "Want me to take you home?",
+       "Want me to walk you home?",
+       "Want me to drive you home?",
+       "Would you like me to give you a ride home?",
+       "Do you want me to give you a ride home?"
+      ]
+     },
+     {
+      "id": "l22-02-what-do",
+      "en": "What would you like me to do?",
+      "it": "Che cosa vuoi che faccia?",
+      "accept": [
+       "What would you like me to do?",
+       "What do you want me to do?",
+       "What shall I do?",
+       "What should I do?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l22-03",
+    "title": "Preferirei fare così",
+    "teoria": {
+     "it": "Per dire «preferirei» fare una cosa ci sono due modi. «I'd rather» vuole il verbo subito dopo, senza «to»: \"I'd rather stay home\". «I'd prefer» invece vuole «to»: \"I'd prefer to stay home\". Il significato è lo stesso. Per il «non» si dice \"I'd rather not go\" oppure \"I'd prefer not to go\". Per chiedere: \"Would you rather have tea or coffee?\".",
+     "en": "There are two ways to say what you want more. After \"I'd rather\" the verb comes with no \"to\": \"I'd rather stay home\". After \"I'd prefer\" you need \"to\": \"I'd prefer to stay home\". The meaning is the same. For \"not\": \"I'd rather not go\" or \"I'd prefer not to go\". To ask: \"Would you rather have tea or coffee?\"."
+    },
+    "items": [
+     {
+      "id": "l22-03-stay-home",
+      "en": "I'd rather stay home",
+      "it": "Preferirei restare a casa",
+      "accept": [
+       "I'd rather stay home",
+       "I'd rather stay at home",
+       "I'd rather stay in",
+       "I would rather stay home",
+       "I would rather stay at home",
+       "I would rather stay in",
+       "I'd prefer to stay home",
+       "I'd prefer to stay at home",
+       "I'd prefer to stay in",
+       "I would prefer to stay home",
+       "I would prefer to stay at home",
+       "I would prefer to stay in"
+      ]
+     },
+     {
+      "id": "l22-03-walk",
+      "en": "I'd rather walk",
+      "it": "Preferirei andare a piedi",
+      "accept": [
+       "I'd rather walk",
+       "I'd rather go on foot",
+       "I would rather walk",
+       "I would rather go on foot",
+       "I'd prefer to walk",
+       "I'd prefer to go on foot",
+       "I would prefer to walk",
+       "I would prefer to go on foot"
+      ]
+     },
+     {
+      "id": "l22-03-wait-outside",
+      "en": "I'd rather wait outside",
+      "it": "Preferirei aspettare fuori",
+      "accept": [
+       "I'd rather wait outside",
+       "I'd rather wait outdoors",
+       "I would rather wait outside",
+       "I would rather wait outdoors",
+       "I'd prefer to wait outside",
+       "I'd prefer to wait outdoors",
+       "I would prefer to wait outside",
+       "I would prefer to wait outdoors"
+      ]
+     },
+     {
+      "id": "l22-03-not-go-out",
+      "en": "I'd rather not go out tonight",
+      "it": "Preferirei non uscire stasera",
+      "accept": [
+       "I'd rather not go out tonight",
+       "I'd rather not go out this evening",
+       "I would rather not go out tonight",
+       "I would rather not go out this evening",
+       "I'd prefer not to go out tonight",
+       "I'd prefer not to go out this evening",
+       "I would prefer not to go out tonight",
+       "I would prefer not to go out this evening"
+      ]
+     },
+     {
+      "id": "l22-03-not-talk",
+      "en": "I'd rather not talk about it",
+      "it": "Preferirei non parlarne",
+      "accept": [
+       "I'd rather not talk about it",
+       "I'd rather not speak about it",
+       "I'd rather not discuss it",
+       "I would rather not talk about it",
+       "I would rather not speak about it",
+       "I would rather not discuss it",
+       "I'd prefer not to talk about it",
+       "I'd prefer not to speak about it",
+       "I'd prefer not to discuss it",
+       "I would prefer not to talk about it",
+       "I would prefer not to speak about it",
+       "I would prefer not to discuss it",
+       "I'd rather not talk about that",
+       "I would rather not talk about that",
+       "I'd prefer not to talk about that",
+       "I would prefer not to talk about that"
+      ]
+     },
+     {
+      "id": "l22-03-tea-coffee",
+      "en": "Would you rather have tea or coffee?",
+      "it": "Preferiresti tè o caffè?",
+      "accept": [
+       "Would you rather have tea or coffee?",
+       "Would you rather drink tea or coffee?",
+       "Would you prefer tea or coffee?",
+       "Would you prefer to have tea or coffee?",
+       "Would you prefer to drink tea or coffee?",
+       "Would you prefer the tea or the coffee?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l22-04",
+    "title": "Preferirei questo",
+    "teoria": {
+     "it": "Se quello che preferisci è una cosa, metti il nome subito dopo «I'd prefer»: \"I'd prefer something hot\". Con «I'd rather» serve anche un verbo, per esempio «have»: \"I'd rather have something hot\". Se invece è un'azione, ricorda: \"I'd rather pay now\", \"I'd prefer to pay now\".",
+     "en": "If you want a thing, put its name right after \"I'd prefer\": \"I'd prefer something hot\". With \"I'd rather\" you also need a verb, for example \"have\": \"I'd rather have something hot\". For an action, remember: \"I'd rather pay now\", \"I'd prefer to pay now\"."
+    },
+    "items": [
+     {
+      "id": "l22-04-table-window",
+      "en": "I'd prefer a table by the window",
+      "it": "Preferirei un tavolo vicino alla finestra",
+      "accept": [
+       "I'd prefer a table by the window",
+       "I'd prefer a table near the window",
+       "I'd prefer a table next to the window",
+       "I'd prefer a table close to the window",
+       "I would prefer a table by the window",
+       "I would prefer a table near the window",
+       "I would prefer a table next to the window",
+       "I would prefer a table close to the window",
+       "I'd rather have a table by the window",
+       "I'd rather have a table near the window",
+       "I'd rather have a table next to the window",
+       "I'd rather have a table close to the window",
+       "I would rather have a table by the window",
+       "I would rather have a table near the window",
+       "I'd prefer a window table",
+       "I would prefer a window table",
+       "I'd rather have a window table",
+       "I'd prefer to have a table by the window",
+       "I'd prefer to have a table near the window",
+       "I would prefer to have a table by the window"
+      ]
+     },
+     {
+      "id": "l22-04-another-date",
+      "en": "I'd prefer another date",
+      "it": "Preferirei un'altra data",
+      "accept": [
+       "I'd prefer another date",
+       "I'd prefer a different date",
+       "I would prefer another date",
+       "I would prefer a different date",
+       "I'd rather have another date",
+       "I'd rather have a different date",
+       "I would rather have another date",
+       "I would rather have a different date",
+       "I'd prefer to have another date",
+       "I'd prefer to have a different date"
+      ]
+     },
+     {
+      "id": "l22-04-something-hot",
+      "en": "I'd prefer something hot",
+      "it": "Preferirei qualcosa di caldo",
+      "accept": [
+       "I'd prefer something hot",
+       "I'd prefer something warm",
+       "I would prefer something hot",
+       "I would prefer something warm",
+       "I'd rather have something hot",
+       "I'd rather have something warm",
+       "I would rather have something hot",
+       "I would rather have something warm",
+       "I'd prefer to have something hot",
+       "I'd prefer to have something warm"
+      ]
+     },
+     {
+      "id": "l22-04-pay-card",
+      "en": "I'd rather pay by card",
+      "it": "Preferirei pagare con la carta",
+      "accept": [
+       "I'd rather pay by card",
+       "I'd rather pay with a card",
+       "I'd rather pay by credit card",
+       "I'd rather pay with my card",
+       "I would rather pay by card",
+       "I would rather pay with a card",
+       "I would rather pay by credit card",
+       "I would rather pay with my card",
+       "I'd prefer to pay by card",
+       "I'd prefer to pay with a card",
+       "I'd prefer to pay by credit card",
+       "I'd prefer to pay with my card",
+       "I would prefer to pay by card",
+       "I would prefer to pay with a card",
+       "I would prefer to pay by credit card",
+       "I would prefer to pay with my card",
+       "I'd rather pay with a credit card",
+       "I'd rather pay by debit card",
+       "I'd rather pay with a debit card",
+       "I'd prefer to pay with a credit card",
+       "I'd prefer to pay by debit card",
+       "I'd prefer to pay with a debit card"
+      ]
+     },
+     {
+      "id": "l22-04-come-tomorrow",
+      "en": "I'd rather come tomorrow",
+      "it": "Preferirei venire domani",
+      "accept": [
+       "I'd rather come tomorrow",
+       "I would rather come tomorrow",
+       "I'd prefer to come tomorrow",
+       "I would prefer to come tomorrow",
+       "I'd rather come over tomorrow",
+       "I'd prefer to come over tomorrow",
+       "I'd rather come by tomorrow",
+       "I'd prefer to come by tomorrow"
+      ]
+     },
+     {
+      "id": "l22-04-do-myself",
+      "en": "I'd rather do it myself",
+      "it_m": "Preferirei farlo da solo",
+      "it": "Preferirei farlo da sola",
+      "accept": [
+       "I'd rather do it myself",
+       "I'd rather do it by myself",
+       "I'd rather do it on my own",
+       "I'd rather do it alone",
+       "I would rather do it myself",
+       "I would rather do it by myself",
+       "I would rather do it on my own",
+       "I would rather do it alone",
+       "I'd prefer to do it myself",
+       "I'd prefer to do it by myself",
+       "I'd prefer to do it on my own",
+       "I'd prefer to do it alone",
+       "I would prefer to do it myself",
+       "I would prefer to do it by myself",
+       "I would prefer to do it on my own",
+       "I would prefer to do it alone"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l23",
+  "title": "Una volta lo facevo",
+  "lessons": [
+   {
+    "id": "l23-01",
+    "title": "Prima sì, adesso no",
+    "teoria": {
+     "it": "Per dire che una cosa un tempo era così e adesso non lo è più, usa «used to» e poi il verbo: \"I used to smoke\" è «Un tempo fumavo». «Used to» è uguale per tutti: \"she used to live here\", \"we used to have a dog\". Si pronuncia quasi «iùs-tu». Attenzione: vale solo per il passato. Per le abitudini di adesso si dice \"I usually…\".",
+     "en": "Use \"used to\" and the verb for things that were true in the past and are not true now: \"I used to smoke\". It is the same for everyone: \"she used to live here\", \"we used to have a dog\". It sounds almost like \"yoos-to\". It is only for the past. For habits now, say \"I usually…\"."
+    },
+    "items": [
+     {
+      "id": "l23-01-smoke",
+      "en": "I used to smoke",
+      "it": "Un tempo fumavo",
+      "accept": [
+       "I used to smoke",
+       "I smoked",
+       "I once smoked",
+       "I used to be a smoker",
+       "I was a smoker"
+      ]
+     },
+     {
+      "id": "l23-01-volleyball",
+      "en": "I used to play volleyball",
+      "it": "Un tempo giocavo a pallavolo",
+      "accept": [
+       "I used to play volleyball",
+       "I played volleyball",
+       "I once played volleyball"
+      ]
+     },
+     {
+      "id": "l23-01-she-lived",
+      "en": "She used to live here",
+      "it": "Un tempo lei abitava qui",
+      "accept": [
+       "She used to live here",
+       "She lived here",
+       "She once lived here"
+      ]
+     },
+     {
+      "id": "l23-01-had-dog",
+      "en": "We used to have a dog",
+      "it": "Un tempo avevamo un cane",
+      "accept": [
+       "We used to have a dog",
+       "We had a dog",
+       "We once had a dog",
+       "We used to own a dog",
+       "We owned a dog",
+       "We once owned a dog",
+       "We had a dog once"
+      ]
+     },
+     {
+      "id": "l23-01-he-shy",
+      "en": "He used to be very shy",
+      "it": "Un tempo lui era molto timido",
+      "accept": [
+       "He used to be very shy",
+       "He used to be really shy",
+       "He was very shy",
+       "He was really shy",
+       "He was once very shy",
+       "He was once really shy",
+       "He once was very shy",
+       "He once was really shy"
+      ]
+     },
+     {
+      "id": "l23-01-liked-dancing",
+      "en": "I used to like dancing",
+      "it": "Un tempo mi piaceva ballare",
+      "accept": [
+       "I used to like dancing",
+       "I used to like to dance",
+       "I liked dancing",
+       "I liked to dance",
+       "I once liked dancing",
+       "I once liked to dance",
+       "I used to enjoy dancing",
+       "I enjoyed dancing",
+       "I once enjoyed dancing"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l23-02",
+    "title": "Un tempo no",
+    "teoria": {
+     "it": "Per dire che un tempo una cosa non la facevi, usa «didn't use to»: \"I didn't use to like fish\" è «Un tempo non mi piaceva il pesce». Dopo «didn't» si scrive «use», senza la «d» finale, come succede con gli altri verbi. Si sente spesso anche «never used to»: \"I never used to drink coffee\".",
+     "en": "To say you did not do something in the past, use \"didn't use to\": \"I didn't use to like fish\". After \"didn't\" write \"use\", with no final \"d\", as with other verbs. You also often hear \"never used to\": \"I never used to drink coffee\"."
+    },
+    "items": [
+     {
+      "id": "l23-02-not-fish",
+      "en": "I didn't use to like fish",
+      "it": "Un tempo non mi piaceva il pesce",
+      "accept": [
+       "I didn't use to like fish",
+       "I did not use to like fish",
+       "I never used to like fish",
+       "I used to not like fish",
+       "I didn't like fish",
+       "I did not like fish"
+      ]
+     },
+     {
+      "id": "l23-02-not-coffee",
+      "en": "I didn't use to drink coffee",
+      "it": "Un tempo non bevevo caffè",
+      "accept": [
+       "I didn't use to drink coffee",
+       "I did not use to drink coffee",
+       "I never used to drink coffee",
+       "I used to not drink coffee",
+       "I didn't drink coffee",
+       "I did not drink coffee"
+      ]
+     },
+     {
+      "id": "l23-02-not-early",
+      "en": "I didn't use to get up early",
+      "it": "Un tempo non mi alzavo presto",
+      "accept": [
+       "I didn't use to get up early",
+       "I didn't use to wake up early",
+       "I did not use to get up early",
+       "I did not use to wake up early",
+       "I never used to get up early",
+       "I never used to wake up early",
+       "I used to not get up early",
+       "I used to not wake up early",
+       "I didn't get up early",
+       "I didn't wake up early",
+       "I did not get up early",
+       "I did not wake up early"
+      ]
+     },
+     {
+      "id": "l23-02-not-glasses",
+      "en": "She didn't use to wear glasses",
+      "it": "Un tempo lei non portava gli occhiali",
+      "accept": [
+       "She didn't use to wear glasses",
+       "She did not use to wear glasses",
+       "She never used to wear glasses",
+       "She used to not wear glasses",
+       "She didn't wear glasses",
+       "She did not wear glasses",
+       "She didn't use to have glasses",
+       "She did not use to have glasses",
+       "She never used to have glasses",
+       "She didn't have glasses"
+      ]
+     },
+     {
+      "id": "l23-02-not-eat-out",
+      "en": "We didn't use to eat out",
+      "it": "Un tempo non mangiavamo fuori",
+      "accept": [
+       "We didn't use to eat out",
+       "We didn't use to go out to eat",
+       "We did not use to eat out",
+       "We did not use to go out to eat",
+       "We never used to eat out",
+       "We never used to go out to eat",
+       "We used to not eat out",
+       "We used to not go out to eat",
+       "We didn't eat out",
+       "We didn't go out to eat",
+       "We did not eat out",
+       "We did not go out to eat"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l23-03",
+    "title": "Anche tu lo facevi?",
+    "teoria": {
+     "it": "Per chiedere a qualcuno com'era la sua vita prima, usa «Did you use to…?»: \"Did you use to play soccer?\" è «Un tempo giocavi a calcio?». Dopo «did» si scrive «use», senza «d». La risposta breve è \"Yes, I did\" oppure \"No, I didn't\". Con «where» e «what» la parola va all'inizio: \"Where did you use to live?\".",
+     "en": "To ask about someone's life before, use \"Did you use to…?\": \"Did you use to play soccer?\". After \"did\" write \"use\", with no \"d\". The short answer is \"Yes, I did\" or \"No, I didn't\". With \"where\" and \"what\", put them first: \"Where did you use to live?\"."
+    },
+    "items": [
+     {
+      "id": "l23-03-play-soccer",
+      "en": "Did you use to play soccer?",
+      "it": "Un tempo giocavi a calcio?",
+      "accept": [
+       "Did you use to play soccer?",
+       "Did you use to play football?",
+       "Did you once play soccer?",
+       "Did you once play football?",
+       "Did you play soccer?",
+       "Did you play football?"
+      ]
+     },
+     {
+      "id": "l23-03-live-city",
+      "en": "Did you use to live in the city?",
+      "it": "Un tempo abitavi in città?",
+      "accept": [
+       "Did you use to live in the city?",
+       "Did you use to live in a city?",
+       "Did you use to live in town?",
+       "Did you live in the city?",
+       "Did you live in a city?",
+       "Did you live in town?"
+      ]
+     },
+     {
+      "id": "l23-03-beard",
+      "en": "Did he use to have a beard?",
+      "it": "Un tempo lui portava la barba?",
+      "accept": [
+       "Did he use to have a beard?",
+       "Did he use to wear a beard?",
+       "Did he have a beard?",
+       "Did he wear a beard?"
+      ]
+     },
+     {
+      "id": "l23-03-work-here",
+      "en": "Did she use to work here?",
+      "it": "Un tempo lei lavorava qui?",
+      "accept": [
+       "Did she use to work here?",
+       "Did she once work here?",
+       "Did she work here?"
+      ]
+     },
+     {
+      "id": "l23-03-where-live",
+      "en": "Where did you use to live?",
+      "it": "Dove abitavi un tempo?",
+      "accept": [
+       "Where did you use to live?",
+       "Where did you once live?",
+       "Where did you live?",
+       "Where did you live in the past?",
+       "Where did you live before?"
+      ]
+     },
+     {
+      "id": "l23-03-free-time",
+      "en": "What did you use to do in your free time?",
+      "it": "Che cosa facevi una volta nel tempo libero?",
+      "accept": [
+       "What did you use to do in your free time?",
+       "What did you use to do in your spare time?",
+       "What did you do in your free time?",
+       "What did you do in your spare time?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l23-04",
+    "title": "Adesso non più",
+    "teoria": {
+     "it": "Per dire «non più» metti «anymore» alla fine di una frase con il «non»: \"I don't smoke anymore\" è «Non fumo più». Si può dire anche \"I no longer smoke\", un po' più formale. Spesso le due idee vanno insieme: \"I used to smoke, but I don't anymore\".",
+     "en": "To say something stopped, put \"anymore\" at the end of a sentence with \"not\": \"I don't smoke anymore\". You can also say \"I no longer smoke\", which is a bit more formal. The two ideas often go together: \"I used to smoke, but I don't anymore\"."
+    },
+    "items": [
+     {
+      "id": "l23-04-no-smoke",
+      "en": "I don't smoke anymore",
+      "it": "Non fumo più",
+      "accept": [
+       "I don't smoke anymore",
+       "I don't smoke any more",
+       "I don't smoke any longer",
+       "I do not smoke anymore",
+       "I do not smoke any more",
+       "I do not smoke any longer",
+       "I no longer smoke"
+      ]
+     },
+     {
+      "id": "l23-04-she-not-here",
+      "en": "She doesn't live here anymore",
+      "it": "Lei non abita più qui",
+      "accept": [
+       "She doesn't live here anymore",
+       "She doesn't live here any more",
+       "She doesn't live here any longer",
+       "She does not live here anymore",
+       "She does not live here any more",
+       "She does not live here any longer",
+       "She no longer lives here"
+      ]
+     },
+     {
+      "id": "l23-04-not-work-there",
+      "en": "I don't work there anymore",
+      "it": "Non lavoro più lì",
+      "accept": [
+       "I don't work there anymore",
+       "I don't work there any more",
+       "I don't work there any longer",
+       "I do not work there anymore",
+       "I do not work there any more",
+       "I do not work there any longer",
+       "I no longer work there"
+      ]
+     },
+     {
+      "id": "l23-04-call-every-day",
+      "en": "He used to call me every day",
+      "it": "Un tempo lui mi chiamava tutti i giorni",
+      "accept": [
+       "He used to call me every day",
+       "He used to phone me every day",
+       "He used to ring me every day",
+       "He would call me every day",
+       "He would phone me every day",
+       "He would ring me every day",
+       "He called me every day",
+       "He phoned me every day",
+       "He rang me every day",
+       "He used to call me daily"
+      ]
+     },
+     {
+      "id": "l23-04-run-morning",
+      "en": "I used to run every morning",
+      "it": "Un tempo correvo ogni mattina",
+      "accept": [
+       "I used to run every morning",
+       "I used to run each morning",
+       "I ran every morning",
+       "I ran each morning",
+       "I would run every morning",
+       "I would run each morning",
+       "I once ran every morning",
+       "I once ran each morning",
+       "I used to jog every morning",
+       "I used to jog each morning",
+       "I jogged every morning",
+       "I jogged each morning",
+       "I used to go running every morning",
+       "I used to go jogging every morning",
+       "I went running every morning",
+       "I went jogging every morning"
+      ]
+     },
+     {
+      "id": "l23-04-was-cinema",
+      "en": "This used to be a movie theater",
+      "it": "Un tempo questo era un cinema",
+      "accept": [
+       "This used to be a movie theater",
+       "This used to be a cinema",
+       "This was a movie theater",
+       "This was a cinema",
+       "This was once a movie theater",
+       "This was once a cinema",
+       "It used to be a movie theater",
+       "It used to be a cinema",
+       "It was a movie theater",
+       "It was a cinema",
+       "It was once a movie theater",
+       "It was once a cinema"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l24",
+  "title": "La persona che…",
+  "lessons": [
+   {
+    "id": "l24-01",
+    "title": "Chi fa che cosa",
+    "teoria": {
+     "it": "Per aggiungere un'informazione su una persona usa «who», che qui vuol dire «che»: \"I know someone who can help you\" è «Conosco una persona che può aiutarti». Anche «that» va bene per le persone. La parola si mette subito dopo la persona di cui parli. Dopo «who» non si ripete «he» o «she»: \"the woman who lives next door\".",
+     "en": "To say more about a person, use \"who\": \"I know someone who can help you\". \"That\" is also fine for people. Put it right after the person. After \"who\" do not say \"he\" or \"she\" again: \"the woman who lives next door\"."
+    },
+    "items": [
+     {
+      "id": "l24-01-woman-next-door",
+      "en": "This is the woman who lives next door",
+      "it": "Questa è la donna che abita qui accanto",
+      "accept": [
+       "This is the woman who lives next door",
+       "This is the woman who lives next door to me",
+       "This is the woman who lives here next door",
+       "This is the woman who lives next to me",
+       "This is the woman that lives next door",
+       "This is the woman that lives next door to me",
+       "This is the woman that lives here next door",
+       "This is the woman that lives next to me",
+       "This is the lady who lives next door",
+       "This is the lady who lives next door to me",
+       "This is the lady who lives here next door",
+       "This is the lady who lives next to me",
+       "This is the lady that lives next door",
+       "This is the lady that lives next door to me",
+       "This is the lady that lives here next door",
+       "This is the lady that lives next to me",
+       "This is the woman who lives right next door",
+       "This is the woman next door",
+       "This is the lady next door"
+      ]
+     },
+     {
+      "id": "l24-01-friend-chinese",
+      "en": "I have a friend who speaks Chinese",
+      "it": "Ho un amico che parla cinese",
+      "accept": [
+       "I have a friend who speaks Chinese",
+       "I have a friend who can speak Chinese",
+       "I have a friend that speaks Chinese",
+       "I have a friend that can speak Chinese",
+       "I've got a friend who speaks Chinese",
+       "I've got a friend who can speak Chinese",
+       "I've got a friend that speaks Chinese",
+       "I've got a friend that can speak Chinese",
+       "I have got a friend who speaks Chinese",
+       "I have got a friend who can speak Chinese",
+       "I have got a friend that speaks Chinese",
+       "I have got a friend that can speak Chinese"
+      ]
+     },
+     {
+      "id": "l24-01-someone-help",
+      "en": "I know someone who can help you",
+      "it": "Conosco una persona che può aiutarti",
+      "accept": [
+       "I know someone who can help you",
+       "I know someone that can help you",
+       "I know somebody who can help you",
+       "I know somebody that can help you",
+       "I know a person who can help you",
+       "I know a person that can help you"
+      ]
+     },
+     {
+      "id": "l24-01-found-keys",
+      "en": "He's the man who found my keys",
+      "it": "Lui è l'uomo che ha trovato le mie chiavi",
+      "accept": [
+       "He's the man who found my keys",
+       "He's the man who has found my keys",
+       "He's the man that found my keys",
+       "He's the man that has found my keys",
+       "He's the guy who found my keys",
+       "He's the guy who has found my keys",
+       "He's the guy that found my keys",
+       "He's the guy that has found my keys",
+       "He is the man who found my keys",
+       "He is the man who has found my keys",
+       "He is the man that found my keys",
+       "He is the man that has found my keys",
+       "He is the guy who found my keys",
+       "He is the guy who has found my keys",
+       "He is the guy that found my keys",
+       "He is the guy that has found my keys"
+      ]
+     },
+     {
+      "id": "l24-01-looking-cook",
+      "en": "I'm looking for someone who can cook",
+      "it": "Cerco qualcuno che sappia cucinare",
+      "accept": [
+       "I'm looking for someone who can cook",
+       "I'm looking for someone who knows how to cook",
+       "I'm looking for someone that can cook",
+       "I'm looking for someone that knows how to cook",
+       "I'm looking for somebody who can cook",
+       "I'm looking for somebody who knows how to cook",
+       "I'm looking for somebody that can cook",
+       "I'm looking for somebody that knows how to cook",
+       "I'm looking for a person who can cook",
+       "I'm looking for a person who knows how to cook",
+       "I'm looking for a person that can cook",
+       "I'm looking for a person that knows how to cook",
+       "I am looking for someone who can cook",
+       "I am looking for someone who knows how to cook",
+       "I am looking for someone that can cook",
+       "I am looking for someone that knows how to cook",
+       "I am looking for somebody who can cook",
+       "I am looking for somebody who knows how to cook",
+       "I am looking for somebody that can cook",
+       "I am looking for somebody that knows how to cook",
+       "I am looking for a person who can cook",
+       "I am looking for a person who knows how to cook",
+       "I am looking for a person that can cook",
+       "I am looking for a person that knows how to cook"
+      ]
+     },
+     {
+      "id": "l24-01-people-upstairs",
+      "en": "The people who live above us are kind",
+      "it": "Le persone che abitano sopra di noi sono gentili",
+      "accept": [
+       "The people who live above us are kind",
+       "The people who live above us are nice",
+       "The people who live above us are polite",
+       "The people who live upstairs are kind",
+       "The people who live upstairs are nice",
+       "The people who live upstairs are polite",
+       "The people who live over us are kind",
+       "The people who live over us are nice",
+       "The people who live over us are polite",
+       "The people who live upstairs from us are kind",
+       "The people who live upstairs from us are nice",
+       "The people who live upstairs from us are polite",
+       "The people that live above us are kind",
+       "The people that live above us are nice",
+       "The people that live above us are polite",
+       "The people that live upstairs are kind",
+       "The people that live upstairs are nice",
+       "The people that live upstairs are polite",
+       "The people that live over us are kind",
+       "The people that live over us are nice",
+       "The people that live over us are polite",
+       "The people that live upstairs from us are kind",
+       "The people that live upstairs from us are nice",
+       "The people that live upstairs from us are polite"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l24-02",
+    "title": "Le cose: that e which",
+    "teoria": {
+     "it": "Per le cose usa «that»: \"a house that has a garden\" è «una casa che ha un giardino». Si può usare anche «which», un po' più formale. «Who» invece è per le persone, non per le cose. Dopo «that» non si ripete «it»: \"the train that leaves at nine\".",
+     "en": "For things, use \"that\": \"a house that has a garden\". You can also use \"which\", which is a bit more formal. \"Who\" is for people, not for things. After \"that\" do not say \"it\" again: \"the train that leaves at nine\"."
+    },
+    "items": [
+     {
+      "id": "l24-02-bus-center",
+      "en": "I'm looking for a bus that goes downtown",
+      "it": "Cerco un autobus che va in centro",
+      "accept": [
+       "I'm looking for a bus that goes downtown",
+       "I'm looking for a bus that goes to the center",
+       "I'm looking for a bus that goes to the city center",
+       "I'm looking for a bus that goes into town",
+       "I'm looking for a bus that goes to the centre",
+       "I'm looking for a bus which goes downtown",
+       "I'm looking for a bus which goes to the center",
+       "I'm looking for a bus which goes to the city center",
+       "I'm looking for a bus which goes into town",
+       "I'm looking for a bus which goes to the centre",
+       "I am looking for a bus that goes downtown",
+       "I am looking for a bus that goes to the center",
+       "I am looking for a bus that goes to the city center",
+       "I am looking for a bus that goes into town",
+       "I am looking for a bus that goes to the centre",
+       "I am looking for a bus which goes downtown",
+       "I am looking for a bus which goes to the center",
+       "I am looking for a bus which goes to the city center",
+       "I am looking for a bus which goes into town",
+       "I am looking for a bus which goes to the centre",
+       "I'm looking for a bus going downtown",
+       "I'm looking for a bus to downtown",
+       "I'm looking for a bus going to the center",
+       "I'm looking for a bus going to the city center"
+      ]
+     },
+     {
+      "id": "l24-02-key-cellar",
+      "en": "This is the key that opens the cellar",
+      "it": "Questa è la chiave che apre la cantina",
+      "accept": [
+       "This is the key that opens the cellar",
+       "This is the key that opens the basement",
+       "This is the key which opens the cellar",
+       "This is the key which opens the basement"
+      ]
+     },
+     {
+      "id": "l24-02-house-garden",
+      "en": "I live in a house that has a garden",
+      "it": "Abito in una casa che ha un giardino",
+      "accept": [
+       "I live in a house that has a garden",
+       "I live in a house that has a yard",
+       "I live in a house that has a backyard",
+       "I live in a house which has a garden",
+       "I live in a house which has a yard",
+       "I live in a house which has a backyard",
+       "I live in a house with a garden",
+       "I live in a house with a yard",
+       "I live in a house with a backyard"
+      ]
+     },
+     {
+      "id": "l24-02-train-nine",
+      "en": "The train that leaves at nine is full",
+      "it": "Il treno che parte alle nove è pieno",
+      "accept": [
+       "The train that leaves at nine is full",
+       "The train that leaves at nine is crowded",
+       "The train that leaves at 9 is full",
+       "The train that leaves at 9 is crowded",
+       "The train that leaves at nine o'clock is full",
+       "The train that leaves at nine o'clock is crowded",
+       "The train that departs at nine is full",
+       "The train that departs at nine is crowded",
+       "The train that departs at 9 is full",
+       "The train that departs at 9 is crowded",
+       "The train that departs at nine o'clock is full",
+       "The train that departs at nine o'clock is crowded",
+       "The train which leaves at nine is full",
+       "The train which leaves at nine is crowded",
+       "The train which leaves at 9 is full",
+       "The train which leaves at 9 is crowded",
+       "The train which leaves at nine o'clock is full",
+       "The train which leaves at nine o'clock is crowded",
+       "The train which departs at nine is full",
+       "The train which departs at 9 is full",
+       "The train which departs at nine o'clock is full",
+       "The train leaving at nine is full",
+       "The train leaving at 9 is full",
+       "The nine o'clock train is full",
+       "The 9 o'clock train is full"
+      ]
+     },
+     {
+      "id": "l24-02-shop-bread",
+      "en": "Is there a store that sells bread?",
+      "it": "C'è un negozio che vende il pane?",
+      "accept": [
+       "Is there a store that sells bread?",
+       "Is there a store which sells bread?",
+       "Is there a shop that sells bread?",
+       "Is there a shop which sells bread?",
+       "Is there a store selling bread?",
+       "Is there a shop selling bread?"
+      ]
+     },
+     {
+      "id": "l24-02-road-station",
+      "en": "Where's the road that goes to the station?",
+      "it": "Dov'è la strada che porta alla stazione?",
+      "accept": [
+       "Where's the road that goes to the station?",
+       "Where's the road that leads to the station?",
+       "Where's the road which goes to the station?",
+       "Where's the road which leads to the station?",
+       "Where's the street that goes to the station?",
+       "Where's the street that leads to the station?",
+       "Where's the street which goes to the station?",
+       "Where's the street which leads to the station?",
+       "Where's the way that leads to the station?",
+       "Where's the way which leads to the station?",
+       "Where is the road that goes to the station?",
+       "Where is the road that leads to the station?",
+       "Where is the road which goes to the station?",
+       "Where is the road which leads to the station?",
+       "Where is the street that goes to the station?",
+       "Where is the street that leads to the station?",
+       "Where is the street which goes to the station?",
+       "Where is the street which leads to the station?",
+       "Where is the way that leads to the station?",
+       "Where is the way which leads to the station?",
+       "Where's the road to the station?",
+       "Where is the road to the station?",
+       "Where's the road that takes you to the station?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l24-03",
+    "title": "Quando «that» si può togliere",
+    "teoria": {
+     "it": "Se dopo «that» viene subito chi fa l'azione (I, you, she, my friend…), «that» si può togliere: \"the cake that you made\" o \"the cake you made\" vuol dire «la torta che hai fatto». Nel parlare si toglie molto spesso. Invece, se subito dopo viene il verbo, la parola resta: \"the man who found my keys\". Le parole come «about» e «to» restano al loro posto: \"the book I told you about\".",
+     "en": "If the one who does the action comes right after \"that\" (I, you, she, my friend…), you can leave \"that\" out: \"the cake that you made\" or \"the cake you made\". People do this a lot when they speak. But if the verb comes right after, keep the word: \"the man who found my keys\". Words like \"about\" and \"to\" stay in place: \"the book I told you about\"."
+    },
+    "items": [
+     {
+      "id": "l24-03-movie-boring",
+      "en": "The movie I saw was boring",
+      "it": "Il film che ho visto era noioso",
+      "accept": [
+       "The movie I saw was boring",
+       "The movie that I saw was boring",
+       "The movie that I watched was boring",
+       "The movie which I saw was boring",
+       "The movie which I watched was boring",
+       "The movie I watched was boring",
+       "The film that I saw was boring",
+       "The film that I watched was boring",
+       "The film which I saw was boring",
+       "The film which I watched was boring",
+       "The film I saw was boring",
+       "The film I watched was boring"
+      ]
+     },
+     {
+      "id": "l24-03-cake-made",
+      "en": "The cake you made is delicious",
+      "it": "La torta che hai fatto è buonissima",
+      "accept": [
+       "The cake you made is delicious",
+       "The cake that you made is delicious",
+       "The cake that you made is very good",
+       "The cake that you made is really good",
+       "The cake that you've made is delicious",
+       "The cake that you've made is very good",
+       "The cake that you've made is really good",
+       "The cake which you made is delicious",
+       "The cake which you made is very good",
+       "The cake which you made is really good",
+       "The cake which you've made is delicious",
+       "The cake which you've made is very good",
+       "The cake which you've made is really good",
+       "The cake you made is very good",
+       "The cake you made is really good",
+       "The cake you've made is delicious",
+       "The cake you've made is very good",
+       "The cake you've made is really good",
+       "The cake you baked is delicious",
+       "The cake you made is really delicious",
+       "The cake you made is so good",
+       "The cake you made is great"
+      ]
+     },
+     {
+      "id": "l24-03-song-listening",
+      "en": "The song you're listening to is old",
+      "it": "La canzone che stai ascoltando è vecchia",
+      "accept": [
+       "The song you're listening to is old",
+       "The song that you're listening to is old",
+       "The song that you are listening to is old",
+       "The song which you're listening to is old",
+       "The song which you are listening to is old",
+       "The song you are listening to is old"
+      ]
+     },
+     {
+      "id": "l24-03-book-told",
+      "en": "This is the book I told you about",
+      "it": "Questo è il libro di cui ti ho parlato",
+      "accept": [
+       "This is the book I told you about",
+       "This is the book that I told you about",
+       "This is the book that I was telling you about",
+       "This is the book that I talked to you about",
+       "This is the book that I've told you about",
+       "This is the book that I have told you about",
+       "This is the book which I told you about",
+       "This is the book which I was telling you about",
+       "This is the book which I talked to you about",
+       "This is the book which I've told you about",
+       "This is the book which I have told you about",
+       "This is the book I was telling you about",
+       "This is the book I talked to you about",
+       "This is the book I've told you about",
+       "This is the book I have told you about",
+       "This is the book about which I told you",
+       "This is the book I spoke to you about"
+      ]
+     },
+     {
+      "id": "l24-03-person-met",
+      "en": "The person I met yesterday was nice",
+      "it": "La persona che ho incontrato ieri era simpatica",
+      "accept": [
+       "The person I met yesterday was nice",
+       "The person who I met yesterday was nice",
+       "The person who I met yesterday was very nice",
+       "The person who I met yesterday was friendly",
+       "The person who I met yesterday was likable",
+       "The person who I met yesterday was likeable",
+       "The person that I met yesterday was nice",
+       "The person that I met yesterday was very nice",
+       "The person that I met yesterday was friendly",
+       "The person that I met yesterday was likable",
+       "The person that I met yesterday was likeable",
+       "The person whom I met yesterday was nice",
+       "The person whom I met yesterday was very nice",
+       "The person whom I met yesterday was friendly",
+       "The person whom I met yesterday was likable",
+       "The person whom I met yesterday was likeable",
+       "The person I met yesterday was very nice",
+       "The person I met yesterday was friendly",
+       "The person I met yesterday was likable",
+       "The person I met yesterday was likeable",
+       "The person I met yesterday was really nice",
+       "The person that I met yesterday was really nice"
+      ]
+     },
+     {
+      "id": "l24-03-shoes-tight",
+      "en": "The shoes I bought are tight",
+      "it": "Le scarpe che ho comprato sono strette",
+      "accept": [
+       "The shoes I bought are tight",
+       "The shoes that I bought are tight",
+       "The shoes that I bought are too tight",
+       "The shoes that I bought are narrow",
+       "The shoes that I have bought are tight",
+       "The shoes that I have bought are too tight",
+       "The shoes that I have bought are narrow",
+       "The shoes which I bought are tight",
+       "The shoes which I bought are too tight",
+       "The shoes which I bought are narrow",
+       "The shoes which I have bought are tight",
+       "The shoes which I have bought are too tight",
+       "The shoes which I have bought are narrow",
+       "The shoes I bought are too tight",
+       "The shoes I bought are narrow",
+       "The shoes I have bought are tight",
+       "The shoes I have bought are too tight",
+       "The shoes I have bought are narrow"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l24-04",
+    "title": "Di chi stai parlando?",
+    "teoria": {
+     "it": "Per indicare una persona in mezzo a tante, descrivi quello che fa: \"Who's the boy who is singing?\" è «Chi è il ragazzo che sta cantando?». «The one» vuol dire «quello» o «quella», così non ripeti il nome: \"My brother is the one who wears glasses\". Qui «who» (o «that») resta, perché subito dopo c'è il verbo.",
+     "en": "To point out one person, say what they do: \"Who's the boy who is singing?\". \"The one\" means that person, so you do not repeat the name: \"My brother is the one who wears glasses\". Here \"who\" (or \"that\") stays, because the verb comes right after."
+    },
+    "items": [
+     {
+      "id": "l24-04-boy-singing",
+      "en": "Who's the boy who's singing?",
+      "it": "Chi è il ragazzo che sta cantando?",
+      "accept": [
+       "Who's the boy who's singing?",
+       "Who's the boy who is singing?",
+       "Who's the boy that's singing?",
+       "Who's the boy that is singing?",
+       "Who's the guy who's singing?",
+       "Who's the guy who is singing?",
+       "Who's the guy that's singing?",
+       "Who's the guy that is singing?",
+       "Who is the boy who's singing?",
+       "Who is the boy who is singing?",
+       "Who is the boy that's singing?",
+       "Who is the boy that is singing?",
+       "Who is the guy who's singing?",
+       "Who is the guy who is singing?",
+       "Who is the guy that's singing?",
+       "Who is the guy that is singing?",
+       "Who's the boy singing?",
+       "Who is the boy singing?",
+       "Who's the guy singing?",
+       "Who is the guy singing?"
+      ]
+     },
+     {
+      "id": "l24-04-man-helped",
+      "en": "That's the man who helped me",
+      "it_m": "Quello è il signore che mi ha aiutato",
+      "it": "Quello è il signore che mi ha aiutata",
+      "accept": [
+       "That's the man who helped me",
+       "That's the man who has helped me",
+       "That's the man that helped me",
+       "That's the man that has helped me",
+       "That's the gentleman who helped me",
+       "That's the gentleman who has helped me",
+       "That's the gentleman that helped me",
+       "That's the gentleman that has helped me",
+       "That is the man who helped me",
+       "That is the man who has helped me",
+       "That is the man that helped me",
+       "That is the man that has helped me",
+       "That is the gentleman who helped me",
+       "That is the gentleman who has helped me",
+       "That is the gentleman that helped me",
+       "That is the gentleman that has helped me",
+       "That's the guy who helped me",
+       "That's the guy that helped me"
+      ]
+     },
+     {
+      "id": "l24-04-neighbor-plants",
+      "en": "She's the neighbor who waters my plants",
+      "it": "Lei è la vicina che mi innaffia le piante",
+      "accept": [
+       "She's the neighbor who waters my plants",
+       "She's the neighbor that waters my plants",
+       "She's the neighbour who waters my plants",
+       "She's the neighbour that waters my plants",
+       "She is the neighbor who waters my plants",
+       "She is the neighbor that waters my plants",
+       "She is the neighbour who waters my plants",
+       "She is the neighbour that waters my plants",
+       "She's the neighbor who waters my plants for me",
+       "She's the neighbor that waters my plants for me",
+       "She's the neighbour who waters my plants for me",
+       "She's the neighbour that waters my plants for me",
+       "She is the neighbor who waters my plants for me",
+       "She is the neighbor that waters my plants for me",
+       "She is the neighbour who waters my plants for me",
+       "She is the neighbour that waters my plants for me",
+       "She's the neighbor who waters the plants for me",
+       "She is the neighbor who waters the plants for me"
+      ]
+     },
+     {
+      "id": "l24-04-man-came-in",
+      "en": "I don't know the man who just came in",
+      "it": "Non conosco l'uomo che è appena entrato",
+      "accept": [
+       "I don't know the man who just came in",
+       "I don't know the man who has just come in",
+       "I don't know the man who just walked in",
+       "I don't know the man who has just walked in",
+       "I don't know the man who just entered",
+       "I don't know the man who has just entered",
+       "I don't know the man that just came in",
+       "I don't know the man that has just come in",
+       "I don't know the man that just walked in",
+       "I don't know the man that has just walked in",
+       "I don't know the man that just entered",
+       "I don't know the man that has just entered",
+       "I do not know the man who just came in",
+       "I do not know the man that just came in",
+       "I don't know the man who's just come in",
+       "I don't know the man who came in just now"
+      ]
+     },
+     {
+      "id": "l24-04-brother-glasses",
+      "en": "My brother is the one who wears glasses",
+      "it": "Mio fratello è quello che porta gli occhiali",
+      "accept": [
+       "My brother is the one who wears glasses",
+       "My brother is the one who has glasses",
+       "My brother is the one that wears glasses",
+       "My brother is the one that has glasses",
+       "My brother is the one who's wearing glasses",
+       "My brother is the one who is wearing glasses",
+       "My brother is the one that's wearing glasses",
+       "My brother is the one that is wearing glasses",
+       "My brother is the one with glasses",
+       "My brother is the one with the glasses",
+       "My brother is the one wearing glasses"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
