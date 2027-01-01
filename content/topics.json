@@ -8045,5 +8045,3513 @@
     ]
    }
   ]
+ },
+ {
+  "id": "scuola",
+  "title": "Scuola e studio",
+  "gruppo": "lavoro",
+  "lessons": [
+   {
+    "id": "scuola-01",
+    "title": "In classe",
+    "teoria": {
+     "it": "In classe le istruzioni di solito cominciano subito con l'azione: \"Open your book\", \"Listen and repeat\". Con \"please\" suonano più gentili. Per la penna ci sono due modi: \"Can I borrow your pen?\" usa \"borrow\", cioè prendere in prestito; \"Can you lend me your pen?\" usa \"lend\", cioè prestare.",
+     "en": "In class, instructions usually start with the action: \"Open your book\", \"Listen and repeat\". Add \"please\" to be kind. \"Borrow\" means to take something for a short time: \"Can I borrow your pen?\". \"Lend\" means to give it for a short time: \"Can you lend me your pen?\"."
+    },
+    "items": [
+     {
+      "id": "scuola-01-starts",
+      "en": "Class starts at nine",
+      "it": "La lezione comincia alle nove",
+      "accept": [
+       "Class starts at nine",
+       "The class starts at nine",
+       "The lesson starts at nine",
+       "Class begins at nine",
+       "The class begins at nine",
+       "The lesson begins at nine",
+       "Class starts at 9",
+       "The class starts at 9",
+       "The lesson starts at 9",
+       "Class begins at 9",
+       "The class begins at 9",
+       "The lesson begins at 9",
+       "Class starts at nine o'clock",
+       "The class starts at nine o'clock",
+       "The lesson starts at nine o'clock",
+       "The lesson begins at nine o'clock"
+      ]
+     },
+     {
+      "id": "scuola-01-book",
+      "en": "Open your book",
+      "it": "Apri il libro",
+      "accept": [
+       "Open your book",
+       "Open the book"
+      ]
+     },
+     {
+      "id": "scuola-01-board",
+      "en": "Can you write it on the board?",
+      "it": "Puoi scriverlo alla lavagna?",
+      "accept": [
+       "Can you write it on the board?",
+       "Could you write it on the board?",
+       "Can you write it on the blackboard?",
+       "Could you write it on the blackboard?",
+       "Can you write it on the whiteboard?",
+       "Could you write it on the whiteboard?",
+       "Can you write that on the board?",
+       "Could you write that on the board?"
+      ]
+     },
+     {
+      "id": "scuola-01-listen",
+      "en": "Listen and repeat",
+      "it": "Ascolta e ripeti",
+      "accept": [
+       "Listen and repeat"
+      ]
+     },
+     {
+      "id": "scuola-01-page",
+      "en": "What page are we on?",
+      "it": "A che pagina siamo?",
+      "accept": [
+       "What page are we on?",
+       "Which page are we on?",
+       "What page are we at?"
+      ]
+     },
+     {
+      "id": "scuola-01-pencil",
+      "en": "I have a pencil and a notebook",
+      "it": "Ho una matita e un quaderno",
+      "accept": [
+       "I have a pencil and a notebook",
+       "I've got a pencil and a notebook",
+       "I have a pencil and an exercise book",
+       "I've got a pencil and an exercise book"
+      ]
+     },
+     {
+      "id": "scuola-01-borrow",
+      "en": "Can I borrow your pen?",
+      "it": "Mi presti la penna?",
+      "accept": [
+       "Can I borrow your pen?",
+       "Could I borrow your pen?",
+       "May I borrow your pen?",
+       "Can you lend me your pen?",
+       "Could you lend me your pen?",
+       "Will you lend me your pen?",
+       "Would you lend me your pen?",
+       "Can I borrow the pen?",
+       "Can you lend me the pen?",
+       "Could you lend me the pen?"
+      ]
+     },
+     {
+      "id": "scuola-01-question",
+      "en": "I didn't hear the question",
+      "it": "Non ho sentito la domanda",
+      "accept": [
+       "I didn't hear the question",
+       "I did not hear the question",
+       "I didn't catch the question",
+       "I did not catch the question"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "scuola-02",
+    "title": "Compiti ed esami",
+    "teoria": {
+     "it": "Per i compiti si usa \"do\": \"do your homework\". \"Homework\" di solito non si usa al plurale: \"a lot of homework\" vuol dire «tanti compiti». Per un errore invece si usa \"make\": \"I made a mistake\". Superare un esame si dice \"pass\". Negli Stati Uniti il voto si chiama di solito \"grade\".",
+     "en": "We say \"do your homework\". \"Homework\" usually has no plural: \"a lot of homework\". But we say \"make a mistake\". To \"pass\" an exam means you did well enough. In the United States, a school mark is usually a \"grade\"."
+    },
+    "items": [
+     {
+      "id": "scuola-02-homework",
+      "en": "Did you do your homework?",
+      "it": "Hai fatto i compiti?",
+      "accept": [
+       "Did you do your homework?",
+       "Have you done your homework?",
+       "Did you do the homework?",
+       "Have you done the homework?",
+       "Did you do your assignments?",
+       "Have you done your assignments?"
+      ]
+     },
+     {
+      "id": "scuola-02-friday",
+      "en": "I have a test on Friday",
+      "it": "Venerdì ho una verifica",
+      "accept": [
+       "I have a test on Friday",
+       "On Friday I have a test",
+       "I've got a test on Friday",
+       "On Friday I've got a test",
+       "I have an exam on Friday",
+       "On Friday I have an exam",
+       "I've got an exam on Friday",
+       "I have a quiz on Friday",
+       "On Friday I have a quiz",
+       "I'll have a test on Friday",
+       "I will have a test on Friday",
+       "I've got a quiz on Friday",
+       "I have a test Friday",
+       "I have an exam Friday"
+      ]
+     },
+     {
+      "id": "scuola-02-tonight",
+      "en": "I have to study tonight",
+      "it": "Stasera devo studiare",
+      "accept": [
+       "I have to study tonight",
+       "Tonight I have to study",
+       "I need to study tonight",
+       "Tonight I need to study",
+       "I must study tonight",
+       "Tonight I must study",
+       "I've got to study tonight",
+       "I have to study this evening",
+       "This evening I have to study",
+       "I need to study this evening",
+       "This evening I need to study",
+       "I must study this evening",
+       "I've got to study this evening"
+      ]
+     },
+     {
+      "id": "scuola-02-hard",
+      "en": "The exam was very difficult",
+      "it": "L'esame è stato molto difficile",
+      "accept": [
+       "The exam was very difficult",
+       "The exam was very hard",
+       "The test was very difficult",
+       "The test was very hard",
+       "The exam was really difficult",
+       "The exam was really hard",
+       "The test was really difficult",
+       "The test was really hard"
+      ]
+     },
+     {
+      "id": "scuola-02-passed",
+      "en": "I passed the exam!",
+      "it": "Ho superato l'esame!",
+      "accept": [
+       "I passed the exam!",
+       "I passed the test",
+       "I passed my exam",
+       "I passed my test",
+       "I've passed the exam",
+       "I have passed the exam",
+       "I've passed the test",
+       "I have passed the test",
+       "I've passed my exam",
+       "I have passed my exam"
+      ]
+     },
+     {
+      "id": "scuola-02-grade",
+      "en": "My son got a good grade",
+      "it": "Mio figlio ha preso un bel voto",
+      "accept": [
+       "My son got a good grade",
+       "My son got a good mark",
+       "My son received a good grade",
+       "My son received a good mark",
+       "My son has gotten a good grade",
+       "My son has received a good grade",
+       "My son got a great grade"
+      ]
+     },
+     {
+      "id": "scuola-02-mistake",
+      "en": "I made a mistake",
+      "it": "Ho fatto un errore",
+      "accept": [
+       "I made a mistake",
+       "I've made a mistake",
+       "I have made a mistake",
+       "I made an error",
+       "I've made an error",
+       "I have made an error"
+      ]
+     },
+     {
+      "id": "scuola-02-exercise",
+      "en": "I don't understand this exercise",
+      "it": "Non capisco questo esercizio",
+      "accept": [
+       "I don't understand this exercise",
+       "I do not understand this exercise",
+       "I can't understand this exercise",
+       "I cannot understand this exercise",
+       "I don't get this exercise",
+       "I do not get this exercise"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "scuola-03",
+    "title": "Imparare e parlare con l'insegnante",
+    "teoria": {
+     "it": "Per chiedere un'altra spiegazione: \"Can you explain it again?\". \"Again\" vuol dire «di nuovo» e di solito va in fondo. \"How do you pronounce this word?\" serve per sapere come si dice una parola. Un genitore può chiedere: \"How is my son doing at school?\". \"Teacher\" vale sia per un uomo sia per una donna.",
+     "en": "To ask for help again, say \"Can you explain it again?\". \"Again\" usually goes at the end. To ask how to say a word: \"How do you pronounce this word?\". A parent can ask: \"How is my son doing at school?\". A \"teacher\" can be a man or a woman."
+    },
+    "items": [
+     {
+      "id": "scuola-03-course",
+      "en": "I'm taking an English course",
+      "it": "Sto seguendo un corso d'inglese",
+      "accept": [
+       "I'm taking an English course",
+       "I am taking an English course",
+       "I'm taking an English class",
+       "I am taking an English class",
+       "I'm attending an English course",
+       "I am attending an English course",
+       "I'm attending an English class",
+       "I am attending an English class",
+       "I'm doing an English course",
+       "I am doing an English course",
+       "I'm taking English classes",
+       "I am taking English classes"
+      ]
+     },
+     {
+      "id": "scuola-03-practice",
+      "en": "I practice every day",
+      "it": "Mi esercito tutti i giorni",
+      "accept": [
+       "I practice every day",
+       "Every day I practice",
+       "I practise every day",
+       "Every day I practise",
+       "I practice daily",
+       "I practise daily"
+      ]
+     },
+     {
+      "id": "scuola-03-pronounce",
+      "en": "How do you pronounce this word?",
+      "it": "Come si pronuncia questa parola?",
+      "accept": [
+       "How do you pronounce this word?",
+       "How do I pronounce this word?",
+       "How do we pronounce this word?",
+       "How is this word pronounced?",
+       "How's this word pronounced?",
+       "How do you say this word?",
+       "How do I say this word?"
+      ]
+     },
+     {
+      "id": "scuola-03-explain",
+      "en": "Can you explain it again?",
+      "it": "Puoi spiegarlo di nuovo?",
+      "accept": [
+       "Can you explain it again?",
+       "Could you explain it again?",
+       "Can you explain that again?",
+       "Could you explain that again?",
+       "Can you explain it one more time?",
+       "Could you explain it one more time?",
+       "Can you explain that one more time?",
+       "Could you explain that one more time?",
+       "Can you explain it once more?",
+       "Could you explain it once more?",
+       "Can you explain it once again?",
+       "Could you explain it once again?"
+      ]
+     },
+     {
+      "id": "scuola-03-doing",
+      "en": "How is my daughter doing at school?",
+      "it": "Come va mia figlia a scuola?",
+      "accept": [
+       "How is my daughter doing at school?",
+       "How's my daughter doing at school?",
+       "How is my daughter doing in school?",
+       "How's my daughter doing in school?",
+       "How is my daughter getting on at school?",
+       "How's my daughter getting on at school?",
+       "How is my daughter at school?",
+       "How's my daughter at school?"
+      ]
+     },
+     {
+      "id": "scuola-03-attention",
+      "en": "My daughter pays attention in class",
+      "it": "Mia figlia in classe sta attenta",
+      "accept": [
+       "My daughter pays attention in class",
+       "In class my daughter pays attention",
+       "My daughter is attentive in class",
+       "In class my daughter is attentive",
+       "My daughter pays attention in the classroom",
+       "My daughter pays attention during class",
+       "My daughter pays attention in lessons",
+       "My daughter pays attention during lessons",
+       "My daughter is paying attention in class"
+      ]
+     },
+     {
+      "id": "scuola-03-math",
+      "en": "My son needs help with math",
+      "it": "Mio figlio ha bisogno di aiuto in matematica",
+      "accept": [
+       "My son needs help with math",
+       "My son needs help in math",
+       "My son needs some help with math",
+       "My son needs some help in math",
+       "My son needs help with maths",
+       "My son needs help in maths",
+       "My son needs some help with maths",
+       "My son needs help with mathematics",
+       "My son needs help in mathematics"
+      ]
+     },
+     {
+      "id": "scuola-03-teacher",
+      "en": "Can I talk to the teacher?",
+      "it": "Posso parlare con l'insegnante?",
+      "accept": [
+       "Can I talk to the teacher?",
+       "Can I speak to the teacher?",
+       "Can I talk with the teacher?",
+       "Can I speak with the teacher?",
+       "May I talk to the teacher?",
+       "May I speak to the teacher?",
+       "May I talk with the teacher?",
+       "May I speak with the teacher?",
+       "Could I talk to the teacher?",
+       "Could I speak to the teacher?",
+       "Could I talk with the teacher?",
+       "Could I speak with the teacher?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sport",
+  "title": "Lo sport",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "sport-01",
+    "title": "Fare sport",
+    "teoria": {
+     "it": "Per i giochi con la palla si usa di solito \"play\": \"play soccer\", \"play volleyball\". Per molte attività che finiscono in -ing si usa \"go\": \"go swimming\", \"go running\". Negli Stati Uniti il calcio si chiama \"soccer\", mentre \"football\" è di solito il football americano, un altro gioco.",
+     "en": "We usually say \"play\" for ball games: \"play soccer\", \"play volleyball\". We often say \"go\" with words ending in -ing: \"go swimming\", \"go running\". In the United States, \"soccer\" is the game you play with your feet. \"Football\" is usually a different game."
+    },
+    "items": [
+     {
+      "id": "sport-01-soccer",
+      "en": "I play soccer on Saturdays",
+      "it": "Il sabato gioco a calcio",
+      "accept": [
+       "I play soccer on Saturdays",
+       "On Saturdays I play soccer",
+       "I play soccer on Saturday",
+       "On Saturday I play soccer",
+       "I play soccer every Saturday",
+       "Every Saturday I play soccer",
+       "I play football on Saturdays",
+       "On Saturdays I play football",
+       "I play football on Saturday",
+       "On Saturday I play football",
+       "I play football every Saturday",
+       "Every Saturday I play football"
+      ]
+     },
+     {
+      "id": "sport-01-swimming",
+      "en": "I go swimming twice a week",
+      "it": "Vado a nuotare due volte alla settimana",
+      "accept": [
+       "I go swimming twice a week",
+       "I go swimming two times a week",
+       "Twice a week I go swimming",
+       "Two times a week I go swimming",
+       "I go swimming twice per week",
+       "I swim twice a week",
+       "I swim two times a week",
+       "Twice a week I swim",
+       "I go for a swim twice a week"
+      ]
+     },
+     {
+      "id": "sport-01-bike",
+      "en": "I like riding my bike",
+      "it": "Mi piace andare in bicicletta",
+      "accept": [
+       "I like riding my bike",
+       "I like to ride my bike",
+       "I like riding a bike",
+       "I like to ride a bike",
+       "I like riding my bicycle",
+       "I like to ride my bicycle",
+       "I like riding a bicycle",
+       "I like to ride a bicycle",
+       "I like cycling",
+       "I like to cycle",
+       "I like biking",
+       "I like to bike",
+       "I like bike riding",
+       "I enjoy cycling",
+       "I enjoy biking",
+       "I enjoy riding my bike"
+      ]
+     },
+     {
+      "id": "sport-01-with-us",
+      "en": "Do you want to play with us?",
+      "it": "Vuoi giocare con noi?",
+      "accept": [
+       "Do you want to play with us?",
+       "Would you like to play with us?",
+       "Want to play with us?"
+      ]
+     },
+     {
+      "id": "sport-01-fast",
+      "en": "My brother runs very fast",
+      "it": "Mio fratello corre molto veloce",
+      "accept": [
+       "My brother runs very fast",
+       "My brother runs really fast",
+       "My brother runs very quickly",
+       "My brother runs really quickly",
+       "My brother is a very fast runner"
+      ]
+     },
+     {
+      "id": "sport-01-won",
+      "en": "We won the game",
+      "it": "Abbiamo vinto la partita",
+      "accept": [
+       "We won the game",
+       "We won the match",
+       "We've won the game",
+       "We have won the game",
+       "We've won the match",
+       "We have won the match"
+      ]
+     },
+     {
+      "id": "sport-01-lost",
+      "en": "We lost, but it was fun",
+      "it": "Abbiamo perso, ma è stato divertente",
+      "accept": [
+       "We lost, but it was fun",
+       "We've lost but it was fun",
+       "We have lost but it was fun",
+       "We lost but it was a lot of fun",
+       "We lost but it was enjoyable",
+       "We lost, but we had fun"
+      ]
+     },
+     {
+      "id": "sport-01-good-at",
+      "en": "I'm not very good at volleyball",
+      "it_m": "Non sono molto bravo a giocare a pallavolo",
+      "it": "Non sono molto brava a giocare a pallavolo",
+      "accept": [
+       "I'm not very good at volleyball",
+       "I am not very good at volleyball",
+       "I'm not very good at playing volleyball",
+       "I am not very good at playing volleyball",
+       "I'm not really good at volleyball",
+       "I am not really good at volleyball",
+       "I'm not great at volleyball",
+       "I am not great at volleyball",
+       "I don't play volleyball very well"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sport-02",
+    "title": "Guardare una partita",
+    "teoria": {
+     "it": "Per una partita in TV o allo stadio si usa spesso \"watch\": \"Did you watch the game?\". Negli Stati Uniti la partita si chiama di solito \"game\"; \"match\" si usa per esempio nel tennis. Per il punteggio si chiede \"What's the score?\". Un pareggio è \"a tie\"; in Gran Bretagna si dice spesso \"a draw\".",
+     "en": "We often say \"watch\" for a game on TV or at the stadium: \"Did you watch the game?\". In the United States, people usually say \"game\". To ask how many points each team has, say \"What's the score?\". When both teams have the same number of points, it is \"a tie\"."
+    },
+    "items": [
+     {
+      "id": "sport-02-watch",
+      "en": "Did you watch the game last night?",
+      "it": "Hai visto la partita ieri sera?",
+      "accept": [
+       "Did you watch the game last night?",
+       "Did you see the game last night?",
+       "Did you watch the match last night?",
+       "Did you see the match last night?",
+       "Last night did you watch the game?",
+       "Did you watch the game yesterday evening?",
+       "Did you see the game yesterday evening?",
+       "Did you watch the match yesterday evening?",
+       "Did you see the match yesterday evening?"
+      ]
+     },
+     {
+      "id": "sport-02-team",
+      "en": "What's your favorite team?",
+      "it": "Qual è la tua squadra del cuore?",
+      "accept": [
+       "What's your favorite team?",
+       "What is your favorite team?",
+       "Which is your favorite team?",
+       "What's your favourite team?",
+       "What is your favourite team?",
+       "Which is your favourite team?"
+      ]
+     },
+     {
+      "id": "sport-02-winning",
+      "en": "Who is winning?",
+      "it": "Chi sta vincendo?",
+      "accept": [
+       "Who is winning?",
+       "Who's winning?"
+      ]
+     },
+     {
+      "id": "sport-02-score",
+      "en": "What's the score?",
+      "it": "Qual è il punteggio?",
+      "accept": [
+       "What's the score?",
+       "What is the score?"
+      ]
+     },
+     {
+      "id": "sport-02-goal",
+      "en": "They scored a goal!",
+      "it": "Hanno fatto gol!",
+      "accept": [
+       "They scored a goal!",
+       "They scored",
+       "They've scored a goal",
+       "They have scored a goal",
+       "They've scored",
+       "They have scored"
+      ]
+     },
+     {
+      "id": "sport-02-exciting",
+      "en": "It's a very exciting game",
+      "it": "È una partita molto emozionante",
+      "accept": [
+       "It's a very exciting game",
+       "It is a very exciting game",
+       "It's a very exciting match",
+       "It is a very exciting match",
+       "It's a really exciting game",
+       "It is a really exciting game",
+       "It's a really exciting match",
+       "It is a really exciting match",
+       "This is a very exciting game",
+       "This is a very exciting match",
+       "The game is very exciting",
+       "The match is very exciting",
+       "This is a really exciting game",
+       "This is a really exciting match"
+      ]
+     },
+     {
+      "id": "sport-02-tie",
+      "en": "The game ended in a tie",
+      "it": "La partita è finita in parità",
+      "accept": [
+       "The game ended in a tie",
+       "The match ended in a tie",
+       "The game ended in a draw",
+       "The match ended in a draw",
+       "The game finished in a tie",
+       "The match finished in a tie",
+       "The game finished in a draw",
+       "The match finished in a draw",
+       "The game was a tie",
+       "The match was a tie",
+       "The game was a draw",
+       "The match was a draw"
+      ]
+     },
+     {
+      "id": "sport-02-basketball",
+      "en": "I love watching basketball",
+      "it": "Adoro guardare la pallacanestro",
+      "accept": [
+       "I love watching basketball",
+       "I love to watch basketball",
+       "I adore watching basketball"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sport-03",
+    "title": "In palestra",
+    "teoria": {
+     "it": "\"Gym\" vuol dire «palestra»: \"I go to the gym\". Fare esercizio si dice \"exercise\" o \"work out\". Prima di cominciare conviene scaldarsi: \"warm up\". Per un dolore si può usare \"hurt\": \"My legs hurt\" se sono più cose, \"My arm hurts\", con la s, se è una sola.",
+     "en": "A \"gym\" is a place where you exercise. \"Exercise\" and \"work out\" mean you move your body to stay strong. Before you start, \"warm up\". For pain, say \"My legs hurt\" for two or more, and \"My arm hurts\" for one."
+    },
+    "items": [
+     {
+      "id": "sport-03-after-work",
+      "en": "I go to the gym after work",
+      "it": "Vado in palestra dopo il lavoro",
+      "accept": [
+       "I go to the gym after work",
+       "After work I go to the gym",
+       "I go to the gym after I finish work",
+       "I'm going to the gym after work",
+       "I am going to the gym after work",
+       "After work I'm going to the gym",
+       "After work I am going to the gym"
+      ]
+     },
+     {
+      "id": "sport-03-warm-up",
+      "en": "Let's warm up first",
+      "it": "Prima riscaldiamoci",
+      "accept": [
+       "Let's warm up first",
+       "Let us warm up first",
+       "First let's warm up",
+       "First let us warm up",
+       "Let's first warm up",
+       "Let's do a warm-up first"
+      ]
+     },
+     {
+      "id": "sport-03-how-often",
+      "en": "How often do you exercise?",
+      "it": "Quanto spesso fai attività fisica?",
+      "accept": [
+       "How often do you exercise?",
+       "How often do you work out?",
+       "How often do you do exercise?",
+       "How often do you train?",
+       "How often do you do physical activity?"
+      ]
+     },
+     {
+      "id": "sport-03-exhausted",
+      "en": "I'm exhausted",
+      "it_m": "Sono esausto",
+      "it": "Sono esausta",
+      "accept": [
+       "I'm exhausted",
+       "I am exhausted",
+       "I'm worn out",
+       "I am worn out"
+      ]
+     },
+     {
+      "id": "sport-03-towel",
+      "en": "Don't forget your towel",
+      "it": "Non dimenticare l'asciugamano",
+      "accept": [
+       "Don't forget your towel",
+       "Do not forget your towel",
+       "Don't forget the towel",
+       "Do not forget the towel"
+      ]
+     },
+     {
+      "id": "sport-03-legs",
+      "en": "My legs hurt",
+      "it": "Mi fanno male le gambe",
+      "accept": [
+       "My legs hurt",
+       "My legs ache",
+       "My legs are hurting",
+       "My legs are aching",
+       "My legs are sore",
+       "I have sore legs"
+      ]
+     },
+     {
+      "id": "sport-03-stretch",
+      "en": "Stretch your arms",
+      "it": "Allunga le braccia",
+      "accept": [
+       "Stretch your arms",
+       "Stretch your arms out",
+       "Stretch out your arms",
+       "Extend your arms"
+      ]
+     },
+     {
+      "id": "sport-03-shape",
+      "en": "I want to get back in shape",
+      "it": "Voglio rimettermi in forma",
+      "accept": [
+       "I want to get back in shape",
+       "I want to get in shape",
+       "I want to get into shape",
+       "I want to get back into shape",
+       "I want to get fit",
+       "I want to get fit again"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cucinare",
+  "title": "Cucinare",
+  "gruppo": "cibo",
+  "lessons": [
+   {
+    "id": "cucinare-01",
+    "title": "Gli ingredienti",
+    "teoria": {
+     "it": "Per dire che cosa serve si usa \"need\": \"We need three eggs\". Parole come \"flour\", \"sugar\" e \"butter\" di solito non si contano: si dice \"some sugar\", cioè un po' di zucchero. Nelle domande si usa spesso \"any\": \"Do we have any flour?\". \"There's no more sugar\" vuol dire che è finito.",
+     "en": "Use \"need\" for things you must have: \"We need three eggs\". We usually do not count \"flour\", \"sugar\" or \"butter\": we say \"some sugar\". In questions we often use \"any\": \"Do we have any flour?\". \"There's no more sugar\" means it is all gone."
+    },
+    "items": [
+     {
+      "id": "cucinare-01-what",
+      "en": "What do we need?",
+      "it": "Che cosa ci serve?",
+      "accept": [
+       "What do we need?"
+      ]
+     },
+     {
+      "id": "cucinare-01-eggs",
+      "en": "We need three eggs",
+      "it": "Ci servono tre uova",
+      "accept": [
+       "We need three eggs",
+       "We need 3 eggs"
+      ]
+     },
+     {
+      "id": "cucinare-01-flour",
+      "en": "Do we have any flour?",
+      "it": "Abbiamo della farina?",
+      "accept": [
+       "Do we have any flour?",
+       "Do we have some flour?",
+       "Do we have flour?",
+       "Have we got any flour?",
+       "Have we got some flour?",
+       "Have we got flour?"
+      ]
+     },
+     {
+      "id": "cucinare-01-sugar",
+      "en": "There's no more sugar",
+      "it": "Lo zucchero è finito",
+      "accept": [
+       "There's no more sugar",
+       "There is no more sugar",
+       "There's no sugar left",
+       "There is no sugar left",
+       "We're out of sugar",
+       "We are out of sugar",
+       "We've run out of sugar",
+       "We have run out of sugar",
+       "We ran out of sugar",
+       "The sugar is finished",
+       "The sugar is all gone",
+       "The sugar is gone",
+       "We have no more sugar",
+       "We don't have any more sugar"
+      ]
+     },
+     {
+      "id": "cucinare-01-onion",
+      "en": "I need an onion and two carrots",
+      "it": "Mi servono una cipolla e due carote",
+      "accept": [
+       "I need an onion and two carrots",
+       "I need one onion and two carrots",
+       "I need an onion and 2 carrots",
+       "I need 1 onion and 2 carrots"
+      ]
+     },
+     {
+      "id": "cucinare-01-fresh",
+      "en": "The vegetables are fresh",
+      "it": "Le verdure sono fresche",
+      "accept": [
+       "The vegetables are fresh",
+       "The veggies are fresh"
+      ]
+     },
+     {
+      "id": "cucinare-01-oil",
+      "en": "A little olive oil",
+      "it": "Un po' d'olio d'oliva",
+      "accept": [
+       "A little olive oil",
+       "A bit of olive oil",
+       "A little bit of olive oil",
+       "Some olive oil"
+      ]
+     },
+     {
+      "id": "cucinare-01-butter",
+      "en": "Can you buy some butter?",
+      "it": "Puoi comprare del burro?",
+      "accept": [
+       "Can you buy some butter?",
+       "Could you buy some butter?",
+       "Can you buy butter?",
+       "Could you buy butter?",
+       "Can you get some butter?",
+       "Could you get some butter?",
+       "Can you get butter?",
+       "Could you get butter?",
+       "Will you buy some butter?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cucinare-02",
+    "title": "Le azioni in cucina",
+    "teoria": {
+     "it": "Nelle istruzioni di cucina di solito si comincia subito con l'azione: \"Cut the bread\", \"Peel the potatoes\". \"Cut\" è tagliare in generale, \"chop\" è tagliare a pezzetti, \"peel\" è togliere la buccia. \"Add\" vuol dire «aggiungere». Per spegnere il fornello si usa \"turn off\", per accenderlo \"turn on\".",
+     "en": "Cooking instructions usually start with the action: \"Cut the bread\", \"Peel the potatoes\". \"Chop\" means cut into small pieces. \"Peel\" means take off the skin. \"Add\" means put in one more thing. Use \"turn off\" to stop the stove and \"turn on\" to start it."
+    },
+    "items": [
+     {
+      "id": "cucinare-02-cut",
+      "en": "Cut the bread",
+      "it": "Taglia il pane",
+      "accept": [
+       "Cut the bread",
+       "Slice the bread"
+      ]
+     },
+     {
+      "id": "cucinare-02-chop",
+      "en": "Chop the onion",
+      "it": "Trita la cipolla",
+      "accept": [
+       "Chop the onion",
+       "Chop up the onion",
+       "Finely chop the onion",
+       "Chop the onion finely",
+       "Mince the onion"
+      ]
+     },
+     {
+      "id": "cucinare-02-peel",
+      "en": "Peel the potatoes",
+      "it": "Sbuccia le patate",
+      "accept": [
+       "Peel the potatoes"
+      ]
+     },
+     {
+      "id": "cucinare-02-boil",
+      "en": "Boil the water",
+      "it": "Fai bollire l'acqua",
+      "accept": [
+       "Boil the water",
+       "Bring the water to a boil",
+       "Bring the water to the boil"
+      ]
+     },
+     {
+      "id": "cucinare-02-pinch",
+      "en": "Add a pinch of salt",
+      "it": "Aggiungi un pizzico di sale",
+      "accept": [
+       "Add a pinch of salt",
+       "Put in a pinch of salt"
+      ]
+     },
+     {
+      "id": "cucinare-02-mix",
+      "en": "Mix the eggs and the sugar",
+      "it": "Mescola le uova con lo zucchero",
+      "accept": [
+       "Mix the eggs and the sugar",
+       "Mix the eggs and sugar",
+       "Mix the eggs with the sugar",
+       "Mix the eggs with sugar",
+       "Mix the eggs and the sugar together",
+       "Mix the eggs and sugar together",
+       "Mix together the eggs and the sugar",
+       "Mix together the eggs and sugar",
+       "Stir the eggs and the sugar",
+       "Stir the eggs and sugar",
+       "Combine the eggs and the sugar",
+       "Combine the eggs and sugar"
+      ]
+     },
+     {
+      "id": "cucinare-02-stir",
+      "en": "Stir the sauce",
+      "it": "Gira il sugo",
+      "accept": [
+       "Stir the sauce",
+       "Mix the sauce"
+      ]
+     },
+     {
+      "id": "cucinare-02-stove",
+      "en": "Turn off the stove",
+      "it": "Spegni il fornello",
+      "accept": [
+       "Turn off the stove",
+       "Turn the stove off",
+       "Switch off the stove",
+       "Switch the stove off",
+       "Turn off the burner",
+       "Turn the burner off",
+       "Switch off the burner",
+       "Switch the burner off",
+       "Turn off the cooker",
+       "Turn the cooker off",
+       "Switch off the cooker",
+       "Switch the cooker off"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cucinare-03",
+    "title": "Spiegare una ricetta",
+    "teoria": {
+     "it": "Per spiegare una ricetta metti i passi in ordine con \"first\" (per prima cosa) e \"then\" (poi): \"First, wash the vegetables. Then cut them\". \"For\" dice per quanto tempo: \"for ten minutes\". \"When\" dice il momento: \"when the water boils\", cioè quando l'acqua bolle.",
+     "en": "To explain a recipe, use \"first\" and \"then\" to put the steps in order: \"First, wash the vegetables. Then cut them\". \"For\" tells how long: \"for ten minutes\". \"When\" tells the moment: \"when the water boils\"."
+    },
+    "items": [
+     {
+      "id": "cucinare-03-how",
+      "en": "How do you make this soup?",
+      "it": "Come si fa questa minestra?",
+      "accept": [
+       "How do you make this soup?",
+       "How do I make this soup?",
+       "How do we make this soup?",
+       "How is this soup made?",
+       "How do you prepare this soup?",
+       "How do I prepare this soup?",
+       "How do you cook this soup?",
+       "How do I cook this soup?"
+      ]
+     },
+     {
+      "id": "cucinare-03-first",
+      "en": "First, wash the vegetables",
+      "it": "Per prima cosa, lava le verdure",
+      "accept": [
+       "First, wash the vegetables",
+       "First of all wash the vegetables",
+       "Firstly wash the vegetables",
+       "Wash the vegetables first",
+       "First wash the veggies",
+       "First of all wash the veggies",
+       "Wash the veggies first"
+      ]
+     },
+     {
+      "id": "cucinare-03-fry",
+      "en": "Then fry the onion in a pan",
+      "it": "Poi soffriggi la cipolla in padella",
+      "accept": [
+       "Then fry the onion in a pan",
+       "Then fry the onion in the pan",
+       "Then fry the onion in a frying pan",
+       "Then fry the onion in the frying pan",
+       "Then fry the onion in a skillet",
+       "Then sauté the onion in a pan",
+       "Then sauté the onion in the pan",
+       "Then saute the onion in a pan",
+       "Then saute the onion in the pan",
+       "Next fry the onion in a pan",
+       "Next fry the onion in the pan",
+       "After that fry the onion in a pan",
+       "After that fry the onion in the pan",
+       "Then lightly fry the onion in a pan"
+      ]
+     },
+     {
+      "id": "cucinare-03-pasta",
+      "en": "Add the pasta when the water boils",
+      "it": "Butta la pasta quando l'acqua bolle",
+      "accept": [
+       "Add the pasta when the water boils",
+       "When the water boils add the pasta",
+       "Add the pasta when the water is boiling",
+       "When the water is boiling add the pasta",
+       "Put the pasta in when the water boils",
+       "Put in the pasta when the water boils",
+       "When the water boils put the pasta in",
+       "When the water boils put in the pasta",
+       "Put the pasta in when the water is boiling",
+       "Put in the pasta when the water is boiling",
+       "When the water is boiling put the pasta in",
+       "When the water is boiling put in the pasta",
+       "Throw in the pasta when the water boils",
+       "Throw the pasta in when the water boils"
+      ],
+      "uguale": true
+     },
+     {
+      "id": "cucinare-03-cook",
+      "en": "Let it cook for ten minutes",
+      "it": "Lascia cuocere per dieci minuti",
+      "accept": [
+       "Let it cook for ten minutes",
+       "Let it cook for 10 minutes",
+       "Let it cook ten minutes",
+       "Leave it to cook for ten minutes",
+       "Leave it to cook for 10 minutes",
+       "Cook it for ten minutes",
+       "Cook it for 10 minutes",
+       "Cook for ten minutes",
+       "Cook for 10 minutes"
+      ]
+     },
+     {
+      "id": "cucinare-03-oven",
+      "en": "Put it in the oven",
+      "it": "Mettilo in forno",
+      "accept": [
+       "Put it in the oven",
+       "Put it into the oven"
+      ]
+     },
+     {
+      "id": "cucinare-03-salt",
+      "en": "Does it need more salt?",
+      "it": "Ci vuole più sale?",
+      "accept": [
+       "Does it need more salt?",
+       "Does this need more salt?",
+       "Do we need more salt?",
+       "Is more salt needed?"
+      ]
+     },
+     {
+      "id": "cucinare-03-easy",
+      "en": "It's very easy to make",
+      "it": "È molto facile da preparare",
+      "accept": [
+       "It's very easy to make",
+       "It is very easy to make",
+       "It's very easy to prepare",
+       "It is very easy to prepare",
+       "It's really easy to make",
+       "It is really easy to make",
+       "It's really easy to prepare",
+       "It is really easy to prepare",
+       "It's very simple to make",
+       "It is very simple to make",
+       "It's very simple to prepare",
+       "It is very simple to prepare",
+       "It's very easy to cook",
+       "It is very easy to cook"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "computer",
+  "title": "Computer e internet",
+  "gruppo": "lavoro",
+  "lessons": [
+   {
+    "id": "computer-01",
+    "title": "Mail e documenti",
+    "teoria": {
+     "it": "Per dire cosa stai per fare per qualcuno, si usa spesso «I'll»: \"I'll send you an email\" è «Ti mando una mail». Per una cosa già fatta si usa il passato: \"I attached a photo\", \"I saved the document\". In inglese «mail» da sola vuol dire di solito la posta di carta: per quella sul computer si dice \"email\".",
+     "en": "To say what you will do for someone, we often use \"I'll\": \"I'll send you an email\". For something done, use the past: \"I attached a photo\". \"Mail\" usually means paper letters. On the computer we say \"email\"."
+    },
+    "items": [
+     {
+      "id": "computer-01-send",
+      "en": "I'll send you an email",
+      "it": "Ti mando una mail",
+      "accept": [
+       "I'll send you an email",
+       "I will send you an email",
+       "I'll send an email to you",
+       "I will send an email to you",
+       "I'm going to send you an email",
+       "I am going to send you an email",
+       "I'll email you",
+       "I will email you",
+       "I'm sending you an email",
+       "I am sending you an email",
+       "I'll send you an e-mail",
+       "I will send you an e-mail",
+       "I'm emailing you"
+      ]
+     },
+     {
+      "id": "computer-01-address",
+      "en": "What's your email address?",
+      "it": "Qual è il tuo indirizzo di posta elettronica?",
+      "accept": [
+       "What's your email address?",
+       "What is your email address?",
+       "What's your email?",
+       "What is your email?",
+       "What's your e-mail address?",
+       "What is your e-mail address?",
+       "What's your e-mail?",
+       "What is your e-mail?"
+      ]
+     },
+     {
+      "id": "computer-01-attached",
+      "en": "I attached a photo",
+      "it": "Ho allegato una foto",
+      "accept": [
+       "I attached a photo",
+       "I've attached a photo",
+       "I have attached a photo",
+       "I attached a picture",
+       "I've attached a picture",
+       "I have attached a picture"
+      ]
+     },
+     {
+      "id": "computer-01-attachment",
+      "en": "Did you open the attachment?",
+      "it": "Hai aperto l'allegato?",
+      "accept": [
+       "Did you open the attachment?",
+       "Have you opened the attachment?",
+       "Did you open the attached file?",
+       "Have you opened the attached file?"
+      ]
+     },
+     {
+      "id": "computer-01-find-file",
+      "en": "I can't find the document",
+      "it": "Non riesco a trovare il documento",
+      "accept": [
+       "I can't find the document",
+       "I can't find the file",
+       "I cannot find the file",
+       "I cannot find the document",
+       "I'm not able to find the file",
+       "I am not able to find the file",
+       "I'm not able to find the document",
+       "I am not able to find the document"
+      ]
+     },
+     {
+      "id": "computer-01-print",
+      "en": "Can you print this, please?",
+      "it": "Puoi stampare questo, per favore?",
+      "accept": [
+       "Can you print this, please?",
+       "Could you print this, please?",
+       "Can you please print this?",
+       "Could you please print this?",
+       "Please can you print this?",
+       "Please could you print this?",
+       "Can you print this out, please?",
+       "Could you print this out, please?",
+       "Can you print it, please?",
+       "Could you print it, please?",
+       "Can you print this one, please?"
+      ]
+     },
+     {
+      "id": "computer-01-saved",
+      "en": "I saved the document",
+      "it": "Ho salvato il documento",
+      "accept": [
+       "I saved the document",
+       "I've saved the document",
+       "I have saved the document",
+       "I saved the file",
+       "I've saved the file",
+       "I have saved the file"
+      ]
+     },
+     {
+      "id": "computer-01-forward",
+      "en": "I'll forward it to you",
+      "it": "Te lo inoltro",
+      "accept": [
+       "I'll forward it to you",
+       "I will forward it to you",
+       "I'm forwarding it to you",
+       "I am forwarding it to you",
+       "I'm going to forward it to you",
+       "I am going to forward it to you"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "computer-02",
+    "title": "Quando qualcosa non funziona",
+    "teoria": {
+     "it": "Per dire che una cosa non va, si usa spesso «isn't working»: \"The printer isn't working\" è «La stampante non funziona». «It works» vuol dire «funziona». Per chiedere se qualcuno ha fatto una prova: \"Did you try turning it off and on again?\". «Out of» vuol dire che una cosa è finita: \"out of paper\" è «senza più carta».",
+     "en": "To say something has a problem, we often use \"isn't working\": \"The printer isn't working\". \"It works\" means it is OK. \"Out of\" means there is no more: \"out of paper\"."
+    },
+    "items": [
+     {
+      "id": "computer-02-internet",
+      "en": "The internet isn't working",
+      "it": "Internet non va",
+      "accept": [
+       "The internet isn't working",
+       "The internet is not working",
+       "The internet doesn't work",
+       "The internet does not work",
+       "Internet isn't working",
+       "Internet is not working",
+       "Internet doesn't work",
+       "Internet does not work",
+       "The internet's not working",
+       "The internet is down",
+       "The internet's down"
+      ],
+      "uguale": true
+     },
+     {
+      "id": "computer-02-slow",
+      "en": "My computer is very slow",
+      "it": "Il mio computer è lentissimo",
+      "accept": [
+       "My computer is very slow",
+       "My computer's very slow",
+       "My computer is really slow",
+       "My computer's really slow",
+       "My computer is so slow",
+       "My computer's so slow",
+       "My computer is extremely slow",
+       "My PC is very slow",
+       "My PC is really slow",
+       "My PC is so slow"
+      ],
+      "uguale": true
+     },
+     {
+      "id": "computer-02-frozen",
+      "en": "The screen is frozen",
+      "it": "Lo schermo si è impallato",
+      "accept": [
+       "The screen is frozen",
+       "The screen's frozen",
+       "The screen has frozen",
+       "The screen froze",
+       "The screen is stuck",
+       "The screen's stuck",
+       "The screen got stuck",
+       "My screen froze",
+       "My screen is frozen"
+      ]
+     },
+     {
+      "id": "computer-02-off-on",
+      "en": "Did you try turning it off and on again?",
+      "it": "Hai provato a spegnerlo e riaccenderlo?",
+      "accept": [
+       "Did you try turning it off and on again?",
+       "Have you tried turning it off and on again?",
+       "Did you try turning it off and on?",
+       "Have you tried turning it off and on?",
+       "Did you try to turn it off and on again?",
+       "Have you tried to turn it off and on again?",
+       "Did you try to turn it off and on?",
+       "Have you tried to turn it off and on?",
+       "Did you try turning it off and back on?",
+       "Have you tried turning it off and back on?"
+      ]
+     },
+     {
+      "id": "computer-02-forgot",
+      "en": "I forgot my password",
+      "it": "Ho dimenticato la password",
+      "accept": [
+       "I forgot my password",
+       "I've forgotten my password",
+       "I have forgotten my password",
+       "I forgot the password",
+       "I've forgotten the password",
+       "I have forgotten the password"
+      ],
+      "uguale": true
+     },
+     {
+      "id": "computer-02-paper",
+      "en": "The printer is out of paper",
+      "it": "Nella stampante è finita la carta",
+      "accept": [
+       "The printer is out of paper",
+       "The printer's out of paper",
+       "The printer has run out of paper",
+       "The printer ran out of paper",
+       "There's no paper in the printer",
+       "There is no paper in the printer",
+       "There's no more paper in the printer",
+       "There is no more paper in the printer",
+       "The printer has no paper",
+       "The printer has no more paper",
+       "The printer doesn't have any paper"
+      ]
+     },
+     {
+      "id": "computer-02-show-me",
+      "en": "Can you show me how to do it?",
+      "it": "Mi fai vedere come si fa?",
+      "accept": [
+       "Can you show me how to do it?",
+       "Could you show me how to do it?",
+       "Will you show me how to do it?",
+       "Can you show me how it's done?",
+       "Can you show me how it is done?",
+       "Could you show me how it's done?",
+       "Can you show me how to do this?",
+       "Can you show me how you do it?",
+       "Can you show me how?",
+       "Will you show me how it's done?"
+      ]
+     },
+     {
+      "id": "computer-02-works",
+      "en": "Now it works!",
+      "it": "Adesso funziona!",
+      "accept": [
+       "Now it works!",
+       "It works now",
+       "Now it's working",
+       "Now it is working",
+       "It's working now",
+       "It is working now"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "computer-03",
+    "title": "Comprare su internet senza rischi",
+    "teoria": {
+     "it": "Quando si compra su internet si dice \"online\": \"I ordered it online\". «Return» vuol dire restituire, «refund» sono i soldi che tornano indietro. Per dire a qualcuno di non fare una cosa si comincia con «Don't»: \"Don't click on that link\". Per una password difficile da indovinare si dice \"a strong password\".",
+     "en": "When you buy on the internet, we say \"online\". \"Return\" means to send something back. A \"refund\" is money you get back. Start with \"Don't\" to tell someone not to do something. A \"strong password\" is hard to guess."
+    },
+    "items": [
+     {
+      "id": "computer-03-ordered",
+      "en": "I ordered it online",
+      "it": "L'ho ordinato su internet",
+      "accept": [
+       "I ordered it online",
+       "I've ordered it online",
+       "I have ordered it online",
+       "I ordered it on the internet",
+       "I've ordered it on the internet",
+       "I have ordered it on the internet"
+      ]
+     },
+     {
+      "id": "computer-03-delivered",
+      "en": "When will it be delivered?",
+      "it": "Quando lo consegnano?",
+      "accept": [
+       "When will it be delivered?",
+       "When will they deliver it?",
+       "When is it going to be delivered?",
+       "When are they going to deliver it?",
+       "When are they delivering it?",
+       "When is it being delivered?",
+       "When do they deliver it?",
+       "When will it arrive?",
+       "When is it going to arrive?"
+      ]
+     },
+     {
+      "id": "computer-03-return",
+      "en": "I want to return it",
+      "it": "Voglio restituirlo",
+      "accept": [
+       "I want to return it",
+       "I want to send it back",
+       "I want to give it back",
+       "I'd like to return it"
+      ]
+     },
+     {
+      "id": "computer-03-refund",
+      "en": "Can I get a refund?",
+      "it": "Posso avere un rimborso?",
+      "accept": [
+       "Can I get a refund?",
+       "Can I have a refund?",
+       "Could I get a refund?",
+       "Could I have a refund?",
+       "May I have a refund?"
+      ]
+     },
+     {
+      "id": "computer-03-share",
+      "en": "Don't give your password to anyone",
+      "it": "Non dare a nessuno la tua password",
+      "accept": [
+       "Don't give your password to anyone",
+       "Do not give your password to anyone",
+       "Don't give anyone your password",
+       "Do not give anyone your password",
+       "Don't give your password to anybody",
+       "Do not give your password to anybody",
+       "Don't give anybody your password",
+       "Don't tell anyone your password",
+       "Do not tell anyone your password",
+       "Don't tell anybody your password",
+       "Don't share your password with anyone",
+       "Do not share your password with anyone",
+       "Don't share your password with anybody",
+       "Never give your password to anyone"
+      ],
+      "uguale": true
+     },
+     {
+      "id": "computer-03-click",
+      "en": "Don't click on that link",
+      "it": "Non cliccare su quel collegamento",
+      "accept": [
+       "Don't click on that link",
+       "Do not click on that link",
+       "Don't click that link",
+       "Do not click that link"
+      ]
+     },
+     {
+      "id": "computer-03-fake",
+      "en": "This message looks fake",
+      "it": "Questo messaggio sembra falso",
+      "accept": [
+       "This message looks fake",
+       "This message seems fake",
+       "This message seems to be fake",
+       "This message looks like a fake",
+       "This message looks like it's fake",
+       "This text looks fake",
+       "This text message looks fake"
+      ]
+     },
+     {
+      "id": "computer-03-strong",
+      "en": "Choose a strong password",
+      "it": "Scegli una password sicura",
+      "accept": [
+       "Choose a strong password",
+       "Pick a strong password",
+       "Choose a secure password",
+       "Pick a secure password",
+       "Choose a safe password",
+       "Pick a safe password"
+      ],
+      "uguale": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "natura",
+  "title": "Nella natura",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "natura-01",
+    "title": "In montagna",
+    "teoria": {
+     "it": "Per proporre di fare qualcosa insieme si usa «Let's»: \"Let's go to the mountains\" è «Andiamo in montagna». Per ammirare qualcosa si comincia spesso con «What a»: \"What a beautiful view!\". Per le montagne in generale si usa il plurale: \"the mountains\". «The woods» vuol dire «il bosco».",
+     "en": "Use \"Let's\" to suggest doing something together. Use \"What a\" to say you like something: \"What a beautiful view!\". We usually say \"the mountains\". \"The woods\" means a small forest."
+    },
+    "items": [
+     {
+      "id": "natura-01-go",
+      "en": "Let's go to the mountains",
+      "it": "Dai, andiamo in montagna!",
+      "accept": [
+       "Let's go to the mountains",
+       "Let us go to the mountains",
+       "Come on, let's go to the mountains"
+      ]
+     },
+     {
+      "id": "natura-01-air",
+      "en": "The air is so clean here",
+      "it": "Che aria pulita c'è qui!",
+      "accept": [
+       "The air is so clean here",
+       "The air is very clean here",
+       "The air is really clean here",
+       "The air here is so clean",
+       "The air here is very clean",
+       "The air here is really clean",
+       "The air is so fresh here",
+       "The air is very fresh here",
+       "The air here is so fresh",
+       "What clean air there is here",
+       "There's such clean air here",
+       "There is such clean air here",
+       "The air's so clean here"
+      ]
+     },
+     {
+      "id": "natura-01-view",
+      "en": "What a beautiful view!",
+      "it": "Che bel panorama!",
+      "accept": [
+       "What a beautiful view!",
+       "What a lovely view!",
+       "What a nice view!",
+       "What a great view!",
+       "What a wonderful view!",
+       "What an amazing view!",
+       "What a beautiful panorama!",
+       "What a beautiful landscape!",
+       "What a view!"
+      ]
+     },
+     {
+      "id": "natura-01-path",
+      "en": "The path goes through the woods",
+      "it": "Il sentiero passa in mezzo al bosco",
+      "accept": [
+       "The path goes through the woods",
+       "The trail goes through the woods",
+       "The path goes through the forest",
+       "The trail goes through the forest",
+       "The path passes through the woods",
+       "The trail passes through the woods",
+       "The path passes through the forest",
+       "The trail passes through the forest",
+       "The path runs through the woods",
+       "The trail runs through the woods",
+       "The path runs through the forest"
+      ]
+     },
+     {
+      "id": "natura-01-walked",
+      "en": "We walked for three hours",
+      "it": "Abbiamo camminato per tre ore",
+      "accept": [
+       "We walked for three hours",
+       "We walked three hours",
+       "We've walked for three hours",
+       "We have walked for three hours",
+       "We hiked for three hours",
+       "We hiked three hours",
+       "We've hiked for three hours",
+       "We have hiked for three hours"
+      ]
+     },
+     {
+      "id": "natura-01-rest",
+      "en": "Let's stop here and rest",
+      "it": "Fermiamoci qui a riposare",
+      "accept": [
+       "Let's stop here and rest",
+       "Let us stop here and rest",
+       "Let's stop here to rest",
+       "Let's stop and rest here",
+       "Let's rest here",
+       "Let's stop here for a rest",
+       "Let's stop here for a break",
+       "Let's take a break here",
+       "Let's have a break here",
+       "Let's have a rest here",
+       "Let's stop here and take a break",
+       "Let's stop here and have a rest"
+      ]
+     },
+     {
+      "id": "natura-01-shoes",
+      "en": "Wear comfortable shoes",
+      "it": "Mettiti scarpe comode",
+      "accept": [
+       "Wear comfortable shoes",
+       "Put on comfortable shoes",
+       "Wear some comfortable shoes",
+       "Put on some comfortable shoes",
+       "Wear comfy shoes",
+       "Put on comfy shoes",
+       "Put comfortable shoes on"
+      ]
+     },
+     {
+      "id": "natura-01-top",
+      "en": "Can you see the top?",
+      "it": "Riesci a vedere la cima?",
+      "accept": [
+       "Can you see the top?",
+       "Can you see the summit?",
+       "Can you see the peak?",
+       "Are you able to see the top?",
+       "Are you able to see the summit?",
+       "Can you see the top of the mountain?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "natura-02",
+    "title": "Al mare e in campeggio",
+    "teoria": {
+     "it": "Per dire che si va a fare un'attività si usa spesso «go» con una parola in «-ing»: \"go camping\", \"go swimming\". \"We're going camping this weekend\" è «Questo fine settimana andiamo in campeggio». «Tent» è la tenda da campeggio: quella della finestra si chiama in un altro modo, \"curtain\".",
+     "en": "We often use \"go\" with an \"-ing\" word for activities: \"go camping\", \"go swimming\". A \"tent\" is for camping. A \"curtain\" covers a window."
+    },
+    "items": [
+     {
+      "id": "natura-02-calm",
+      "en": "The sea is calm today",
+      "it": "Oggi il mare è calmo",
+      "accept": [
+       "The sea is calm today",
+       "Today the sea is calm",
+       "The sea's calm today",
+       "The ocean is calm today",
+       "Today the ocean is calm"
+      ]
+     },
+     {
+      "id": "natura-02-swim",
+      "en": "Let's go for a swim",
+      "it": "Dai, andiamo a fare una nuotata!",
+      "accept": [
+       "Let's go for a swim",
+       "Let us go for a swim",
+       "Let's go swimming",
+       "Let's have a swim",
+       "Let's take a swim",
+       "Come on, let's go for a swim",
+       "Come on, let's go swimming"
+      ]
+     },
+     {
+      "id": "natura-02-sunscreen",
+      "en": "Don't forget the sunscreen",
+      "it": "Non dimenticare la crema solare",
+      "accept": [
+       "Don't forget the sunscreen",
+       "Do not forget the sunscreen",
+       "Don't forget sunscreen",
+       "Do not forget sunscreen",
+       "Don't forget your sunscreen",
+       "Do not forget your sunscreen",
+       "Don't forget the sun cream",
+       "Don't forget sun cream",
+       "Don't forget the sunblock",
+       "Don't forget sunblock"
+      ]
+     },
+     {
+      "id": "natura-02-sand",
+      "en": "The sand is very hot",
+      "it": "La sabbia scotta",
+      "accept": [
+       "The sand is very hot",
+       "The sand's very hot",
+       "The sand is hot",
+       "The sand is really hot",
+       "The sand is so hot",
+       "The sand is burning hot",
+       "The sand is scorching"
+      ]
+     },
+     {
+      "id": "natura-02-camping",
+      "en": "We're going camping this weekend",
+      "it": "Questo fine settimana andiamo in campeggio",
+      "accept": [
+       "We're going camping this weekend",
+       "We are going camping this weekend",
+       "This weekend we're going camping",
+       "This weekend we are going camping",
+       "We're going to go camping this weekend",
+       "We are going to go camping this weekend",
+       "This weekend we're going to go camping"
+      ]
+     },
+     {
+      "id": "natura-02-tent",
+      "en": "Where can we put up the tent?",
+      "it": "Dove possiamo montare la tenda?",
+      "accept": [
+       "Where can we put up the tent?",
+       "Where can we pitch the tent?",
+       "Where can we set up the tent?",
+       "Where can we put the tent up?",
+       "Where can we set the tent up?",
+       "Where can we put up our tent?",
+       "Where can we pitch our tent?",
+       "Where can we set up our tent?"
+      ]
+     },
+     {
+      "id": "natura-02-sleeping-bag",
+      "en": "I have a sleeping bag",
+      "it": "Ho un sacco a pelo",
+      "accept": [
+       "I have a sleeping bag",
+       "I've got a sleeping bag",
+       "I have got a sleeping bag"
+      ]
+     },
+     {
+      "id": "natura-02-stars",
+      "en": "Look at all those stars!",
+      "it": "Guarda quante stelle!",
+      "accept": [
+       "Look at all those stars!",
+       "Look at all the stars!",
+       "Look at all these stars!",
+       "Look how many stars!",
+       "Look how many stars there are!",
+       "Look at how many stars there are!",
+       "Look at how many stars!"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "natura-03",
+    "title": "Piante e ambiente",
+    "teoria": {
+     "it": "Per le cose che fai di solito si usa il presente: \"I water them every morning\". «Water» è l'acqua, ma vuol dire anche «annaffiare». «Them» significa «li» o «le» e si mette dopo l'azione. Per un consiglio che vale per tutti si può usare «should»: \"We should recycle more\" è «Dovremmo riciclare di più». «I try not to…» vuol dire «cerco di non…».",
+     "en": "Use the present for things you usually do. \"Water\" is a thing, but \"to water\" also means to give water to plants. \"Them\" goes after the action. Use \"should\" to say what is a good idea. \"I try not to…\" means you make an effort not to do something."
+    },
+    "items": [
+     {
+      "id": "natura-03-balcony",
+      "en": "I have some plants on my balcony",
+      "it": "Sul balcone ho delle piante",
+      "accept": [
+       "I have some plants on my balcony",
+       "I have some plants on the balcony",
+       "I have plants on my balcony",
+       "I have plants on the balcony",
+       "On my balcony I have some plants",
+       "On the balcony I have some plants",
+       "On my balcony I have plants",
+       "On the balcony I have plants",
+       "I've got some plants on my balcony",
+       "I've got some plants on the balcony",
+       "I've got plants on my balcony",
+       "I've got plants on the balcony"
+      ]
+     },
+     {
+      "id": "natura-03-water",
+      "en": "I water them every morning",
+      "it": "Le annaffio ogni mattina",
+      "accept": [
+       "I water them every morning",
+       "Every morning I water them",
+       "I water them each morning",
+       "Each morning I water them"
+      ]
+     },
+     {
+      "id": "natura-03-flowers",
+      "en": "These flowers smell so good",
+      "it": "Che buon profumo hanno questi fiori!",
+      "accept": [
+       "These flowers smell so good",
+       "These flowers smell good",
+       "These flowers smell very good",
+       "These flowers smell really good",
+       "These flowers smell so nice",
+       "These flowers smell lovely",
+       "These flowers smell wonderful",
+       "These flowers smell great",
+       "These flowers have such a nice smell",
+       "These flowers have such a good smell",
+       "What a nice smell these flowers have!",
+       "What a good smell these flowers have!",
+       "What a lovely scent these flowers have!",
+       "How good these flowers smell!"
+      ]
+     },
+     {
+      "id": "natura-03-pick",
+      "en": "Please don't pick the flowers",
+      "it": "Non cogliere i fiori, per favore",
+      "accept": [
+       "Please don't pick the flowers",
+       "Please do not pick the flowers",
+       "Don't pick the flowers, please",
+       "Do not pick the flowers, please"
+      ]
+     },
+     {
+      "id": "natura-03-litter",
+      "en": "Don't leave trash on the ground",
+      "it": "Non lasciare rifiuti per terra",
+      "accept": [
+       "Don't leave trash on the ground",
+       "Do not leave trash on the ground",
+       "Don't leave any trash on the ground",
+       "Don't leave garbage on the ground",
+       "Do not leave garbage on the ground",
+       "Don't leave litter on the ground",
+       "Do not leave litter on the ground",
+       "Don't leave rubbish on the ground",
+       "Do not leave rubbish on the ground",
+       "Don't leave waste on the ground",
+       "Don't litter",
+       "Don't throw trash on the ground"
+      ]
+     },
+     {
+      "id": "natura-03-recycle",
+      "en": "We should recycle more",
+      "it": "Dovremmo riciclare di più",
+      "accept": [
+       "We should recycle more",
+       "We ought to recycle more",
+       "We should be recycling more",
+       "We should recycle more often"
+      ]
+     },
+     {
+      "id": "natura-03-beach",
+      "en": "Let's keep the beach clean",
+      "it": "Dai, teniamo pulita la spiaggia!",
+      "accept": [
+       "Let's keep the beach clean",
+       "Let us keep the beach clean",
+       "Let's keep our beach clean",
+       "Come on, let's keep the beach clean"
+      ]
+     },
+     {
+      "id": "natura-03-save-water",
+      "en": "I try not to waste water",
+      "it": "Cerco di non sprecare acqua",
+      "accept": [
+       "I try not to waste water",
+       "I try to not waste water",
+       "I try not to waste any water",
+       "I'm trying not to waste water",
+       "I am trying not to waste water",
+       "I try to save water",
+       "I'm trying to save water",
+       "I am trying to save water"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "amicizia",
+  "title": "Conoscersi e fare amicizia",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "amicizia-01",
+    "title": "Quattro chiacchiere",
+    "teoria": {
+     "it": "Per salutare in modo amichevole puoi dire \"How's it going?\", cioè «Come va?». Per chiedere da quanto tempo dura una cosa che continua ancora si usa \"How long have you…?\": \"How long have you lived here?\". «Around here» vuol dire «da queste parti». Per una coincidenza si dice \"What a small world!\".",
+     "en": "\"How's it going?\" is a friendly way to say hello. Use \"How long have you…?\" for something that started before and is still true. \"Around here\" means near this place. Say \"What a small world!\" for a surprise like this."
+    },
+    "items": [
+     {
+      "id": "amicizia-01-going",
+      "en": "How's it going?",
+      "it": "Come va?",
+      "accept": [
+       "How's it going?",
+       "How is it going?",
+       "How are you?",
+       "How are you doing?",
+       "How are things?",
+       "How are things going?",
+       "How's everything?",
+       "How is everything?",
+       "How's everything going?"
+      ]
+     },
+     {
+      "id": "amicizia-01-around",
+      "en": "Do you live around here?",
+      "it": "Abiti da queste parti?",
+      "accept": [
+       "Do you live around here?",
+       "Do you live near here?",
+       "Do you live nearby?",
+       "Do you live in this area?",
+       "Do you live close to here?",
+       "Do you live close by?"
+      ]
+     },
+     {
+      "id": "amicizia-01-how-long",
+      "en": "How long have you lived here?",
+      "it": "Da quanto tempo abiti qui?",
+      "accept": [
+       "How long have you lived here?",
+       "How long have you been living here?",
+       "How long have you lived here for?",
+       "How long have you been living here for?"
+      ]
+     },
+     {
+      "id": "amicizia-01-heard",
+      "en": "I've heard a lot about you",
+      "it": "Mi hanno parlato tanto di te",
+      "accept": [
+       "I've heard a lot about you",
+       "I have heard a lot about you",
+       "I've heard so much about you",
+       "I have heard so much about you",
+       "They've told me a lot about you",
+       "They have told me a lot about you",
+       "They told me a lot about you",
+       "They've told me so much about you",
+       "I've been told a lot about you",
+       "I have been told a lot about you"
+      ]
+     },
+     {
+      "id": "amicizia-01-first-time",
+      "en": "Is this your first time here?",
+      "it": "È la prima volta che vieni qui?",
+      "accept": [
+       "Is this your first time here?",
+       "Is it your first time here?",
+       "Is this the first time you've come here?",
+       "Is this the first time you have come here?",
+       "Is this the first time you've been here?",
+       "Is this the first time you have been here?",
+       "Is it the first time you've been here?",
+       "Is it the first time you've come here?"
+      ]
+     },
+     {
+      "id": "amicizia-01-many-people",
+      "en": "Do you know many people here?",
+      "it": "Conosci molte persone qui?",
+      "accept": [
+       "Do you know many people here?",
+       "Do you know a lot of people here?",
+       "Do you know lots of people here?"
+      ]
+     },
+     {
+      "id": "amicizia-01-small-world",
+      "en": "What a small world!",
+      "it": "Com'è piccolo il mondo!",
+      "accept": [
+       "What a small world!",
+       "It's a small world",
+       "It is a small world",
+       "The world is so small",
+       "How small the world is!",
+       "Isn't it a small world?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "amicizia-02",
+    "title": "Passatempi e inviti",
+    "teoria": {
+     "it": "Per chiedere dei passatempi: \"What do you like to do on weekends?\". «I'm into» vuol dire «mi appassiona»: \"I'm into photography\". Per invitare puoi usare \"Do you want to…?\", che è semplice e amichevole, oppure \"Would you like to…?\", un po' più gentile. Per rifiutare con garbo: \"Maybe another time\".",
+     "en": "Ask about free time with \"What do you like to do on weekends?\". \"I'm into\" means I really like it. Invite with \"Do you want to…?\" or, a bit more politely, \"Would you like to…?\". To say no kindly: \"Maybe another time\"."
+    },
+    "items": [
+     {
+      "id": "amicizia-02-weekends",
+      "en": "What do you like to do on weekends?",
+      "it": "Che cosa ti piace fare nel fine settimana?",
+      "accept": [
+       "What do you like to do on weekends?",
+       "What do you like doing on weekends?",
+       "What do you like to do on the weekend?",
+       "What do you like doing on the weekend?",
+       "What do you like to do at the weekend?",
+       "What do you like doing at the weekend?",
+       "What do you like to do at weekends?",
+       "What do you like doing at weekends?",
+       "On weekends, what do you like to do?",
+       "What do you like to do on the weekends?"
+      ]
+     },
+     {
+      "id": "amicizia-02-into",
+      "en": "I'm into photography",
+      "it": "Mi appassiona la fotografia",
+      "accept": [
+       "I'm into photography",
+       "I am into photography",
+       "I'm really into photography",
+       "I am really into photography",
+       "I'm passionate about photography",
+       "I am passionate about photography",
+       "I have a passion for photography",
+       "I've got a passion for photography",
+       "I love photography"
+      ]
+     },
+     {
+      "id": "amicizia-02-me-too",
+      "en": "Me too!",
+      "it": "Anche a me!",
+      "accept": [
+       "Me too!",
+       "Same here",
+       "So do I",
+       "Me as well"
+      ]
+     },
+     {
+      "id": "amicizia-02-coffee",
+      "en": "Do you want to go get a coffee?",
+      "it": "Ti va di andare a prendere un caffè?",
+      "accept": [
+       "Do you want to go get a coffee?",
+       "Do you want to go for a coffee?",
+       "Would you like to go for a coffee?",
+       "Do you want to get a coffee?",
+       "Would you like to get a coffee?",
+       "Do you want to have a coffee?",
+       "Would you like to have a coffee?",
+       "Do you want to go and get a coffee?",
+       "Would you like to go get a coffee?",
+       "Do you feel like going for a coffee?",
+       "Do you feel like getting a coffee?",
+       "Shall we go for a coffee?",
+       "Do you want to grab a coffee?",
+       "Do you want to go for coffee?",
+       "Do you want to get coffee?"
+      ]
+     },
+     {
+      "id": "amicizia-02-free",
+      "en": "Are you free on Saturday night?",
+      "it": "Hai tempo sabato sera?",
+      "accept": [
+       "Are you free on Saturday night?",
+       "Are you free on Saturday evening?",
+       "Are you free Saturday night?",
+       "Are you free Saturday evening?",
+       "Do you have time on Saturday night?",
+       "Do you have time on Saturday evening?",
+       "Do you have time Saturday night?",
+       "Do you have time Saturday evening?",
+       "Are you available on Saturday night?",
+       "Are you available on Saturday evening?",
+       "Have you got time on Saturday night?",
+       "Have you got time on Saturday evening?"
+      ]
+     },
+     {
+      "id": "amicizia-02-barbecue",
+      "en": "We're having a barbecue, come too!",
+      "it": "Facciamo una grigliata, vieni anche tu!",
+      "accept": [
+       "We're having a barbecue, come too!",
+       "We're having a barbecue, come along!",
+       "We are having a barbecue, come along!",
+       "We are having a barbecue, come too!",
+       "We're having a barbecue, you come too!",
+       "We're having a barbecue, come with us!",
+       "We're having a barbecue, join us!",
+       "We are having a barbecue, join us!",
+       "We're having a cookout, come along!",
+       "We're having a cookout, come too!",
+       "We're doing a barbecue, come too!",
+       "We're going to have a barbecue, come too!",
+       "Let's have a barbecue, come too!",
+       "Let's have a barbecue, you should come too!"
+      ]
+     },
+     {
+      "id": "amicizia-02-another-time",
+      "en": "Maybe another time",
+      "it": "Magari un'altra volta",
+      "accept": [
+       "Maybe another time",
+       "Another time, maybe",
+       "Maybe some other time",
+       "Some other time, maybe",
+       "Perhaps another time",
+       "Perhaps some other time",
+       "Maybe next time"
+      ]
+     },
+     {
+      "id": "amicizia-02-sounds-great",
+      "en": "That sounds great!",
+      "it": "Mi sembra fantastico!",
+      "accept": [
+       "That sounds great!",
+       "Sounds great!",
+       "That sounds fantastic",
+       "Sounds fantastic",
+       "That sounds wonderful",
+       "That sounds amazing",
+       "That sounds awesome",
+       "That sounds lovely",
+       "It sounds great",
+       "It sounds fantastic",
+       "It sounds amazing!"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "amicizia-03",
+    "title": "Restare in contatto e salutarsi",
+    "teoria": {
+     "it": "Per restare in contatto: \"Let's keep in touch\". «Let me» vuol dire «lascia che» e serve per offrire qualcosa: \"Let me give you my number\". Quando si va via si dice spesso \"It was nice talking to you\". «Say hi to…» serve per mandare i saluti a qualcuno.",
+     "en": "To stay friends, say \"Let's keep in touch\". \"Let me\" is a kind way to offer something. When you leave, we often say \"It was nice talking to you\". \"Say hi to…\" sends your greetings to someone."
+    },
+    "items": [
+     {
+      "id": "amicizia-03-numbers",
+      "en": "Do you want to exchange numbers?",
+      "it": "Ci scambiamo i numeri?",
+      "accept": [
+       "Do you want to exchange numbers?",
+       "Do you want to swap numbers?",
+       "Shall we exchange numbers?",
+       "Shall we swap numbers?",
+       "Should we exchange numbers?",
+       "Should we swap numbers?",
+       "Can we exchange numbers?",
+       "Can we swap numbers?",
+       "Do you want to exchange phone numbers?",
+       "Shall we exchange phone numbers?",
+       "Can we exchange phone numbers?",
+       "Should we exchange phone numbers?"
+      ]
+     },
+     {
+      "id": "amicizia-03-give-number",
+      "en": "Let me give you my number",
+      "it": "Ti lascio il mio numero",
+      "accept": [
+       "Let me give you my number",
+       "I'll give you my number",
+       "I will give you my number",
+       "I'll leave you my number",
+       "I will leave you my number",
+       "Let me give you my phone number",
+       "I'll give you my phone number",
+       "I will give you my phone number",
+       "Let me leave you my number"
+      ]
+     },
+     {
+      "id": "amicizia-03-in-touch",
+      "en": "Let's keep in touch",
+      "it": "Teniamoci in contatto!",
+      "accept": [
+       "Let's keep in touch",
+       "Let's stay in touch",
+       "Let us keep in touch",
+       "Let us stay in touch",
+       "Let's keep in contact",
+       "Let's stay in contact",
+       "Keep in touch",
+       "Stay in touch"
+      ]
+     },
+     {
+      "id": "amicizia-03-call-me",
+      "en": "Call me whenever you like",
+      "it": "Chiamami quando vuoi",
+      "accept": [
+       "Call me whenever you like",
+       "Call me whenever you want",
+       "Call me when you like",
+       "Call me when you want",
+       "Call me anytime",
+       "Call me any time",
+       "Give me a call anytime",
+       "Give me a call any time",
+       "Give me a call whenever you like",
+       "Give me a call whenever you want",
+       "Phone me whenever you like",
+       "Phone me whenever you want"
+      ]
+     },
+     {
+      "id": "amicizia-03-talking",
+      "en": "It was nice talking to you",
+      "it": "È stato un piacere parlare con te",
+      "accept": [
+       "It was nice talking to you",
+       "It was nice talking with you",
+       "It was a pleasure talking to you",
+       "It was a pleasure talking with you",
+       "It's been nice talking to you",
+       "It has been nice talking to you",
+       "It's been a pleasure talking to you",
+       "It has been a pleasure talking to you",
+       "It was nice to talk to you",
+       "It was nice to talk with you",
+       "It was a pleasure to talk to you",
+       "It was a pleasure to talk with you",
+       "It was lovely talking to you",
+       "It was great talking to you",
+       "It was a pleasure speaking with you"
+      ]
+     },
+     {
+      "id": "amicizia-03-go-now",
+      "en": "I have to go now",
+      "it": "Adesso devo andare",
+      "accept": [
+       "I have to go now",
+       "I've got to go now",
+       "I have got to go now",
+       "I need to go now",
+       "I must go now",
+       "Now I have to go",
+       "Now I need to go",
+       "Now I must go",
+       "I have to leave now",
+       "I need to leave now",
+       "Now I have to leave"
+      ]
+     },
+     {
+      "id": "amicizia-03-say-hi",
+      "en": "Say hi to your family",
+      "it": "Salutami la tua famiglia",
+      "accept": [
+       "Say hi to your family",
+       "Say hello to your family",
+       "Say hi to your family for me",
+       "Say hello to your family for me",
+       "Give my regards to your family",
+       "Give my best to your family"
+      ]
+     },
+     {
+      "id": "amicizia-03-safe-home",
+      "en": "Have a safe trip home!",
+      "it": "Fai buon rientro a casa!",
+      "accept": [
+       "Have a safe trip home!",
+       "Have a good trip home!",
+       "Have a nice trip home!",
+       "Safe trip home!",
+       "Have a safe journey home!",
+       "Have a good journey home!",
+       "Get home safe!",
+       "Get home safely!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "auto",
+  "title": "In macchina",
+  "gruppo": "viaggi",
+  "lessons": [
+   {
+    "id": "auto-01",
+    "title": "Noleggiare una macchina",
+    "teoria": {
+     "it": "Per chiedere qualcosa con gentilezza, \"I'd like\" vuol dire «vorrei»: \"I'd like to rent a car\". Per noleggiare si usa \"rent\". La patente è il \"driver's license\". Quando dai qualcosa a qualcuno puoi dire \"Here is\", cioè «ecco».",
+     "en": "To ask politely, say \"I'd like\": \"I'd like to rent a car\". You rent a car for a few days. When you give something to someone, you can say \"Here is\"."
+    },
+    "items": [
+     {
+      "id": "auto-01-rent",
+      "en": "I'd like to rent a car",
+      "it": "Vorrei noleggiare una macchina",
+      "accept": [
+       "I'd like to rent a car",
+       "I'd like to hire a car",
+       "I would like to rent a car",
+       "I would like to hire a car",
+       "I want to rent a car"
+      ]
+     },
+     {
+      "id": "auto-01-how-many-days",
+      "en": "For how many days?",
+      "it": "Per quanti giorni?",
+      "accept": [
+       "For how many days?",
+       "How many days for?",
+       "How many days?"
+      ]
+     },
+     {
+      "id": "auto-01-insurance",
+      "en": "Is insurance included?",
+      "it": "L'assicurazione è compresa?",
+      "accept": [
+       "Is insurance included?",
+       "Is the insurance included?",
+       "Does it include the insurance?",
+       "Does it include insurance?",
+       "Is the insurance included in the price?",
+       "Is insurance included in the price?"
+      ]
+     },
+     {
+      "id": "auto-01-automatic",
+      "en": "Do you have an automatic car?",
+      "it": "Avete una macchina con il cambio automatico?",
+      "accept": [
+       "Do you have an automatic car?",
+       "Do you have an automatic?",
+       "Do you have any automatic cars?",
+       "Have you got an automatic?",
+       "Have you got an automatic car?",
+       "Do you have a car with an automatic transmission?",
+       "Do you have a car with automatic transmission?"
+      ]
+     },
+     {
+      "id": "auto-01-license",
+      "en": "Here is my driver's license",
+      "it": "Ecco la mia patente",
+      "accept": [
+       "Here is my driver's license",
+       "Here is my driver license",
+       "Here is my driving license",
+       "Here is my license",
+       "Here is my driving licence",
+       "Here is my licence",
+       "Here's my driver's license",
+       "Here's my driver license",
+       "Here's my driving license",
+       "Here's my license",
+       "Here's my driving licence",
+       "Here's my licence"
+      ]
+     },
+     {
+      "id": "auto-01-return",
+      "en": "Can I return it at the airport?",
+      "it": "Posso riconsegnarla all'aeroporto?",
+      "accept": [
+       "Can I return it at the airport?",
+       "Can I drop it off at the airport?",
+       "Could I return it at the airport?",
+       "Could I drop it off at the airport?",
+       "May I return it at the airport?",
+       "May I drop it off at the airport?",
+       "Can I return the car at the airport?",
+       "Can I drop off the car at the airport?",
+       "Could I return the car at the airport?",
+       "Could I drop off the car at the airport?",
+       "Can I bring it back to the airport?",
+       "Could I bring it back to the airport?",
+       "Can I return it to the airport?",
+       "Can I drop the car off at the airport?",
+       "Can I return the car to the airport?"
+      ]
+     },
+     {
+      "id": "auto-01-scratch",
+      "en": "There's a scratch on the door",
+      "it": "C'è un graffio sulla portiera",
+      "accept": [
+       "There's a scratch on the door",
+       "There's a scratch on the car door",
+       "There is a scratch on the door",
+       "There is a scratch on the car door",
+       "The door has a scratch",
+       "The door has a scratch on it",
+       "The car door has a scratch",
+       "The car door has a scratch on it",
+       "The door is scratched",
+       "The car door is scratched"
+      ]
+     },
+     {
+      "id": "auto-01-pick-up",
+      "en": "Where do I pick up the car?",
+      "it": "Dove ritiro la macchina?",
+      "accept": [
+       "Where do I pick up the car?",
+       "Where do I collect the car?",
+       "Where do I get the car?",
+       "Where can I pick up the car?",
+       "Where can I collect the car?",
+       "Where can I get the car?",
+       "Where should I pick up the car?",
+       "Where do I pick the car up?",
+       "Where can I pick the car up?",
+       "Where do I pick up my car?",
+       "Where can I pick up my car?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "auto-02",
+    "title": "Benzina e parcheggio",
+    "teoria": {
+     "it": "In America la benzina si chiama \"gas\" e il distributore \"gas station\". \"Fill it up\" vuol dire «il pieno». Per parcheggiare c'è \"park\": \"Can I park here?\". Il parcheggio come posto dove lasciare le macchine è spesso il \"parking lot\".",
+     "en": "In American English, \"gas\" is what you put in the car, and you buy it at a \"gas station\". \"Fill it up\" means you want a full tank. You park your car in a \"parking lot\"."
+    },
+    "items": [
+     {
+      "id": "auto-02-stop-for-gas",
+      "en": "I need to stop for gas",
+      "it": "Devo fermarmi a fare benzina",
+      "accept": [
+       "I need to stop for gas",
+       "I need to stop to get gas",
+       "I need to stop to get some gas",
+       "I need to stop for petrol",
+       "I have to stop for gas",
+       "I have to stop to get gas",
+       "I have to stop to get some gas",
+       "I must stop for gas",
+       "I need to get gas",
+       "I need to get some gas",
+       "I have to get gas",
+       "I have to get some gas",
+       "I need to stop and get gas",
+       "I have to stop and get gas"
+      ]
+     },
+     {
+      "id": "auto-02-station",
+      "en": "Where is the nearest gas station?",
+      "it": "Dov'è il distributore più vicino?",
+      "accept": [
+       "Where is the nearest gas station?",
+       "Where is the nearest petrol station?",
+       "Where is the closest gas station?",
+       "Where is the closest petrol station?",
+       "Where's the nearest gas station?",
+       "Where's the nearest petrol station?",
+       "Where's the closest gas station?",
+       "Where's the closest petrol station?"
+      ]
+     },
+     {
+      "id": "auto-02-fill-up",
+      "en": "Fill it up, please",
+      "it": "Il pieno, per favore",
+      "accept": [
+       "Fill it up, please",
+       "Fill up the tank, please",
+       "Fill the tank, please",
+       "Fill the tank up, please",
+       "full tank, please",
+       "A full tank, please",
+       "Please fill it up",
+       "Please fill up the tank",
+       "Please fill the tank"
+      ]
+     },
+     {
+      "id": "auto-02-park-here",
+      "en": "Can I park here?",
+      "it": "Posso parcheggiare qui?",
+      "accept": [
+       "Can I park here?",
+       "Could I park here?",
+       "May I park here?",
+       "Can I park my car here?",
+       "Can I park the car here?",
+       "Am I allowed to park here?"
+      ]
+     },
+     {
+      "id": "auto-02-free-parking",
+      "en": "Is parking free?",
+      "it": "Il parcheggio è gratis?",
+      "accept": [
+       "Is parking free?",
+       "Is the parking free?",
+       "Is the parking free of charge?",
+       "Is the parking lot free?",
+       "Is the parking lot free of charge?",
+       "Is the car park free?",
+       "Is the car park free of charge?",
+       "Is parking free of charge?",
+       "Is it free to park?",
+       "Is it free to park here?"
+      ]
+     },
+     {
+      "id": "auto-02-lot-full",
+      "en": "The parking lot is full",
+      "it": "Il parcheggio è pieno",
+      "accept": [
+       "The parking lot is full",
+       "The car park is full",
+       "Parking is full",
+       "The lot is full",
+       "The parking garage is full"
+      ]
+     },
+     {
+      "id": "auto-02-per-hour",
+      "en": "How much is it per hour?",
+      "it": "Quanto costa all'ora?",
+      "accept": [
+       "How much is it per hour?",
+       "How much is it an hour?",
+       "How much is it for an hour?",
+       "How much does it cost per hour?",
+       "How much does it cost an hour?",
+       "How much does it cost for an hour?",
+       "How much per hour?",
+       "How much an hour?",
+       "What does it cost per hour?",
+       "What does it cost an hour?",
+       "How much do you charge per hour?",
+       "How much do you charge an hour?"
+      ]
+     },
+     {
+      "id": "auto-02-downtown",
+      "en": "I left the car downtown",
+      "it": "Ho lasciato la macchina in centro",
+      "accept": [
+       "I left the car downtown",
+       "I left the car in the center",
+       "I left the car in the city center",
+       "I left my car downtown",
+       "I left my car in the center",
+       "I left my car in the city center",
+       "I left my car in the town center",
+       "I parked the car downtown",
+       "I parked the car in the center",
+       "I parked the car in the city center",
+       "I parked my car downtown",
+       "I parked my car in the center",
+       "I parked my car in the city center",
+       "I've left the car downtown",
+       "I've parked the car downtown",
+       "I've left my car downtown"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "auto-03",
+    "title": "Guasti e strada giusta",
+    "teoria": {
+     "it": "\"Won't start\" si usa quando una cosa non ne vuole sapere di partire: \"My car won't start\". Per la batteria scarica si dice spesso \"dead\". \"Ran out of\" vuol dire che qualcosa è finito: \"We ran out of gas\". Per chiedere se la strada è quella buona: \"Are we going the right way?\".",
+     "en": "\"Won't start\" means the car does not start, even if you try. A battery with no power is \"dead\". \"We ran out of gas\" means there is no gas left. \"The right way\" is the correct road."
+    },
+    "items": [
+     {
+      "id": "auto-03-wont-start",
+      "en": "My car won't start",
+      "it": "La mia macchina non parte",
+      "accept": [
+       "My car won't start",
+       "My car will not start",
+       "My car doesn't start",
+       "My car does not start",
+       "My car isn't starting",
+       "My car is not starting"
+      ]
+     },
+     {
+      "id": "auto-03-flat-tire",
+      "en": "I have a flat tire",
+      "it": "Ho una gomma a terra",
+      "accept": [
+       "I have a flat tire",
+       "I have a flat",
+       "I got a flat",
+       "I got a flat tire",
+       "I have got a flat",
+       "I have got a flat tire",
+       "I've got a flat",
+       "I've got a flat tire",
+       "I have a flat tyre",
+       "My tire is flat",
+       "One of my tires is flat"
+      ]
+     },
+     {
+      "id": "auto-03-out-of-gas",
+      "en": "We ran out of gas",
+      "it": "Abbiamo finito la benzina",
+      "accept": [
+       "We ran out of gas",
+       "We have run out of gas",
+       "We have run out of petrol",
+       "We have run out of fuel",
+       "We've run out of gas",
+       "We've run out of petrol",
+       "We've run out of fuel",
+       "We ran out of petrol",
+       "We ran out of fuel",
+       "We're out of gas",
+       "We are out of gas"
+      ]
+     },
+     {
+      "id": "auto-03-battery",
+      "en": "The car battery is dead",
+      "it": "La batteria della macchina è scarica",
+      "accept": [
+       "The car battery is dead",
+       "The car's battery is dead",
+       "The car's battery is flat",
+       "The car battery is flat",
+       "The battery in the car is dead",
+       "The battery in the car is flat",
+       "The battery of the car is dead",
+       "My car battery is dead",
+       "The car battery has died",
+       "The car battery died",
+       "The car has a dead battery"
+      ]
+     },
+     {
+      "id": "auto-03-trunk",
+      "en": "Can you open the trunk?",
+      "it": "Puoi aprire il bagagliaio?",
+      "accept": [
+       "Can you open the trunk?",
+       "Could you open the trunk?",
+       "Will you open the trunk?",
+       "Would you open the trunk?",
+       "Can you open the boot?",
+       "Could you open the boot?",
+       "Can you pop the trunk?",
+       "Could you pop the trunk?"
+      ]
+     },
+     {
+      "id": "auto-03-right-way",
+      "en": "Are we going the right way?",
+      "it": "Stiamo andando nella direzione giusta?",
+      "accept": [
+       "Are we going the right way?",
+       "Are we going in the right direction?",
+       "Are we heading the right way?",
+       "Are we heading in the right direction?",
+       "Are we headed the right way?",
+       "Are we headed in the right direction?"
+      ]
+     },
+     {
+      "id": "auto-03-exit",
+      "en": "Which exit do we take?",
+      "it": "Quale uscita prendiamo?",
+      "accept": [
+       "Which exit do we take?",
+       "Which exit should we take?",
+       "What exit do we take?",
+       "What exit should we take?",
+       "Which exit are we taking?",
+       "What exit are we taking?"
+      ]
+     },
+     {
+      "id": "auto-03-wrong-turn",
+      "en": "I think we took a wrong turn",
+      "it": "Mi sa che abbiamo sbagliato strada",
+      "accept": [
+       "I think we took a wrong turn",
+       "I think we took the wrong turn",
+       "I think we took the wrong road",
+       "I think we've taken a wrong turn",
+       "I think we've taken the wrong turn",
+       "I think we've taken the wrong road",
+       "I think we have taken a wrong turn",
+       "I think we have taken the wrong turn",
+       "I think we have taken the wrong road",
+       "I think we went the wrong way",
+       "I think we've gone the wrong way",
+       "I think we have gone the wrong way",
+       "I think we are going the wrong way",
+       "I think we're going the wrong way",
+       "I think we're on the wrong road"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bambini",
+  "title": "Con i bambini",
+  "gruppo": "casa",
+  "lessons": [
+   {
+    "id": "bambini-01",
+    "title": "Giochiamo insieme",
+    "teoria": {
+     "it": "Per proporre di fare qualcosa insieme si usa \"Let's\": \"Let's play hide and seek\". Per dare un'indicazione si comincia spesso con il verbo: \"Put your toys away\". Per dire di non fare una cosa si mette \"Don't\" davanti: \"Don't run in the house\".",
+     "en": "Use \"Let's\" to do something together. To tell someone what to do, you often start with the action: \"Put your toys away\". To tell someone not to do something, start with \"Don't\"."
+    },
+    "items": [
+     {
+      "id": "bambini-01-play-a-game",
+      "en": "Do you want to play a game?",
+      "it": "Vuoi fare un gioco?",
+      "accept": [
+       "Do you want to play a game?",
+       "Would you like to play a game?",
+       "You want to play a game?"
+      ]
+     },
+     {
+      "id": "bambini-01-hide-and-seek",
+      "en": "Let's play hide and seek",
+      "it": "Dai, giochiamo a nascondino!",
+      "accept": [
+       "Let's play hide and seek",
+       "Let's play hide-and-seek",
+       "Let's play hide and go seek"
+      ]
+     },
+     {
+      "id": "bambini-01-your-turn",
+      "en": "It's your turn",
+      "it": "Tocca a te",
+      "accept": [
+       "It's your turn",
+       "It is your turn",
+       "Your turn",
+       "It's your go"
+      ]
+     },
+     {
+      "id": "bambini-01-share",
+      "en": "Can you share your toys?",
+      "it": "Puoi condividere i tuoi giocattoli?",
+      "accept": [
+       "Can you share your toys?",
+       "Could you share your toys?",
+       "Will you share your toys?",
+       "Would you share your toys?"
+      ]
+     },
+     {
+      "id": "bambini-01-toys-away",
+      "en": "Put your toys away",
+      "it": "Metti a posto i giocattoli",
+      "accept": [
+       "Put your toys away",
+       "Put away your toys",
+       "Put away the toys",
+       "Put the toys away",
+       "Tidy up your toys",
+       "Tidy up the toys",
+       "Clean up your toys",
+       "Clean up the toys",
+       "Pick up your toys",
+       "Pick up the toys",
+       "Put your toys back"
+      ]
+     },
+     {
+      "id": "bambini-01-good-job",
+      "en": "Good job!",
+      "it": "Ottimo lavoro!",
+      "accept": [
+       "Good job!",
+       "Great job",
+       "Great work",
+       "Nice job",
+       "Nice work",
+       "Excellent job",
+       "Excellent work",
+       "Good work",
+       "Well done"
+      ]
+     },
+     {
+      "id": "bambini-01-no-running",
+      "en": "Don't run in the house",
+      "it": "Non correre in casa",
+      "accept": [
+       "Don't run in the house",
+       "Don't run inside the house",
+       "Don't run indoors",
+       "Don't run inside",
+       "Do not run inside the house",
+       "Do not run indoors",
+       "Do not run inside",
+       "Do not run in the house",
+       "No running in the house",
+       "No running inside",
+       "No running indoors"
+      ]
+     },
+     {
+      "id": "bambini-01-draw",
+      "en": "Let's draw a picture",
+      "it": "Facciamo un disegno",
+      "accept": [
+       "Let's draw a picture",
+       "Let's make a drawing",
+       "Let's do a drawing",
+       "Let's draw",
+       "Let's draw something",
+       "Let's make a picture"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bambini-02",
+    "title": "Prepararsi al mattino",
+    "teoria": {
+     "it": "\"Get\" serve per dire che si cambia situazione: \"get up\" è «alzarsi», \"get dressed\" è «vestirsi». In inglese per le parti del corpo e i vestiti si usa di solito \"your\": \"Brush your teeth\". Per mettere fretta con simpatia: \"Hurry up\".",
+     "en": "\"Get\" shows a change: \"get up\" is to get out of bed, and \"get dressed\" is to put on clothes. We usually say \"your\" with body parts and clothes. \"Hurry up\" means be quick."
+    },
+    "items": [
+     {
+      "id": "bambini-02-get-up",
+      "en": "Time to get up!",
+      "it": "È ora di alzarsi!",
+      "accept": [
+       "Time to get up!",
+       "It's time to get up",
+       "It is time to get up"
+      ]
+     },
+     {
+      "id": "bambini-02-get-dressed",
+      "en": "Get dressed, please",
+      "it": "Vestiti, per favore",
+      "accept": [
+       "Get dressed, please",
+       "Please get dressed",
+       "Put your clothes on, please",
+       "Put on your clothes, please",
+       "Please put your clothes on",
+       "Please put on your clothes"
+      ]
+     },
+     {
+      "id": "bambini-02-teeth",
+      "en": "Did you brush your teeth?",
+      "it": "Hai lavato i denti?",
+      "accept": [
+       "Did you brush your teeth?",
+       "Have you brushed your teeth?",
+       "Did you clean your teeth?",
+       "Have you cleaned your teeth?"
+      ]
+     },
+     {
+      "id": "bambini-02-backpack",
+      "en": "Don't forget your backpack",
+      "it": "Non dimenticare lo zaino",
+      "accept": [
+       "Don't forget your backpack",
+       "Don't forget your schoolbag",
+       "Don't forget your school bag",
+       "Don't forget the backpack",
+       "Don't forget the schoolbag",
+       "Don't forget the school bag",
+       "Do not forget your backpack",
+       "Do not forget your schoolbag",
+       "Do not forget your school bag",
+       "Do not forget the backpack",
+       "Do not forget the schoolbag",
+       "Do not forget the school bag",
+       "Don't forget your book bag",
+       "Don't forget your rucksack"
+      ]
+     },
+     {
+      "id": "bambini-02-hurry",
+      "en": "Hurry up, we're late",
+      "it": "Sbrigati, siamo in ritardo",
+      "accept": [
+       "Hurry up, we're late",
+       "Hurry up, we are late",
+       "Hurry, we're late",
+       "Hurry, we are late",
+       "Hurry up, we're running late",
+       "Hurry, we're running late",
+       "We're late, hurry up",
+       "We are late, hurry up"
+      ]
+     },
+     {
+      "id": "bambini-02-zip",
+      "en": "Zip up your jacket",
+      "it": "Chiudi la cerniera della giacca",
+      "accept": [
+       "Zip up your jacket",
+       "Zip your jacket up",
+       "Zip the jacket up",
+       "Zip up the jacket",
+       "Zip your jacket",
+       "Zip the jacket"
+      ]
+     },
+     {
+      "id": "bambini-02-breakfast",
+      "en": "Eat your breakfast",
+      "it": "Fai colazione",
+      "accept": [
+       "Eat your breakfast",
+       "Have your breakfast",
+       "Eat breakfast",
+       "Have breakfast"
+      ]
+     },
+     {
+      "id": "bambini-02-shirt",
+      "en": "Which shirt do you want to wear?",
+      "it": "Quale maglietta vuoi metterti?",
+      "accept": [
+       "Which shirt do you want to wear?",
+       "What shirt do you want to wear?",
+       "Which shirt do you want to put on?",
+       "Which T-shirt do you want to wear?",
+       "Which T-shirt do you want to put on?",
+       "What shirt do you want to put on?",
+       "What T-shirt do you want to wear?",
+       "What T-shirt do you want to put on?",
+       "Which shirt would you like to wear?",
+       "Which T-shirt would you like to wear?",
+       "What shirt would you like to wear?",
+       "What T-shirt would you like to wear?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bambini-03",
+    "title": "La nanna e la babysitter",
+    "teoria": {
+     "it": "\"Bedtime\" è l'ora di andare a letto. Per una promessa o una cosa decisa sul momento si usa \"I'll\": \"I'll read you a story\". \"By eleven\" vuol dire «entro le undici», non più tardi. Per lasciare un'istruzione a chi resta con i bambini: \"Call me if anything happens\".",
+     "en": "\"Bedtime\" is the time to go to bed. Use \"I'll\" for a promise: \"I'll read you a story\". \"By eleven\" means at eleven or before. \"Call me if anything happens\" is useful for a babysitter."
+    },
+    "items": [
+     {
+      "id": "bambini-03-bedtime",
+      "en": "It's bedtime",
+      "it": "È ora di andare a letto",
+      "accept": [
+       "It's bedtime",
+       "It is bedtime",
+       "It's time for bed",
+       "It is time for bed",
+       "It's time to go to bed",
+       "It is time to go to bed",
+       "Time for bed",
+       "Time to go to bed"
+      ]
+     },
+     {
+      "id": "bambini-03-pajamas",
+      "en": "Put on your pajamas",
+      "it": "Mettiti il pigiama",
+      "accept": [
+       "Put on your pajamas",
+       "Put your pajamas on",
+       "Put your pyjamas on",
+       "Put your PJs on",
+       "Put on your pyjamas",
+       "Put on your PJs",
+       "Put on the pajamas",
+       "Put the pajamas on"
+      ]
+     },
+     {
+      "id": "bambini-03-story",
+      "en": "I'll read you a story",
+      "it": "Ti leggo una storia",
+      "accept": [
+       "I'll read you a story",
+       "I will read you a story",
+       "I'll read a story to you",
+       "I will read a story to you",
+       "I'm going to read you a story",
+       "I am going to read you a story"
+      ]
+     },
+     {
+      "id": "bambini-03-dreams",
+      "en": "Sweet dreams",
+      "it": "Sogni d'oro",
+      "accept": [
+       "Sweet dreams",
+       "Have sweet dreams"
+      ]
+     },
+     {
+      "id": "bambini-03-home-by",
+      "en": "We'll be home by eleven",
+      "it": "Torniamo a casa entro le undici",
+      "accept": [
+       "We'll be home by eleven",
+       "We'll be home by 11",
+       "We'll be back by eleven",
+       "We'll be back by 11",
+       "We'll be back home by eleven",
+       "We'll be back home by 11",
+       "We will be home by eleven",
+       "We will be home by 11",
+       "We will be back by eleven",
+       "We will be back by 11",
+       "We will be back home by eleven",
+       "We'll get home by eleven",
+       "We're coming home by eleven",
+       "We'll be home by eleven o'clock"
+      ]
+     },
+     {
+      "id": "bambini-03-call-me",
+      "en": "Call me if anything happens",
+      "it": "Chiamami se succede qualcosa",
+      "accept": [
+       "Call me if anything happens",
+       "Call me if something happens",
+       "Phone me if anything happens",
+       "Phone me if something happens",
+       "Give me a call if anything happens",
+       "Give me a call if something happens"
+      ]
+     },
+     {
+      "id": "bambini-03-cartoon",
+      "en": "The kids can only watch one cartoon",
+      "it": "I bambini possono guardare un solo cartone animato",
+      "accept": [
+       "The kids can watch only one cartoon",
+       "The kids can watch just one cartoon",
+       "The children can watch only one cartoon",
+       "The children can watch just one cartoon",
+       "The kids can watch one cartoon only",
+       "The children can watch one cartoon only",
+       "The kids can only watch one cartoon",
+       "The children can only watch one cartoon"
+      ]
+     },
+     {
+      "id": "bambini-03-behave",
+      "en": "Did the kids behave?",
+      "it": "I bambini si sono comportati bene?",
+      "accept": [
+       "Did the kids behave?",
+       "Did the children behave?",
+       "Did the children behave well?",
+       "Did the kids behave well?",
+       "Did the kids behave themselves?",
+       "Did the children behave themselves?",
+       "Have the kids behaved?",
+       "Have the kids behaved well?",
+       "Have the children behaved?",
+       "Were the kids good?",
+       "Were the kids well behaved?",
+       "Were the children good?",
+       "Were the children well behaved?",
+       "Were the kids well-behaved?",
+       "Were the children well-behaved?",
+       "Have the kids been good?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cultura",
+  "title": "Musica, film e libri",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "cultura-01",
+    "title": "La musica",
+    "teoria": {
+     "it": "Per chiedere i gusti si usa \"What kind of\", cioè «che genere di»: \"What kind of music do you like?\". \"Favorite\" vuol dire «preferito» e va prima della cosa: \"my favorite song\". Per gli strumenti si dice \"play\": \"I play the guitar\". Per alzare il volume: \"turn it up\".",
+     "en": "\"What kind of\" asks about the type: \"What kind of music do you like?\". \"Favorite\" goes before the thing: \"my favorite song\". We use \"play\" for instruments. \"Turn it up\" means make it louder."
+    },
+    "items": [
+     {
+      "id": "cultura-01-kind-of-music",
+      "en": "What kind of music do you like?",
+      "it": "Che genere di musica ti piace?",
+      "accept": [
+       "What kind of music do you like?",
+       "What type of music do you like?",
+       "What sort of music do you like?",
+       "Which kind of music do you like?",
+       "Which type of music do you like?"
+      ]
+     },
+     {
+      "id": "cultura-01-song",
+      "en": "This is my favorite song",
+      "it": "Questa è la mia canzone preferita",
+      "accept": [
+       "This is my favorite song",
+       "This is my favourite song",
+       "This song is my favorite",
+       "It's my favorite song",
+       "It is my favorite song"
+      ]
+     },
+     {
+      "id": "cultura-01-stop-listening",
+      "en": "I can't stop listening to it",
+      "it": "Non smetto più di ascoltarla (la canzone)",
+      "accept": [
+       "I can't stop listening to it",
+       "I cannot stop listening to it",
+       "I can't stop listening to this",
+       "I can't stop listening to this song",
+       "I cannot stop listening to this",
+       "I cannot stop listening to this song",
+       "I just can't stop listening to it",
+       "I keep listening to it"
+      ]
+     },
+     {
+      "id": "cultura-01-who-sings",
+      "en": "Who sings it?",
+      "it": "Chi la canta?",
+      "accept": [
+       "Who sings it?",
+       "Who sings this?",
+       "Who sings this song?",
+       "Who sings that?",
+       "Who sings that song?",
+       "Who sings the song?",
+       "Who is singing it?",
+       "Who's singing it?",
+       "Who's singing this?"
+      ]
+     },
+     {
+      "id": "cultura-01-guitar",
+      "en": "I play the guitar",
+      "it": "Suono la chitarra",
+      "accept": [
+       "I play the guitar",
+       "I play guitar"
+      ]
+     },
+     {
+      "id": "cultura-01-voice",
+      "en": "She has a beautiful voice",
+      "it": "Lei ha una bella voce",
+      "accept": [
+       "She has a beautiful voice",
+       "She has a lovely voice",
+       "She has a nice voice",
+       "She has a great voice",
+       "She has a pretty voice",
+       "She's got a beautiful voice",
+       "She's got a lovely voice",
+       "She's got a nice voice",
+       "Her voice is beautiful",
+       "Her voice is lovely"
+      ]
+     },
+     {
+      "id": "cultura-01-turn-up",
+      "en": "Can you turn it up?",
+      "it": "Puoi alzare il volume?",
+      "accept": [
+       "Can you turn it up?",
+       "Could you turn it up?",
+       "Will you turn it up?",
+       "Can you turn up the volume?",
+       "Could you turn up the volume?",
+       "Can you turn the volume up?",
+       "Could you turn the volume up?",
+       "Can you raise the volume?",
+       "Could you raise the volume?",
+       "Can you turn the music up?",
+       "Can you turn up the music?"
+      ]
+     },
+     {
+      "id": "cultura-01-singer",
+      "en": "I love this singer",
+      "it": "Adoro questo cantante",
+      "accept": [
+       "I love this singer",
+       "I adore this singer",
+       "I really love this singer",
+       "I love this singer so much"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cultura-02",
+    "title": "Film e libri",
+    "teoria": {
+     "it": "Per chiedere un consiglio: \"Can you recommend...?\". Per darlo si usa \"You should\", «dovresti». \"It's worth\" vuol dire «vale la pena», seguito spesso dal verbo in -ing: \"It's worth watching\". Per contare le volte: \"once\" è «una volta» e \"twice\" «due volte».",
+     "en": "To ask for advice, say \"Can you recommend...?\". To give advice, say \"You should\". \"It's worth watching\" means it is a good idea to watch it. \"Twice\" means two times."
+    },
+    "items": [
+     {
+      "id": "cultura-02-recommend",
+      "en": "Can you recommend a good book?",
+      "it": "Mi consigli un bel libro?",
+      "accept": [
+       "Can you recommend a good book?",
+       "Could you recommend a good book?",
+       "Would you recommend a good book?",
+       "Can you recommend me a good book?",
+       "Could you recommend me a good book?",
+       "Can you suggest a good book?",
+       "Could you suggest a good book?",
+       "Can you recommend a nice book?",
+       "Can you recommend a great book?",
+       "Could you recommend a nice book?",
+       "Could you recommend a great book?"
+      ]
+     },
+     {
+      "id": "cultura-02-novel",
+      "en": "You should read this novel",
+      "it": "Dovresti leggere questo romanzo",
+      "accept": [
+       "You should read this novel",
+       "You ought to read this novel"
+      ]
+     },
+     {
+      "id": "cultura-02-twice",
+      "en": "I've seen this movie twice",
+      "it": "Questo film l'ho visto due volte",
+      "accept": [
+       "I've seen this movie twice",
+       "I have seen this movie twice",
+       "I saw this movie twice",
+       "I've seen this film twice",
+       "I have seen this film twice",
+       "I've seen this movie two times",
+       "I have seen this movie two times",
+       "I saw this film two times",
+       "I saw this movie two times",
+       "I saw this film twice",
+       "I've watched this movie twice",
+       "I watched this movie twice",
+       "I've watched this film twice"
+      ]
+     },
+     {
+      "id": "cultura-02-worth",
+      "en": "It's worth watching",
+      "it": "Vale la pena vederlo",
+      "accept": [
+       "It's worth watching",
+       "It is worth watching",
+       "It's worth seeing",
+       "It is worth seeing",
+       "It's worth a watch",
+       "It is worth a watch"
+      ]
+     },
+     {
+      "id": "cultura-02-comedies",
+      "en": "I prefer comedies",
+      "it": "Preferisco le commedie",
+      "accept": [
+       "I prefer comedies",
+       "I prefer comedy",
+       "I prefer comedy movies",
+       "I prefer comedy films",
+       "I like comedies better"
+      ]
+     },
+     {
+      "id": "cultura-02-horror",
+      "en": "I don't like horror movies",
+      "it": "Non mi piacciono i film dell'orrore",
+      "accept": [
+       "I don't like horror movies",
+       "I do not like horror movies",
+       "I do not like horror films",
+       "I don't like horror films"
+      ]
+     },
+     {
+      "id": "cultura-02-have-you-read",
+      "en": "Have you read it?",
+      "it": "L'hai letto?",
+      "accept": [
+       "Have you read it?",
+       "Did you read it?"
+      ]
+     },
+     {
+      "id": "cultura-02-borrow",
+      "en": "Can I borrow it?",
+      "it": "Me lo presti?",
+      "accept": [
+       "Can I borrow it?",
+       "Could I borrow it?",
+       "May I borrow it?",
+       "Can you lend it to me?",
+       "Could you lend it to me?",
+       "Will you lend it to me?",
+       "Would you lend it to me?",
+       "Will you let me borrow it?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cultura-03",
+    "title": "Biglietti e storie",
+    "teoria": {
+     "it": "Per comprare i biglietti basta dire quanti e per quando: \"Two tickets for tonight, please\". \"Sold out\" vuol dire «tutto esaurito». Per chiedere di che cosa parla una storia si usa \"about\", che di solito va in fondo: \"What is this book about?\". Dove succede la storia: \"It takes place in Rome\".",
+     "en": "To buy tickets, say how many and when: \"Two tickets for tonight, please\". \"Sold out\" means there are no more tickets. \"About\" often goes at the end: \"What is this book about?\". \"It takes place in\" tells where a story happens."
+    },
+    "items": [
+     {
+      "id": "cultura-03-two-tickets",
+      "en": "Two tickets for tonight, please",
+      "it": "Due biglietti per stasera, per favore",
+      "accept": [
+       "Two tickets for tonight, please",
+       "Two tickets for this evening, please",
+       "Can I have two tickets for tonight, please?",
+       "Can I get two tickets for tonight, please?",
+       "Could I have two tickets for tonight, please?",
+       "Could I get two tickets for tonight, please?",
+       "May I have two tickets for tonight, please?",
+       "May I get two tickets for tonight, please?",
+       "I'd like two tickets for tonight, please",
+       "I would like two tickets for tonight, please",
+       "Two tickets for tonight's show, please"
+      ]
+     },
+     {
+      "id": "cultura-03-seats-left",
+      "en": "Are there any seats left?",
+      "it": "Ci sono ancora posti?",
+      "accept": [
+       "Are there any seats left?",
+       "Are there seats still available?",
+       "Are there any seats still available?",
+       "Are there still seats?",
+       "Are there still seats left?",
+       "Are there still seats available?",
+       "Are there any seats available?",
+       "Do you still have seats?",
+       "Do you still have any seats?",
+       "Do you have any seats left?",
+       "Do you have seats left?"
+      ]
+     },
+     {
+      "id": "cultura-03-show-start",
+      "en": "What time does the show start?",
+      "it": "A che ora comincia lo spettacolo?",
+      "accept": [
+       "What time does the show start?",
+       "What time does the show begin?",
+       "What time does the performance start?",
+       "What time does the performance begin?",
+       "When does the show start?",
+       "When does the show begin?",
+       "When does the performance start?",
+       "When does the performance begin?",
+       "At what time does the show start?",
+       "At what time does the show begin?"
+      ]
+     },
+     {
+      "id": "cultura-03-sold-out",
+      "en": "The concert is sold out",
+      "it": "I biglietti del concerto sono esauriti",
+      "accept": [
+       "The concert is sold out",
+       "The concert tickets are sold out",
+       "The tickets for the concert are sold out",
+       "Tickets for the concert are sold out",
+       "The tickets to the concert are sold out",
+       "Tickets to the concert are sold out"
+      ]
+     },
+     {
+      "id": "cultura-03-about",
+      "en": "What is this book about?",
+      "it": "Di cosa parla questo libro?",
+      "accept": [
+       "What is this book about?",
+       "What's this book about?"
+      ]
+     },
+     {
+      "id": "cultura-03-love-story",
+      "en": "It's a love story",
+      "it": "È una storia d'amore",
+      "accept": [
+       "It's a love story",
+       "It is a love story",
+       "It's a romance",
+       "It's a romantic story",
+       "It is a romance",
+       "It is a romantic story"
+      ]
+     },
+     {
+      "id": "cultura-03-set-in",
+      "en": "It takes place in Rome",
+      "it": "È ambientato a Roma",
+      "accept": [
+       "It takes place in Rome",
+       "It's set in Rome",
+       "It is set in Rome",
+       "The story takes place in Rome",
+       "The story is set in Rome"
+      ]
+     },
+     {
+      "id": "cultura-03-ending",
+      "en": "I loved the ending",
+      "it": "Il finale mi è piaciuto tantissimo",
+      "accept": [
+       "I loved the ending",
+       "I really loved the ending",
+       "I really loved the end",
+       "I really liked the ending",
+       "I really liked the end",
+       "I really enjoyed the ending",
+       "I really enjoyed the end",
+       "I liked the ending a lot",
+       "I liked the ending very much",
+       "I liked the ending so much",
+       "I liked the end a lot",
+       "I loved the end",
+       "I enjoyed the ending a lot",
+       "I enjoyed the ending very much",
+       "I loved the ending so much"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

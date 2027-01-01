@@ -186,12 +186,12 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Livello: Il futuro con will (fatto 2026-12-14)
 - [x] Livello: Il futuro con going to (fatto 2026-12-21)
 - [x] Livello: Can e could (posso, riesco, potrei) (fatto 2026-12-28)
-- [ ] Livello: Must, have to, should (devo, dovrei)
-- [ ] Livello: Il presente continuo (sto facendo)
-- [ ] Livello: Paragonare le cose (più grande, migliore)
-- [ ] Livello: Frasi al telefono
-- [ ] Livello: Raccontare la giornata
-- [ ] Livello: Dare indicazioni
+- [x] Livello: Must, have to, should (devo, dovrei) (fatto 2027-01-01)
+- [x] Livello: Il presente continuo (sto facendo) (fatto 2027-01-01)
+- [x] Livello: Paragonare le cose (più grande, migliore) (fatto 2027-01-01)
+- [x] Livello: Frasi al telefono (fatto 2027-01-01)
+- [x] Livello: Raccontare la giornata (fatto 2027-01-01)
+- [x] Livello: Dare indicazioni (fatto 2027-01-01)
 
 ### Argomenti
 
@@ -213,6 +213,15 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: In banca e in posta (fatto 2027-01-01)
 - [x] Argomento: Il colloquio di lavoro (fatto 2027-01-01)
 - [x] Argomento: Affittare casa (fatto 2027-01-01)
+- [x] Argomento: Scuola e studio (fatto 2027-01-01)
+- [x] Argomento: Lo sport (fatto 2027-01-01)
+- [x] Argomento: Cucinare (fatto 2027-01-01)
+- [x] Argomento: Computer e internet (fatto 2027-01-01)
+- [x] Argomento: Nella natura (fatto 2027-01-01)
+- [x] Argomento: Conoscersi e fare amicizia (fatto 2027-01-01)
+- [x] Argomento: In macchina (fatto 2027-01-01)
+- [x] Argomento: Con i bambini (fatto 2027-01-01)
+- [x] Argomento: Musica, film e libri (fatto 2027-01-01)
 
 ## Procedura per la sessione automatica
 

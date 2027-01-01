@@ -4917,5 +4917,4235 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l13",
+  "title": "Must, have to, should (devo, dovrei)",
+  "lessons": [
+   {
+    "id": "l13-01",
+    "title": "Devo: have to",
+    "teoria": {
+     "it": "Per dire «devo» usa «have to» e poi il verbo: \"I have to go\" è «Devo andare». Con «he», «she» e «it» diventa «has to»: \"She has to work\". Il verbo dopo «to» non cambia mai. Si può usare anche «must», che è più forte: \"You must stop\". Nel parlare di ogni giorno «have to» è molto comune.",
+     "en": "To say that something is necessary, use \"have to\" and the verb: \"I have to go\". With \"he\", \"she\" and \"it\" say \"has to\": \"She has to work\". The verb after \"to\" does not change. You can also say \"must\", which is stronger: \"You must stop\". \"Have to\" is very common when we speak."
+    },
+    "items": [
+     {
+      "id": "l13-01-go-now",
+      "en": "I have to go now",
+      "it": "Adesso devo andare",
+      "accept": [
+       "I have to go now",
+       "I have to leave now",
+       "I must go now",
+       "I must leave now",
+       "I need to go now",
+       "I need to leave now",
+       "I have got to go now",
+       "I have got to leave now",
+       "I've got to go now",
+       "Now I have to go",
+       "Now I must go",
+       "Now I need to go",
+       "I should go now",
+       "I should get going now",
+       "I have to get going now",
+       "Now I've got to go"
+      ]
+     },
+     {
+      "id": "l13-01-work-tomorrow",
+      "en": "I have to work tomorrow",
+      "it": "Domani devo lavorare",
+      "accept": [
+       "I have to work tomorrow",
+       "I must work tomorrow",
+       "I need to work tomorrow",
+       "I have got to work tomorrow",
+       "I've got to work tomorrow",
+       "Tomorrow I have to work",
+       "Tomorrow I must work",
+       "Tomorrow I need to work",
+       "I'll have to work tomorrow",
+       "I will have to work tomorrow",
+       "Tomorrow I'll have to work"
+      ]
+     },
+     {
+      "id": "l13-01-medicine",
+      "en": "She has to take her medicine",
+      "it": "Lei deve prendere la sua medicina",
+      "accept": [
+       "She has to take her medicine",
+       "She has to take her medication",
+       "She must take her medicine",
+       "She must take her medication",
+       "She needs to take her medicine",
+       "She needs to take her medication",
+       "She has got to take her medicine",
+       "She's got to take her medicine"
+      ]
+     },
+     {
+      "id": "l13-01-see-a-doctor",
+      "en": "He has to see a doctor",
+      "it": "Lui deve farsi vedere da un medico",
+      "accept": [
+       "He has to see a doctor",
+       "He must see a doctor",
+       "He needs to see a doctor",
+       "He has got to see a doctor",
+       "He's got to see a doctor",
+       "He has to go to a doctor",
+       "He must go to a doctor",
+       "He needs to go to a doctor",
+       "He has to see the doctor",
+       "He needs to see the doctor",
+       "He must see the doctor",
+       "He should see a doctor",
+       "He has to be seen by a doctor",
+       "He needs to be seen by a doctor"
+      ]
+     },
+     {
+      "id": "l13-01-wait",
+      "en": "We have to wait",
+      "it": "Dobbiamo aspettare",
+      "accept": [
+       "We have to wait",
+       "We must wait",
+       "We need to wait",
+       "We have got to wait",
+       "We've got to wait",
+       "We'll have to wait",
+       "We will have to wait"
+      ]
+     },
+     {
+      "id": "l13-01-drink-water",
+      "en": "You have to drink more water",
+      "it": "Devi bere più acqua",
+      "accept": [
+       "You have to drink more water",
+       "You must drink more water",
+       "You need to drink more water",
+       "You have got to drink more water",
+       "You've got to drink more water",
+       "You should drink more water"
+      ]
+     },
+     {
+      "id": "l13-01-call-sister",
+      "en": "I have to call my sister",
+      "it": "Devo chiamare mia sorella",
+      "accept": [
+       "I have to call my sister",
+       "I have to phone my sister",
+       "I must call my sister",
+       "I must phone my sister",
+       "I need to call my sister",
+       "I need to phone my sister",
+       "I have got to call my sister",
+       "I have got to phone my sister",
+       "I've got to call my sister",
+       "I've got to phone my sister"
+      ]
+     },
+     {
+      "id": "l13-01-get-up",
+      "en": "They have to get up early",
+      "it": "Loro devono alzarsi presto",
+      "accept": [
+       "They have to get up early",
+       "They have to wake up early",
+       "They must get up early",
+       "They must wake up early",
+       "They need to get up early",
+       "They need to wake up early",
+       "They have got to get up early",
+       "They have got to wake up early",
+       "They've got to get up early",
+       "They've got to wake up early"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l13-02",
+    "title": "Non serve o non si può",
+    "teoria": {
+     "it": "Attenzione, sono due cose diverse. «Don't have to» vuol dire che non è necessario: \"You don't have to come\" è «Non c'è bisogno che tu venga». «Must not» (o «mustn't») e «can't» dicono che una cosa è vietata: \"You can't park here\" è «Qui è vietato parcheggiare». Con «he» e «she» si dice «doesn't have to».",
+     "en": "These are two different things. \"Don't have to\" means it is not necessary: \"You don't have to come\". \"Must not\" (or \"mustn't\") and \"can't\" mean it is not OK: \"You can't park here\". With \"he\" and \"she\" say \"doesn't have to\"."
+    },
+    "items": [
+     {
+      "id": "l13-02-no-need-to-come",
+      "en": "You don't have to come",
+      "it": "Non c'è bisogno che tu venga",
+      "accept": [
+       "You don't have to come",
+       "You don't need to come",
+       "You do not have to come",
+       "You do not need to come",
+       "You needn't come",
+       "There is no need for you to come",
+       "There's no need for you to come",
+       "There's no need to come",
+       "It's not necessary for you to come",
+       "It isn't necessary for you to come"
+      ]
+     },
+     {
+      "id": "l13-02-no-need-to-pay",
+      "en": "You don't have to pay",
+      "it": "Non è necessario che tu paghi",
+      "accept": [
+       "You don't have to pay",
+       "You don't need to pay",
+       "You do not have to pay",
+       "You do not need to pay",
+       "You needn't pay",
+       "There is no need for you to pay",
+       "There's no need for you to pay",
+       "There's no need to pay",
+       "It's not necessary for you to pay",
+       "It isn't necessary for you to pay",
+       "It is not necessary for you to pay"
+      ]
+     },
+     {
+      "id": "l13-02-must-not-drive",
+      "en": "You must not drive today",
+      "it": "Oggi non devi assolutamente guidare",
+      "accept": [
+       "You must not drive today",
+       "You mustn't drive today",
+       "You can't drive today",
+       "You cannot drive today",
+       "Today you must not drive",
+       "Today you mustn't drive",
+       "Today you can't drive",
+       "Today you cannot drive",
+       "You absolutely must not drive today",
+       "You absolutely mustn't drive today",
+       "You absolutely can't drive today",
+       "You really must not drive today",
+       "You really can't drive today",
+       "You definitely must not drive today",
+       "Today you absolutely must not drive",
+       "Today you absolutely can't drive"
+      ]
+     },
+     {
+      "id": "l13-02-must-not-touch",
+      "en": "You must not touch it",
+      "it": "Non devi assolutamente toccarlo",
+      "accept": [
+       "You must not touch it",
+       "You must not touch that",
+       "You must not touch this",
+       "You mustn't touch it",
+       "You mustn't touch that",
+       "You mustn't touch this",
+       "You can't touch it",
+       "You can't touch that",
+       "You can't touch this",
+       "You cannot touch it",
+       "You cannot touch that",
+       "You cannot touch this",
+       "You absolutely must not touch it",
+       "You absolutely mustn't touch it",
+       "You absolutely can't touch it",
+       "You really must not touch it",
+       "You must absolutely not touch it"
+      ]
+     },
+     {
+      "id": "l13-02-she-no-need-work",
+      "en": "She doesn't have to work today",
+      "it": "Oggi lei non è obbligata a lavorare",
+      "accept": [
+       "She doesn't have to work today",
+       "She doesn't need to work today",
+       "She does not have to work today",
+       "She does not need to work today",
+       "Today she doesn't have to work",
+       "Today she doesn't need to work",
+       "Today she does not have to work",
+       "Today she does not need to work",
+       "She needn't work today",
+       "She isn't obliged to work today",
+       "She's not obliged to work today",
+       "She isn't obligated to work today",
+       "She's not obligated to work today",
+       "She isn't required to work today",
+       "She's not required to work today",
+       "Today she isn't required to work"
+      ]
+     },
+     {
+      "id": "l13-02-no-need-to-hurry",
+      "en": "We don't have to hurry",
+      "it": "Non c'è bisogno che ci sbrighiamo",
+      "accept": [
+       "We don't have to hurry",
+       "We don't have to rush",
+       "We don't need to hurry",
+       "We don't need to rush",
+       "We do not have to hurry",
+       "We do not have to rush",
+       "We do not need to hurry",
+       "We do not need to rush",
+       "We needn't hurry",
+       "We needn't rush",
+       "There is no need to hurry",
+       "There is no need to rush",
+       "There's no need to hurry",
+       "There's no need for us to hurry",
+       "There's no need for us to rush",
+       "There is no need for us to hurry"
+      ]
+     },
+     {
+      "id": "l13-02-no-parking",
+      "en": "You can't park here",
+      "it": "Qui è vietato parcheggiare",
+      "accept": [
+       "You can't park here",
+       "You cannot park here",
+       "You must not park here",
+       "You mustn't park here",
+       "You may not park here",
+       "You are not allowed to park here",
+       "You're not allowed to park here",
+       "No parking here",
+       "Parking is not allowed here",
+       "Parking isn't allowed here",
+       "We can't park here",
+       "We cannot park here",
+       "It's forbidden to park here",
+       "Parking is forbidden here",
+       "Parking is prohibited here",
+       "Here you can't park"
+      ]
+     },
+     {
+      "id": "l13-02-no-need-get-up",
+      "en": "I don't have to get up early tomorrow",
+      "it": "Domani non ho bisogno di alzarmi presto",
+      "accept": [
+       "I don't have to get up early tomorrow",
+       "I don't have to wake up early tomorrow",
+       "I don't need to get up early tomorrow",
+       "I don't need to wake up early tomorrow",
+       "I do not have to get up early tomorrow",
+       "I do not have to wake up early tomorrow",
+       "I do not need to get up early tomorrow",
+       "I do not need to wake up early tomorrow",
+       "Tomorrow I don't have to get up early",
+       "Tomorrow I don't have to wake up early",
+       "Tomorrow I don't need to get up early",
+       "Tomorrow I don't need to wake up early",
+       "Tomorrow I do not have to get up early",
+       "Tomorrow I do not have to wake up early",
+       "Tomorrow I do not need to get up early",
+       "Tomorrow I do not need to wake up early"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l13-03",
+    "title": "Dovresti: un consiglio",
+    "teoria": {
+     "it": "Per dare un consiglio usa «should»: \"You should sleep more\" è «Dovresti dormire di più». Per dire che una cosa non è una buona idea usa «shouldn't»: \"You shouldn't work so much\". «Should» è uguale per tutte le persone e dopo viene il verbo senza «to». Per chiedere un consiglio metti «should» davanti: \"What should I do?\".",
+     "en": "To give advice, use \"should\": \"You should sleep more\". When something is not a good idea, use \"shouldn't\": \"You shouldn't work so much\". \"Should\" is the same for everyone, and the verb after it has no \"to\". To ask for advice, put \"should\" first: \"What should I do?\"."
+    },
+    "items": [
+     {
+      "id": "l13-03-see-doctor",
+      "en": "You should see a doctor",
+      "it": "Dovresti andare dal medico",
+      "accept": [
+       "You should see a doctor",
+       "You ought to see a doctor",
+       "You should see the doctor",
+       "You ought to see the doctor",
+       "You should go to the doctor",
+       "You ought to go to the doctor",
+       "You should go to a doctor",
+       "You should go see a doctor",
+       "You should go to the doctor's",
+       "You should go to see a doctor",
+       "You should go see the doctor",
+       "You should visit a doctor"
+      ]
+     },
+     {
+      "id": "l13-03-sleep-more",
+      "en": "You should sleep more",
+      "it": "Dovresti dormire di più",
+      "accept": [
+       "You should sleep more",
+       "You ought to sleep more",
+       "You should get more sleep",
+       "You ought to get more sleep",
+       "You should get some more sleep"
+      ]
+     },
+     {
+      "id": "l13-03-not-so-much",
+      "en": "You shouldn't work so much",
+      "it": "Non dovresti lavorare così tanto",
+      "accept": [
+       "You shouldn't work so much",
+       "You shouldn't work that much",
+       "You should not work so much",
+       "You should not work that much",
+       "You ought not to work so much",
+       "You ought not to work that much",
+       "You shouldn't work so hard",
+       "You shouldn't work this much",
+       "You shouldn't work that hard",
+       "You shouldn't be working so much"
+      ]
+     },
+     {
+      "id": "l13-03-umbrella",
+      "en": "You should take an umbrella",
+      "it": "Dovresti prendere un ombrello",
+      "accept": [
+       "You should take an umbrella",
+       "You should bring an umbrella",
+       "You should get an umbrella",
+       "You ought to take an umbrella",
+       "You ought to bring an umbrella",
+       "You ought to get an umbrella",
+       "You should take an umbrella with you",
+       "You should bring an umbrella with you"
+      ]
+     },
+     {
+      "id": "l13-03-stay-home",
+      "en": "He should stay at home",
+      "it": "Lui dovrebbe restare a casa",
+      "accept": [
+       "He should stay at home",
+       "He should stay home",
+       "He ought to stay at home",
+       "He ought to stay home",
+       "He should remain at home"
+      ]
+     },
+     {
+      "id": "l13-03-coffee",
+      "en": "She shouldn't drink so much coffee",
+      "it": "Lei non dovrebbe bere così tanto caffè",
+      "accept": [
+       "She shouldn't drink so much coffee",
+       "She shouldn't drink that much coffee",
+       "She should not drink so much coffee",
+       "She should not drink that much coffee",
+       "She ought not to drink so much coffee",
+       "She ought not to drink that much coffee",
+       "She shouldn't drink this much coffee",
+       "She shouldn't have so much coffee"
+      ]
+     },
+     {
+      "id": "l13-03-should-i-call",
+      "en": "Should I call a doctor?",
+      "it": "Dovrei chiamare un medico?",
+      "accept": [
+       "Should I call a doctor?",
+       "Should I phone a doctor?",
+       "Should I call the doctor?",
+       "Should I phone the doctor?"
+      ]
+     },
+     {
+      "id": "l13-03-what-should-i-do",
+      "en": "What should I do?",
+      "it": "Che cosa dovrei fare?",
+      "accept": [
+       "What should I do?",
+       "What ought I to do?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l13-04",
+    "title": "Ho dovuto: had to",
+    "teoria": {
+     "it": "Per parlare del passato usa «had to», uguale per tutte le persone: \"I had to work\" è «Ho dovuto lavorare», \"She had to wait\" è «Lei ha dovuto aspettare». Per dire che non è stato necessario usa «didn't have to»: \"I didn't have to cook\" è «Non ho dovuto cucinare».",
+     "en": "To talk about the past, use \"had to\". It is the same for everyone: \"I had to work\", \"She had to wait\". To say that something was not necessary, use \"didn't have to\": \"I didn't have to cook\"."
+    },
+    "items": [
+     {
+      "id": "l13-04-go-to-work",
+      "en": "I had to go to work",
+      "it_m": "Sono dovuto andare al lavoro",
+      "it": "Sono dovuta andare al lavoro",
+      "accept": [
+       "I had to go to work",
+       "I needed to go to work",
+       "I've had to go to work",
+       "I have had to go to work"
+      ]
+     },
+     {
+      "id": "l13-04-waited-long",
+      "en": "We had to wait a long time",
+      "it": "Abbiamo dovuto aspettare tanto",
+      "accept": [
+       "We had to wait a long time",
+       "We had to wait for a long time",
+       "We had to wait a lot",
+       "We needed to wait a long time",
+       "We needed to wait for a long time",
+       "We needed to wait a lot",
+       "We had to wait so long",
+       "We had to wait for so long",
+       "We've had to wait a long time",
+       "We have had to wait a long time"
+      ]
+     },
+     {
+      "id": "l13-04-she-doctor",
+      "en": "She had to see the doctor",
+      "it": "Lei è dovuta andare dal medico",
+      "accept": [
+       "She had to see the doctor",
+       "She needed to see the doctor",
+       "She had to go to the doctor",
+       "She needed to go to the doctor",
+       "She had to go to the doctor's",
+       "She had to see a doctor",
+       "She had to go see the doctor",
+       "She had to go to a doctor",
+       "She's had to see the doctor",
+       "She has had to go to the doctor"
+      ]
+     },
+     {
+      "id": "l13-04-stay-in-bed",
+      "en": "He had to stay in bed",
+      "it": "Lui è dovuto restare a letto",
+      "accept": [
+       "He had to stay in bed",
+       "He had to remain in bed",
+       "He needed to stay in bed",
+       "He needed to remain in bed",
+       "He's had to stay in bed",
+       "He has had to stay in bed"
+      ]
+     },
+     {
+      "id": "l13-04-cancel",
+      "en": "I had to cancel my appointment",
+      "it": "Ho dovuto annullare il mio appuntamento",
+      "accept": [
+       "I had to cancel my appointment",
+       "I had to cancel the appointment",
+       "I needed to cancel my appointment",
+       "I needed to cancel the appointment",
+       "I've had to cancel my appointment",
+       "I have had to cancel my appointment"
+      ]
+     },
+     {
+      "id": "l13-04-leave-early",
+      "en": "They had to leave early",
+      "it": "Loro sono dovuti andare via presto",
+      "accept": [
+       "They had to leave early",
+       "They had to go early",
+       "They had to go away early",
+       "They needed to leave early",
+       "They needed to go early",
+       "They needed to go away early",
+       "They've had to leave early",
+       "They have had to leave early"
+      ]
+     },
+     {
+      "id": "l13-04-didnt-cook",
+      "en": "I didn't have to cook",
+      "it": "Non ho dovuto cucinare",
+      "accept": [
+       "I didn't have to cook",
+       "I didn't need to cook",
+       "I did not have to cook",
+       "I did not need to cook",
+       "I haven't had to cook",
+       "I have not had to cook"
+      ]
+     },
+     {
+      "id": "l13-04-take-bus",
+      "en": "She had to take the bus",
+      "it": "Lei ha dovuto prendere l'autobus",
+      "accept": [
+       "She had to take the bus",
+       "She had to get the bus",
+       "She had to catch the bus",
+       "She needed to take the bus",
+       "She needed to get the bus",
+       "She needed to catch the bus",
+       "She had to ride the bus",
+       "She's had to take the bus",
+       "She has had to take the bus"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l13-05",
+    "title": "Devo…? Le domande",
+    "teoria": {
+     "it": "Per chiedere «devo…?» metti «do» all'inizio: \"Do I have to wait?\". Con «he» e «she» usa «does»: \"Does she have to stay?\". Con una parola come «what», quella va per prima: \"What do I have to do?\". Per rispondere si dice \"Yes, you do\" oppure \"No, you don't\".",
+     "en": "To ask if something is necessary, start with \"do\": \"Do I have to wait?\". With \"he\" and \"she\" use \"does\": \"Does she have to stay?\". A word like \"what\" comes first: \"What do I have to do?\". The short answer is \"Yes, you do\" or \"No, you don't\"."
+    },
+    "items": [
+     {
+      "id": "l13-05-do-i-wait",
+      "en": "Do I have to wait?",
+      "it": "Devo per forza aspettare?",
+      "accept": [
+       "Do I have to wait?",
+       "Do I need to wait?",
+       "Must I wait?",
+       "Have I got to wait?",
+       "Do I really have to wait?",
+       "Do I absolutely have to wait?",
+       "Do I really need to wait?"
+      ]
+     },
+     {
+      "id": "l13-05-do-you-go",
+      "en": "Do you have to go?",
+      "it": "Devi andare?",
+      "accept": [
+       "Do you have to go?",
+       "Do you have to leave?",
+       "Do you need to go?",
+       "Do you need to leave?",
+       "Must you go?",
+       "Must you leave?",
+       "Have you got to go?"
+      ]
+     },
+     {
+      "id": "l13-05-does-she-stay",
+      "en": "Does she have to stay here?",
+      "it": "Lei deve per forza restare qui?",
+      "accept": [
+       "Does she have to stay here?",
+       "Does she have to remain here?",
+       "Does she need to stay here?",
+       "Does she need to remain here?",
+       "Must she stay here?",
+       "Has she got to stay here?",
+       "Does she really have to stay here?",
+       "Does she absolutely have to stay here?",
+       "Does she really need to stay here?"
+      ]
+     },
+     {
+      "id": "l13-05-what-do-i-do",
+      "en": "What do I have to do?",
+      "it": "Che cosa mi tocca fare?",
+      "accept": [
+       "What do I have to do?",
+       "What do I need to do?",
+       "What must I do?",
+       "What have I got to do?"
+      ]
+     },
+     {
+      "id": "l13-05-do-we-pay",
+      "en": "Do we have to pay?",
+      "it": "Dobbiamo per forza pagare?",
+      "accept": [
+       "Do we have to pay?",
+       "Do we need to pay?",
+       "Must we pay?",
+       "Have we got to pay?",
+       "Do we really have to pay?",
+       "Do we absolutely have to pay?",
+       "Do we really need to pay?"
+      ]
+     },
+     {
+      "id": "l13-05-work-sunday",
+      "en": "Do you have to work on Sunday?",
+      "it": "Domenica devi lavorare?",
+      "accept": [
+       "Do you have to work on Sunday?",
+       "Do you have to work this Sunday?",
+       "Do you need to work on Sunday?",
+       "Do you need to work this Sunday?",
+       "Must you work on Sunday?",
+       "Have you got to work on Sunday?",
+       "Do you have to work Sunday?",
+       "On Sunday do you have to work?"
+      ]
+     },
+     {
+      "id": "l13-05-yes-you-do",
+      "en": "Yes, you do",
+      "it": "Sì, devi per forza",
+      "accept": [
+       "Yes, you do",
+       "Yes, you have to",
+       "Yes, you must",
+       "Yes, you need to",
+       "Yes, you do have to",
+       "Yes, you really have to"
+      ]
+     },
+     {
+      "id": "l13-05-no-you-dont",
+      "en": "No, you don't have to",
+      "it": "No, non devi per forza",
+      "accept": [
+       "No, you don't have to",
+       "No, you don't",
+       "No, you do not",
+       "No, you do not have to",
+       "No, you don't need to",
+       "No, you do not need to",
+       "No, you needn't"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l14",
+  "title": "Il presente continuo (sto facendo)",
+  "lessons": [
+   {
+    "id": "l14-01",
+    "title": "Sto facendo",
+    "teoria": {
+     "it": "Per dire che cosa succede in questo momento usa «am», «is» o «are» e il verbo con «-ing»: \"I'm working\" è «Sto lavorando», \"She's reading\" è «Lei sta leggendo», \"We're watching a movie\" è «Stiamo guardando un film». Nel parlare si usa quasi sempre la forma corta: «I'm», «he's», «they're».",
+     "en": "To say what is happening now, use \"am\", \"is\" or \"are\" and the verb with \"-ing\": \"I'm working\", \"She's reading\", \"We're watching a movie\". When we speak we usually use the short form: \"I'm\", \"he's\", \"they're\"."
+    },
+    "items": [
+     {
+      "id": "l14-01-working-now",
+      "en": "I'm working right now",
+      "it": "In questo momento sto lavorando",
+      "accept": [
+       "I'm working right now",
+       "I'm working now",
+       "I'm working at the moment",
+       "I am working right now",
+       "I am working now",
+       "I am working at the moment",
+       "Right now I'm working",
+       "Right now I am working",
+       "Now I'm working",
+       "Now I am working",
+       "At the moment I'm working",
+       "At the moment I am working",
+       "I'm working at this moment"
+      ]
+     },
+     {
+      "id": "l14-01-waiting-bus",
+      "en": "I'm waiting for the bus",
+      "it": "Sto aspettando l'autobus",
+      "accept": [
+       "I'm waiting for the bus",
+       "I am waiting for the bus"
+      ]
+     },
+     {
+      "id": "l14-01-reading",
+      "en": "She's reading a book",
+      "it": "Lei sta leggendo un libro",
+      "accept": [
+       "She's reading a book",
+       "She is reading a book"
+      ]
+     },
+     {
+      "id": "l14-01-he-sleeping",
+      "en": "He's sleeping",
+      "it": "Lui sta dormendo",
+      "accept": [
+       "He's sleeping",
+       "He is sleeping",
+       "He's asleep",
+       "He is asleep"
+      ]
+     },
+     {
+      "id": "l14-01-watching-movie",
+      "en": "We're watching a movie",
+      "it": "Stiamo guardando un film",
+      "accept": [
+       "We're watching a movie",
+       "We're watching a film",
+       "We are watching a movie",
+       "We are watching a film"
+      ]
+     },
+     {
+      "id": "l14-01-playing",
+      "en": "They're playing in the garden",
+      "it": "Loro stanno giocando in giardino",
+      "accept": [
+       "They're playing in the garden",
+       "They're playing in the yard",
+       "They are playing in the garden",
+       "They are playing in the yard",
+       "They're playing in the backyard",
+       "They are playing in the backyard"
+      ]
+     },
+     {
+      "id": "l14-01-doing-well",
+      "en": "You're doing very well",
+      "it": "Stai andando benissimo",
+      "accept": [
+       "You're doing very well",
+       "You're doing great",
+       "You're doing really well",
+       "You're doing so well",
+       "You are doing very well",
+       "You are doing great",
+       "You are doing really well",
+       "You are doing so well",
+       "You're doing fine",
+       "You're doing just great",
+       "You're doing wonderfully",
+       "You're doing amazing"
+      ]
+     },
+     {
+      "id": "l14-01-snowing",
+      "en": "It's snowing",
+      "it": "Sta nevicando",
+      "accept": [
+       "It's snowing",
+       "It is snowing"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l14-02",
+    "title": "Come si scrive con -ing",
+    "teoria": {
+     "it": "Di solito basta aggiungere «-ing»: «read» diventa «reading», «sleep» diventa «sleeping». Se il verbo finisce con una «e» che non si legge, la «e» cade: «make» diventa «making», «write» diventa «writing». In molti verbi corti l'ultima lettera raddoppia: «sit» diventa «sitting», «run» diventa «running», «swim» diventa «swimming».",
+     "en": "Usually you just add \"-ing\": \"read\", \"reading\". When the verb ends with a silent \"e\", the \"e\" goes away: \"make\", \"making\"; \"write\", \"writing\". In many short verbs the last letter is doubled: \"sit\", \"sitting\"; \"run\", \"running\"; \"swim\", \"swimming\"."
+    },
+    "items": [
+     {
+      "id": "l14-02-making-cake",
+      "en": "I'm making a cake",
+      "it": "Sto facendo una torta",
+      "accept": [
+       "I'm making a cake",
+       "I'm baking a cake",
+       "I am making a cake",
+       "I am baking a cake",
+       "I'm making a pie",
+       "I'm baking a pie",
+       "I am making a pie"
+      ]
+     },
+     {
+      "id": "l14-02-writing",
+      "en": "She's writing a message",
+      "it": "Lei sta scrivendo un messaggio",
+      "accept": [
+       "She's writing a message",
+       "She's writing a text",
+       "She's writing a text message",
+       "She is writing a message",
+       "She is writing a text",
+       "She is writing a text message"
+      ]
+     },
+     {
+      "id": "l14-02-sitting",
+      "en": "He's sitting on the sofa",
+      "it": "Lui è seduto sul divano",
+      "accept": [
+       "He's sitting on the sofa",
+       "He's sitting on the couch",
+       "He is sitting on the sofa",
+       "He is sitting on the couch",
+       "He's seated on the sofa",
+       "He is seated on the sofa",
+       "He's seated on the couch",
+       "He is seated on the couch"
+      ]
+     },
+     {
+      "id": "l14-02-having-breakfast",
+      "en": "I'm having breakfast",
+      "it": "Sto facendo colazione",
+      "accept": [
+       "I'm having breakfast",
+       "I'm eating breakfast",
+       "I am having breakfast",
+       "I am eating breakfast"
+      ]
+     },
+     {
+      "id": "l14-02-swimming",
+      "en": "The children are swimming",
+      "it": "I bambini stanno nuotando",
+      "accept": [
+       "The children are swimming",
+       "The kids are swimming"
+      ]
+     },
+     {
+      "id": "l14-02-taking-walk",
+      "en": "We're taking a walk",
+      "it": "Stiamo facendo una passeggiata",
+      "accept": [
+       "We're taking a walk",
+       "We're having a walk",
+       "We are taking a walk",
+       "We are having a walk",
+       "We're going for a walk",
+       "We are going for a walk",
+       "We're walking",
+       "We are walking"
+      ]
+     },
+     {
+      "id": "l14-02-running",
+      "en": "He's running in the park",
+      "it": "Lui sta correndo nel parco",
+      "accept": [
+       "He's running in the park",
+       "He's jogging in the park",
+       "He is running in the park",
+       "He is jogging in the park"
+      ]
+     },
+     {
+      "id": "l14-02-getting-dressed",
+      "en": "I'm getting dressed",
+      "it": "Mi sto vestendo",
+      "accept": [
+       "I'm getting dressed",
+       "I am getting dressed",
+       "I'm dressing",
+       "I am dressing",
+       "I'm putting my clothes on",
+       "I am putting my clothes on",
+       "I'm putting on my clothes",
+       "I am putting on my clothes",
+       "I'm dressing myself"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l14-03",
+    "title": "Adesso o di solito?",
+    "teoria": {
+     "it": "Per le cose che fai di solito usa il verbo semplice: \"I usually drink tea\" è «Di solito bevo tè». Per quello che succede adesso, o in questi giorni, usa «-ing»: \"Today I'm drinking coffee\". Con «usually» e «often» di solito si usa il verbo semplice; con «now» e «right now» di solito si usa «-ing». Verbi come «like», «want» e «need» di solito non prendono «-ing»: \"I want a coffee\".",
+     "en": "For things you usually do, use the simple verb: \"I usually drink tea\". For what is happening now, or these days, use \"-ing\": \"Today I'm drinking coffee\". We usually use the simple verb with \"usually\" and \"often\", and usually \"-ing\" with \"now\" and \"right now\". Verbs like \"like\", \"want\" and \"need\" do not usually take \"-ing\": \"I want a coffee\"."
+    },
+    "items": [
+     {
+      "id": "l14-03-usually-tea",
+      "en": "I usually drink tea",
+      "it": "Di solito bevo tè",
+      "accept": [
+       "I usually drink tea",
+       "I usually have tea",
+       "I normally drink tea",
+       "I normally have tea",
+       "Usually I drink tea",
+       "Usually I have tea",
+       "Normally I drink tea",
+       "Normally I have tea",
+       "I drink tea usually",
+       "I drink tea normally"
+      ]
+     },
+     {
+      "id": "l14-03-today-coffee",
+      "en": "Today I'm drinking coffee",
+      "it": "Oggi sto bevendo caffè",
+      "accept": [
+       "Today I'm drinking coffee",
+       "Today I'm having coffee",
+       "Today I am drinking coffee",
+       "Today I am having coffee",
+       "I'm drinking coffee today",
+       "I'm having coffee today",
+       "I am drinking coffee today",
+       "I am having coffee today",
+       "Today I'm drinking a coffee",
+       "Today I'm having a coffee",
+       "I'm drinking a coffee today",
+       "I'm having a coffee today"
+      ]
+     },
+     {
+      "id": "l14-03-works-bank",
+      "en": "She works in a bank",
+      "it": "Lei lavora in banca",
+      "accept": [
+       "She works in a bank",
+       "She works at a bank",
+       "She works for a bank",
+       "She works in the bank"
+      ]
+     },
+     {
+      "id": "l14-03-this-week-home",
+      "en": "This week she's working from home",
+      "it": "Questa settimana lei sta lavorando da casa",
+      "accept": [
+       "This week she's working from home",
+       "This week she's working at home",
+       "This week she is working from home",
+       "This week she is working at home",
+       "She's working from home this week",
+       "She's working at home this week",
+       "She is working from home this week",
+       "She is working at home this week"
+      ]
+     },
+     {
+      "id": "l14-03-usually-bus",
+      "en": "He usually takes the bus",
+      "it": "Di solito lui prende l'autobus",
+      "accept": [
+       "He usually takes the bus",
+       "He usually catches the bus",
+       "He usually gets the bus",
+       "He normally takes the bus",
+       "He normally catches the bus",
+       "He normally gets the bus",
+       "Usually he takes the bus",
+       "Usually he catches the bus",
+       "Usually he gets the bus",
+       "Normally he takes the bus",
+       "Normally he catches the bus",
+       "Normally he gets the bus",
+       "He usually rides the bus",
+       "Usually he rides the bus",
+       "He normally rides the bus"
+      ]
+     },
+     {
+      "id": "l14-03-today-walking",
+      "en": "Today he's walking to work",
+      "it": "Oggi lui sta andando al lavoro a piedi",
+      "accept": [
+       "Today he's walking to work",
+       "Today he is walking to work",
+       "He's walking to work today",
+       "He is walking to work today",
+       "Today he's going to work on foot",
+       "Today he is going to work on foot",
+       "He's going to work on foot today",
+       "He is going to work on foot today"
+      ]
+     },
+     {
+      "id": "l14-03-often-rains",
+      "en": "It often rains here",
+      "it": "Qui piove spesso",
+      "accept": [
+       "It often rains here",
+       "It rains often here",
+       "It rains here often",
+       "Here it often rains",
+       "It often rains around here",
+       "It rains frequently here",
+       "It frequently rains here"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l14-04",
+    "title": "Non sto… e stai…?",
+    "teoria": {
+     "it": "Per dire «non» metti «not» dopo «am», «is» o «are»: \"I'm not sleeping\" è «Non sto dormendo», \"She isn't working\" è «Lei non sta lavorando». Per fare una domanda metti «am», «is» o «are» prima della persona: \"Are you waiting?\", \"Is he sleeping?\". Con «what», «where» e «why», queste parole vanno per prime: \"What are you doing?\".",
+     "en": "To say \"not\", put \"not\" after \"am\", \"is\" or \"are\": \"I'm not sleeping\", \"She isn't working\". To ask a question, put \"am\", \"is\" or \"are\" before the person: \"Are you waiting?\", \"Is he sleeping?\". \"What\", \"where\" and \"why\" come first: \"What are you doing?\"."
+    },
+    "items": [
+     {
+      "id": "l14-04-not-sleeping",
+      "en": "I'm not sleeping",
+      "it": "Non sto dormendo",
+      "accept": [
+       "I'm not sleeping",
+       "I am not sleeping",
+       "I'm not asleep",
+       "I am not asleep"
+      ]
+     },
+     {
+      "id": "l14-04-not-feeling-well",
+      "en": "She isn't feeling well",
+      "it": "Lei non si sente bene",
+      "accept": [
+       "She isn't feeling well",
+       "She isn't feeling good",
+       "She is not feeling well",
+       "She is not feeling good",
+       "She's not feeling well",
+       "She doesn't feel well",
+       "She doesn't feel good",
+       "She does not feel well",
+       "She does not feel good",
+       "She's not feeling good"
+      ]
+     },
+     {
+      "id": "l14-04-not-watching",
+      "en": "We aren't watching TV",
+      "it": "Non stiamo guardando la TV",
+      "accept": [
+       "We aren't watching TV",
+       "We aren't watching television",
+       "We aren't watching the TV",
+       "We are not watching TV",
+       "We are not watching television",
+       "We are not watching the TV",
+       "We're not watching TV",
+       "We're not watching television",
+       "We're not watching the TV"
+      ]
+     },
+     {
+      "id": "l14-04-what-doing",
+      "en": "What are you doing?",
+      "it": "Che cosa stai facendo?",
+      "accept": [
+       "What are you doing?",
+       "What are you up to?"
+      ]
+     },
+     {
+      "id": "l14-04-waiting-someone",
+      "en": "Are you waiting for someone?",
+      "it": "Stai aspettando qualcuno?",
+      "accept": [
+       "Are you waiting for someone?",
+       "Are you waiting for somebody?",
+       "Are you waiting for anyone?",
+       "Are you waiting for anybody?",
+       "Are you expecting someone?",
+       "Are you expecting somebody?"
+      ]
+     },
+     {
+      "id": "l14-04-where-going",
+      "en": "Where are you going?",
+      "it": "Dove stai andando?",
+      "accept": [
+       "Where are you going?",
+       "Where are you heading?",
+       "Where are you headed?",
+       "Where are you off to?"
+      ]
+     },
+     {
+      "id": "l14-04-is-he-sleeping",
+      "en": "Is he sleeping?",
+      "it": "Lui sta dormendo?",
+      "accept": [
+       "Is he sleeping?",
+       "Is he asleep?"
+      ]
+     },
+     {
+      "id": "l14-04-why-laughing",
+      "en": "Why are you laughing?",
+      "it": "Perché stai ridendo?",
+      "accept": [
+       "Why are you laughing?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l14-05",
+    "title": "I programmi vicini",
+    "teoria": {
+     "it": "Con «-ing» si parla anche di programmi già decisi per il futuro, spesso un appuntamento: \"I'm meeting Anna tonight\" è «Stasera vedo Anna». Di solito si aggiunge quando: \"tonight\", \"tomorrow\", \"on Saturday\", \"next week\". Per chiedere a qualcuno i suoi programmi si dice \"What are you doing tonight?\".",
+     "en": "We also use \"-ing\" for plans that are already decided, often a meeting with someone: \"I'm meeting Anna tonight\". We usually say when: \"tonight\", \"tomorrow\", \"on Saturday\", \"next week\". To ask about plans, say \"What are you doing tonight?\"."
+    },
+    "items": [
+     {
+      "id": "l14-05-meeting-anna",
+      "en": "I'm meeting Anna tonight",
+      "it": "Stasera vedo Anna",
+      "accept": [
+       "I'm meeting Anna tonight",
+       "I'm seeing Anna tonight",
+       "I am meeting Anna tonight",
+       "I am seeing Anna tonight",
+       "Tonight I'm meeting Anna",
+       "Tonight I'm seeing Anna",
+       "Tonight I am meeting Anna",
+       "Tonight I am seeing Anna",
+       "I'm going to meet Anna tonight",
+       "I'm going to see Anna tonight",
+       "I am going to meet Anna tonight",
+       "I am going to see Anna tonight",
+       "I'll meet Anna tonight",
+       "I'll see Anna tonight",
+       "I will meet Anna tonight",
+       "I will see Anna tonight",
+       "I see Anna tonight",
+       "Tonight I see Anna",
+       "I'm meeting with Anna tonight",
+       "I am meeting with Anna tonight",
+       "I'm seeing Anna this evening",
+       "I'm meeting Anna this evening",
+       "I am seeing Anna this evening",
+       "Tonight I'll see Anna"
+      ],
+      "uguale": true
+     },
+     {
+      "id": "l14-05-she-coming",
+      "en": "She's coming tomorrow morning",
+      "it": "Lei viene domani mattina",
+      "accept": [
+       "She's coming tomorrow morning",
+       "She is coming tomorrow morning",
+       "Tomorrow morning she's coming",
+       "Tomorrow morning she is coming",
+       "She's going to come tomorrow morning",
+       "She is going to come tomorrow morning",
+       "She will come tomorrow morning",
+       "She'll come tomorrow morning",
+       "She comes tomorrow morning",
+       "She'll be coming tomorrow morning"
+      ]
+     },
+     {
+      "id": "l14-05-dinner-friends",
+      "en": "We're having dinner with friends on Saturday",
+      "it": "Sabato ceniamo con amici",
+      "accept": [
+       "We're having dinner with friends on Saturday",
+       "We're having supper with friends on Saturday",
+       "We are having dinner with friends on Saturday",
+       "We are having supper with friends on Saturday",
+       "On Saturday we're having dinner with friends",
+       "On Saturday we are having dinner with friends",
+       "We're eating dinner with friends on Saturday",
+       "We're eating supper with friends on Saturday",
+       "We are eating dinner with friends on Saturday",
+       "We are eating supper with friends on Saturday",
+       "We're going to have dinner with friends on Saturday",
+       "We are going to have dinner with friends on Saturday",
+       "We will have dinner with friends on Saturday",
+       "We'll have dinner with friends on Saturday",
+       "We have dinner with friends on Saturday",
+       "On Saturday we have dinner with friends",
+       "Saturday we're having dinner with friends",
+       "We're having dinner with friends Saturday",
+       "We're having dinner with some friends on Saturday",
+       "On Saturday we're going to have dinner with friends",
+       "On Saturday we'll have dinner with friends"
+      ]
+     },
+     {
+      "id": "l14-05-leaving-monday",
+      "en": "I'm leaving on Monday",
+      "it": "Parto lunedì",
+      "accept": [
+       "I'm leaving on Monday",
+       "I am leaving on Monday",
+       "On Monday I'm leaving",
+       "On Monday I am leaving",
+       "I'm going to leave on Monday",
+       "I am going to leave on Monday",
+       "I'll leave on Monday",
+       "I will leave on Monday",
+       "I'm going away on Monday",
+       "I am going away on Monday",
+       "I'm leaving Monday",
+       "I leave on Monday",
+       "I leave Monday",
+       "On Monday I leave",
+       "I'll be leaving on Monday",
+       "I'll leave Monday",
+       "Monday I'm leaving"
+      ]
+     },
+     {
+      "id": "l14-05-new-job",
+      "en": "He's starting a new job next week",
+      "it": "La prossima settimana lui inizia un nuovo lavoro",
+      "accept": [
+       "He's starting a new job next week",
+       "He's beginning a new job next week",
+       "He is starting a new job next week",
+       "He is beginning a new job next week",
+       "Next week he's starting a new job",
+       "Next week he's beginning a new job",
+       "Next week he is starting a new job",
+       "Next week he is beginning a new job",
+       "He's going to start a new job next week",
+       "He is going to start a new job next week",
+       "He will start a new job next week",
+       "He'll start a new job next week",
+       "He starts a new job next week",
+       "Next week he starts a new job",
+       "He begins a new job next week"
+      ]
+     },
+     {
+      "id": "l14-05-what-tonight",
+      "en": "What are you doing tonight?",
+      "it": "Che cosa fai stasera?",
+      "accept": [
+       "What are you doing tonight?",
+       "What are you doing this evening?",
+       "What are you going to do tonight?",
+       "What are you going to do this evening?",
+       "What will you do tonight?",
+       "What will you do this evening?",
+       "What will you be doing tonight?",
+       "What are your plans for tonight?"
+      ]
+     },
+     {
+      "id": "l14-05-working-sunday",
+      "en": "Are you working this Sunday?",
+      "it": "Questa domenica lavori?",
+      "accept": [
+       "Are you working this Sunday?",
+       "Are you working on Sunday?",
+       "Are you going to work this Sunday?",
+       "Are you going to work on Sunday?",
+       "Will you work this Sunday?",
+       "Will you work on Sunday?",
+       "Do you work this Sunday?",
+       "Do you work on Sunday?",
+       "Are you working Sunday?",
+       "Do you work Sunday?",
+       "Will you be working on Sunday?",
+       "Will you be working this Sunday?"
+      ]
+     },
+     {
+      "id": "l14-05-not-going-out",
+      "en": "I'm not going out tonight",
+      "it": "Stasera non esco",
+      "accept": [
+       "I'm not going out tonight",
+       "I am not going out tonight",
+       "Tonight I'm not going out",
+       "Tonight I am not going out",
+       "I'm not going to go out tonight",
+       "I am not going to go out tonight",
+       "I won't go out tonight",
+       "I will not go out tonight",
+       "I'm not going out this evening",
+       "I'm staying in tonight",
+       "Tonight I'm staying in"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l15",
+  "title": "Paragonare le cose (più grande, migliore)",
+  "lessons": [
+   {
+    "id": "l15-01",
+    "title": "Più grande: -er than",
+    "teoria": {
+     "it": "Per dire «più» con le parole corte aggiungi «-er»: «tall» diventa «taller», «cold» diventa «colder». Per dire «di» usa «than»: \"He is taller than me\" è «Lui è più alto di me». In alcune parole l'ultima lettera raddoppia («big», «bigger») e la «y» finale diventa «i» («heavy», «heavier»).",
+     "en": "With short words, add \"-er\": \"tall\", \"taller\"; \"cold\", \"colder\". Then use \"than\": \"He is taller than me\". In some words the last letter is doubled (\"big\", \"bigger\"), and a final \"y\" becomes \"i\" (\"heavy\", \"heavier\")."
+    },
+    "items": [
+     {
+      "id": "l15-01-bigger-house",
+      "en": "My house is bigger than yours",
+      "it": "La mia casa è più grande della tua",
+      "accept": [
+       "My house is bigger than yours",
+       "My house is bigger than your house",
+       "My house is bigger than your home",
+       "My house is larger than yours",
+       "My house is larger than your house",
+       "My house is larger than your home",
+       "My home is bigger than yours",
+       "My home is bigger than your house",
+       "My home is bigger than your home",
+       "My home is larger than yours",
+       "My home is larger than your house",
+       "My home is larger than your home"
+      ]
+     },
+     {
+      "id": "l15-01-taller",
+      "en": "He's taller than me",
+      "it": "Lui è più alto di me",
+      "accept": [
+       "He's taller than me",
+       "He's taller than I am",
+       "He is taller than me",
+       "He is taller than I am",
+       "He is taller than I",
+       "He's taller than I"
+      ]
+     },
+     {
+      "id": "l15-01-colder",
+      "en": "Today it's colder than yesterday",
+      "it": "Oggi fa più freddo di ieri",
+      "accept": [
+       "Today it's colder than yesterday",
+       "Today it is colder than yesterday",
+       "It's colder today than yesterday",
+       "It is colder today than yesterday",
+       "Today is colder than yesterday",
+       "It's colder than yesterday today",
+       "Today it's colder than it was yesterday",
+       "It's colder today than it was yesterday"
+      ]
+     },
+     {
+      "id": "l15-01-heavier",
+      "en": "This bag is heavier than that one",
+      "it": "Questa borsa è più pesante di quella",
+      "accept": [
+       "This bag is heavier than that one",
+       "This bag is heavier than that bag",
+       "This bag is heavier than that",
+       "This purse is heavier than that one",
+       "This purse is heavier than that"
+      ]
+     },
+     {
+      "id": "l15-01-faster",
+      "en": "The train is faster than the bus",
+      "it": "Il treno è più veloce dell'autobus",
+      "accept": [
+       "The train is faster than the bus",
+       "The train is quicker than the bus"
+      ]
+     },
+     {
+      "id": "l15-01-older",
+      "en": "My sister is older than me",
+      "it": "Mia sorella ha più anni di me",
+      "accept": [
+       "My sister is older than me",
+       "My sister is older than I am"
+      ]
+     },
+     {
+      "id": "l15-01-smaller",
+      "en": "Your bag is smaller than mine",
+      "it": "La tua borsa è più piccola della mia",
+      "accept": [
+       "Your bag is smaller than mine",
+       "Your bag is smaller than my bag",
+       "Your purse is smaller than mine",
+       "Your purse is smaller than my purse"
+      ]
+     },
+     {
+      "id": "l15-01-warmer",
+      "en": "This room is warmer",
+      "it": "Questa stanza è più calda",
+      "accept": [
+       "This room is warmer",
+       "This room is hotter"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l15-02",
+    "title": "Più comodo: more … than",
+    "teoria": {
+     "it": "Con le parole lunghe non si aggiunge «-er»: si mette «more» davanti. \"This chair is more comfortable\" è «Questa sedia è più comoda», \"English is more difficult than Italian\" è «L'inglese è più difficile dell'italiano». «More» e «-er» non si usano insieme. Dopo «than» vanno bene «me», «you», «him», «her».",
+     "en": "With long words we do not add \"-er\": we put \"more\" first. \"This chair is more comfortable\", \"English is more difficult than Italian\". Do not use \"more\" and \"-er\" together. After \"than\" you can say \"me\", \"you\", \"him\", \"her\"."
+    },
+    "items": [
+     {
+      "id": "l15-02-more-expensive",
+      "en": "This sweater is more expensive than that one",
+      "it": "Questo maglione è più caro di quello",
+      "accept": [
+       "This sweater is more expensive than that one",
+       "This sweater is more expensive than that sweater",
+       "This sweater is more expensive than that",
+       "This sweater costs more than that one",
+       "This sweater costs more than that sweater",
+       "This sweater costs more than that",
+       "This sweater is pricier than that one",
+       "This jumper is more expensive than that one"
+      ]
+     },
+     {
+      "id": "l15-02-more-difficult",
+      "en": "English is more difficult than Italian",
+      "it": "L'inglese è più difficile dell'italiano",
+      "accept": [
+       "English is more difficult than Italian",
+       "English is harder than Italian"
+      ]
+     },
+     {
+      "id": "l15-02-more-comfortable",
+      "en": "This chair is more comfortable",
+      "it": "Questa sedia è più comoda",
+      "accept": [
+       "This chair is more comfortable",
+       "This chair is comfier"
+      ]
+     },
+     {
+      "id": "l15-02-more-careful",
+      "en": "She's more careful than me",
+      "it": "Lei è più attenta di me",
+      "accept": [
+       "She's more careful than me",
+       "She's more careful than I am",
+       "She is more careful than me",
+       "She is more careful than I am",
+       "She's more attentive than me",
+       "She's more attentive than I am",
+       "She is more attentive than me"
+      ]
+     },
+     {
+      "id": "l15-02-more-interesting",
+      "en": "This movie is more interesting than the book",
+      "it": "Questo film è più interessante del libro",
+      "accept": [
+       "This movie is more interesting than the book",
+       "This film is more interesting than the book"
+      ]
+     },
+     {
+      "id": "l15-02-more-slowly",
+      "en": "Can you speak more slowly?",
+      "it": "Puoi parlare più lentamente?",
+      "accept": [
+       "Can you speak more slowly?",
+       "Can you speak slower?",
+       "Can you talk more slowly?",
+       "Can you talk slower?",
+       "Could you speak more slowly?",
+       "Could you speak slower?",
+       "Could you talk more slowly?",
+       "Could you talk slower?"
+      ]
+     },
+     {
+      "id": "l15-02-city-life",
+      "en": "Life in the city is more expensive",
+      "it": "La vita in città è più cara",
+      "accept": [
+       "Life in the city is more expensive",
+       "City life is more expensive",
+       "Life is more expensive in the city",
+       "In the city life is more expensive",
+       "Living in the city is more expensive",
+       "City life is pricier",
+       "Life in town is more expensive"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l15-03",
+    "title": "Meglio e peggio",
+    "teoria": {
+     "it": "Due parole cambiano del tutto. «Good» (buono, bravo) diventa «better» (migliore, meglio): \"This coffee is better\". «Bad» (cattivo, brutto) diventa «worse» (peggiore, peggio): \"The weather is worse than yesterday\". «Better» si usa anche per la salute: \"I feel much better\" è «Mi sento molto meglio». «Much» vuol dire «molto».",
+     "en": "Two words change completely. \"Good\" becomes \"better\": \"This coffee is better\". \"Bad\" becomes \"worse\": \"The weather is worse than yesterday\". We also use \"better\" about health: \"I feel much better\". Here \"much\" means \"a lot\"."
+    },
+    "items": [
+     {
+      "id": "l15-03-coffee-better",
+      "en": "This coffee is better than that one",
+      "it": "Questo caffè è più buono di quello",
+      "accept": [
+       "This coffee is better than that one",
+       "This coffee is better than that coffee",
+       "This coffee is better than that",
+       "This coffee is nicer than that one",
+       "This coffee is nicer than that coffee",
+       "This coffee is nicer than that",
+       "This coffee is tastier than that one",
+       "This coffee tastes better than that one",
+       "This coffee tastes better than that"
+      ]
+     },
+     {
+      "id": "l15-03-much-better",
+      "en": "Today I feel much better",
+      "it": "Oggi mi sento molto meglio",
+      "accept": [
+       "Today I feel much better",
+       "Today I feel a lot better",
+       "Today I'm feeling much better",
+       "Today I'm feeling a lot better",
+       "Today I am feeling much better",
+       "Today I am feeling a lot better",
+       "I feel much better today",
+       "I feel a lot better today",
+       "I'm feeling much better today",
+       "I'm feeling a lot better today",
+       "I am feeling much better today",
+       "I am feeling a lot better today",
+       "Today I'm much better",
+       "I'm much better today",
+       "Today I'm a lot better",
+       "I'm a lot better today"
+      ]
+     },
+     {
+      "id": "l15-03-weather-worse",
+      "en": "The weather is worse than yesterday",
+      "it": "Il tempo è più brutto di ieri",
+      "accept": [
+       "The weather is worse than yesterday",
+       "The weather's worse than yesterday",
+       "The weather is worse than it was yesterday",
+       "The weather is worse today than yesterday",
+       "The weather is worse today than it was yesterday",
+       "Today the weather is worse than yesterday"
+      ]
+     },
+     {
+      "id": "l15-03-english-better",
+      "en": "My English is better now",
+      "it": "Adesso il mio inglese è migliore",
+      "accept": [
+       "My English is better now",
+       "Now my English is better",
+       "My English is now better"
+      ]
+     },
+     {
+      "id": "l15-03-cooks-better",
+      "en": "She cooks better than me",
+      "it": "Lei cucina meglio di me",
+      "accept": [
+       "She cooks better than me",
+       "She cooks better than I do",
+       "She's a better cook than me",
+       "She's a better cook than I am",
+       "She is a better cook than me",
+       "She is a better cook than I am",
+       "She's better at cooking than me",
+       "She is better at cooking than I am"
+      ]
+     },
+     {
+      "id": "l15-03-worse-night",
+      "en": "It's worse at night",
+      "it": "Di notte è peggio",
+      "accept": [
+       "It's worse at night",
+       "It is worse at night",
+       "At night it's worse",
+       "At night it is worse",
+       "It's worse during the night",
+       "It is worse during the night",
+       "It's worse at nighttime"
+      ]
+     },
+     {
+      "id": "l15-03-which-better",
+      "en": "Which one is better?",
+      "it": "Qual è meglio?",
+      "accept": [
+       "Which one is better?",
+       "Which is better?",
+       "What is better?",
+       "What's better?",
+       "Which one's better?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l15-04",
+    "title": "Il più di tutti",
+    "teoria": {
+     "it": "Per dire «il più» di un gruppo metti «the» e aggiungi «-est» alle parole corte: \"the biggest\" è «il più grande». Con le parole lunghe usa «the most»: \"the most expensive\" è «il più caro». «Good» diventa «the best» e «bad» diventa «the worst». Con luoghi e gruppi si usa spesso «in»: \"the tallest in the class\".",
+     "en": "To say that one is number one in a group, use \"the\" and add \"-est\" to short words: \"the biggest\". With long words, use \"the most\": \"the most expensive\". \"Good\" becomes \"the best\" and \"bad\" becomes \"the worst\". With places and groups we often use \"in\": \"the tallest in the class\"."
+    },
+    "items": [
+     {
+      "id": "l15-04-biggest-room",
+      "en": "It's the biggest room in the house",
+      "it": "È la stanza più grande della casa",
+      "accept": [
+       "It's the biggest room in the house",
+       "It's the largest room in the house",
+       "It is the biggest room in the house",
+       "It is the largest room in the house",
+       "This is the biggest room in the house",
+       "This is the largest room in the house",
+       "It's the biggest room of the house"
+      ]
+     },
+     {
+      "id": "l15-04-youngest",
+      "en": "She's the youngest in the family",
+      "it": "Lei è la più giovane della famiglia",
+      "accept": [
+       "She's the youngest in the family",
+       "She's the youngest in her family",
+       "She's the youngest of the family",
+       "She is the youngest in the family",
+       "She is the youngest in her family",
+       "She is the youngest of the family"
+      ]
+     },
+     {
+      "id": "l15-04-tallest",
+      "en": "He's the tallest in the class",
+      "it": "Lui è il più alto della classe",
+      "accept": [
+       "He's the tallest in the class",
+       "He's the tallest in his class",
+       "He's the tallest in class",
+       "He is the tallest in the class",
+       "He is the tallest in his class",
+       "He is the tallest in class",
+       "He's the tallest one in the class"
+      ]
+     },
+     {
+      "id": "l15-04-best-pizza",
+      "en": "This is the best pizza in town",
+      "it": "Questa è la pizza più buona della città",
+      "accept": [
+       "This is the best pizza in town",
+       "This is the best pizza in the city",
+       "This is the best pizza in the town",
+       "It's the best pizza in town",
+       "It's the best pizza in the city",
+       "It's the best pizza in the town",
+       "It is the best pizza in town",
+       "It is the best pizza in the city",
+       "It is the best pizza in the town",
+       "This is the tastiest pizza in town",
+       "This is the tastiest pizza in the city",
+       "This pizza is the best in town",
+       "This pizza is the best in the city"
+      ],
+      "uguale": true
+     },
+     {
+      "id": "l15-04-worst-day",
+      "en": "Today is the worst day of the week",
+      "it": "Oggi è il giorno peggiore della settimana",
+      "accept": [
+       "Today is the worst day of the week",
+       "Today is the worst day in the week",
+       "Today's the worst day of the week"
+      ]
+     },
+     {
+      "id": "l15-04-most-expensive",
+      "en": "Which is the most expensive?",
+      "it": "Qual è il più caro?",
+      "accept": [
+       "Which is the most expensive?",
+       "Which one is the most expensive?",
+       "What is the most expensive?",
+       "What's the most expensive?",
+       "Which is the most expensive one?",
+       "Which one is the most expensive one?",
+       "Which is the priciest?",
+       "Which one is the priciest?"
+      ]
+     },
+     {
+      "id": "l15-04-most-beautiful",
+      "en": "It's the most beautiful city in Italy",
+      "it": "È la città più bella d'Italia",
+      "accept": [
+       "It's the most beautiful city in Italy",
+       "It's the prettiest city in Italy",
+       "It is the most beautiful city in Italy",
+       "It is the prettiest city in Italy",
+       "This is the most beautiful city in Italy",
+       "This is the prettiest city in Italy"
+      ]
+     },
+     {
+      "id": "l15-04-cheapest",
+      "en": "What is the cheapest ticket?",
+      "it": "Qual è il biglietto più economico?",
+      "accept": [
+       "What is the cheapest ticket?",
+       "What is the least expensive ticket?",
+       "What's the cheapest ticket?",
+       "What's the least expensive ticket?",
+       "Which is the cheapest ticket?",
+       "Which is the least expensive ticket?",
+       "Which ticket is the cheapest?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l15-05",
+    "title": "Uguale: as … as",
+    "teoria": {
+     "it": "Per dire che due persone o cose sono uguali in qualcosa, usa «as … as», con la parola in mezzo: \"as tall as\" è «alto quanto». La parola non cambia: niente «-er». Con «not» davanti vuol dire che la prima è «meno» dell'altra: \"It's not as cold as yesterday\" è «Non fa così freddo come ieri». \"As soon as you can\" vuol dire «appena puoi».",
+     "en": "To say that two people or things are equal in some way, use \"as … as\" with the word in the middle: \"as tall as\". The word does not change: no \"-er\". With \"not\" it means \"less\": \"It's not as cold as yesterday\". \"As soon as you can\" means \"very soon, when it is possible for you\"."
+    },
+    "items": [
+     {
+      "id": "l15-05-as-tall",
+      "en": "I'm as tall as my mother",
+      "it_m": "Sono alto come mia madre",
+      "it": "Sono alta come mia madre",
+      "accept": [
+       "I'm as tall as my mother",
+       "I'm as tall as my mom",
+       "I am as tall as my mother",
+       "I am as tall as my mom",
+       "I'm as tall as my mother is",
+       "I'm as tall as my mom is",
+       "I am as tall as my mother is",
+       "I am as tall as my mom is",
+       "I'm the same height as my mother",
+       "I'm the same height as my mom",
+       "I am the same height as my mother",
+       "I am the same height as my mom"
+      ]
+     },
+     {
+      "id": "l15-05-as-old",
+      "en": "He's as old as me",
+      "it": "Lui ha la mia stessa età",
+      "accept": [
+       "He's as old as me",
+       "He's as old as I am",
+       "He is as old as me",
+       "He is as old as I am",
+       "He's the same age as me",
+       "He's the same age as I am",
+       "He is the same age as me",
+       "He is the same age as I am",
+       "He's my age",
+       "He is my age"
+      ]
+     },
+     {
+      "id": "l15-05-as-heavy",
+      "en": "This bag is as heavy as that one",
+      "it": "Questa borsa pesa quanto quella",
+      "accept": [
+       "This bag is as heavy as that one",
+       "This bag is as heavy as that bag",
+       "This bag is as heavy as that",
+       "This bag weighs as much as that one",
+       "This bag weighs as much as that bag",
+       "This bag weighs as much as that",
+       "This bag weighs the same as that one",
+       "This purse is as heavy as that one",
+       "This purse weighs as much as that one"
+      ]
+     },
+     {
+      "id": "l15-05-not-as-cold",
+      "en": "It's not as cold as yesterday",
+      "it": "Non fa così freddo come ieri",
+      "accept": [
+       "It's not as cold as yesterday",
+       "It's not so cold as yesterday",
+       "It is not as cold as yesterday",
+       "It is not so cold as yesterday",
+       "It isn't as cold as yesterday",
+       "It isn't so cold as yesterday",
+       "It's less cold than yesterday",
+       "It is less cold than yesterday",
+       "Today it's not as cold as yesterday",
+       "It's not as cold today as yesterday",
+       "It's not as cold as it was yesterday",
+       "Today it isn't as cold as yesterday"
+      ]
+     },
+     {
+      "id": "l15-05-not-as-big",
+      "en": "My room isn't as big as yours",
+      "it": "La mia stanza non è grande come la tua",
+      "accept": [
+       "My room isn't as big as yours",
+       "My room isn't as big as your room",
+       "My room isn't as large as yours",
+       "My room isn't as large as your room",
+       "My room is not as big as yours",
+       "My room is not as big as your room",
+       "My room is not as large as yours",
+       "My room is not as large as your room",
+       "My room isn't so big as yours",
+       "My room is not so big as yours"
+      ]
+     },
+     {
+      "id": "l15-05-as-nice",
+      "en": "She's as nice as her sister",
+      "it": "Lei è simpatica quanto sua sorella",
+      "accept": [
+       "She's as nice as her sister",
+       "She's as friendly as her sister",
+       "She's as likable as her sister",
+       "She is as nice as her sister",
+       "She is as friendly as her sister",
+       "She is as likable as her sister",
+       "She's as nice as her sister is",
+       "She is as nice as her sister is",
+       "She's as likeable as her sister",
+       "She's just as nice as her sister"
+      ]
+     },
+     {
+      "id": "l15-05-as-soon-as",
+      "en": "Come as soon as you can",
+      "it": "Vieni appena puoi",
+      "accept": [
+       "Come as soon as you can",
+       "Come as soon as possible",
+       "Come as soon as you're able",
+       "Come over as soon as you can"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l16",
+  "title": "Frasi al telefono",
+  "lessons": [
+   {
+    "id": "l16-01",
+    "title": "Chi parla?",
+    "teoria": {
+     "it": "Al telefono, per dire chi sei, si usa «This is»: \"This is Anna\" è «Sono Anna». Per chiedere chi c'è dall'altra parte si dice \"Who's calling?\". Per cercare qualcuno: \"Can I speak to the manager?\". Se cercano proprio te, basta rispondere \"Speaking\", cioè «Sono io».",
+     "en": "On the phone, say who you are with \"This is\": \"This is Anna\". To ask who is there, say \"Who's calling?\". To ask for a person: \"Can I speak to the manager?\". If they want you, you can just say \"Speaking\"."
+    },
+    "items": [
+     {
+      "id": "l16-01-this-is-anna",
+      "en": "Hello, this is Anna",
+      "it": "(Al telefono) Pronto, sono Anna",
+      "uguale": true,
+      "accept": [
+       "Hello, this is Anna",
+       "Hello, it's Anna",
+       "Hello, it is Anna",
+       "Hello, I'm Anna",
+       "Hello, I am Anna",
+       "Hi, this is Anna",
+       "Hi, it's Anna",
+       "Hi, it is Anna",
+       "Hi, I'm Anna",
+       "Hi, I am Anna",
+       "Hello, Anna speaking",
+       "Hello, Anna here",
+       "Hi, Anna speaking",
+       "Hi, Anna here",
+       "Hello, this is Anna speaking",
+       "Hello, it's Anna speaking",
+       "Hi, this is Anna speaking",
+       "Hi, it's Anna speaking",
+       "Hello, my name is Anna",
+       "Hi, my name is Anna"
+      ]
+     },
+     {
+      "id": "l16-01-who-is-calling",
+      "en": "Who's calling?",
+      "it": "(Al telefono) Chi parla?",
+      "accept": [
+       "Who's calling?",
+       "Who's speaking",
+       "Who's this",
+       "Who is calling",
+       "Who is speaking",
+       "Who is this",
+       "May I ask who's calling",
+       "May I ask who is calling",
+       "Can I ask who's calling",
+       "Can I ask who is calling",
+       "Could I ask who's calling",
+       "Could I ask who is calling",
+       "Who am I speaking to",
+       "Who am I speaking with",
+       "Who is it",
+       "Who's talking",
+       "Who is talking"
+      ]
+     },
+     {
+      "id": "l16-01-speak-to-manager",
+      "en": "Can I speak to the manager?",
+      "it": "Posso parlare con il direttore?",
+      "accept": [
+       "Can I speak to the manager?",
+       "Can I speak to the director",
+       "Can I speak with the manager",
+       "Can I speak with the director",
+       "Can I talk to the manager",
+       "Can I talk to the director",
+       "Can I talk with the manager",
+       "Can I talk with the director",
+       "Could I speak to the manager",
+       "Could I speak to the director",
+       "Could I speak with the manager",
+       "Could I speak with the director",
+       "Could I talk to the manager",
+       "Could I talk to the director",
+       "Could I talk with the manager",
+       "Could I talk with the director",
+       "May I speak to the manager",
+       "May I speak to the director",
+       "May I speak with the manager",
+       "May I speak with the director",
+       "May I talk to the manager",
+       "May I talk to the director",
+       "May I talk with the manager",
+       "May I talk with the director"
+      ]
+     },
+     {
+      "id": "l16-01-speaking",
+      "en": "Speaking",
+      "it": "(Al telefono, cercano proprio te) Sono io",
+      "accept": [
+       "Speaking",
+       "Yes, speaking",
+       "Yes, this is she",
+       "Yes, this is he",
+       "Yes, this is me",
+       "This is she",
+       "This is he",
+       "This is me",
+       "Yes, it's me",
+       "Yes, it is me",
+       "Yes, that's me",
+       "Yes, that is me",
+       "It's me",
+       "It is me",
+       "That's me",
+       "That is me",
+       "Yes, it's I",
+       "It's I"
+      ]
+     },
+     {
+      "id": "l16-01-calling-about",
+      "en": "I'm calling about my appointment",
+      "it": "Chiamo per il mio appuntamento",
+      "accept": [
+       "I'm calling about my appointment",
+       "I'm calling for my appointment",
+       "I'm calling regarding my appointment",
+       "I am calling about my appointment",
+       "I am calling for my appointment",
+       "I am calling regarding my appointment",
+       "I'm calling about the appointment",
+       "I'm calling for the appointment",
+       "I'm calling regarding the appointment",
+       "I am calling about the appointment",
+       "I am calling for the appointment",
+       "I am calling regarding the appointment",
+       "I'm phoning about my appointment",
+       "I am phoning about my appointment"
+      ]
+     },
+     {
+      "id": "l16-01-good-time",
+      "en": "Is this a good time to talk?",
+      "it": "È un buon momento per parlare?",
+      "accept": [
+       "Is this a good time to talk?",
+       "Is this a good time to speak",
+       "Is this a good moment to talk",
+       "Is this a good moment to speak",
+       "Is it a good time to talk",
+       "Is it a good time to speak",
+       "Is it a good moment to talk",
+       "Is it a good moment to speak",
+       "Is now a good time to talk",
+       "Is now a good time to speak",
+       "Is now a good moment to talk",
+       "Is now a good moment to speak",
+       "Is this a good time for talking",
+       "Is this a good time for speaking",
+       "Is this a good moment for talking",
+       "Is this a good moment for speaking"
+      ]
+     },
+     {
+      "id": "l16-01-doctors-office",
+      "en": "This is Dr. Lee's office",
+      "it": "(Rispondendo al telefono) Qui è lo studio del dottor Lee",
+      "accept": [
+       "This is Dr. Lee's office",
+       "This is Doctor Lee's office",
+       "It's Dr. Lee's office",
+       "It's Doctor Lee's office",
+       "It is Dr. Lee's office",
+       "It is Doctor Lee's office",
+       "Hello, this is the office of Dr. Lee",
+       "Hello, this is the office of Doctor Lee",
+       "This is the office of Dr. Lee",
+       "This is the office of Doctor Lee",
+       "Dr. Lee's office",
+       "Doctor Lee's office",
+       "Hello, Dr. Lee's office",
+       "Hello, Doctor Lee's office",
+       "This is Dr. Lee's practice",
+       "This is Doctor Lee's practice"
+      ]
+     },
+     {
+      "id": "l16-01-on-speaker",
+      "en": "You're on speaker",
+      "it": "Sei in vivavoce",
+      "accept": [
+       "You're on speaker",
+       "You're on speakerphone",
+       "You're on the speaker",
+       "You're on the speakerphone",
+       "You are on speaker",
+       "You are on speakerphone",
+       "You are on the speaker",
+       "You are on the speakerphone",
+       "I have you on speaker",
+       "I have you on speakerphone",
+       "I've got you on speaker",
+       "I've got you on speakerphone",
+       "I've put you on speaker",
+       "I've put you on speakerphone",
+       "I put you on speaker",
+       "I put you on speakerphone"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l16-02",
+    "title": "Resti in linea",
+    "teoria": {
+     "it": "Per chiedere di aspettare al telefono si dice \"Hold on, please\" oppure \"Please hold\". \"Let me check\" vuol dire «Mi faccia controllare». Per passare la chiamata: \"I'll put you through\". Quando si torna, si ringrazia con \"Thank you for holding\".",
+     "en": "To ask someone to wait on the phone, say \"Hold on, please\" or \"Please hold\". Say \"Let me check\" before you look for something. To connect the call: \"I'll put you through\". When you come back, say \"Thank you for holding\"."
+    },
+    "items": [
+     {
+      "id": "l16-02-hold-on",
+      "en": "Hold on, please",
+      "it": "(Al telefono) Resti in linea, per favore",
+      "accept": [
+       "Hold on, please",
+       "Hold, please",
+       "Hold the line, please",
+       "Stay on the line, please",
+       "Please hold",
+       "Please hold on",
+       "Please hold the line",
+       "Please stay on the line",
+       "Wait on the line, please",
+       "Please wait on the line",
+       "Please wait",
+       "Please don't hang up"
+      ]
+     },
+     {
+      "id": "l16-02-put-you-through",
+      "en": "I'll put you through",
+      "it": "La metto in comunicazione",
+      "accept": [
+       "I'll put you through",
+       "I'll connect you",
+       "I'll transfer you",
+       "I will put you through",
+       "I will connect you",
+       "I will transfer you",
+       "I'm going to put you through",
+       "I'm going to connect you",
+       "I'm going to transfer you",
+       "I am going to put you through",
+       "I am going to connect you",
+       "I am going to transfer you",
+       "Let me put you through",
+       "Let me connect you",
+       "Let me transfer you",
+       "I'll transfer your call",
+       "I will transfer your call",
+       "I'm putting you through",
+       "I'm connecting you",
+       "I'm transferring you",
+       "I'm transferring your call"
+      ]
+     },
+     {
+      "id": "l16-02-let-me-check",
+      "en": "Let me check",
+      "it": "Mi faccia controllare",
+      "accept": [
+       "Let me check",
+       "Let me see",
+       "Let me have a look",
+       "Let me take a look",
+       "Let me check, please",
+       "Let me see, please",
+       "Let me verify",
+       "Allow me to check",
+       "Let me check that"
+      ]
+     },
+     {
+      "id": "l16-02-line-busy",
+      "en": "The line is busy",
+      "it": "La linea è occupata",
+      "accept": [
+       "The line is busy",
+       "The line is engaged",
+       "The line's busy",
+       "The line's engaged",
+       "It's busy",
+       "It's engaged",
+       "It is busy",
+       "It is engaged",
+       "The phone is busy",
+       "The phone is engaged",
+       "The number is busy",
+       "The number is engaged",
+       "The line is occupied"
+      ]
+     },
+     {
+      "id": "l16-02-another-line",
+      "en": "She's on another line",
+      "it": "(Parlando di una donna) Lei è su un'altra linea",
+      "accept": [
+       "She's on another line",
+       "She's on another call",
+       "She's on another phone",
+       "She's on the other line",
+       "She's on the other call",
+       "She's on the other phone",
+       "She is on another line",
+       "She is on another call",
+       "She is on another phone",
+       "She is on the other line",
+       "She is on the other call",
+       "She is on the other phone"
+      ]
+     },
+     {
+      "id": "l16-02-not-available",
+      "en": "He isn't available right now",
+      "it": "Lui in questo momento non è disponibile",
+      "accept": [
+       "He isn't available right now",
+       "He isn't available now",
+       "He isn't available at the moment",
+       "He's not available right now",
+       "He's not available now",
+       "He's not available at the moment",
+       "He is not available right now",
+       "He is not available now",
+       "He is not available at the moment",
+       "Right now he isn't available",
+       "Right now he's not available",
+       "Right now he is not available",
+       "At the moment he isn't available",
+       "At the moment he's not available",
+       "At the moment he is not available",
+       "Now he isn't available",
+       "Now he's not available",
+       "Now he is not available",
+       "He isn't available at this moment",
+       "He's not available at this moment",
+       "He is not available at this moment",
+       "He's unavailable right now",
+       "He's unavailable at the moment",
+       "He is unavailable right now",
+       "He is unavailable at the moment",
+       "He's currently unavailable",
+       "He is currently unavailable",
+       "He isn't available at present"
+      ]
+     },
+     {
+      "id": "l16-02-thanks-for-holding",
+      "en": "Thank you for holding",
+      "it": "(Quando riprendi la chiamata) Grazie per l'attesa",
+      "accept": [
+       "Thank you for holding",
+       "Thank you for waiting",
+       "Thank you for holding the line",
+       "Thanks for holding",
+       "Thanks for waiting",
+       "Thanks for holding the line",
+       "Thank you for the wait",
+       "Thanks for the wait",
+       "Thank you for your patience",
+       "Thanks for your patience"
+      ]
+     },
+     {
+      "id": "l16-02-right-back",
+      "en": "I'll be right back",
+      "it": "Torno subito",
+      "accept": [
+       "I'll be right back",
+       "I will be right back",
+       "I'll be back right away",
+       "I'll be back in a moment",
+       "I'll be back in a second",
+       "I'll be back in a minute",
+       "I'll be back soon",
+       "I'll be back immediately",
+       "I will be back right away",
+       "I will be back in a moment",
+       "I will be back in a second",
+       "I will be back in a minute",
+       "I will be back soon",
+       "I will be back immediately",
+       "I'm coming right back",
+       "I am coming right back",
+       "I'll be back shortly",
+       "I'll come right back",
+       "I'm coming back right away",
+       "I'll be back in a sec",
+       "Be right back"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l16-03",
+    "title": "Lasciare un messaggio",
+    "teoria": {
+     "it": "Se la persona non c'è, chiedi \"Can I leave a message?\". Chi risponde può offrire \"Can I take a message?\". In inglese «lasciare» il messaggio è \"leave\", «prendere» nota è \"take\". Per farti richiamare: \"Can you ask her to call me back?\".",
+     "en": "If the person is not there, ask \"Can I leave a message?\". The person who answers can say \"Can I take a message?\". You \"leave\" a message, the other person \"takes\" it. To get a call later: \"Can you ask her to call me back?\"."
+    },
+    "items": [
+     {
+      "id": "l16-03-leave-message",
+      "en": "Can I leave a message?",
+      "it": "Posso lasciare un messaggio?",
+      "accept": [
+       "Can I leave a message?",
+       "Could I leave a message",
+       "May I leave a message"
+      ]
+     },
+     {
+      "id": "l16-03-take-message",
+      "en": "Can I take a message?",
+      "it": "(Hai risposto tu al telefono) Posso prendere un messaggio?",
+      "accept": [
+       "Can I take a message?",
+       "Could I take a message",
+       "May I take a message"
+      ]
+     },
+     {
+      "id": "l16-03-after-tone",
+      "en": "Please leave a message after the tone",
+      "it": "(In segreteria) Lasci un messaggio dopo il segnale acustico, per favore",
+      "accept": [
+       "Please leave a message after the tone",
+       "Please leave a message after the beep",
+       "Please leave a message after the signal",
+       "Leave a message after the tone, please",
+       "Leave a message after the beep, please",
+       "Leave a message after the signal, please",
+       "After the tone, please leave a message",
+       "After the beep, please leave a message",
+       "After the signal, please leave a message",
+       "Please leave your message after the tone",
+       "Please leave your message after the beep",
+       "Please leave a message at the tone",
+       "Please leave a message at the beep"
+      ]
+     },
+     {
+      "id": "l16-03-ask-her",
+      "en": "Can you ask her to call me back?",
+      "it": "(Parlando di una donna) Le può dire di richiamarmi?",
+      "accept": [
+       "Can you ask her to call me back?",
+       "Can you ask her to call me again",
+       "Can you ask her to return my call",
+       "Can you tell her to call me back",
+       "Can you tell her to call me again",
+       "Can you tell her to return my call",
+       "Could you ask her to call me back",
+       "Could you ask her to call me again",
+       "Could you ask her to return my call",
+       "Could you tell her to call me back",
+       "Could you tell her to call me again",
+       "Could you tell her to return my call",
+       "Can you ask her to phone me back",
+       "Can you ask her to ring me back",
+       "Can you tell her to phone me back",
+       "Can you tell her to ring me back",
+       "Could you ask her to phone me back",
+       "Could you ask her to ring me back",
+       "Could you tell her to phone me back",
+       "Could you tell her to ring me back",
+       "Can you have her call me back",
+       "Can you have her return my call",
+       "Could you have her call me back",
+       "Could you have her return my call"
+      ]
+     },
+     {
+      "id": "l16-03-tell-him",
+      "en": "I'll tell him you called",
+      "it": "Gli dirò che Lei ha chiamato",
+      "accept": [
+       "I'll tell him you called",
+       "I'll tell him that you called",
+       "I'll tell him that you phoned",
+       "I'll tell him you phoned",
+       "I will tell him that you called",
+       "I will tell him that you phoned",
+       "I will tell him you called",
+       "I will tell him you phoned",
+       "I'm going to tell him that you called",
+       "I'm going to tell him that you phoned",
+       "I'm going to tell him you called",
+       "I'm going to tell him you phoned",
+       "I am going to tell him that you called",
+       "I am going to tell him that you phoned",
+       "I am going to tell him you called",
+       "I am going to tell him you phoned",
+       "I'll let him know that you called",
+       "I'll let him know that you phoned",
+       "I'll let him know you called",
+       "I'll let him know you phoned",
+       "I will let him know that you called",
+       "I will let him know that you phoned",
+       "I will let him know you called",
+       "I will let him know you phoned",
+       "I'll tell him you've called",
+       "I'll tell him that you have called",
+       "I'll tell him you have called"
+      ]
+     },
+     {
+      "id": "l16-03-spell-name",
+      "en": "Could you spell your last name?",
+      "it": "(Al telefono) Può dirmi il cognome lettera per lettera?",
+      "accept": [
+       "Could you spell your last name?",
+       "Can you spell your last name",
+       "Can you spell your last name, please",
+       "Can you spell your surname",
+       "Can you spell your surname, please",
+       "Can you spell your family name",
+       "Can you spell your family name, please",
+       "Could you spell your last name, please",
+       "Could you spell your surname",
+       "Could you spell your surname, please",
+       "Could you spell your family name",
+       "Could you spell your family name, please",
+       "Can you spell your last name for me",
+       "Can you spell your surname for me",
+       "Could you spell your last name for me",
+       "Could you spell your surname for me",
+       "Can you tell me your last name letter by letter",
+       "Can you tell me your surname letter by letter",
+       "Can you tell me your family name letter by letter",
+       "Could you tell me your last name letter by letter",
+       "Could you tell me your surname letter by letter",
+       "Could you tell me your family name letter by letter",
+       "Can you spell out your last name",
+       "Could you spell out your last name"
+      ]
+     },
+     {
+      "id": "l16-03-try-again",
+      "en": "I'll try again later",
+      "it": "Riprovo più tardi",
+      "accept": [
+       "I'll try again later",
+       "I will try again later",
+       "I'm going to try again later",
+       "I'll try later",
+       "I will try later",
+       "I'll call again later",
+       "I'll call back later",
+       "I'll phone again later",
+       "I'll phone back later",
+       "I will call again later",
+       "I will call back later",
+       "I will phone again later",
+       "I will phone back later",
+       "I'll try to call again later",
+       "I'll try to call back later",
+       "I will try to call again later",
+       "I will try to call back later",
+       "I'll try back later"
+      ]
+     },
+     {
+      "id": "l16-03-when-back",
+      "en": "When will he be back?",
+      "it": "Quando torna lui?",
+      "accept": [
+       "When will he be back?",
+       "When will he come back",
+       "When will he return",
+       "When is he coming back",
+       "When is he back",
+       "When is he returning",
+       "When's he coming back",
+       "When's he back",
+       "When's he returning",
+       "When does he come back",
+       "When does he get back",
+       "When does he return",
+       "When is he going to be back",
+       "When is he going to come back",
+       "When will he be coming back",
+       "When's he going to be back",
+       "When's he going to come back"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l16-04",
+    "title": "Numero sbagliato e linea disturbata",
+    "teoria": {
+     "it": "Se ti chiamano per errore, puoi dire \"I think you have the wrong number\". Se la linea funziona male: \"It's a bad line\" oppure \"You're breaking up\", cioè la voce va a scatti. Se la chiamata si interrompe, dopo puoi spiegare con \"The call dropped\".",
+     "en": "If someone calls the wrong person, say \"I think you have the wrong number\". If the line is bad: \"It's a bad line\" or \"You're breaking up\", when the voice stops and starts. If the call stops, you can explain later: \"The call dropped\"."
+    },
+    "items": [
+     {
+      "id": "l16-04-you-wrong-number",
+      "en": "I think you have the wrong number",
+      "it": "Credo che Lei abbia sbagliato numero",
+      "accept": [
+       "I think you have the wrong number",
+       "I think that you have the wrong number",
+       "I think that you've got the wrong number",
+       "I think that you got the wrong number",
+       "I think that you've dialed the wrong number",
+       "I think that you dialed the wrong number",
+       "I think that you called the wrong number",
+       "I think you've got the wrong number",
+       "I think you got the wrong number",
+       "I think you've dialed the wrong number",
+       "I think you dialed the wrong number",
+       "I think you called the wrong number",
+       "I believe that you have the wrong number",
+       "I believe that you've got the wrong number",
+       "I believe that you got the wrong number",
+       "I believe that you've dialed the wrong number",
+       "I believe that you dialed the wrong number",
+       "I believe that you called the wrong number",
+       "I believe you have the wrong number",
+       "I believe you've got the wrong number",
+       "I believe you got the wrong number",
+       "I believe you've dialed the wrong number",
+       "I believe you dialed the wrong number",
+       "I believe you called the wrong number",
+       "I think you have dialed the wrong number",
+       "I think you have called the wrong number",
+       "I think you've reached the wrong number",
+       "I think you reached the wrong number"
+      ]
+     },
+     {
+      "id": "l16-04-sorry-wrong-number",
+      "en": "Sorry, I have the wrong number",
+      "it": "Mi scusi, ho sbagliato numero",
+      "accept": [
+       "Sorry, I have the wrong number",
+       "Sorry, I've got the wrong number",
+       "Sorry, I got the wrong number",
+       "Sorry, I dialed the wrong number",
+       "Sorry, I called the wrong number",
+       "I'm sorry, I have the wrong number",
+       "I'm sorry, I've got the wrong number",
+       "I'm sorry, I got the wrong number",
+       "I'm sorry, I dialed the wrong number",
+       "I'm sorry, I called the wrong number",
+       "Excuse me, I have the wrong number",
+       "Excuse me, I've got the wrong number",
+       "Excuse me, I got the wrong number",
+       "Excuse me, I dialed the wrong number",
+       "Excuse me, I called the wrong number",
+       "Sorry, wrong number",
+       "I'm sorry, wrong number",
+       "Excuse me, wrong number",
+       "Sorry, I've dialed the wrong number",
+       "Excuse me, I've dialed the wrong number",
+       "Sorry, I have dialed the wrong number",
+       "Sorry, I reached the wrong number"
+      ]
+     },
+     {
+      "id": "l16-04-no-one-by-name",
+      "en": "There's no one here by that name",
+      "it": "Qui non c'è nessuno con quel nome",
+      "accept": [
+       "There's no one here by that name",
+       "There's no one here with that name",
+       "There's nobody here by that name",
+       "There's nobody here with that name",
+       "There is no one here by that name",
+       "There is no one here with that name",
+       "There is nobody here by that name",
+       "There is nobody here with that name",
+       "There's no one by that name here",
+       "There's no one with that name here",
+       "There's nobody by that name here",
+       "There's nobody with that name here",
+       "There is no one by that name here",
+       "There is no one with that name here",
+       "There is nobody by that name here",
+       "There is nobody with that name here",
+       "There isn't anyone here by that name",
+       "There isn't anyone here with that name",
+       "There isn't anybody here by that name",
+       "There isn't anybody here with that name",
+       "There is not anyone here by that name",
+       "There is not anyone here with that name",
+       "There is not anybody here by that name",
+       "There is not anybody here with that name",
+       "No one here has that name",
+       "Nobody here has that name",
+       "Nobody here goes by that name",
+       "No one here goes by that name"
+      ]
+     },
+     {
+      "id": "l16-04-bad-line",
+      "en": "It's a bad line",
+      "it": "La linea è disturbata",
+      "accept": [
+       "It's a bad line",
+       "It's a bad connection",
+       "It is a bad line",
+       "It is a bad connection",
+       "This is a bad line",
+       "This is a bad connection",
+       "The line is bad",
+       "The connection is bad",
+       "We have a bad line",
+       "We have a bad connection",
+       "The line is noisy",
+       "There's a bad connection",
+       "The connection is poor",
+       "It's a poor connection"
+      ]
+     },
+     {
+      "id": "l16-04-breaking-up",
+      "en": "You're breaking up",
+      "it": "(Al telefono) La Sua voce va a scatti",
+      "accept": [
+       "You're breaking up",
+       "You're cutting out",
+       "You are breaking up",
+       "You are cutting out",
+       "Your voice is breaking up",
+       "Your voice is cutting out",
+       "Your voice is choppy",
+       "You're choppy",
+       "You are choppy"
+      ]
+     },
+     {
+      "id": "l16-04-call-dropped",
+      "en": "The call dropped",
+      "it": "È caduta la linea",
+      "accept": [
+       "The call dropped",
+       "The call was dropped",
+       "The call got cut off",
+       "The call was cut off",
+       "The call cut out",
+       "The line dropped",
+       "The line was dropped",
+       "The line got cut off",
+       "The line was cut off",
+       "The line cut out",
+       "We got cut off",
+       "We were cut off",
+       "The line went dead",
+       "The line has dropped",
+       "The call has dropped",
+       "We got disconnected",
+       "The call got disconnected",
+       "The call was disconnected",
+       "We were disconnected"
+      ]
+     },
+     {
+      "id": "l16-04-barely-hear",
+      "en": "I can barely hear you",
+      "it": "(Al telefono, dando del Lei) La sento a malapena",
+      "accept": [
+       "I can barely hear you",
+       "I can hardly hear you",
+       "I can only just hear you",
+       "I can just barely hear you",
+       "I barely hear you",
+       "I hardly hear you"
+      ]
+     },
+     {
+      "id": "l16-04-hang-up",
+      "en": "I'll hang up and call again",
+      "it": "Riattacco e richiamo",
+      "accept": [
+       "I'll hang up and call again",
+       "I'll hang up and call back",
+       "I'll hang up and phone again",
+       "I'll hang up and phone back",
+       "I will hang up and call again",
+       "I will hang up and call back",
+       "I will hang up and phone again",
+       "I will hang up and phone back",
+       "I'm going to hang up and call again",
+       "I'm going to hang up and call back",
+       "I'm going to hang up and phone again",
+       "I'm going to hang up and phone back",
+       "I am going to hang up and call again",
+       "I am going to hang up and call back",
+       "I am going to hang up and phone again",
+       "I am going to hang up and phone back",
+       "I'll hang up and call you back",
+       "I'll hang up and call you again",
+       "I will hang up and call you back",
+       "I will hang up and call you again",
+       "I'm hanging up and calling back",
+       "Let me hang up and call again",
+       "Let me hang up and call back",
+       "Let me hang up and call you back"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l17",
+  "title": "Raccontare la giornata",
+  "lessons": [
+   {
+    "id": "l17-01",
+    "title": "Prima, poi, alla fine",
+    "teoria": {
+     "it": "Per raccontare le cose in ordine si usano poche parole: \"first\" (per prima cosa), \"then\" (poi), \"after that\" (dopo di che), \"finally\" (alla fine). Si mettono di solito all'inizio della frase: \"First I have a coffee. Then I take a shower\". Così chi ascolta ti segue facilmente.",
+     "en": "To tell things in order, use these words: \"first\", \"then\", \"after that\", \"finally\". They usually go at the start: \"First I have a coffee. Then I take a shower\". It is easy to follow you."
+    },
+    "items": [
+     {
+      "id": "l17-01-first-coffee",
+      "en": "First, I have a coffee",
+      "it": "Per prima cosa bevo un caffè",
+      "accept": [
+       "First, I have a coffee",
+       "First, I have coffee",
+       "First, I drink a coffee",
+       "First, I drink coffee",
+       "First of all, I have a coffee",
+       "First of all, I have coffee",
+       "First of all, I drink a coffee",
+       "First of all, I drink coffee",
+       "Firstly, I have a coffee",
+       "Firstly, I have coffee",
+       "Firstly, I drink a coffee",
+       "Firstly, I drink coffee",
+       "I have a coffee first",
+       "I have coffee first",
+       "I drink a coffee first",
+       "I drink coffee first",
+       "The first thing I do is have a coffee",
+       "The first thing I do is have coffee",
+       "The first thing I do is drink a coffee",
+       "The first thing I do is drink coffee",
+       "First, I have some coffee",
+       "First, I have a cup of coffee",
+       "First, I drink a cup of coffee",
+       "First thing, I have a coffee",
+       "First thing, I have coffee"
+      ]
+     },
+     {
+      "id": "l17-01-then-shower",
+      "en": "Then I take a shower",
+      "it": "Poi faccio la doccia",
+      "accept": [
+       "Then I take a shower",
+       "Then, I have a shower",
+       "Then, I shower",
+       "After that, I take a shower",
+       "After that, I have a shower",
+       "After that, I shower",
+       "Next, I take a shower",
+       "Next, I have a shower",
+       "Next, I shower",
+       "Afterwards, I take a shower",
+       "Afterwards, I have a shower",
+       "Afterwards, I shower"
+      ]
+     },
+     {
+      "id": "l17-01-after-that-dressed",
+      "en": "After that, I get dressed",
+      "it": "Dopo di che mi vesto",
+      "accept": [
+       "After that, I get dressed",
+       "After that, I put my clothes on",
+       "After that, I put on my clothes",
+       "After that, I dress",
+       "Then, I get dressed",
+       "Then, I put my clothes on",
+       "Then, I put on my clothes",
+       "Then, I dress",
+       "Next, I get dressed",
+       "Next, I put my clothes on",
+       "Next, I put on my clothes",
+       "Next, I dress",
+       "Afterwards, I get dressed",
+       "Afterwards, I put my clothes on",
+       "Afterwards, I put on my clothes",
+       "Afterwards, I dress"
+      ]
+     },
+     {
+      "id": "l17-01-finally-bed",
+      "en": "Finally, I go to bed",
+      "it": "Alla fine vado a letto",
+      "accept": [
+       "Finally, I go to bed",
+       "In the end, I go to bed",
+       "Lastly, I go to bed",
+       "Last of all, I go to bed",
+       "I go to bed in the end"
+      ]
+     },
+     {
+      "id": "l17-01-leave-house",
+      "en": "Then I leave the house",
+      "it": "Poi esco di casa",
+      "accept": [
+       "Then I leave the house",
+       "Then, I leave home",
+       "Then, I go out",
+       "Then, I go out of the house",
+       "Then, I leave my house",
+       "After that, I leave the house",
+       "After that, I leave home",
+       "After that, I go out",
+       "After that, I go out of the house",
+       "After that, I leave my house",
+       "Next, I leave the house",
+       "Next, I leave home",
+       "Next, I go out",
+       "Next, I go out of the house",
+       "Next, I leave my house",
+       "Afterwards, I leave the house",
+       "Afterwards, I leave home",
+       "Afterwards, I go out",
+       "Afterwards, I go out of the house",
+       "Afterwards, I leave my house",
+       "Then I head out"
+      ]
+     },
+     {
+      "id": "l17-01-before-work-dog",
+      "en": "Before work, I walk the dog",
+      "it": "Prima del lavoro porto a spasso il cane",
+      "accept": [
+       "Before work, I walk the dog",
+       "Before work, I take the dog for a walk",
+       "Before work, I take the dog out",
+       "Before going to work, I walk the dog",
+       "Before going to work, I take the dog for a walk",
+       "Before going to work, I take the dog out",
+       "Before I go to work, I walk the dog",
+       "Before I go to work, I take the dog for a walk",
+       "Before I go to work, I take the dog out",
+       "I walk the dog before work",
+       "I walk the dog before going to work",
+       "I walk the dog before I go to work",
+       "I take the dog for a walk before work",
+       "I take the dog for a walk before going to work",
+       "I take the dog for a walk before I go to work",
+       "I take the dog out before work",
+       "I take the dog out before going to work",
+       "I take the dog out before I go to work",
+       "I walk my dog before work",
+       "Before work I walk my dog",
+       "I take my dog for a walk before work",
+       "Before work, I take my dog for a walk",
+       "Before work, I take my dog out",
+       "I take my dog out before work"
+      ]
+     },
+     {
+      "id": "l17-01-evening-read",
+      "en": "In the evening, I usually read",
+      "it": "La sera di solito leggo",
+      "accept": [
+       "In the evening, I usually read",
+       "In the evenings, I usually read",
+       "At night, I usually read",
+       "I usually read in the evening",
+       "I usually read in the evenings",
+       "I usually read at night",
+       "Usually, in the evening I read",
+       "Usually, in the evenings I read",
+       "I usually read a book in the evening",
+       "Usually I read in the evening",
+       "Usually I read at night",
+       "In the evening, I normally read",
+       "I normally read in the evening"
+      ]
+     },
+     {
+      "id": "l17-01-what-next",
+      "en": "What do you do next?",
+      "it": "(Ascolti il racconto) E poi che cosa fai?",
+      "accept": [
+       "What do you do next?",
+       "And what do you do next",
+       "And what do you do then",
+       "And what do you do after that",
+       "And what do you do afterwards",
+       "What do you do then",
+       "What do you do after that",
+       "What do you do afterwards",
+       "And then, what do you do",
+       "Then, what do you do",
+       "And after that, what do you do",
+       "After that, what do you do",
+       "And what do you do after",
+       "What do you do after"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l17-02",
+    "title": "Prima di e dopo",
+    "teoria": {
+     "it": "Per dire «prima di» si usa \"before\", per «dopo» si usa \"after\". Se chi fa le due cose è la stessa persona, il verbo dopo queste parole può prendere \"-ing\": \"before eating\" è «prima di mangiare», \"after eating\" è «dopo aver mangiato». Va bene anche ripetere la persona: \"before I eat\".",
+     "en": "Use \"before\" and \"after\" to put two actions in order. When the same person does both, you can add \"-ing\" to the verb: \"before eating\", \"after eating\". You can also say the person again: \"before I eat\"."
+    },
+    "items": [
+     {
+      "id": "l17-02-before-eating",
+      "en": "I wash my hands before eating",
+      "it": "Mi lavo le mani prima di mangiare",
+      "accept": [
+       "I wash my hands before eating",
+       "I wash my hands before I eat",
+       "Before eating, I wash my hands",
+       "Before I eat, I wash my hands"
+      ]
+     },
+     {
+      "id": "l17-02-after-eating",
+      "en": "After eating, I wash the dishes",
+      "it": "Dopo aver mangiato lavo i piatti",
+      "accept": [
+       "After eating, I wash the dishes",
+       "After eating, I do the dishes",
+       "After I eat, I wash the dishes",
+       "After I eat, I do the dishes",
+       "After having eaten, I wash the dishes",
+       "After having eaten, I do the dishes",
+       "I wash the dishes after eating",
+       "I wash the dishes after I eat",
+       "I wash the dishes after having eaten",
+       "I do the dishes after eating",
+       "I do the dishes after I eat",
+       "I do the dishes after having eaten",
+       "After I've eaten, I wash the dishes",
+       "After I've eaten, I do the dishes",
+       "After eating, I wash up",
+       "After I eat, I wash up"
+      ]
+     },
+     {
+      "id": "l17-02-before-sleeping",
+      "en": "I read before going to sleep",
+      "it": "Leggo prima di dormire",
+      "accept": [
+       "I read before going to sleep",
+       "I read before sleeping",
+       "I read before I go to sleep",
+       "I read before I sleep",
+       "I read before bed",
+       "I read before going to bed",
+       "I read before I go to bed",
+       "I read before falling asleep",
+       "I read before I fall asleep",
+       "Before going to sleep, I read",
+       "Before sleeping, I read",
+       "Before I go to sleep, I read",
+       "Before going to bed, I read",
+       "Before I go to bed, I read"
+      ]
+     },
+     {
+      "id": "l17-02-after-working",
+      "en": "After working, I need to rest",
+      "it": "Dopo aver lavorato ho bisogno di riposare",
+      "accept": [
+       "After working, I need to rest",
+       "After working, I need a rest",
+       "After working, I need some rest",
+       "After work, I need to rest",
+       "After work, I need a rest",
+       "After work, I need some rest",
+       "After I work, I need to rest",
+       "After I work, I need a rest",
+       "After I work, I need some rest",
+       "After having worked, I need to rest",
+       "After having worked, I need a rest",
+       "After having worked, I need some rest",
+       "I need to rest after working",
+       "I need to rest after work",
+       "I need to rest after I work",
+       "I need to rest after having worked",
+       "I need a rest after working",
+       "I need a rest after work",
+       "I need a rest after I work",
+       "I need a rest after having worked",
+       "I need some rest after working",
+       "I need some rest after work",
+       "I need some rest after I work",
+       "I need some rest after having worked",
+       "After I've worked, I need to rest",
+       "After work, I need to get some rest",
+       "After working, I need to get some rest"
+      ]
+     },
+     {
+      "id": "l17-02-before-leaving",
+      "en": "I turn off the light before leaving",
+      "it": "Spengo la luce prima di uscire",
+      "accept": [
+       "I turn off the light before leaving",
+       "I turn off the light before going out",
+       "I turn off the light before I leave",
+       "I turn off the light before I go out",
+       "I switch off the light before leaving",
+       "I switch off the light before going out",
+       "I switch off the light before I leave",
+       "I switch off the light before I go out",
+       "I turn off the lights before leaving",
+       "I turn off the lights before going out",
+       "I switch off the lights before leaving",
+       "I switch off the lights before going out",
+       "Before leaving, I turn off the light",
+       "Before going out, I turn off the light",
+       "Before I leave, I turn off the light",
+       "Before I go out, I turn off the light",
+       "Before leaving, I switch off the light",
+       "Before going out, I switch off the light",
+       "I turn the light off before leaving",
+       "I turn the light off before going out",
+       "I turn off the light before leaving the house",
+       "I turn off the light before leaving home",
+       "I turn off the lights before leaving the house",
+       "I turn off the lights before leaving home",
+       "I switch off the light before leaving the house",
+       "I switch off the light before leaving home",
+       "I switch off the lights before leaving the house",
+       "I switch off the lights before leaving home",
+       "I turn the lights off before leaving",
+       "I turn the lights off before going out",
+       "I turn the light off before I leave",
+       "I turn the lights off before I leave",
+       "Before leaving, I turn off the lights",
+       "Before I leave, I turn off the lights",
+       "Before going out, I turn off the lights",
+       "I switch off the lights before I leave",
+       "I turn off the lights before I leave",
+       "I turn off the lights before I go out"
+      ]
+     },
+     {
+      "id": "l17-02-before-cooking",
+      "en": "Before cooking, I wash the vegetables",
+      "it": "Prima di cucinare lavo le verdure",
+      "accept": [
+       "Before cooking, I wash the vegetables",
+       "Before cooking, I wash vegetables",
+       "Before I cook, I wash the vegetables",
+       "Before I cook, I wash vegetables",
+       "I wash the vegetables before cooking",
+       "I wash the vegetables before I cook",
+       "I wash vegetables before cooking",
+       "I wash vegetables before I cook"
+      ]
+     },
+     {
+      "id": "l17-02-after-breakfast-bus",
+      "en": "After having breakfast, she takes the bus",
+      "it": "Dopo aver fatto colazione, lei prende l'autobus",
+      "accept": [
+       "After having breakfast, she takes the bus",
+       "After having breakfast, she catches the bus",
+       "After breakfast, she takes the bus",
+       "After breakfast, she catches the bus",
+       "After eating breakfast, she takes the bus",
+       "After eating breakfast, she catches the bus",
+       "After she has breakfast, she takes the bus",
+       "After she has breakfast, she catches the bus",
+       "After she eats breakfast, she takes the bus",
+       "After she eats breakfast, she catches the bus",
+       "She takes the bus after having breakfast",
+       "She takes the bus after breakfast",
+       "She takes the bus after eating breakfast",
+       "She takes the bus after she has breakfast",
+       "She catches the bus after having breakfast",
+       "She catches the bus after breakfast",
+       "She catches the bus after eating breakfast",
+       "She catches the bus after she has breakfast",
+       "After she has had breakfast, she takes the bus",
+       "After having breakfast, she gets the bus",
+       "After breakfast, she gets the bus"
+      ]
+     },
+     {
+      "id": "l17-02-before-calling",
+      "en": "Before calling, I check the time",
+      "it": "Prima di telefonare controllo l'ora",
+      "accept": [
+       "Before calling, I check the time",
+       "Before calling, I look at the time",
+       "Before phoning, I check the time",
+       "Before phoning, I look at the time",
+       "Before I call, I check the time",
+       "Before I call, I look at the time",
+       "Before making a call, I check the time",
+       "Before making a call, I look at the time",
+       "I check the time before calling",
+       "I check the time before phoning",
+       "I check the time before I call",
+       "I check the time before making a call",
+       "I look at the time before calling",
+       "I look at the time before phoning",
+       "I look at the time before I call",
+       "I look at the time before making a call",
+       "Before making a phone call, I check the time",
+       "Before calling, I check what time it is",
+       "Before I call, I check what time it is",
+       "I check the time before making a phone call"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l17-03",
+    "title": "La mia giornata di ieri",
+    "teoria": {
+     "it": "Per raccontare ieri, i verbi vanno al passato: \"got up\", \"took\", \"went\", \"called\". Le parole per l'ordine restano uguali: \"first\", \"then\", \"after lunch\", \"finally\". Per esempio: \"First I took the children to school. Then I went grocery shopping\".",
+     "en": "To talk about yesterday, use past verbs: \"got up\", \"took\", \"went\", \"called\". The order words are the same: \"first\", \"then\", \"after lunch\", \"finally\". For example: \"First I took the children to school. Then I went grocery shopping\"."
+    },
+    "items": [
+     {
+      "id": "l17-03-got-up-early",
+      "en": "Yesterday I got up early",
+      "it_m": "Ieri mi sono alzato presto",
+      "it": "Ieri mi sono alzata presto",
+      "accept": [
+       "Yesterday I got up early",
+       "I got up early yesterday"
+      ]
+     },
+     {
+      "id": "l17-03-took-children",
+      "en": "First, I took the children to school",
+      "it": "Per prima cosa ho portato i bambini a scuola",
+      "accept": [
+       "First, I took the children to school",
+       "First, I took the kids to school",
+       "First of all, I took the children to school",
+       "First of all, I took the kids to school",
+       "Firstly, I took the children to school",
+       "Firstly, I took the kids to school",
+       "First, I took my children to school",
+       "First, I took my kids to school",
+       "First of all, I took my children to school",
+       "First of all, I took my kids to school",
+       "Firstly, I took my children to school",
+       "Firstly, I took my kids to school",
+       "I took the children to school first",
+       "I took the kids to school first",
+       "The first thing I did was take the children to school",
+       "The first thing I did was take the kids to school",
+       "The first thing I did was take my children to school",
+       "The first thing I did was take my kids to school",
+       "The first thing I did was to take the children to school",
+       "The first thing I did was to take the kids to school",
+       "The first thing I did was to take my children to school",
+       "The first thing I did was to take my kids to school",
+       "First, I drove the children to school",
+       "First, I drove the kids to school",
+       "First, I drove my kids to school"
+      ]
+     },
+     {
+      "id": "l17-03-went-shopping",
+      "en": "Then I went grocery shopping",
+      "it_m": "Poi sono andato a fare la spesa",
+      "it": "Poi sono andata a fare la spesa",
+      "accept": [
+       "Then I went grocery shopping",
+       "Then, I went shopping",
+       "Then, I did the grocery shopping",
+       "Then, I did the shopping",
+       "Then, I went food shopping",
+       "After that, I went grocery shopping",
+       "After that, I went shopping",
+       "After that, I did the grocery shopping",
+       "After that, I did the shopping",
+       "After that, I went food shopping",
+       "Next, I went grocery shopping",
+       "Next, I went shopping",
+       "Next, I did the grocery shopping",
+       "Next, I did the shopping",
+       "Next, I went food shopping",
+       "Afterwards, I went grocery shopping",
+       "Afterwards, I went shopping",
+       "Afterwards, I did the grocery shopping",
+       "Afterwards, I did the shopping",
+       "Afterwards, I went food shopping",
+       "Then I went to buy groceries",
+       "Then I went to do the shopping",
+       "Then I went to do the grocery shopping",
+       "Then I went to the grocery store",
+       "Then I went to the supermarket"
+      ]
+     },
+     {
+      "id": "l17-03-after-lunch-sister",
+      "en": "After lunch, I called my sister",
+      "it": "Dopo pranzo ho chiamato mia sorella",
+      "accept": [
+       "After lunch, I called my sister",
+       "After lunch, I phoned my sister",
+       "After having lunch, I called my sister",
+       "After having lunch, I phoned my sister",
+       "After eating lunch, I called my sister",
+       "After eating lunch, I phoned my sister",
+       "I called my sister after lunch",
+       "I called my sister after having lunch",
+       "I called my sister after eating lunch",
+       "I phoned my sister after lunch",
+       "I phoned my sister after having lunch",
+       "I phoned my sister after eating lunch",
+       "After lunch, I gave my sister a call",
+       "I gave my sister a call after lunch"
+      ]
+     },
+     {
+      "id": "l17-03-afternoon-garden",
+      "en": "In the afternoon, I worked in the garden",
+      "it": "Nel pomeriggio ho lavorato in giardino",
+      "accept": [
+       "In the afternoon, I worked in the garden",
+       "In the afternoon, I worked in the yard",
+       "I worked in the garden in the afternoon",
+       "I worked in the yard in the afternoon",
+       "In the afternoon, I did some gardening",
+       "I did some gardening in the afternoon"
+      ]
+     },
+     {
+      "id": "l17-03-later-movie",
+      "en": "Later I watched a movie",
+      "it": "Più tardi ho guardato un film",
+      "accept": [
+       "Later I watched a movie",
+       "Later, I watched a film",
+       "Later, I saw a movie",
+       "Later, I saw a film",
+       "Later on, I watched a movie",
+       "Later on, I watched a film",
+       "Later on, I saw a movie",
+       "Later on, I saw a film",
+       "I watched a movie later",
+       "I watched a movie later on",
+       "I watched a film later",
+       "I watched a film later on",
+       "I saw a movie later",
+       "I saw a movie later on",
+       "I saw a film later",
+       "I saw a film later on"
+      ]
+     },
+     {
+      "id": "l17-03-finally-eleven",
+      "en": "Finally, I went to bed at eleven",
+      "it_m": "Alla fine sono andato a letto alle undici",
+      "it": "Alla fine sono andata a letto alle undici",
+      "accept": [
+       "Finally, I went to bed at eleven",
+       "Finally, I went to bed at 11",
+       "In the end, I went to bed at eleven",
+       "In the end, I went to bed at 11",
+       "Lastly, I went to bed at eleven",
+       "Lastly, I went to bed at 11",
+       "Finally, I went to bed at eleven o'clock",
+       "Finally, I went to bed at 11 o'clock",
+       "In the end, I went to bed at eleven o'clock",
+       "In the end, I went to bed at 11 o'clock",
+       "Lastly, I went to bed at eleven o'clock",
+       "Lastly, I went to bed at 11 o'clock",
+       "I finally went to bed at eleven",
+       "I finally went to bed at 11",
+       "I went to bed at eleven in the end",
+       "I went to bed at 11 in the end"
+      ]
+     },
+     {
+      "id": "l17-03-busy-day",
+      "en": "It was a busy day",
+      "it": "È stata una giornata piena",
+      "accept": [
+       "It was a busy day",
+       "It was a full day",
+       "It's been a busy day",
+       "It's been a full day",
+       "It has been a busy day",
+       "It has been a full day",
+       "It was a very busy day",
+       "It's been a very busy day",
+       "It was a hectic day",
+       "It's been a hectic day"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l17-04",
+    "title": "Di solito, ieri, adesso e domani",
+    "teoria": {
+     "it": "In una stessa chiacchierata il tempo cambia. Per le abitudini: \"I usually take the bus\". Per ieri: \"I walked\". Per quello che succede adesso: \"I'm resting\". Per un programma: \"I'm going to relax\". Le parole «usually», «yesterday», «now» e «tonight» aiutano a capire di quando si parla.",
+     "en": "In one talk, the time can change. For habits: \"I usually take the bus\". For yesterday: \"I walked\". For now: \"I'm resting\". For a plan: \"I'm going to relax\". The words \"usually\", \"yesterday\", \"now\" and \"tonight\" show the time."
+    },
+    "items": [
+     {
+      "id": "l17-04-how-was-day",
+      "en": "How was your day?",
+      "it": "Com'è andata la tua giornata?",
+      "accept": [
+       "How was your day?",
+       "How did your day go",
+       "How has your day been"
+      ]
+     },
+     {
+      "id": "l17-04-this-morning",
+      "en": "What did you do this morning?",
+      "it": "Che cosa hai fatto stamattina?",
+      "accept": [
+       "What did you do this morning?",
+       "This morning, what did you do",
+       "What have you done this morning"
+      ]
+     },
+     {
+      "id": "l17-04-bus-but-walked",
+      "en": "I usually take the bus, but yesterday I walked",
+      "it_m": "Di solito prendo l'autobus, ma ieri sono andato a piedi",
+      "it": "Di solito prendo l'autobus, ma ieri sono andata a piedi",
+      "accept": [
+       "I usually take the bus, but yesterday I walked",
+       "I usually take the bus, but yesterday I went on foot",
+       "I usually catch the bus, but yesterday I walked",
+       "I usually catch the bus, but yesterday I went on foot",
+       "Usually I take the bus, but yesterday I walked",
+       "Usually I take the bus, but yesterday I went on foot",
+       "Usually I catch the bus, but yesterday I walked",
+       "Usually I catch the bus, but yesterday I went on foot",
+       "I usually take the bus, but I walked yesterday",
+       "I usually take the bus, but I went on foot yesterday",
+       "I usually catch the bus, but I walked yesterday",
+       "I usually catch the bus, but I went on foot yesterday",
+       "Usually I take the bus, but I walked yesterday",
+       "Usually I take the bus, but I went on foot yesterday",
+       "Usually I catch the bus, but I walked yesterday",
+       "Usually I catch the bus, but I went on foot yesterday",
+       "I usually go by bus, but yesterday I walked",
+       "I usually go by bus, but yesterday I went on foot",
+       "Usually I go by bus, but yesterday I walked",
+       "Usually I go by bus, but yesterday I went on foot",
+       "I normally take the bus, but yesterday I walked",
+       "I normally take the bus, but yesterday I went on foot",
+       "Normally I take the bus, but yesterday I walked",
+       "Normally I take the bus, but yesterday I went on foot",
+       "I usually take the bus, but yesterday I walked there"
+      ]
+     },
+     {
+      "id": "l17-04-tonight-relax",
+      "en": "Tonight I'm going to relax",
+      "it": "Stasera ho intenzione di rilassarmi",
+      "accept": [
+       "Tonight I'm going to relax",
+       "Tonight I am going to relax",
+       "I'm going to relax tonight",
+       "I'm going to relax this evening",
+       "I am going to relax tonight",
+       "I am going to relax this evening",
+       "This evening I'm going to relax",
+       "This evening I am going to relax",
+       "Tonight I plan to relax",
+       "Tonight I intend to relax",
+       "I plan to relax tonight",
+       "I plan to relax this evening",
+       "I intend to relax tonight",
+       "I intend to relax this evening",
+       "I'm planning to relax tonight",
+       "I'm planning to relax this evening",
+       "Tonight I'm planning to relax",
+       "I'm planning on relaxing tonight"
+      ]
+     },
+     {
+      "id": "l17-04-tomorrow-early",
+      "en": "Tomorrow I have to get up early",
+      "it": "Domani devo alzarmi presto",
+      "accept": [
+       "Tomorrow I have to get up early",
+       "Tomorrow I must get up early",
+       "Tomorrow I need to get up early",
+       "I have to get up early tomorrow",
+       "I must get up early tomorrow",
+       "I need to get up early tomorrow",
+       "Tomorrow I've got to get up early",
+       "Tomorrow I have got to get up early",
+       "I've got to get up early tomorrow",
+       "I have got to get up early tomorrow"
+      ]
+     },
+     {
+      "id": "l17-04-resting-now",
+      "en": "Right now I'm resting",
+      "it": "In questo momento mi sto riposando",
+      "accept": [
+       "Right now I'm resting",
+       "Right now I'm having a rest",
+       "At the moment I'm resting",
+       "At the moment I'm having a rest",
+       "Now I'm resting",
+       "Now I'm having a rest",
+       "Right now I am resting",
+       "I'm resting right now",
+       "I'm resting now",
+       "I'm having a rest right now",
+       "I'm having a rest now",
+       "I'm taking a rest right now",
+       "I'm taking a rest now",
+       "I am resting right now",
+       "I am resting now",
+       "I am having a rest right now",
+       "I am having a rest now",
+       "I am taking a rest right now",
+       "I am taking a rest now",
+       "I'm resting at the moment",
+       "I'm having a rest at the moment",
+       "I'm taking a rest at the moment",
+       "I am resting at the moment",
+       "At this moment I'm resting",
+       "I'm resting at this moment"
+      ]
+     },
+     {
+      "id": "l17-04-tell-me-day",
+      "en": "Tell me about your day",
+      "it": "Raccontami la tua giornata",
+      "accept": [
+       "Tell me about your day",
+       "Tell me about your day, please",
+       "Tell me how your day was",
+       "Tell me how your day went",
+       "Tell me about what you did today",
+       "Tell me what you did today",
+       "Tell me what your day was like"
+      ]
+     },
+     {
+      "id": "l17-04-no-stop",
+      "en": "I didn't stop all day",
+      "it_m": "Non mi sono fermato per tutto il giorno",
+      "it": "Non mi sono fermata per tutto il giorno",
+      "accept": [
+       "I didn't stop all day",
+       "I did not stop all day",
+       "I haven't stopped all day",
+       "I have not stopped all day",
+       "I didn't stop the whole day",
+       "I didn't stop for the whole day",
+       "I didn't stop all day long",
+       "I did not stop the whole day",
+       "I did not stop for the whole day",
+       "I did not stop all day long",
+       "All day I didn't stop",
+       "All day I did not stop",
+       "I never stopped all day",
+       "I didn't take a break all day",
+       "I haven't taken a break all day"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l18",
+  "title": "Dare indicazioni",
+  "lessons": [
+   {
+    "id": "l18-01",
+    "title": "Un passo dopo l'altro",
+    "teoria": {
+     "it": "Per spiegare una strada lunga, dividila in pezzi piccoli. Per dire che cosa fare, si comincia con il verbo, senza «you»: \"Cross the bridge\". Unisci i pezzi con \"then\" o \"after that\". Per dire a che punto girare, usa \"When you get to\": \"When you get to the square, turn right\".",
+     "en": "To explain a long way, make small steps. To say what to do, start with the verb, without \"you\": \"Cross the bridge\". Join the steps with \"then\" or \"after that\". To say where to turn: \"When you get to the square, turn right\"."
+    },
+    "items": [
+     {
+      "id": "l18-01-go-past-church",
+      "en": "Go past the church",
+      "it": "Supera la chiesa",
+      "accept": [
+       "Go past the church",
+       "Walk past the church",
+       "Drive past the church",
+       "Go by the church",
+       "Walk by the church",
+       "Pass the church",
+       "Pass by the church",
+       "Continue past the church",
+       "Keep going past the church",
+       "Go beyond the church"
+      ]
+     },
+     {
+      "id": "l18-01-cross-bridge",
+      "en": "Cross the bridge",
+      "it": "Attraversa il ponte",
+      "accept": [
+       "Cross the bridge",
+       "Cross over the bridge",
+       "Go across the bridge",
+       "Go over the bridge",
+       "Walk across the bridge",
+       "Walk over the bridge",
+       "Drive across the bridge",
+       "Drive over the bridge"
+      ]
+     },
+     {
+      "id": "l18-01-first-left",
+      "en": "Then take the first street on the left",
+      "it": "Poi prendi la prima strada a sinistra",
+      "accept": [
+       "Then take the first street on the left",
+       "Then take the first street on your left",
+       "Then take the first road on the left",
+       "Then take the first road on your left",
+       "After that take the first street on the left",
+       "After that take the first street on your left",
+       "After that take the first road on the left",
+       "After that take the first road on your left",
+       "Next take the first street on the left",
+       "Next take the first street on your left",
+       "Next take the first road on the left",
+       "Next take the first road on your left",
+       "Then take the first left",
+       "After that take the first left",
+       "Next take the first left",
+       "Then turn into the first street on the left",
+       "After that turn into the first street on the left",
+       "Then turn left at the first street",
+       "After that turn left at the first street",
+       "Then take your first left",
+       "Then take the first left turn",
+       "Then make the first left"
+      ]
+     },
+     {
+      "id": "l18-01-keep-going",
+      "en": "Keep going until the traffic light",
+      "it": "Continua fino al semaforo",
+      "accept": [
+       "Keep going until the traffic light",
+       "Keep going to the traffic light",
+       "Keep going up to the traffic light",
+       "Keep walking until the traffic light",
+       "Keep walking to the traffic light",
+       "Keep walking up to the traffic light",
+       "Continue until the traffic light",
+       "Continue to the traffic light",
+       "Continue up to the traffic light",
+       "Go on until the traffic light",
+       "Go on to the traffic light",
+       "Go on up to the traffic light",
+       "Keep going until the traffic lights",
+       "Keep going to the traffic lights",
+       "Continue until the traffic lights",
+       "Continue to the traffic lights",
+       "Go on until the traffic lights",
+       "Go on to the traffic lights",
+       "Keep going till the traffic light",
+       "Continue till the traffic light",
+       "Go straight until the traffic light",
+       "Go straight to the traffic light",
+       "Keep going until the light",
+       "Keep going until the stoplight",
+       "Keep going to the light",
+       "Keep going to the stoplight",
+       "Continue until the light",
+       "Continue until the stoplight",
+       "Continue to the light",
+       "Continue to the stoplight",
+       "Go straight until the light",
+       "Go straight until the stoplight",
+       "Go straight to the light",
+       "Go straight to the stoplight",
+       "Keep going straight until the light",
+       "Keep going straight until the stoplight",
+       "Keep going straight to the light",
+       "Keep going straight to the stoplight",
+       "Continue straight until the light",
+       "Continue straight until the stoplight",
+       "Continue straight to the light",
+       "Continue straight to the stoplight",
+       "Keep going straight until the traffic light",
+       "Continue straight to the traffic light",
+       "Keep going as far as the traffic light",
+       "Keep going until you get to the traffic light"
+      ]
+     },
+     {
+      "id": "l18-01-when-square",
+      "en": "When you get to the square, turn right",
+      "it": "Quando arrivi alla piazza, gira a destra",
+      "accept": [
+       "When you get to the square, turn right",
+       "When you get to the square, go right",
+       "When you reach the square, turn right",
+       "When you reach the square, go right",
+       "When you arrive at the square, turn right",
+       "When you arrive at the square, go right",
+       "When you arrive in the square, turn right",
+       "When you arrive in the square, go right",
+       "Turn right when you get to the square",
+       "Turn right when you reach the square",
+       "Turn right when you arrive at the square",
+       "Turn right when you arrive in the square",
+       "When you get to the plaza, turn right",
+       "When you reach the plaza, turn right",
+       "When you get to the town square, turn right",
+       "Once you get to the square, turn right",
+       "When you get to the square, make a right"
+      ]
+     },
+     {
+      "id": "l18-01-along-river",
+      "en": "Walk along the river",
+      "it": "Cammina lungo il fiume",
+      "accept": [
+       "Walk along the river",
+       "Walk by the river",
+       "Walk beside the river",
+       "Walk next to the river",
+       "Walk alongside the river",
+       "Walk along the side of the river"
+      ]
+     },
+     {
+      "id": "l18-01-around-corner",
+      "en": "The entrance is around the corner",
+      "it": "L'ingresso è dietro l'angolo",
+      "accept": [
+       "The entrance is around the corner",
+       "The entrance is just around the corner",
+       "The entrance is just round the corner",
+       "The entrance is round the corner",
+       "The entry is just around the corner",
+       "The entry is around the corner",
+       "The way in is just around the corner",
+       "The way in is around the corner",
+       "The entrance is right around the corner"
+      ]
+     },
+     {
+      "id": "l18-01-after-gas",
+      "en": "It's just after the gas station",
+      "it": "È subito dopo il distributore di benzina",
+      "accept": [
+       "It's just after the gas station",
+       "It's just past the gas station",
+       "It's right after the gas station",
+       "It's right past the gas station",
+       "It is just after the gas station",
+       "It is just past the gas station",
+       "It is right after the gas station",
+       "It is right past the gas station",
+       "It's just after the petrol station",
+       "It's just past the petrol station",
+       "It's right after the petrol station",
+       "It's right past the petrol station",
+       "It's just beyond the gas station",
+       "It's right beyond the gas station",
+       "It's immediately after the gas station"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l18-02",
+    "title": "Dentro un edificio",
+    "teoria": {
+     "it": "Dentro un edificio servono altre parole: \"stairs\" (le scale), \"elevator\" (l'ascensore), \"hall\" (il corridoio). \"Go up\" vuol dire «sali», \"go down\" vuol dire «scendi». \"Downstairs\" è «al piano di sotto», \"upstairs\" è «al piano di sopra».",
+     "en": "Inside a building you need other words: \"stairs\", \"elevator\", \"hall\". \"Go up\" and \"go down\" show the direction. \"Downstairs\" is the floor below, \"upstairs\" is the floor above."
+    },
+    "items": [
+     {
+      "id": "l18-02-up-stairs",
+      "en": "Go up the stairs",
+      "it": "Sali le scale",
+      "accept": [
+       "Go up the stairs",
+       "Go up the steps",
+       "Walk up the stairs",
+       "Walk up the steps",
+       "Go up the staircase",
+       "Walk up the staircase",
+       "Climb the stairs",
+       "Climb the steps",
+       "Climb up the stairs",
+       "Climb up the steps",
+       "Take the stairs",
+       "Take the steps",
+       "Go upstairs",
+       "Take the stairs up"
+      ]
+     },
+     {
+      "id": "l18-02-elevator-top",
+      "en": "Take the elevator to the top floor",
+      "it": "Prendi l'ascensore fino all'ultimo piano",
+      "accept": [
+       "Take the elevator to the top floor",
+       "Take the elevator to the last floor",
+       "Take the elevator up to the top floor",
+       "Take the elevator up to the last floor",
+       "Take the lift to the top floor",
+       "Take the lift to the last floor",
+       "Take the lift up to the top floor",
+       "Take the lift up to the last floor",
+       "Take the elevator to the highest floor",
+       "Take the elevator up to the highest floor",
+       "Take the lift to the highest floor",
+       "Take the lift up to the highest floor",
+       "Take the elevator all the way to the top floor",
+       "Take the elevator to the top",
+       "Take the elevator up to the top"
+      ]
+     },
+     {
+      "id": "l18-02-end-of-hall",
+      "en": "Go to the end of the hall",
+      "it": "Vai fino in fondo al corridoio",
+      "accept": [
+       "Go to the end of the hall",
+       "Go to the end of the hallway",
+       "Go to the end of the corridor",
+       "Walk to the end of the hall",
+       "Walk to the end of the hallway",
+       "Walk to the end of the corridor",
+       "Go all the way to the end of the hall",
+       "Go all the way to the end of the hallway",
+       "Go all the way to the end of the corridor",
+       "Go right to the end of the hall",
+       "Go right to the end of the hallway",
+       "Go right to the end of the corridor",
+       "Walk all the way to the end of the hall",
+       "Walk all the way to the end of the hallway",
+       "Walk all the way to the end of the corridor",
+       "Walk right to the end of the hall",
+       "Walk right to the end of the hallway",
+       "Walk right to the end of the corridor",
+       "Go down to the end of the hall",
+       "Go down to the end of the hallway",
+       "Go down the hall to the end",
+       "Go all the way down the hall",
+       "Go all the way down the hallway",
+       "Walk all the way down the hall",
+       "Go down the hallway to the end"
+      ]
+     },
+     {
+      "id": "l18-02-second-door",
+      "en": "It's the second door on the left",
+      "it": "È la seconda porta a sinistra",
+      "accept": [
+       "It's the second door on the left",
+       "It's the second door on your left",
+       "It is the second door on the left",
+       "It is the second door on your left",
+       "It's the second door to the left",
+       "It's the second door to your left",
+       "It's the second door on the left-hand side"
+      ]
+     },
+     {
+      "id": "l18-02-restroom-downstairs",
+      "en": "The restroom is downstairs",
+      "it": "Il bagno è al piano di sotto",
+      "accept": [
+       "The restroom is downstairs",
+       "The restroom is on the floor below",
+       "The restroom is on the lower floor",
+       "The restroom is one floor down",
+       "The bathroom is downstairs",
+       "The bathroom is on the floor below",
+       "The bathroom is on the lower floor",
+       "The bathroom is one floor down",
+       "The toilet is downstairs",
+       "The toilet is on the floor below",
+       "The toilet is on the lower floor",
+       "The toilet is one floor down",
+       "The toilets are downstairs",
+       "The restrooms are downstairs"
+      ]
+     },
+     {
+      "id": "l18-02-glass-door",
+      "en": "Go through the glass door",
+      "it": "Passa per la porta a vetri",
+      "accept": [
+       "Go through the glass door",
+       "Go through the glass doors",
+       "Walk through the glass door",
+       "Walk through the glass doors",
+       "Pass through the glass door",
+       "Pass through the glass doors"
+      ]
+     },
+     {
+      "id": "l18-02-next-elevator",
+      "en": "The office is next to the elevator",
+      "it": "L'ufficio è accanto all'ascensore",
+      "accept": [
+       "The office is next to the elevator",
+       "The office is next to the lift",
+       "The office is beside the elevator",
+       "The office is beside the lift",
+       "The office is by the elevator",
+       "The office is by the lift"
+      ]
+     },
+     {
+      "id": "l18-02-follow-signs",
+      "en": "Follow the signs for the exit",
+      "it": "Segui i cartelli per l'uscita",
+      "accept": [
+       "Follow the signs for the exit",
+       "Follow the signs to the exit",
+       "Follow the exit signs",
+       "Follow the signs for the way out",
+       "Follow the signs toward the exit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l18-03",
+    "title": "Ho capito bene?",
+    "teoria": {
+     "it": "Dopo le indicazioni, controlla di aver capito. Ripeti i passi e inizia con \"So\": \"So I turn left and then right?\". Se un punto non è chiaro, chiedi \"Do you mean this street?\" oppure \"Could you show me on the map?\". Se non sai più dove sei: \"I'm lost\".",
+     "en": "After you get directions, check them. Say the steps again and start with \"So\": \"So I turn left and then right?\". If something is not clear, ask \"Do you mean this street?\" or \"Could you show me on the map?\". If you don't know where you are: \"I'm lost\"."
+    },
+    "items": [
+     {
+      "id": "l18-03-so-left-right",
+      "en": "So I turn left and then right?",
+      "it": "Quindi giro a sinistra e poi a destra?",
+      "accept": [
+       "So I turn left and then right?",
+       "So I turn left and then turn right",
+       "So I go left and then right",
+       "So I go left and then turn right",
+       "So do I turn left and then right",
+       "So do I turn left and then turn right",
+       "So do I go left and then right",
+       "So do I go left and then turn right",
+       "So I turn left, then right",
+       "So I go left, then right",
+       "So do I turn left, then right",
+       "So do I go left, then right",
+       "So I turn left and then I turn right",
+       "So I'll turn left and then right",
+       "So I turn left and then I go right",
+       "Then I turn left and then right",
+       "So I'm turning left and then right"
+      ]
+     },
+     {
+      "id": "l18-03-understood-all",
+      "en": "Did you understand everything?",
+      "it": "Hai capito tutto?",
+      "accept": [
+       "Did you understand everything?",
+       "Did you understand it all",
+       "Did you understand all that",
+       "Did you get everything",
+       "Did you get it all",
+       "Did you get all that",
+       "Did you understand all of it",
+       "Have you understood everything",
+       "Have you understood it all",
+       "Have you got everything",
+       "Have you got it all",
+       "You understood everything",
+       "You got everything",
+       "Do you understand everything",
+       "Do you understand it all",
+       "Did you get all of it",
+       "Did you catch all that",
+       "Is everything clear"
+      ]
+     },
+     {
+      "id": "l18-03-show-map",
+      "en": "Could you show me on the map?",
+      "it": "(A una persona del posto) Potrebbe mostrarmi sulla mappa?",
+      "accept": [
+       "Could you show me on the map?",
+       "Can you show me on the map",
+       "Can you show me on the map, please",
+       "Could you show me on the map, please",
+       "Can you show it to me on the map",
+       "Can you show it to me on the map, please",
+       "Can you show me it on the map",
+       "Can you show me it on the map, please",
+       "Could you show it to me on the map",
+       "Could you show it to me on the map, please",
+       "Could you show me it on the map",
+       "Could you show me it on the map, please",
+       "Can you please show me on the map",
+       "Could you please show me on the map",
+       "Could you show me on a map",
+       "Can you show me on a map"
+      ]
+     },
+     {
+      "id": "l18-03-mean-street",
+      "en": "Do you mean this street?",
+      "it": "Intende questa strada?",
+      "accept": [
+       "Do you mean this street?",
+       "Do you mean this road",
+       "You mean this street",
+       "You mean this road",
+       "Are you talking about this street",
+       "Are you talking about this road"
+      ]
+     },
+     {
+      "id": "l18-03-before-after-bridge",
+      "en": "Is it before or after the bridge?",
+      "it": "È prima o dopo il ponte?",
+      "accept": [
+       "Is it before or after the bridge?",
+       "Is it before the bridge or after it",
+       "Is it after the bridge or before it",
+       "Is it before the bridge or after the bridge"
+      ]
+     },
+     {
+      "id": "l18-03-repeat-to-check",
+      "en": "Let me repeat to be sure",
+      "it_m": "Ripeto per essere sicuro",
+      "it": "Ripeto per essere sicura",
+      "accept": [
+       "Let me repeat to be sure",
+       "Let me repeat it to be sure",
+       "Let me repeat it to make sure",
+       "Let me repeat that to be sure",
+       "Let me repeat that to make sure",
+       "Let me repeat to make sure",
+       "I'll repeat it to be sure",
+       "I'll repeat it to make sure",
+       "I'll repeat that to be sure",
+       "I'll repeat that to make sure",
+       "I'll repeat to be sure",
+       "I'll repeat to make sure",
+       "I will repeat it to be sure",
+       "I will repeat it to make sure",
+       "I will repeat that to be sure",
+       "I will repeat that to make sure",
+       "I will repeat to be sure",
+       "I will repeat to make sure",
+       "Let me say it again to be sure",
+       "Let me repeat just to be sure",
+       "Let me repeat that just to be sure",
+       "Let me repeat that just to make sure",
+       "I'm repeating it to make sure",
+       "I'm repeating to be sure",
+       "Let me say it again to make sure"
+      ]
+     },
+     {
+      "id": "l18-03-lost",
+      "en": "I'm lost",
+      "it_m": "Mi sono perso",
+      "it": "Mi sono persa",
+      "accept": [
+       "I'm lost",
+       "I am lost",
+       "I got lost",
+       "I've gotten lost",
+       "I've got lost",
+       "I have gotten lost",
+       "I have got lost",
+       "I lost my way",
+       "I've lost my way",
+       "I have lost my way"
+      ]
+     },
+     {
+      "id": "l18-03-which-way",
+      "en": "Which way do I go?",
+      "it": "Da che parte devo andare?",
+      "accept": [
+       "Which way do I go?",
+       "Which way should I go",
+       "Which way do I have to go",
+       "Which way must I go",
+       "Which way do I need to go",
+       "In which direction do I go",
+       "In which direction should I go",
+       "In which direction do I have to go",
+       "Which direction do I go",
+       "Which direction should I go",
+       "Which direction do I have to go",
+       "Where do I have to go",
+       "Where should I go",
+       "Where must I go",
+       "Where do I go",
+       "What way do I go",
+       "What way should I go"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l18-04",
+    "title": "Tornare sulla strada giusta",
+    "teoria": {
+     "it": "Se qualcuno sbaglia strada, avvisa con gentilezza: \"You're going the wrong way\". Poi spiega come rimediare: \"Go back to the main street\". Con \"Don't\" dici cosa non fare: \"Don't turn until you see the park\", cioè «Non girare finché non vedi il parco».",
+     "en": "If someone takes the wrong street, say kindly: \"You're going the wrong way\". Then explain what to do: \"Go back to the main street\". Use \"Don't\" to say what not to do: \"Don't turn until you see the park\"."
+    },
+    "items": [
+     {
+      "id": "l18-04-wrong-way",
+      "en": "You're going the wrong way",
+      "it": "Stai andando dalla parte sbagliata",
+      "accept": [
+       "You're going the wrong way",
+       "You're going in the wrong direction",
+       "You're going the wrong direction",
+       "You are going the wrong way",
+       "You are going in the wrong direction",
+       "You are going the wrong direction",
+       "You're heading the wrong way",
+       "You're heading in the wrong direction",
+       "You are heading the wrong way",
+       "You are heading in the wrong direction",
+       "You're walking the wrong way",
+       "You're walking in the wrong direction"
+      ]
+     },
+     {
+      "id": "l18-04-go-back-main",
+      "en": "Go back to the main street",
+      "it": "Torna alla strada principale",
+      "accept": [
+       "Go back to the main street",
+       "Go back to the main road",
+       "Head back to the main street",
+       "Head back to the main road",
+       "Walk back to the main street",
+       "Walk back to the main road",
+       "Come back to the main street",
+       "Come back to the main road",
+       "Return to the main street",
+       "Return to the main road",
+       "Get back to the main street",
+       "Get back to the main road"
+      ]
+     },
+     {
+      "id": "l18-04-about-ten",
+      "en": "It's about ten minutes on foot",
+      "it": "Sono circa dieci minuti a piedi",
+      "accept": [
+       "It's about ten minutes on foot",
+       "It's about ten minutes walking",
+       "It is about ten minutes on foot",
+       "It is about ten minutes walking",
+       "It's around ten minutes on foot",
+       "It's around ten minutes walking",
+       "It's about ten minutes away on foot",
+       "It's about a ten-minute walk",
+       "It's around a ten-minute walk",
+       "It is about a ten-minute walk",
+       "It is around a ten-minute walk",
+       "It's about a ten minute walk",
+       "It's around a ten minute walk",
+       "It takes about ten minutes on foot",
+       "It takes around ten minutes on foot",
+       "It takes about ten minutes to walk",
+       "It's about 10 minutes on foot",
+       "It is about 10 minutes on foot",
+       "It's about 10 minutes walking",
+       "It's about a 10-minute walk",
+       "It's about ten minutes by foot",
+       "It takes about ten minutes to walk there"
+      ]
+     },
+     {
+      "id": "l18-04-easier-bus",
+      "en": "It's easier to take the bus",
+      "it": "È più facile prendere l'autobus",
+      "accept": [
+       "It's easier to take the bus",
+       "It's easier to catch the bus",
+       "It is easier to take the bus",
+       "It is easier to catch the bus",
+       "Taking the bus is easier",
+       "It's easier by bus",
+       "It's easier to go by bus",
+       "It is easier by bus",
+       "It is easier to go by bus",
+       "It's easier if you take the bus"
+      ]
+     },
+     {
+      "id": "l18-04-dont-turn-park",
+      "en": "Don't turn until you see the park",
+      "it": "Non girare finché non vedi il parco",
+      "accept": [
+       "Don't turn until you see the park",
+       "Don't turn till you see the park",
+       "Don't turn before you see the park",
+       "Do not turn until you see the park",
+       "Do not turn till you see the park",
+       "Do not turn before you see the park",
+       "Until you see the park, don't turn",
+       "Until you see the park, do not turn",
+       "Don't make a turn until you see the park"
+      ]
+     },
+     {
+      "id": "l18-04-back-door",
+      "en": "Go out the back door",
+      "it": "Esci dalla porta sul retro",
+      "accept": [
+       "Go out the back door",
+       "Go out of the back door",
+       "Go out through the back door",
+       "Leave through the back door",
+       "Leave by the back door",
+       "Exit through the back door",
+       "Exit by the back door",
+       "Exit from the back door",
+       "Go out by the back door"
+      ]
+     },
+     {
+      "id": "l18-04-parking-school",
+      "en": "The parking lot is behind the school",
+      "it": "Il parcheggio è dietro la scuola",
+      "accept": [
+       "The parking lot is behind the school",
+       "The parking lot is in back of the school",
+       "The parking lot is at the back of the school",
+       "The car park is behind the school",
+       "The car park is in back of the school",
+       "The car park is at the back of the school",
+       "The parking area is behind the school",
+       "The parking area is in back of the school",
+       "The parking area is at the back of the school",
+       "The parking is behind the school",
+       "The parking is in back of the school",
+       "The parking is at the back of the school",
+       "Parking is behind the school"
+      ]
+     },
+     {
+      "id": "l18-04-walk-you",
+      "en": "I'll walk with you to the corner",
+      "it": "Ti accompagno a piedi fino all'angolo",
+      "accept": [
+       "I'll walk with you to the corner",
+       "I'll walk with you up to the corner",
+       "I'll walk you to the corner",
+       "I'll walk you up to the corner",
+       "I will walk with you to the corner",
+       "I will walk with you up to the corner",
+       "I will walk you to the corner",
+       "I will walk you up to the corner",
+       "I'm going to walk with you to the corner",
+       "I'm going to walk with you up to the corner",
+       "I'm going to walk you to the corner",
+       "I'm going to walk you up to the corner",
+       "I am going to walk with you to the corner",
+       "I am going to walk with you up to the corner",
+       "I am going to walk you to the corner",
+       "I am going to walk you up to the corner",
+       "I'll walk with you as far as the corner",
+       "I'll walk with you until the corner",
+       "I will walk with you as far as the corner",
+       "I will walk with you until the corner",
+       "I'll accompany you to the corner",
+       "Let me walk you to the corner",
+       "I'm walking you to the corner"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
