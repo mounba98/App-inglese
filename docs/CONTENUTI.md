@@ -195,12 +195,18 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Livello: Frasi al telefono (fatto 2027-01-01)
 - [x] Livello: Raccontare la giornata (fatto 2027-01-01)
 - [x] Livello: Dare indicazioni (fatto 2027-01-01)
-- [ ] Livello: Ho già fatto, non ho ancora (already, yet)
-- [ ] Livello: Da quanto tempo (since, for)
-- [ ] Livello: Se piove… (frasi con «se»)
-- [ ] Livello: Vorrei e preferirei (I would like, I'd rather)
-- [ ] Livello: Una volta lo facevo (used to)
-- [ ] Livello: La persona che… (who, that)
+- [x] Livello: Ho già fatto, non ho ancora (already, yet) (fatto 2027-01-01)
+- [x] Livello: Da quanto tempo (since, for) (fatto 2027-01-01)
+- [x] Livello: Se piove… (frasi con «se») (fatto 2027-01-01)
+- [x] Livello: Vorrei e preferirei (I would like, I'd rather) (fatto 2027-01-01)
+- [x] Livello: Una volta lo facevo (used to) (fatto 2027-01-01)
+- [x] Livello: La persona che… (who, that) (fatto 2027-01-01)
+- [ ] Livello: Stavo facendo (was / were + -ing)
+- [ ] Livello: Forse, può darsi (might, maybe)
+- [ ] Livello: Troppo e abbastanza (too, enough)
+- [ ] Livello: Da solo, da sola (myself, yourself)
+- [ ] Livello: È stato aperto, è fatto di legno (il passivo semplice)
+- [ ] Livello: Ha detto che… (raccontare le parole di un altro)
 
 ### Argomenti
 
@@ -239,6 +245,14 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: I mezzi pubblici (fatto 2027-01-01)
 - [x] Argomento: Le notizie (fatto 2027-01-01)
 - [x] Argomento: I soldi di tutti i giorni (fatto 2027-01-01)
+- [ ] Argomento: In farmacia
+- [ ] Argomento: Dal dentista
+- [ ] Argomento: Riparazioni in casa
+- [ ] Argomento: Al mercato
+- [ ] Argomento: I vicini di casa
+- [ ] Argomento: Un invito a cena
+- [ ] Argomento: Dormire e riposare
+- [ ] Argomento: Progetti e sogni
 
 ## Procedura per la sessione automatica
 
