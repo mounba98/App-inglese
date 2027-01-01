@@ -124,6 +124,7 @@ function testata() {
 
 function renderHome() {
   if (!profilo) return renderBenvenuto();
+  if (online?.daChiedere()) return renderDomandaOnline();
   session = null;
   stopAudio();
   const today = progress.lezioneDiOggi(levels);
@@ -248,7 +249,7 @@ function renderBenvenuto(errore = false, stato = {}) {
       h('div', { class: 'intro' },
         h('p', {}, 'Lezioni brevi, un po\' alla volta: ascolti, ripeti e scrivi.'),
         h('p', { class: 'intro-piccolo' }, sync
-          ? 'I progressi si salvano sul telefono e, con un codice personale, anche online. Il tuo nome resta sul telefono.'
+          ? 'I progressi si salvano sul telefono e, se vuoi, anche online con un codice personale. Il tuo nome resta sul telefono.'
           : 'I tuoi progressi si salvano sul tuo telefono. Il tuo nome resta solo sul telefono.'),
         h('button', {
           type: 'button', class: 'link-btn',
@@ -263,8 +264,10 @@ function renderBenvenuto(errore = false, stato = {}) {
           profilo = { nome: pulisciNome(nome.value), genere };
           salvaProfilo(safeStorage(), profilo);
           const stato = progress.get();
-          if (haProgressi(stato) || stato.partenza) renderHome(); // progressi ritrovati col codice: si va dritti a casa
-          else renderPartenza();
+          const nuovo = !haProgressi(stato);
+          if (nuovo) online?.sospendi(); // chi è nuovo decide prima che parta qualsiasi cosa (chi ha un codice resta com'è)
+          if (nuovo && !stato.partenza) renderPartenza();
+          else renderHome(); // progressi ritrovati col codice: si va dritti a casa
           iniziaOnline(); // solo adesso, dopo «Iniziamo», può partire il salvataggio online
         },
       }, 'Iniziamo'),
@@ -277,6 +280,24 @@ function renderBenvenutoErrore(nomeScritto) {
   renderBenvenuto(true);
   const n = document.getElementById('nome');
   if (n) n.value = nomeScritto;
+}
+
+// Per chi è nuovo, una volta sola: due risposte uguali, nessuna già scelta.
+function renderDomandaOnline() {
+  session = null;
+  stopAudio();
+  const rispondi = (si) => {
+    online.imposta(si).catch(() => {}); // prima la risposta (subito registrata), poi la home
+    renderHome();
+  };
+  show(
+    h('h1', {}, 'Vuoi salvare i progressi anche online?'),
+    h('div', { class: 'azioni domanda' },
+      azione({ ico: 'codice', titolo: 'Sì, con un codice personale', testo: 'Se cambi telefono li ritrovi. Si salvano solo il codice e i progressi.', onclick: () => rispondi(true) }),
+      azione({ ico: 'lucchetto', titolo: 'No, solo su questo telefono', testo: 'Puoi cambiare idea quando vuoi, da Impostazioni.', onclick: () => rispondi(false) }),
+    ),
+    h('button', { class: 'link-btn', onclick: () => renderInfo(renderDomandaOnline) }, 'Come usiamo i dati'),
+  );
 }
 
 const SCELTE_PARTENZA = [
@@ -531,9 +552,11 @@ function renderInfo(indietro = null) {
       h('p', {}, `${corso.titolo} è un'app per studiare ${corso.nome} un po' alla volta, con lezioni brevi: ascolti, ripeti e scrivi. Oggi ci sono ${levels.length} livelli e ${nLez} lezioni, più gli argomenti e il ripasso.`),
       h('h2', {}, 'I tuoi dati'),
       h('p', {}, 'I progressi si salvano sul tuo telefono. Il tuo nome resta solo qui, sul telefono, e non viene mai mandato da nessuna parte.'),
-      sync ? h('p', {}, 'Se il salvataggio online è acceso, con il codice personale una copia dei progressi (le lezioni fatte e le parole da ripassare) è salvata anche su un server di Supabase, in Europa (Francoforte), insieme al codice. Nient\'altro: niente nome, niente email, niente dati personali.') : null,
+      sync ? h('p', {}, 'Il salvataggio online funziona solo se lo accendi. In quel caso si mandano a un server di Supabase, in Europa (Francoforte): il codice personale, le lezioni fatte, le parole da ripassare con la data del prossimo ripasso, se gli argomenti sono aperti e il punto di partenza. Il server registra anche la data dell\'ultimo salvataggio. Il nome non viene mandato e l\'app non chiede l\'email.') : null,
+      h('p', {}, 'Come per ogni sito, i fornitori che ospitano l\'app e la copia online ricevono dati tecnici, come l\'indirizzo IP.'),
       sync ? h('p', {}, 'In Impostazioni puoi spegnere il salvataggio online e cancellare la copia che è già online. Il server può non rispondere: i progressi sul telefono restano al sicuro e in Impostazioni vedi la data dell\'ultimo salvataggio online.') : null,
       h('p', {}, 'In Impostazioni puoi anche salvare una copia dei progressi in un file, senza internet e senza codice.'),
+      h('a', { class: 'link-privacy', href: './privacy.html' }, 'Informativa sulla privacy completa'),
       h('h2', {}, 'Senza internet'),
       h('p', {}, 'Dopo la prima apertura l\'app funziona anche senza internet; solo la prima volta che ascolti ogni frase serve internet.'),
       h('h2', {}, 'La voce'),
