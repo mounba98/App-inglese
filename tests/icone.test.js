@@ -30,3 +30,12 @@ test('icone degli argomenti: un argomento nuovo usa l\'icona del gruppo', () => 
   for (const g of GRUPPI) assert.equal(iconaArgomento({ id: 'nuovo', gruppo: g.id }), `gruppo-${g.id}`);
   assert.equal(iconaArgomento({ id: 'nuovo' }), 'gruppo-altri');
 });
+
+test('icone degli argomenti: gli ultimi aggiunti e quelli in arrivo hanno un disegno proprio', () => {
+  const ids = ['persone', 'colori', 'mezzi', 'soldi', 'trasloco', 'parrucchiere', 'giardino', 'notizie', 'farmacia', 'dentista', 'riparazioni', 'mercato', 'vicini', 'invito-cena', 'dormire', 'progetti',
+    'cura', 'volontariato', 'mare', 'montagna', 'stagioni', 'palestra', 'comprare-online', 'valigia'];
+  for (const id of ids) {
+    const d = ICONE[`arg-${id}`];
+    assert.ok(d?.length && d.every((x) => /^M/.test(x)), id);
+  }
+});
