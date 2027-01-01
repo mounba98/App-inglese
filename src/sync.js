@@ -1,6 +1,8 @@
 // Salvataggio online dei progressi con un codice personale (nessun account).
 // Il codice è l'unica chiave: 12 caratteri su un alfabeto di 32 (senza I e O), 60 bit casuali.
 // Tutto è «best effort»: nessuna funzione qui lancia mai un errore.
+import { piuAvanti, campiPartenza } from './partenza.js';
+
 export const ALFABETO = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const RE_CODICE = /^[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/;
 
@@ -42,7 +44,10 @@ export function unisciProgressi(a, b) {
     else w = x.box >= y.box ? x : y;
     cards[id] = { ...w };
   }
-  return { completed, cards, topicsOpen: a?.topicsOpen === true || b?.topicsOpen === true };
+  // Punto di partenza: vince il più avanzato; un valore sconosciuto vale come nessuno.
+  const partenza = piuAvanti(a?.partenza, b?.partenza);
+  const apertoFino = piuAvanti(partenza, a?.apertoFino, b?.apertoFino);
+  return { completed, cards, topicsOpen: a?.topicsOpen === true || b?.topicsOpen === true, ...campiPartenza(partenza, apertoFino) };
 }
 
 // carica → { ok: true, dati: oggetto|null } (null = codice sconosciuto), oppure { ok: false } se la rete/il server falliscono.

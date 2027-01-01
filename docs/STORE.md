@@ -10,28 +10,35 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 
 ## App per chiunque
 
-- [ ] Punto di partenza: chi sa già un po' d'inglese non deve rifare l'alfabeto.
-- [ ] Argomenti aperti prima: oggi si sbloccano solo dopo il livello 6.
-- [x] Teoria nei 7 argomenti iniziali (1/1).
-- [ ] Rilettura di tutte le lezioni con occhi nuovi. Fatti livelli 1–6 e tutti i 16 argomenti online (1/1); mancano i livelli 7–12.
-- [ ] Pagina della privacy con un indirizzo pubblico proprio, in italiano e in inglese, e come cancellare i dati.
-- [ ] Prova automatica nel browser del percorso principale, a ogni pull request.
+- [x] Punto di partenza scelto da chi la usa. (1/1)
+- [x] Argomenti aperti dopo il livello 3, in una pagina «Argomenti». (1/1)
+- [x] Argomenti divisi per gruppi, con icone diverse. (1/1)
+- [x] Salvataggio online chiesto prima di inviare qualsiasi cosa. (1/1)
+- [x] Teoria in tutti gli argomenti. (1/1)
+- [x] Rilettura di tutte le lezioni pubblicate fino all'1/1: 12 livelli e 16 argomenti. (1/1)
+- [x] Pagina della privacy in italiano e in inglese. (1/1) Mancano il contatto e chi gestisce l'app.
+- [x] Prova automatica nel browser del percorso principale, a ogni pull request (`tests-browser/percorso.mjs`). (1/1)
+- [ ] Passato prossimo: accettare anche «I've called the doctor» dove l'italiano lo permette.
 
-## Argomenti nuovi
+## Argomenti
 
-- [ ] I 6 già in coda. Online: animali, orari, feste. In rilettura: corpo, medico, «Chiedere e dare aiuto» (il nome Croce Rossa non si usa in un'app pubblica: farebbe pensare a un legame).
-- [ ] Argomenti di interesse generale: al ristorante, in aeroporto, in albergo, in banca e in posta, scuola e studio, sport, cucinare, tecnologia, il meteo e la natura, conoscersi, colloquio di lavoro, affittare casa.
-- [ ] I 6 livelli in coda.
+- [x] In coda: animali, orari, feste, corpo, medico, «Chiedere e dare aiuto» (al posto di «Croce Rossa»: in un'app pubblica il nome farebbe pensare a un legame). (1/1)
+- [x] Ristorante, aeroporto, albergo, banca e posta, colloquio, affitto. (1/1)
+- [x] Scuola, sport, cucinare, computer, natura, amicizia, auto, bambini, musica film e libri: con un disegno ciascuno. (1/1)
+- [x] Livelli 13–18. (1/1)
 
 ## Store
 
-- [ ] Requisiti di Google Play e Apple verificati sulle pagine ufficiali.
-- [ ] Testi della scheda (titolo, descrizione breve e lunga) in italiano.
-- [ ] Immagini della scheda: icona 512, immagine in evidenza, schermate.
+- [x] Requisiti di Google Play verificati sulle pagine ufficiali (`docs/store/pubblicazione.md`). Da verificare: quota di iscrizione, contatti mostrati, Apple. (1/1)
+- [x] Testi della scheda. (1/1)
+- [x] Immagini della scheda. (1/1) Da rifare con `node scripts/store-immagini.mjs` quando cambia la grafica.
 - [ ] Pacchetto Android di prova.
 
-## Serve Nicola
+## Blocca la pubblicazione (serve Nicola)
 
-- Indirizzo di contatto pubblico.
-- Account sviluppatore.
-- Database: oggi è ospitato in «Tomo» con un massimo di 1000 persone.
+- [ ] Contatto pubblico, in `privacy.html` e nella scheda.
+- [ ] Chi gestisce l'app (titolare del trattamento) in `privacy.html`, con base giuridica e diritti. La pagina descrive cosa fa l'app, non attesta la conformità a nessuna legge.
+- [ ] Account sviluppatore Google Play. Se è personale e creato dopo il 13/11/2023: 12 tester per 14 giorni di fila.
+- [ ] Repository `mounba98.github.io` o un dominio, per `assetlinks.json`.
+- [ ] Pubblico di destinazione (proposta: 18+).
+- [ ] Database proprio prima dell'apertura a tutti: oggi è in «Tomo», massimo 1000 persone.

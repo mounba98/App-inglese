@@ -3,16 +3,28 @@
 Serve a non perdere i progressi quando si cambia telefono. Niente account, niente email: un **codice personale** di 12 caratteri (es. `K7M2-9QXA-RT4P`).
 
 ## Come funziona
-- Al primo avvio l'app genera il codice (60 bit casuali, alfabeto senza I e O) e lo mostra in grande finché l'utente non preme «L'ho scritto». Poi resta in fondo alla home («Cambi telefono?»).
+- Un utente nuovo sceglie se vuole il salvataggio online (vedi «La scelta»). Solo se dice «Sì» l'app genera il codice (60 bit casuali, alfabeto senza I e O) e lo mostra in grande finché l'utente non preme «L'ho scritto». Poi resta in fondo alla home («Cambi telefono?»).
 - I progressi stanno sempre prima di tutto sul telefono (`localStorage`): l'app non aspetta mai la rete. Dopo ogni cambiamento, con 2 secondi di attesa (e quando l'app va in secondo piano), si manda una copia a Supabase. Se la rete manca, non succede nulla e si riprova al cambiamento successivo.
-- Prima di scrivere online l'app **legge** sempre lo stato salvato e lo **unisce** a quello locale (lezioni completate in unione; per ogni carta vince la data di ripasso più recente, a parità il box più alto): non si perde mai nulla.
+- Prima di scrivere online l'app **legge** sempre lo stato salvato e lo **unisce** a quello locale (lezioni completate in unione; per ogni carta vince la data di ripasso più recente, a parità il box più alto; per il punto di partenza vince il più avanzato): non si perde mai nulla.
 - «Ho già un codice»: si scrive il codice (anche minuscolo, anche senza trattini), si uniscono i progressi ritrovati a quelli del telefono e il codice diventa quello corrente.
-- **Prima di «Iniziamo» non parte nessuna chiamata** (utente nuovo sulla schermata di benvenuto): il salvataggio parte solo dopo. Chi ha già dei progressi lavora come prima.
+- **La scelta.** Utente nuovo: dopo il punto di partenza c'è «Vuoi salvare i progressi anche online?», due risposte, nessuna già scelta. Da «Iniziamo» fino alla risposta il salvataggio è spento (`<chiave>-online` = `0`, più `<chiave>-online-domanda` = `1`, così la domanda torna anche dopo un riavvio): nessuna chiamata e nessun codice. «Ho già un codice» vale come «Sì». Chi ha già progressi o un codice non riceve la domanda e tiene la sua impostazione.
 - **Acceso/Spento** in Impostazioni (chiave `<chiave_progressi>-online` nel `localStorage`; se manca vale «acceso», così chi c'era prima non cambia). Da spento non parte **nessuna** chiamata a Supabase e le schede del codice spariscono; riaccendendo si rilegge, si unisce e si salva.
 - **«Cancella la copia online»**: schermata di conferma (i progressi sul telefono restano, il codice smette di funzionare, il salvataggio si spegne), poi `POST rpc/elimina_progressi {"p_codice": …}`. Solo se il server risponde 200/204 l'app spegne il salvataggio e dimentica il codice (se lo riaccendi ne nasce uno nuovo). Se fallisce non cambia niente. La cancellazione aspetta un eventuale salvataggio già partito e dopo non ne parte nessuno: la riga non si ricrea (`src/online.js`, test in `tests/online.test.js`).
 - **Il codice si mostra solo dopo un salvataggio riuscito.** L'app memorizza sul telefono la data dell'ultimo salvataggio riuscito (`<chiave>-ultimo`). La scheda «Il tuo codice personale» della home compare solo dopo almeno un salvataggio riuscito. In Impostazioni: se non è mai riuscito, «Il salvataggio online non è ancora riuscito: riprovo da sola.» (niente codice); se è riuscito, il codice e «Ultimo salvataggio online: <data>». Chi aveva già confermato il codice prima di questa regola lo vede ancora, con «non ancora verificato». Se il server non risponde (per esempio il progetto Supabase gratuito è in pausa) l'app resta utilizzabile; i tentativi sono pochi: all'avvio, dopo ogni cambiamento (con 2 secondi di attesa) e, solo se l'ultimo è fallito, al ritorno in primo piano (al massimo uno ogni 5 minuti).
-- **Copia in un file, senza server** («Salva una copia» / «Riprendi da una copia» in Impostazioni): un piccolo JSON con solo lezioni fatte, carte di ripasso e argomenti aperti (`formato: "inglese-progressi"`, `versione: 1`), senza nome né codice. Riprendendolo il file è controllato in modo rigoroso (`src/copia.js`, massimo 200.000 byte) e **unito** ai progressi del telefono: non si perde mai nulla.
+- **Copia in un file, senza server** («Salva una copia» / «Riprendi da una copia» in Impostazioni): un piccolo JSON con solo lezioni fatte, carte di ripasso, argomenti aperti e punto di partenza (`formato: "inglese-progressi"`, `versione: 1`), senza nome né codice. Riprendendolo il file è controllato in modo rigoroso (`src/copia.js`, massimo 200.000 byte) e **unito** ai progressi del telefono: non si perde mai nulla.
 - La funzione è accesa solo se `content/corso.json` ha la sezione `salvataggio` (`url` https e `chiave`). Senza, tutto funziona come prima (es. il corso di giapponese). `corso.json` non passa mai dai merge automatici.
+
+## Punto di partenza
+Due campi **facoltativi** nello stato dei progressi, quindi anche nella copia online e nel file:
+
+- `partenza`: id del livello da cui parte «Lezione di oggi» (`"l1"`, `"l5"`, `"l7"` o quello scelto toccando una lezione bloccata);
+- `apertoFino`: id del livello più alto mai scelto, presente solo se è oltre `partenza`. Tutti i livelli fino a questo restano sbloccati: abbassare la partenza non richiude niente.
+
+Regole:
+- Uno stato senza questi campi si comporta come sempre. Un valore che non è un id di livello vale come assente (il file non viene rifiutato).
+- Unione (`unisciProgressi`): per ciascuno vince il più avanzato. Conseguenza: se si abbassa la partenza senza internet e online c'è ancora quella più alta, alla riapertura torna la più alta.
+- Le lezioni saltate non sono mai segnate come fatte.
+- Compatibilità: le versioni vecchie dell'app ignorano i campi (il formato del file resta `versione: 1`, il server non controlla le chiavi). Una versione vecchia che riscrive la copia online li toglie; il telefono aggiornato li conserva e li riunisce.
 
 ## Sicurezza
 - La chiave nel codice è quella *publishable* di Supabase: è pubblica per progettazione.

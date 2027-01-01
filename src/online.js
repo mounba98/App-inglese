@@ -28,7 +28,17 @@ export function createOnline({
   let ultimoTentativo = 0;
   let ultimoEsito = null; // null = nessun tentativo, true/false = esito dell'ultimo
 
-  const acceso = () => get('online') !== '0';
+  // La scelta si tiene anche in memoria: se il telefono non lascia scrivere, un «no» resta un «no».
+  let scelta = null;
+  let domanda = null;
+  const acceso = () => scelta ?? get('online') !== '0';
+  const daChiedere = () => domanda ?? get('online-domanda') === '1';
+  const scegli = (si) => {
+    scelta = si;
+    domanda = false;
+    del('online-domanda');
+    if (si) del('online'); else set('online', '0');
+  };
   const attivo = () => !!sync && avviato && acceso() && !eliminando;
   const inCoda = (fn) => { const p = coda.then(fn); coda = p.then(() => {}, () => {}); return p; };
   const fermaTimer = () => { if (timer) { clearT(timer); timer = null; } };
@@ -82,6 +92,15 @@ export function createOnline({
 
   return {
     acceso,
+    daChiedere,
+    // Utente nuovo: spento, e nessun codice, finché non risponde alla domanda. Chi ha già un codice non si tocca.
+    sospendi() {
+      if (codice) return;
+      scelta = false;
+      domanda = true;
+      set('online', '0');
+      set('online-domanda', '1');
+    },
     codice: () => codice,
     ultimo,
     confermato: () => get('codice-ok') === '1',
@@ -107,13 +126,12 @@ export function createOnline({
     },
 
     async imposta(vuole) {
+      scegli(!!vuole);
       if (!vuole) {
-        set('online', '0');
         fermaTimer();
         sincronizzato = false; // riaccendendo si rilegge e si unisce
         return;
       }
-      del('online');
       if (avviato) await inCoda(partenza);
     },
 
@@ -126,7 +144,7 @@ export function createOnline({
       let ok = false;
       try { ok = await inCoda(() => sync.elimina(c)); } catch { ok = false; }
       if (ok === true) {
-        set('online', '0');
+        scegli(false);
         del('codice'); del('codice-ok'); del('ultimo');
         codice = null;
         sincronizzato = false;
@@ -150,7 +168,7 @@ export function createOnline({
         set('codice', nuovo);
         set('codice-ok', '1');
         sincronizzato = true;
-        del('online');
+        scegli(true);
         sync.salva(nuovo, leggi()).then((ok) => { if (ok) registra(); }, () => {});
         return 'ok';
       });

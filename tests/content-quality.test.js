@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { normalize } from '../src/check.js';
+import { GRUPPI } from '../src/content.js';
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../content/${f}`, import.meta.url), 'utf8'));
 const levels = read('levels.json');
@@ -185,6 +186,12 @@ test('le lezioni hanno al massimo 8 elementi (tranne l1 e l2)', () => {
 test('ogni lezione di ogni livello ha la teoria', () => {
   const bad = levels.flatMap((g) => g.lessons).filter((l) => !l.teoria || !l.teoria.it || !l.teoria.en).map((l) => l.id);
   assert.deepEqual(bad, [], `Manca la «teoria» (it ed en) in: ${bad.join(', ')}`);
+});
+
+test('ogni argomento ha un «gruppo» tra quelli previsti', () => {
+  const ammessi = new Set(GRUPPI.map((g) => g.id));
+  const bad = topics.filter((t) => !ammessi.has(t.gruppo)).map((t) => t.id);
+  assert.deepEqual(bad, [], `Manca «gruppo» (${[...ammessi].join(', ')}) in: ${bad.join(', ')}`);
 });
 
 test('ogni lezione di ogni argomento ha la teoria', () => {

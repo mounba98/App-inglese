@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { validateContent, validateCorso, loadContent, CORSO_DEFAULT } from '../src/content.js';
+import { validateContent, validateCorso, loadContent, CORSO_DEFAULT, GRUPPI, gruppiDiArgomenti } from '../src/content.js';
 
 const item = (id, extra = {}) => ({ id, en: 'A — apple', it: 'si legge «ei»', ...extra });
 const lesson = (id, items) => ({ id, title: 'Lezione', items });
@@ -293,4 +293,20 @@ test('«it_m»: facoltativo; se c\'è deve essere un testo non vuoto e diverso d
   assert.match(joined(con({ it_m: '   ' })), /it_m/);
   assert.match(joined(con({ it_m: 5 })), /it_m/);
   assert.match(joined(con({ it_m: 'si legge «ei»' })), /it_m.*diverso/);
+});
+
+test('argomenti: «gruppo» è facoltativo, ma se c’è deve essere uno di quelli previsti', () => {
+  const tema = (gruppo) => [{ id: 'x', title: 'X', ...(gruppo === undefined ? {} : { gruppo }), lessons: [{ id: 'x-01', title: 'Uno', items: [{ id: 'x-01-a', en: 'a', it: 'b' }] }] }];
+  assert.deepEqual(validateContent([], tema(undefined)), []);
+  for (const g of GRUPPI) assert.deepEqual(validateContent([], tema(g.id)), [], g.id);
+  for (const g of ['boh', '', 'Casa', null, 3]) assert.match(validateContent([], tema(g)).join(), /gruppo/, String(g));
+});
+
+test('gruppiDiArgomenti: ordine dei gruppi, ordine degli argomenti invariato, «Altri argomenti» in fondo', () => {
+  const topics = [{ id: 'a', gruppo: 'viaggi' }, { id: 'b' }, { id: 'c', gruppo: 'casa' }, { id: 'd', gruppo: 'viaggi' }];
+  const out = gruppiDiArgomenti(topics);
+  assert.deepEqual(out.map((g) => [g.title, g.topics.map((t) => t.id)]), [
+    ['Casa e famiglia', ['c']], ['In giro e in viaggio', ['a', 'd']], ['Altri argomenti', ['b']],
+  ]);
+  assert.deepEqual(GRUPPI.map((g) => g.title), ['Casa e famiglia', 'Mangiare', 'Salute e aiuto', 'Persone e tempo libero', 'Lavoro e studio', 'In giro e in viaggio', 'Negozi e servizi', 'Ogni giorno']);
 });

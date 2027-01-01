@@ -1,10 +1,12 @@
 // Progressi dell'utente: lezioni completate e carte di ripasso. Salvataggio best-effort.
 import { nextReview } from './srs.js';
+import { rango, piuAvanti, campiPartenza } from './partenza.js';
 
 // Chiave di default: quella dell'app di inglese (cambiarla farebbe perdere i progressi).
 export const CHIAVE_DEFAULT = 'inglese-v1';
-// Gli argomenti si aprono quando sono finite tutte le lezioni dei primi 6 livelli.
-export const TOPICS_AFTER_LEVELS = 6;
+// Gli argomenti si aprono quando sono finite tutte le lezioni dei primi 3 livelli,
+// oppure subito se il punto di partenza è oltre il terzo.
+export const TOPICS_AFTER_LEVELS = 3;
 const YMD = /^\d{4}-\d{2}-\d{2}$/;
 
 const initial = () => ({ completed: [], cards: {}, topicsOpen: false });
@@ -24,7 +26,7 @@ export function sanitizzaProgressi(raw) {
       cards[id] = { box: c.box, due: c.due };
     }
   }
-  return { completed, cards, topicsOpen: raw.topicsOpen === true };
+  return { completed, cards, topicsOpen: raw.topicsOpen === true, ...campiPartenza(raw.partenza, raw.apertoFino) };
 }
 
 function load(storage, KEY) {
@@ -55,6 +57,17 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {})
   };
 
   const flat = (levels) => levels.flatMap((l) => l.lessons);
+  const aperto = () => rango(piuAvanti(state.partenza, state.apertoFino));
+
+  // Sbloccata: la prima, quella dopo una lezione fatta, o una dei livelli fino al punto di partenza.
+  const unlocked = (lessonId, levels) => {
+    const lessons = flat(levels);
+    const i = lessons.findIndex((l) => l.id === lessonId);
+    if (i < 0) return false;
+    if (i === 0 || state.completed.includes(lessons[i - 1].id)) return true;
+    const livello = levels.find((lv) => lv.lessons.some((l) => l.id === lessonId));
+    return rango(livello.id) > 0 && rango(livello.id) <= aperto();
+  };
 
   return {
     get() {
@@ -62,8 +75,25 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {})
         completed: [...state.completed],
         cards: Object.fromEntries(Object.entries(state.cards).map(([k, c]) => [k, { ...c }])),
         topicsOpen: state.topicsOpen,
+        ...campiPartenza(state.partenza, state.apertoFino),
       };
     },
+    // Sposta il punto di partenza: non toglie mai lezioni fatte, carte o lezioni già aperte.
+    impostaPartenza(id) {
+      if (!rango(id)) return;
+      const { partenza, apertoFino, ...resto } = state;
+      state = { ...resto, ...campiPartenza(id, piuAvanti(partenza, apertoFino)) };
+      save();
+    },
+    // Lezione di oggi: la prima non fatta e aperta dalla partenza in poi; finite quelle, le saltate.
+    lezioneDiOggi(levels) {
+      const da = rango(state.partenza);
+      const daFare = levels.flatMap((lv) => lv.lessons.map((lesson) => ({ lv, lesson })))
+        .filter(({ lesson }) => !state.completed.includes(lesson.id) && unlocked(lesson.id, levels));
+      return daFare.find(({ lv }) => rango(lv.id) >= da) ?? daFare[0] ?? null;
+    },
+    // Vero se il livello n è stato saltato in avanti con il punto di partenza.
+    oltre: (n) => aperto() > n,
     // Sostituisce tutto lo stato (per esempio con quello unito al salvataggio online): si sanifica e si salva.
     sostituisci(next) {
       state = sanitizzaProgressi(next);
@@ -78,16 +108,12 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {})
       state.cards[cardId] = nextReview(card, correct, today);
       save();
     },
-    isLessonUnlocked(lessonId, levels) {
-      const lessons = flat(levels);
-      const i = lessons.findIndex((l) => l.id === lessonId);
-      if (i < 0) return false;
-      return i === 0 || state.completed.includes(lessons[i - 1].id);
-    },
+    isLessonUnlocked: unlocked,
     topicsUnlocked(levels) {
       if (state.topicsOpen) return true; // una volta sbloccati, restano aperti
       const lessons = flat(levels.slice(0, TOPICS_AFTER_LEVELS));
-      if (lessons.length > 0 && lessons.every((l) => state.completed.includes(l.id))) {
+      const finite = lessons.length > 0 && lessons.every((l) => state.completed.includes(l.id));
+      if (finite || (levels.length > 0 && aperto() > TOPICS_AFTER_LEVELS)) {
         state.topicsOpen = true;
         save();
         return true;
