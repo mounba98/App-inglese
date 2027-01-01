@@ -1,5 +1,5 @@
 // Progressi dell'utente: lezioni completate e carte di ripasso. Salvataggio best-effort.
-import { nextReview, campoRipasso } from './srs.js';
+import { nextReview, campoRipasso, ripassoCredibile } from './srs.js';
 import { rango, piuAvanti, campiPartenza } from './partenza.js';
 
 // Chiave di default: quella dell'app di inglese (cambiarla farebbe perdere i progressi).
@@ -103,7 +103,7 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange, onErro
     },
     // Un ripasso finito: serve solo a non insistere più per quel giorno.
     segnaRipasso(oggi) {
-      state = { ...state, ...campoRipasso(state.ripasso, oggi) };
+      state = { ...state, ...campoRipasso(ripassoCredibile(state.ripasso, oggi), oggi) };
       save();
     },
     completeLesson(id) {

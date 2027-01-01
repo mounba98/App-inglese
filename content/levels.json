@@ -18676,5 +18676,1066 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l37",
+  "title": "Qualcuno, niente, dappertutto",
+  "lessons": [
+   {
+    "id": "l37-01",
+    "title": "Qualcuno e qualcosa",
+    "teoria": {
+     "it": "Per dire «qualcuno» si usa \"someone\" o \"somebody\": sono uguali. Per dire «qualcosa» si usa \"something\". Stanno di solito nelle frasi che affermano: \"Someone is at the door\". Anche quando si offre o si chiede un favore si usa \"something\": \"Would you like something to drink?\".",
+     "en": "\"Someone\" and \"somebody\" mean the same: one person, and we do not say who. \"Something\" is for a thing. We usually use them in \"yes\" sentences: \"Someone is at the door\". We also use them to offer or ask for things: \"Would you like something to drink?\"."
+    },
+    "items": [
+     {
+      "id": "l37-01-at-door",
+      "en": "Someone is at the door",
+      "it": "C'è qualcuno alla porta",
+      "accept": [
+       "Someone is at the door",
+       "There's someone at the door",
+       "Someone's at the door",
+       "Somebody is at the door",
+       "There's somebody at the door",
+       "Somebody's at the door"
+      ]
+     },
+     {
+      "id": "l37-01-need-help",
+      "en": "I need someone to help me",
+      "it": "Mi serve qualcuno che mi aiuti",
+      "accept": [
+       "I need someone to help me",
+       "I need someone who can help me",
+       "I need someone who will help me",
+       "I need somebody to help me",
+       "I need somebody who can help me",
+       "I need somebody who will help me",
+       "I need someone that can help me",
+       "I need somebody that can help me",
+       "I need someone who helps me",
+       "I need somebody who helps me",
+       "I need someone to give me a hand",
+       "I need somebody to give me a hand"
+      ]
+     },
+     {
+      "id": "l37-01-left-this",
+      "en": "Someone left this for you",
+      "it": "Qualcuno ha lasciato questo per te",
+      "accept": [
+       "Someone left this for you",
+       "Someone has left this for you",
+       "Someone left you this",
+       "Someone has left you this",
+       "Somebody left this for you",
+       "Somebody has left this for you",
+       "Somebody left you this",
+       "Somebody has left you this",
+       "Someone left this here for you",
+       "Somebody left this here for you",
+       "Someone dropped this off for you",
+       "Somebody dropped this off for you"
+      ]
+     },
+     {
+      "id": "l37-01-tell-you",
+      "en": "I have something to tell you",
+      "it": "Ho una cosa da dirti",
+      "accept": [
+       "I have something to tell you",
+       "There's something I have to tell you",
+       "There's something I need to tell you",
+       "There's something I want to tell you",
+       "I have one thing to tell you",
+       "I've got something to tell you",
+       "I have to tell you something",
+       "I have something I need to tell you",
+       "I have something I have to tell you",
+       "I have something to say to you"
+      ]
+     },
+     {
+      "id": "l37-01-drink",
+      "en": "Would you like something to drink?",
+      "it": "Vuoi qualcosa da bere?",
+      "accept": [
+       "Would you like something to drink?",
+       "Do you want something to drink?",
+       "Would you like anything to drink?",
+       "Do you want anything to drink?",
+       "Can I get you something to drink?",
+       "Can I offer you something to drink?",
+       "Would you like a drink?",
+       "Do you want a drink?",
+       "Want something to drink?",
+       "Can I get you a drink?"
+      ]
+     },
+     {
+      "id": "l37-01-in-shoe",
+      "en": "There's something in my shoe",
+      "it": "Ho qualcosa nella scarpa",
+      "accept": [
+       "There's something in my shoe",
+       "I have something in my shoe",
+       "I've got something in my shoe",
+       "Something is in my shoe",
+       "I have something inside my shoe",
+       "There's something inside my shoe"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l37-02",
+    "title": "C'è qualcuno?",
+    "teoria": {
+     "it": "Nelle domande e nelle frasi con «not» si usano di solito \"anyone\" o \"anybody\" per le persone e \"anything\" per le cose. \"Is anyone home?\" vuol dire «C'è qualcuno in casa?». Con «not», \"anything\" vuol dire «niente»: \"I didn't buy anything\". \"Anyone\" in quel caso vuol dire «nessuno».",
+     "en": "In questions and \"not\" sentences we usually use \"anyone\" or \"anybody\" for people and \"anything\" for things. For example: \"Is anyone home?\". With \"not\", they mean zero things or people: \"I didn't buy anything\"."
+    },
+    "items": [
+     {
+      "id": "l37-02-anyone-home",
+      "en": "Is anyone home?",
+      "it": "C'è qualcuno in casa?",
+      "accept": [
+       "Is anyone home?",
+       "Is anyone at home?",
+       "Is there anyone home?",
+       "Is there anyone at home?",
+       "Is someone home?",
+       "Is someone at home?",
+       "Is there anyone in the house?",
+       "Is anyone in the house?",
+       "Is anybody home?",
+       "Is anybody at home?",
+       "Is there anybody home?",
+       "Is there anybody at home?",
+       "Is somebody home?",
+       "Is somebody at home?",
+       "Is there anybody in the house?",
+       "Is anybody in the house?",
+       "Is there someone in the house?",
+       "Is there somebody in the house?",
+       "Is there someone home?",
+       "Is there somebody home?",
+       "Is there someone at home?",
+       "Is there somebody at home?"
+      ]
+     },
+     {
+      "id": "l37-02-need-anything",
+      "en": "Do you need anything?",
+      "it": "Ti serve qualcosa?",
+      "accept": [
+       "Do you need anything?",
+       "Do you need something?",
+       "Need anything?",
+       "Is there anything you need?",
+       "Is there something you need?"
+      ]
+     },
+     {
+      "id": "l37-02-anyone-call",
+      "en": "Did anyone call?",
+      "it": "Ha chiamato qualcuno?",
+      "accept": [
+       "Did anyone call?",
+       "Has anyone called?",
+       "Did someone call?",
+       "Has someone called?",
+       "Did anyone phone?",
+       "Has anyone phoned?",
+       "Did someone phone?",
+       "Did anybody call?",
+       "Has anybody called?",
+       "Did somebody call?",
+       "Has somebody called?",
+       "Did anybody phone?",
+       "Has anybody phoned?",
+       "Did somebody phone?"
+      ]
+     },
+     {
+      "id": "l37-02-bought-nothing",
+      "en": "I didn't buy anything",
+      "it": "Non ho comprato niente",
+      "accept": [
+       "I didn't buy anything",
+       "I haven't bought anything",
+       "I bought nothing",
+       "I haven't bought a thing",
+       "I didn't buy a thing",
+       "I've bought nothing"
+      ]
+     },
+     {
+      "id": "l37-02-know-no-one",
+      "en": "I don't know anyone here",
+      "it": "Qui non conosco nessuno",
+      "accept": [
+       "I don't know anyone here",
+       "I know no one here",
+       "Here I don't know anyone",
+       "I don't know anybody here",
+       "I know nobody here",
+       "Here I don't know anybody",
+       "There's no one I know here",
+       "There's nobody I know here",
+       "I don't know a soul here"
+      ]
+     },
+     {
+      "id": "l37-02-speaks-french",
+      "en": "Do you know anyone who speaks French?",
+      "it": "Conosci qualcuno che parli francese?",
+      "accept": [
+       "Do you know anyone who speaks French?",
+       "Do you know anyone that speaks French?",
+       "Do you know someone who speaks French?",
+       "Do you know someone that speaks French?",
+       "Do you know anyone who can speak French?",
+       "Do you know anybody who speaks French?",
+       "Do you know anybody that speaks French?",
+       "Do you know somebody who speaks French?",
+       "Do you know somebody that speaks French?",
+       "Do you know anybody who can speak French?",
+       "Do you know someone who can speak French?",
+       "Do you know somebody who can speak French?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l37-03",
+    "title": "Nessuno e niente",
+    "teoria": {
+     "it": "Per «nessuno» si può dire \"nobody\" o \"no one\", per «niente» \"nothing\": \"Nobody answered\". In inglese in una frase va una sola parola negativa. Quindi si dice \"I didn't see anyone\" oppure \"I saw no one\": mai \"not\" e \"no one\" insieme. Per cominciare una frase si usano \"nobody\", \"no one\" o \"nothing\": \"Nothing happened\".",
+     "en": "\"Nobody\", \"no one\" and \"nothing\" already mean \"not\". Use only one negative word: \"I didn't see anyone\" or \"I saw no one\". To start a sentence, use \"nobody\", \"no one\" or \"nothing\": \"Nothing happened\"."
+    },
+    "items": [
+     {
+      "id": "l37-03-nobody-answered",
+      "en": "Nobody answered",
+      "it": "Nessuno ha risposto",
+      "accept": [
+       "Nobody answered",
+       "No one answered",
+       "No one has answered",
+       "No one replied",
+       "No one has replied",
+       "Nobody has answered",
+       "Nobody replied",
+       "Nobody has replied",
+       "Nobody picked up",
+       "No one picked up",
+       "Nobody has picked up",
+       "No one has picked up"
+      ]
+     },
+     {
+      "id": "l37-03-saw-no-one",
+      "en": "I didn't see anyone",
+      "it": "Non ho visto nessuno",
+      "accept": [
+       "I didn't see anyone",
+       "I saw no one",
+       "I haven't seen anyone",
+       "I have seen no one",
+       "I didn't see anybody",
+       "I saw nobody",
+       "I haven't seen anybody",
+       "I have seen nobody"
+      ]
+     },
+     {
+      "id": "l37-03-empty-fridge",
+      "en": "There's nothing in the fridge",
+      "it": "In frigo non c'è niente",
+      "accept": [
+       "There's nothing in the fridge",
+       "There isn't anything in the fridge",
+       "There's nothing in the refrigerator",
+       "There isn't anything in the refrigerator",
+       "The fridge is empty",
+       "In the fridge there's nothing",
+       "There's nothing in my fridge",
+       "Nothing is in the fridge",
+       "The fridge has nothing in it"
+      ]
+     },
+     {
+      "id": "l37-03-nothing-happened",
+      "en": "Nothing happened",
+      "it": "Non è successo niente",
+      "accept": [
+       "Nothing happened",
+       "Nothing has happened",
+       "Nothing's happened"
+      ]
+     },
+     {
+      "id": "l37-03-nobody-knows",
+      "en": "Nobody knows",
+      "it": "Non lo sa nessuno",
+      "accept": [
+       "Nobody knows",
+       "No one knows",
+       "No one knows it",
+       "No one knows that",
+       "Nobody knows it",
+       "Nobody knows that",
+       "Nobody knows about it",
+       "No one knows about it"
+      ]
+     },
+     {
+      "id": "l37-03-no-worry",
+      "en": "There's nothing to worry about",
+      "it": "Non c'è niente di cui preoccuparsi",
+      "accept": [
+       "There's nothing to worry about",
+       "There isn't anything to worry about",
+       "You have nothing to worry about",
+       "You don't have anything to worry about",
+       "There's nothing to be worried about",
+       "There's no need to worry about anything",
+       "Nothing to worry about",
+       "There's nothing you need to worry about"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l37-04",
+    "title": "Dappertutto e da nessuna parte",
+    "teoria": {
+     "it": "Per i posti ci sono \"somewhere\" (da qualche parte), \"nowhere\" (da nessuna parte) e \"everywhere\" (dappertutto). \"Anywhere\" si usa di solito nelle domande e con «not»: \"I can't find it anywhere\". \"Everyone\" e \"everybody\" vogliono dire «tutti», ma il verbo va come con una persona sola: \"Everyone is ready\".",
+     "en": "For places we say \"somewhere\", \"anywhere\", \"nowhere\" and \"everywhere\". We usually use \"anywhere\" in questions and with \"not\": \"I can't find it anywhere\". \"Everyone\" and \"everybody\" mean all the people, but the verb is like for one person: \"Everyone is ready\"."
+    },
+    "items": [
+     {
+      "id": "l37-04-looked",
+      "en": "I've looked everywhere",
+      "it": "Ho guardato dappertutto",
+      "accept": [
+       "I've looked everywhere",
+       "I looked everywhere",
+       "I've searched everywhere",
+       "I searched everywhere",
+       "I've checked everywhere",
+       "I checked everywhere",
+       "I have looked all over",
+       "I looked all over",
+       "I looked all over the place",
+       "I've looked all over the place",
+       "I searched all over"
+      ]
+     },
+     {
+      "id": "l37-04-all-ready",
+      "en": "Everyone is ready",
+      "it": "Sono tutti pronti",
+      "accept": [
+       "Everyone is ready",
+       "They're all ready",
+       "They are all ready",
+       "All of them are ready",
+       "Everybody is ready",
+       "Everyone's ready",
+       "Everybody's ready",
+       "They're all set",
+       "Everyone is all set"
+      ]
+     },
+     {
+      "id": "l37-04-keys",
+      "en": "I left my keys somewhere",
+      "it": "Ho lasciato le chiavi da qualche parte",
+      "accept": [
+       "I left my keys somewhere",
+       "I've left my keys somewhere",
+       "I left the keys somewhere",
+       "I've left the keys somewhere",
+       "I left my keys someplace",
+       "I've left my keys someplace"
+      ]
+     },
+     {
+      "id": "l37-04-glasses",
+      "en": "I can't find my glasses anywhere",
+      "it": "Non trovo gli occhiali da nessuna parte",
+      "accept": [
+       "I can't find my glasses anywhere",
+       "I can't find the glasses anywhere",
+       "I can't find my glasses anyplace",
+       "I can't find my eyeglasses anywhere",
+       "My glasses are nowhere to be found"
+      ]
+     },
+     {
+      "id": "l37-04-nowhere-sit",
+      "en": "There's nowhere to sit",
+      "it": "Non c'è un posto dove sedersi",
+      "accept": [
+       "There's nowhere to sit",
+       "There isn't anywhere to sit",
+       "There's no place to sit",
+       "There isn't a place to sit",
+       "There's nowhere to sit down",
+       "There isn't anywhere to sit down",
+       "There's no place to sit down",
+       "There isn't a place to sit down",
+       "There's nowhere you can sit",
+       "There's no place where you can sit"
+      ]
+     },
+     {
+      "id": "l37-04-likes-her",
+      "en": "Everyone likes her",
+      "it": "Lei piace a tutti",
+      "accept": [
+       "Everyone likes her",
+       "Everyone is fond of her",
+       "She's liked by everyone",
+       "Everybody likes her",
+       "Everybody is fond of her",
+       "She's liked by everybody",
+       "She's popular with everyone",
+       "She's popular with everybody"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l38",
+  "title": "Finché, appena, prima di",
+  "lessons": [
+   {
+    "id": "l38-01",
+    "title": "Finché non torno",
+    "teoria": {
+     "it": "«Until» vuol dire «fino a» o «finché non»: \"I worked until midnight\". In italiano diciamo «finché non», ma in inglese dopo \"until\" non si mette \"not\": \"Wait here until I get back\" è «Aspetta qui finché non torno». Anche per il futuro, dopo \"until\" non si usa \"will\": \"until I get back\".",
+     "en": "\"Until\" shows when something stops: \"I worked until midnight\". Do not add \"not\" after it: \"Wait here until I get back\". For the future, use the present after \"until\", not \"will\": \"until I get back\"."
+    },
+    "items": [
+     {
+      "id": "l38-01-wait-here",
+      "en": "Wait here until I get back",
+      "it": "Aspetta qui finché non torno",
+      "accept": [
+       "Wait here until I get back",
+       "Wait here until I come back",
+       "Wait here until I return",
+       "Wait here until I'm back",
+       "Wait here till I get back",
+       "Wait here till I come back",
+       "Wait here till I return",
+       "Wait here till I'm back",
+       "Wait here until I've come back",
+       "Wait here until I've returned",
+       "Wait here until I've gotten back",
+       "Until I get back, wait here",
+       "Wait here for me until I get back"
+      ]
+     },
+     {
+      "id": "l38-01-fall-asleep",
+      "en": "I'll stay until you fall asleep",
+      "it": "Resterò finché non ti addormenti",
+      "accept": [
+       "I'll stay until you fall asleep",
+       "I'll stay until you're asleep",
+       "I'll stay until you go to sleep",
+       "I'll stay till you fall asleep",
+       "I'll stay till you're asleep",
+       "I'll stay till you go to sleep",
+       "I'll stay here until you fall asleep",
+       "I'll stay here until you're asleep",
+       "I'll stay here until you go to sleep",
+       "I'll stay here till you fall asleep",
+       "I'll stay here till you're asleep",
+       "I'll stay here till you go to sleep",
+       "I'm going to stay until you fall asleep",
+       "I'm going to stay until you're asleep",
+       "I'm going to stay until you go to sleep",
+       "I'm going to stay till you fall asleep",
+       "I'm going to stay till you're asleep",
+       "I'm going to stay till you go to sleep",
+       "I'll stay until you've fallen asleep",
+       "I'll stay with you until you fall asleep",
+       "I'll stay till you've fallen asleep",
+       "I'm staying until you fall asleep",
+       "Until you fall asleep, I'll stay"
+      ]
+     },
+     {
+      "id": "l38-01-everyone-here",
+      "en": "We can't eat until everyone is here",
+      "it": "Non possiamo mangiare finché non ci siamo tutti",
+      "accept": [
+       "We can't eat until everyone is here",
+       "We can't eat until everybody is here",
+       "We can't eat until we're all here",
+       "We can't eat until everyone gets here",
+       "We can't eat until everybody gets here",
+       "We can't eat until everyone arrives",
+       "We can't eat until everybody arrives",
+       "We can't eat until we're all there",
+       "We can't eat till everyone is here",
+       "We can't eat till everybody is here",
+       "We can't eat till we're all here",
+       "We can't eat till everyone gets here",
+       "We can't eat till we're all there",
+       "Until everyone is here, we can't eat",
+       "Until we're all here, we can't eat",
+       "We can't eat until all of us are here",
+       "We can't eat until everyone has arrived",
+       "We can't eat until we've all arrived",
+       "Until everyone gets here, we can't eat"
+      ]
+     },
+     {
+      "id": "l38-01-birthday",
+      "en": "Don't open it until your birthday",
+      "it": "Non aprirlo fino al tuo compleanno",
+      "accept": [
+       "Don't open it until your birthday",
+       "Don't open it till your birthday",
+       "Don't open it before your birthday",
+       "Do not open it until it's your birthday",
+       "Don't open it until it's your birthday",
+       "Don't open it till it's your birthday",
+       "Wait until your birthday to open it",
+       "Don't open this until your birthday"
+      ]
+     },
+     {
+      "id": "l38-01-stir-boil",
+      "en": "Keep stirring until it boils",
+      "it": "Continua a mescolare finché non bolle",
+      "accept": [
+       "Keep stirring until it boils",
+       "Keep stirring till it boils",
+       "Keep on stirring until it boils",
+       "Keep on stirring till it boils",
+       "Continue stirring until it boils",
+       "Continue stirring till it boils",
+       "Continue to stir until it boils",
+       "Continue to stir till it boils",
+       "Keep mixing until it boils",
+       "Keep mixing till it boils",
+       "Keep stirring until it starts to boil",
+       "Keep stirring until it starts boiling",
+       "Keep stirring until it's boiling",
+       "Continue to mix until it boils",
+       "Keep on stirring until it starts to boil",
+       "Keep stirring it until it boils",
+       "Keep stirring until it comes to a boil",
+       "Continue mixing until it boils"
+      ]
+     },
+     {
+      "id": "l38-01-midnight",
+      "en": "I worked until midnight",
+      "it": "Ho lavorato fino a mezzanotte",
+      "accept": [
+       "I worked until midnight",
+       "I worked till midnight",
+       "I was working until midnight",
+       "I was working till midnight",
+       "I've worked until midnight",
+       "I worked up until midnight"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l38-02",
+    "title": "Appena arrivo",
+    "teoria": {
+     "it": "«As soon as» vuol dire «appena»: \"I'll call you as soon as I get home\". Anche se in italiano si parla del futuro, dopo «as soon as» si usa il presente: \"as soon as I get home\", non «will get». Le due parti si possono scambiare: \"As soon as I know, I'll tell you\".",
+     "en": "\"As soon as\" means right when something happens: \"I'll call you as soon as I get home\". Even for the future, use the present after it: \"as soon as I get home\", not \"will get\". You can swap the two parts: \"As soon as I know, I'll tell you\"."
+    },
+    "items": [
+     {
+      "id": "l38-02-call-home",
+      "en": "I'll call you as soon as I get home",
+      "it": "Ti chiamo appena arrivo a casa",
+      "accept": [
+       "I'll call you as soon as I get home",
+       "I'll call you as soon as I arrive home",
+       "I'll call you as soon as I'm home",
+       "I'll call you as soon as I get back home",
+       "As soon as I get home, I'll call you",
+       "As soon as I arrive home, I'll call you",
+       "As soon as I'm home, I'll call you",
+       "As soon as I get back home, I'll call you",
+       "I'll phone you as soon as I get home",
+       "I'm going to call you as soon as I get home",
+       "I'll give you a call as soon as I get home",
+       "I'll call you as soon as I've gotten home",
+       "I'll call you the moment I get home",
+       "I'll call you once I get home",
+       "Once I get home, I'll call you",
+       "I'll call you the minute I get home"
+      ]
+     },
+     {
+      "id": "l38-02-land",
+      "en": "Text me as soon as you land",
+      "it": "Scrivimi appena atterri",
+      "accept": [
+       "Text me as soon as you land",
+       "Message me as soon as you land",
+       "Write to me as soon as you land",
+       "Write me as soon as you land",
+       "Send me a message as soon as you land",
+       "As soon as you land, text me",
+       "As soon as you land, message me",
+       "As soon as you land, write to me",
+       "As soon as you land, write me",
+       "As soon as you land, send me a message",
+       "Text me as soon as you've landed",
+       "Text me the moment you land",
+       "Message me as soon as you've landed",
+       "As soon as you've landed, text me",
+       "Send me a message as soon as you've landed",
+       "Send me a text as soon as you land",
+       "Text me once you land",
+       "Message me once you land"
+      ]
+     },
+     {
+      "id": "l38-02-know-tell",
+      "en": "As soon as I know, I'll tell you",
+      "it": "Appena lo so, te lo dico",
+      "accept": [
+       "As soon as I know, I'll tell you",
+       "I'll tell you as soon as I know",
+       "I'll tell you as soon as I find out",
+       "I'll let you know as soon as I know",
+       "I'll let you know as soon as I find out",
+       "As soon as I find out, I'll tell you",
+       "As soon as I know, I'll let you know",
+       "As soon as I find out, I'll let you know",
+       "As soon as I know it, I'll tell you",
+       "I'll tell you as soon as I know it",
+       "As soon as I know, I'll tell you about it",
+       "I'll tell you once I know",
+       "Once I know, I'll tell you",
+       "I'll tell you the moment I know",
+       "I'm going to tell you as soon as I know"
+      ]
+     },
+     {
+      "id": "l38-02-rain-stops",
+      "en": "We'll leave as soon as the rain stops",
+      "it": "Partiamo appena smette di piovere",
+      "accept": [
+       "We'll leave as soon as the rain stops",
+       "We'll leave as soon as it stops raining",
+       "We're leaving as soon as the rain stops",
+       "We're leaving as soon as it stops raining",
+       "We'll go as soon as the rain stops",
+       "We'll go as soon as it stops raining",
+       "Let's leave as soon as the rain stops",
+       "Let's leave as soon as it stops raining",
+       "As soon as the rain stops, we'll leave",
+       "As soon as it stops raining, we'll leave",
+       "As soon as it stops raining, we're leaving",
+       "As soon as it stops raining, we'll go",
+       "As soon as it stops raining, let's leave",
+       "We're going to leave as soon as it stops raining",
+       "We leave as soon as it stops raining",
+       "We leave as soon as the rain stops",
+       "We'll leave once it stops raining",
+       "We'll head out as soon as it stops raining"
+      ]
+     },
+     {
+      "id": "l38-02-went-bed",
+      "en": "I went to bed as soon as I got home",
+      "it_m": "Sono andato a letto appena sono arrivato a casa",
+      "it": "Sono andata a letto appena sono arrivata a casa",
+      "accept": [
+       "I went to bed as soon as I got home",
+       "I went to bed as soon as I arrived home",
+       "I went to bed as soon as I got back home",
+       "I went to bed as soon as I was home",
+       "As soon as I got home, I went to bed",
+       "As soon as I arrived home, I went to bed",
+       "As soon as I got back home, I went to bed",
+       "As soon as I was home, I went to bed",
+       "I went to bed the moment I got home",
+       "I went straight to bed as soon as I got home",
+       "I got into bed as soon as I got home",
+       "I went to bed as soon as I got in"
+      ]
+     },
+     {
+      "id": "l38-02-help-finish",
+      "en": "Can you help me as soon as you finish?",
+      "it": "Mi puoi aiutare appena finisci?",
+      "accept": [
+       "Can you help me as soon as you finish?",
+       "Can you help me as soon as you're done?",
+       "Can you help me as soon as you've finished?",
+       "Can you help me as soon as you're finished?",
+       "Could you help me as soon as you finish?",
+       "Could you help me as soon as you're done?",
+       "Could you help me as soon as you've finished?",
+       "Could you help me as soon as you're finished?",
+       "Will you help me as soon as you finish?",
+       "Will you help me as soon as you're done?",
+       "Will you help me as soon as you've finished?",
+       "Will you help me as soon as you're finished?",
+       "As soon as you finish, can you help me?",
+       "As soon as you're done, can you help me?",
+       "As soon as you've finished, can you help me?",
+       "Can you help me once you're done?",
+       "Can you help me once you've finished?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l38-03",
+    "title": "Prima di andare",
+    "teoria": {
+     "it": "«Before» vuol dire «prima di» o «prima che». Si può dire in due modi: \"before I go\" oppure \"before going\". La forma con «-ing» si usa quando chi fa le due cose è la stessa persona. Se sono diverse, si dice chi (o che cosa) fa l'azione: \"before it starts raining\". Anche per il futuro si usa il presente: \"before you leave\".",
+     "en": "\"Before\" can go with a person and a verb, or with \"-ing\": \"before I go\" or \"before going\". Use \"-ing\" when the same person does both things. If not, say who does it: \"before it starts raining\". Use the present for the future too: \"before you leave\"."
+    },
+    "items": [
+     {
+      "id": "l38-03-finish-go",
+      "en": "I'll finish this before I go",
+      "it": "Finirò questo prima di andare",
+      "accept": [
+       "I'll finish this before I go",
+       "I'll finish this before going",
+       "I'll finish this before I leave",
+       "I'll finish this before leaving",
+       "Before I go, I'll finish this",
+       "Before going, I'll finish this",
+       "Before I leave, I'll finish this",
+       "Before leaving, I'll finish this",
+       "I'm going to finish this before I go",
+       "I'm going to finish this before I leave",
+       "I will finish it before I go",
+       "I will finish it before I leave",
+       "I'll finish this one before I go",
+       "I'll get this done before I go",
+       "I'll get this done before I leave",
+       "I'm going to finish this before going",
+       "I'm going to finish this before leaving",
+       "I'll finish this before I head out"
+      ]
+     },
+     {
+      "id": "l38-03-call-leave",
+      "en": "Call me before you leave",
+      "it": "Chiamami prima di partire",
+      "accept": [
+       "Call me before you leave",
+       "Call me before leaving",
+       "Call me before you go",
+       "Phone me before you leave",
+       "Phone me before leaving",
+       "Phone me before you go",
+       "Give me a call before you leave",
+       "Give me a call before leaving",
+       "Give me a call before you go",
+       "Before you leave, call me",
+       "Before leaving, call me",
+       "Before you go, call me",
+       "Before you leave, phone me",
+       "Before you leave, give me a call",
+       "Before leaving, give me a call",
+       "Before you go, give me a call",
+       "Call me before you set off",
+       "Call me before going",
+       "Call me before you take off",
+       "Call me before you head out",
+       "Phone me before you take off"
+      ]
+     },
+     {
+      "id": "l38-03-home-rain",
+      "en": "Let's get home before it starts raining",
+      "it": "Torniamo a casa prima che cominci a piovere",
+      "accept": [
+       "Let's get home before it starts raining",
+       "Let's go home before it starts raining",
+       "Let's head home before it starts raining",
+       "Let's go back home before it starts raining",
+       "Let's get back home before it starts raining",
+       "Let's get home before it starts to rain",
+       "Let's go home before it starts to rain",
+       "Let's head home before it starts to rain",
+       "Let's go back home before it starts to rain",
+       "Let's get home before it rains",
+       "Let's go home before it rains",
+       "Let's head home before it rains",
+       "Let's go home before it begins to rain",
+       "Let's head home before it begins to rain",
+       "Let's go home before the rain starts",
+       "We're going home before it starts raining",
+       "We're going back home before it starts raining",
+       "We'll go home before it starts raining",
+       "Before it starts raining, let's go home",
+       "Before it starts to rain, let's go home",
+       "Before it rains, let's go home",
+       "Before it starts raining, let's get home",
+       "Before it starts raining, let's head home"
+      ]
+     },
+     {
+      "id": "l38-03-see-move",
+      "en": "I want to see her before she moves",
+      "it": "Voglio vederla prima che si trasferisca",
+      "accept": [
+       "I want to see her before she moves",
+       "I want to see her before she moves away",
+       "I want to see her before she relocates",
+       "I'd like to see her before she moves",
+       "I'd like to see her before she moves away",
+       "I'd like to see her before she relocates",
+       "Before she moves, I want to see her",
+       "Before she moves away, I want to see her",
+       "Before she relocates, I want to see her",
+       "Before she moves, I'd like to see her",
+       "Before she moves away, I'd like to see her",
+       "Before she relocates, I'd like to see her",
+       "I want to see her before she moves out",
+       "I want to see her before she moves somewhere else"
+      ]
+     },
+     {
+      "id": "l38-03-tickets",
+      "en": "We need to buy the tickets before they sell out",
+      "it": "Dobbiamo comprare i biglietti prima che finiscano",
+      "accept": [
+       "We need to buy the tickets before they sell out",
+       "We need to buy the tickets before they run out",
+       "We need to buy the tickets before they're gone",
+       "We have to buy the tickets before they sell out",
+       "We have to buy the tickets before they run out",
+       "We have to buy the tickets before they're gone",
+       "We must buy the tickets before they sell out",
+       "We must buy the tickets before they run out",
+       "We must buy the tickets before they're gone",
+       "Before they sell out, we need to buy the tickets",
+       "Before they run out, we need to buy the tickets",
+       "Before they're gone, we need to buy the tickets",
+       "Before they sell out, we have to buy the tickets",
+       "Before they're gone, we have to buy the tickets",
+       "Before they sell out, we must buy the tickets",
+       "We need to get the tickets before they sell out",
+       "We have to get the tickets before they sell out",
+       "We need to buy tickets before they sell out",
+       "We've got to buy the tickets before they sell out",
+       "We need to buy the tickets before they're sold out",
+       "We have to get tickets before they sell out",
+       "We've got to buy the tickets before they're sold out"
+      ]
+     },
+     {
+      "id": "l38-03-back-dark",
+      "en": "Will you be back before it gets dark?",
+      "it": "Tornerai prima che faccia buio?",
+      "accept": [
+       "Will you be back before it gets dark?",
+       "Will you be back before dark?",
+       "Will you come back before it gets dark?",
+       "Will you come back before dark?",
+       "Are you going to be back before it gets dark?",
+       "Are you going to be back before dark?",
+       "Are you going to come back before it gets dark?",
+       "Are you going to come back before dark?",
+       "Will you get back before it gets dark?",
+       "Will you be home before it gets dark?",
+       "Are you coming back before it gets dark?",
+       "Will you be back before it's dark?",
+       "Will you be back before nightfall?",
+       "Will you return before dark?",
+       "Will you be back by dark?",
+       "Will you return before nightfall?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l38-04",
+    "title": "Dopo che abbiamo mangiato",
+    "teoria": {
+     "it": "«After» vuol dire «dopo» o «dopo che». Si può dire \"after I sleep\" oppure, se la persona è la stessa, \"after sleeping\". Per parlare del futuro, dopo «after» si usa il presente: \"I'll do the dishes after we eat\". Nell'altra parte della frase, per il futuro, si usa spesso \"will\" o \"can\".",
+     "en": "\"After\" can go with a person and a verb: \"after we eat\". If the person is the same, you can also use \"-ing\": \"after sleeping\". For the future, use the present after \"after\": \"I'll do the dishes after we eat\". The other part of the sentence often takes \"will\" or \"can\"."
+    },
+    "items": [
+     {
+      "id": "l38-04-dishes-eat",
+      "en": "I'll do the dishes after we eat",
+      "it": "Laverò i piatti dopo che avremo mangiato",
+      "accept": [
+       "I'll do the dishes after we eat",
+       "I'll do the dishes after we've eaten",
+       "I'll wash the dishes after we eat",
+       "I'll wash the dishes after we've eaten",
+       "After we eat, I'll do the dishes",
+       "After we've eaten, I'll do the dishes",
+       "After we eat, I'll wash the dishes",
+       "After we've eaten, I'll wash the dishes",
+       "I'm going to do the dishes after we eat",
+       "I'm going to wash the dishes after we eat",
+       "I'll do the dishes after we've finished eating",
+       "I'll do the dishes after we're done eating",
+       "I'll wash the dishes after we've finished eating"
+      ]
+     },
+     {
+      "id": "l38-04-she-gets-home",
+      "en": "We'll have dinner after she gets home",
+      "it": "Ceneremo dopo che lei sarà tornata a casa",
+      "accept": [
+       "We'll have dinner after she gets home",
+       "We'll have dinner after she has gotten home",
+       "We'll have dinner after she gets back home",
+       "We'll have dinner after she comes home",
+       "We'll have dinner after she returns home",
+       "We'll eat dinner after she gets home",
+       "We'll eat dinner after she has gotten home",
+       "We'll eat dinner after she gets back home",
+       "We'll eat dinner after she comes home",
+       "We'll eat dinner after she returns home",
+       "After she gets home, we'll have dinner",
+       "After she has gotten home, we'll have dinner",
+       "After she gets back home, we'll have dinner",
+       "After she comes home, we'll have dinner",
+       "After she gets home, we'll eat dinner",
+       "We're going to have dinner after she gets home",
+       "We'll have dinner after she has come home",
+       "We'll have dinner after she's home",
+       "We'll have dinner after she's back home",
+       "We'll have dinner after she gets back",
+       "We're going to eat dinner after she gets home"
+      ]
+     },
+     {
+      "id": "l38-04-watch-homework",
+      "en": "You can watch TV after you do your homework",
+      "it": "Puoi guardare la TV dopo aver fatto i compiti",
+      "accept": [
+       "You can watch TV after you do your homework",
+       "You can watch TV after you've done your homework",
+       "You can watch TV after doing your homework",
+       "You can watch TV after you finish your homework",
+       "You can watch TV after finishing your homework",
+       "You can watch television after you do your homework",
+       "You can watch television after you've done your homework",
+       "You can watch television after doing your homework",
+       "You can watch television after you finish your homework",
+       "After you do your homework, you can watch TV",
+       "After you've done your homework, you can watch TV",
+       "After doing your homework, you can watch TV",
+       "After you finish your homework, you can watch TV",
+       "After finishing your homework, you can watch TV",
+       "After you do your homework, you can watch television",
+       "You can watch TV after you've finished your homework",
+       "After you've finished your homework, you can watch TV",
+       "You can watch TV after you're done with your homework"
+      ]
+     },
+     {
+      "id": "l38-04-feel-better",
+      "en": "You'll feel better after you sleep",
+      "it": "Ti sentirai meglio dopo aver dormito",
+      "accept": [
+       "You'll feel better after you sleep",
+       "You'll feel better after you've slept",
+       "You'll feel better after sleeping",
+       "You'll feel better after you get some sleep",
+       "You'll feel better after you've had some sleep",
+       "You'll feel better after getting some sleep",
+       "You'll feel better after a good sleep",
+       "After you sleep, you'll feel better",
+       "After you've slept, you'll feel better",
+       "After sleeping, you'll feel better",
+       "After you get some sleep, you'll feel better",
+       "After you've had some sleep, you'll feel better",
+       "After getting some sleep, you'll feel better",
+       "After a good sleep, you'll feel better",
+       "You're going to feel better after you sleep",
+       "You'll feel better after some sleep",
+       "You'll feel better after you've gotten some sleep",
+       "You'll feel better after a good night's sleep"
+      ]
+     },
+     {
+      "id": "l38-04-talk-him",
+      "en": "I'll call you after I talk to him",
+      "it": "Ti chiamo dopo che avrò parlato con lui",
+      "accept": [
+       "I'll call you after I talk to him",
+       "I'll call you after I've talked to him",
+       "I'll call you after I speak to him",
+       "I'll call you after I've spoken to him",
+       "I'll call you after talking to him",
+       "I'll phone you after I talk to him",
+       "I'll phone you after I've talked to him",
+       "I'll phone you after I speak to him",
+       "I'll phone you after I've spoken to him",
+       "I'll phone you after talking to him",
+       "After I talk to him, I'll call you",
+       "After I've talked to him, I'll call you",
+       "After I speak to him, I'll call you",
+       "After I've spoken to him, I'll call you",
+       "After talking to him, I'll call you",
+       "After I talk to him, I'll phone you",
+       "I'll call you after I talk with him",
+       "I'll call you after I've spoken with him",
+       "I'll call you after I speak with him",
+       "After I talk with him, I'll call you",
+       "I'll call you after talking with him"
+      ]
+     },
+     {
+      "id": "l38-04-talk-coffee",
+      "en": "We'll talk after I have my coffee",
+      "it": "Parliamo dopo che ho preso il caffè",
+      "accept": [
+       "We'll talk after I have my coffee",
+       "We'll talk after I've had my coffee",
+       "We'll talk after I have a coffee",
+       "We'll talk after I've had a coffee",
+       "We'll talk after my coffee",
+       "Let's talk after I have my coffee",
+       "Let's talk after I've had my coffee",
+       "Let's talk after I have a coffee",
+       "Let's talk after I've had a coffee",
+       "Let's talk after my coffee",
+       "After I have my coffee, we'll talk",
+       "After I've had my coffee, we'll talk",
+       "After I have a coffee, we'll talk",
+       "After I've had a coffee, we'll talk",
+       "After I have my coffee, let's talk",
+       "After I've had my coffee, let's talk",
+       "After my coffee, let's talk",
+       "We'll talk after I've had coffee",
+       "Let's talk after I've had coffee",
+       "Let's talk after I drink my coffee",
+       "We can talk after I have my coffee",
+       "We can talk after I've had my coffee",
+       "We can talk after I have some coffee"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

@@ -637,6 +637,36 @@ const prove = {
     await altro.context.close();
   },
 
+  'app lasciata aperta: tornando un altro giorno la home è quella di oggi': async () => {
+    const carta = levels[1].lessons[0].items[0].id;
+    const z = (n) => String(n).padStart(2, '0');
+    const d = new Date();
+    const oggi = `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`;
+    const { context, page } = await telefono({
+      memoria: {
+        'inglese-v1': JSON.stringify({ completed: ['l1-01'], cards: { [carta]: { box: 1, due: '2000-01-01' } }, topicsOpen: false, ripasso: oggi }),
+        'inglese-profilo': '{"nome":"Anna","genere":"f"}',
+        'inglese-v1-online': '0',
+      },
+      // l'orologio della pagina si può spostare avanti
+      prima: () => {
+        const Vera = Date;
+        window.scarto = 0;
+        window.Date = class extends Vera {
+          constructor(...a) { if (a.length) super(...a); else super(Vera.now() + window.scarto); }
+          static now() { return Vera.now() + window.scarto; }
+        };
+      },
+    });
+    await page.getByText('Per oggi va bene così.').waitFor();
+    await page.evaluate(() => {
+      window.scarto = 5 * 86_400_000;
+      document.dispatchEvent(new Event('visibilitychange'));
+    });
+    await page.getByText('C\'è 1 parola da ripassare.').waitFor();
+    await context.close();
+  },
+
   'fine lezione e tasto indietro: dall\'elenco e da un argomento; argomento a metà in home': async () => {
     const corta = (t) => t.lessons[0].items.length;
     const tema = [...topics].sort((a, b) => corta(a) - corta(b))[0];
