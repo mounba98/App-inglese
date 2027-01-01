@@ -22,7 +22,7 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] Il tasto Indietro del telefono risale di una schermata, con conferma dentro le lezioni. (1/1)
 - [ ] Correzioni dalla prova di tre utenti nuovi (1/1): errori spiegati, apostrofi, ritorno dopo una pausa, codice dopo la prima lezione.
 - [ ] Correzioni dal controllo di accessibilità.
-- [ ] Passato prossimo: accettare anche «I've called the doctor» dove l'italiano lo permette.
+- [x] Passato prossimo: accettato anche «I've called the doctor» dove l'italiano lo permette, 333 risposte su 72 frasi. (1/1)
 
 ## Argomenti
 

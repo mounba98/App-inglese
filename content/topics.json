@@ -188,7 +188,8 @@
        "I've lost my keys",
        "I have lost my keys",
        "I lost the keys",
-       "I've lost the keys"
+       "I've lost the keys",
+       "I have lost the keys"
       ]
      }
     ]
@@ -1533,7 +1534,15 @@
        "We had a lot of fun",
        "We had so much fun",
        "We had lots of fun",
-       "We had a great time"
+       "We had a great time",
+       "We've had a lot of fun",
+       "We have had a lot of fun",
+       "We've had so much fun",
+       "We have had so much fun",
+       "We've had lots of fun",
+       "We have had lots of fun",
+       "We've had a great time",
+       "We have had a great time"
       ]
      },
      {
@@ -2643,7 +2652,9 @@
        "It was a long trip",
        "It was a long journey",
        "The trip was long",
-       "The journey was long"
+       "The journey was long",
+       "It's been a long trip",
+       "It's been a long journey"
       ]
      },
      {
@@ -2656,7 +2667,13 @@
        "I took the train",
        "I traveled on the train",
        "I traveled on a train",
-       "I went by train"
+       "I went by train",
+       "I've traveled by train",
+       "I have traveled by train",
+       "I've travelled by train",
+       "I have travelled by train",
+       "I've taken the train",
+       "I have taken the train"
       ]
      },
      {
@@ -2991,7 +3008,10 @@
        "Have you received my message?",
        "Did you receive my text?",
        "Have you gotten my message?",
-       "Have you got my message?"
+       "Have you got my message?",
+       "Have you got my text?",
+       "Have you gotten my text?",
+       "Have you received my text?"
       ]
      },
      {
@@ -3032,7 +3052,8 @@
        "I didn't see your text",
        "I haven't seen your message",
        "I haven't seen your text",
-       "I have not seen your message"
+       "I have not seen your message",
+       "I have not seen your text"
       ]
      }
     ]
@@ -4445,7 +4466,25 @@
        "I had a really great time",
        "I had lots of fun",
        "I enjoyed myself so much",
-       "I really enjoyed myself"
+       "I really enjoyed myself",
+       "I've had a great time",
+       "I have had a great time",
+       "I've had a really good time",
+       "I have had a really good time",
+       "I've had a lot of fun",
+       "I have had a lot of fun",
+       "I've had so much fun",
+       "I have had so much fun",
+       "I've had a wonderful time",
+       "I have had a wonderful time",
+       "I've had a really great time",
+       "I have had a really great time",
+       "I've had lots of fun",
+       "I have had lots of fun",
+       "I've enjoyed myself so much",
+       "I have enjoyed myself so much",
+       "I've really enjoyed myself",
+       "I have really enjoyed myself"
       ]
      }
     ]
@@ -6675,7 +6714,29 @@
        "We liked the stay very much",
        "We loved our stay",
        "We loved the stay",
-       "We really enjoyed staying here"
+       "We really enjoyed staying here",
+       "We've really enjoyed our stay",
+       "We have really enjoyed our stay",
+       "We've really enjoyed the stay",
+       "We have really enjoyed the stay",
+       "We've enjoyed our stay very much",
+       "We have enjoyed our stay very much",
+       "We've enjoyed our stay a lot",
+       "We have enjoyed our stay a lot",
+       "We've enjoyed the stay very much",
+       "We have enjoyed the stay very much",
+       "We've enjoyed the stay a lot",
+       "We have enjoyed the stay a lot",
+       "We've really liked our stay",
+       "We have really liked our stay",
+       "We've really liked the stay",
+       "We have really liked the stay",
+       "We've loved our stay",
+       "We have loved our stay",
+       "We've loved the stay",
+       "We have loved the stay",
+       "We've really enjoyed staying here",
+       "We have really enjoyed staying here"
       ]
      }
     ]
@@ -7359,7 +7420,11 @@
        "I worked two years in a store",
        "I worked two years at a store",
        "I've worked in a shop for two years",
-       "I worked in a shop for 2 years"
+       "I worked in a shop for 2 years",
+       "I've worked in a store for 2 years",
+       "I have worked in a store for 2 years",
+       "I've worked two years in a store",
+       "I have worked two years in a store"
       ]
      },
      {
@@ -8270,7 +8335,12 @@
        "My son received a good mark",
        "My son has gotten a good grade",
        "My son has received a good grade",
-       "My son got a great grade"
+       "My son got a great grade",
+       "My son's gotten a good grade",
+       "My son's got a good grade",
+       "My son has got a good grade",
+       "My son has got a good mark",
+       "My son's received a good grade"
       ]
      },
      {
@@ -8560,7 +8630,9 @@
        "We have lost but it was fun",
        "We lost but it was a lot of fun",
        "We lost but it was enjoyable",
-       "We lost, but we had fun"
+       "We lost, but we had fun",
+       "We've lost, but it's been fun",
+       "We have lost, but it has been fun"
       ]
      },
      {
@@ -8687,7 +8759,13 @@
        "The game was a tie",
        "The match was a tie",
        "The game was a draw",
-       "The match was a draw"
+       "The match was a draw",
+       "The game has ended in a tie",
+       "The match has ended in a tie",
+       "The game has ended in a draw",
+       "The match has ended in a draw",
+       "The game has finished in a tie",
+       "The match has finished in a draw"
       ]
      },
      {
@@ -10029,7 +10107,9 @@
        "They told me a lot about you",
        "They've told me so much about you",
        "I've been told a lot about you",
-       "I have been told a lot about you"
+       "I have been told a lot about you",
+       "I heard a lot about you",
+       "I heard so much about you"
       ]
      },
      {
@@ -10650,7 +10730,21 @@
        "I parked my car in the city center",
        "I've left the car downtown",
        "I've parked the car downtown",
-       "I've left my car downtown"
+       "I've left my car downtown",
+       "I've left the car in the center",
+       "I have left the car in the center",
+       "I've left the car in the city center",
+       "I have left the car in the city center",
+       "I've left my car in the center",
+       "I have left my car in the center",
+       "I've left my car in the city center",
+       "I have left my car in the city center",
+       "I've parked my car downtown",
+       "I have parked my car downtown",
+       "I've parked the car in the center",
+       "I have parked the car in the center",
+       "I've parked the car in the city center",
+       "I have parked the car in the city center"
       ]
      }
     ]
@@ -12923,7 +13017,11 @@
        "I've left my wallet at home",
        "I have left my wallet at home",
        "I left my wallet home",
-       "I forgot my wallet at home"
+       "I forgot my wallet at home",
+       "I've left my wallet home",
+       "I have left my wallet home",
+       "I've forgotten my wallet at home",
+       "I have forgotten my wallet at home"
       ]
      },
      {
@@ -12968,7 +13066,9 @@
        "It's been a waste of money",
        "It was money wasted",
        "It was wasted money",
-       "That was money wasted"
+       "That was money wasted",
+       "That's been a waste of money",
+       "That has been a waste of money"
       ]
      }
     ]
@@ -14352,7 +14452,11 @@
        "I watched it on television",
        "I saw that on TV",
        "I saw this on TV",
-       "I saw that on television"
+       "I saw that on television",
+       "I've watched it on TV",
+       "I have watched it on TV",
+       "I've seen that on TV",
+       "I have seen that on TV"
       ]
      },
      {
@@ -14387,7 +14491,11 @@
        "Somebody told me so",
        "Someone told me about it",
        "Somebody told me about it",
-       "Someone has told me"
+       "Someone has told me",
+       "Someone's told me",
+       "Somebody has told me",
+       "Someone has told me that",
+       "Someone has told me about it"
       ]
      },
      {
