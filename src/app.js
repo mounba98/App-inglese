@@ -11,6 +11,7 @@ import { loadAudioIndex, createPlayer } from './audio.js';
 import { CACHE_AUDIO, chiaveAudio, testoPeso, idLivello, valoriDi, statoScaricati, scaricaAudio, cancellaScaricati } from './scarica.js';
 import { normalizzaCodice, unisciProgressi, createSync } from './sync.js';
 import { createOnline } from './online.js';
+import { createCronologia } from './cronologia.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
 import { lessonStatus, STATUS_LABEL, paragraphs, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
 import { icona, iconaArgomento, marchio, festa } from './icone.js';
@@ -25,6 +26,10 @@ const REVIEW_MAX = 8;
 const LOCK_MS = 300;
 
 const root = document.getElementById('app');
+// Tasto «indietro» del telefono (vedi cronologia.js): ogni schermata dice a che livello sta e come si risale.
+const cronologia = createCronologia({ history: window.history, eventi: window });
+const schermata = (livello, indietro) => cronologia.schermata(livello, indietro);
+let inizio = false; // dal benvenuto fino alla prima volta in home
 let levels = [];
 let topics = [];
 let corso = CORSO_DEFAULT; // impostazioni del corso (content/corso.json), sostituite dopo il caricamento
@@ -83,6 +88,7 @@ function h(tag, props = {}, ...kids) {
 function show(...nodes) {
   inHome = false;
   document.body.setAttribute('data-pronta', ''); // dice a index.html che l'app è partita
+  chiudiConferma();
   root.replaceChildren(...nodes.flat().filter((n) => n));
   // Niente doppi tocchi durante la transizione.
   const buttons = [...root.querySelectorAll('button')].filter((b) => !b.disabled); // quelli già spenti (es. lezione bloccata) restano spenti
@@ -129,6 +135,8 @@ function renderHome() {
   if (online?.daChiedere()) return renderDomandaOnline();
   session = null;
   stopAudio();
+  schermata(0);
+  inizio = false;
   const today = progress.lezioneDiOggi(levels);
   const review = reviewItems();
   const done = progress.get().completed;
@@ -236,6 +244,7 @@ const SCELTE_GENERE = [
 function renderBenvenuto(errore = false, stato = {}) {
   session = null;
   stopAudio();
+  schermata(0);
   let genere = stato.genere ?? null;
   const nome = h('input', {
     type: 'text', id: 'nome', maxlength: '30', autocomplete: 'given-name', autocapitalize: 'words', spellcheck: 'false',
@@ -255,7 +264,7 @@ function renderBenvenuto(errore = false, stato = {}) {
           : 'I tuoi progressi si salvano sul tuo telefono. Il tuo nome resta solo sul telefono.'),
         h('button', {
           type: 'button', class: 'link-btn',
-          onclick: () => renderInfo(() => renderBenvenuto(false, { nome: nome.value, genere })),
+          onclick: () => renderInfo(() => renderBenvenuto(false, { nome: nome.value, genere }), 1),
         }, 'Come usiamo i dati'),
       ),
       h('label', { class: 'campo', for: 'nome' }, 'Come ti chiami? (se vuoi)', nome),
@@ -268,12 +277,20 @@ function renderBenvenuto(errore = false, stato = {}) {
           const stato = progress.get();
           const nuovo = !haProgressi(stato);
           if (nuovo) online?.sospendi(); // chi è nuovo decide prima che parta qualsiasi cosa (chi ha un codice resta com'è)
-          if (nuovo && !stato.partenza) renderPartenza();
+          inizio = nuovo;
+          if (nuovo) renderPartenza();
           else renderHome(); // progressi ritrovati col codice: si va dritti a casa
           iniziaOnline(); // solo adesso, dopo «Iniziamo», può partire il salvataggio online
         },
       }, 'Iniziamo'),
-      online?.acceso() ? h('button', { class: 'link-btn', onclick: () => renderRecupero() }, 'Ho già un codice') : null,
+      // Anche tornando qui con «indietro», quando la risposta sul salvataggio manca ancora.
+      online && (online.acceso() || online.daChiedere()) ? h('button', {
+        class: 'link-btn',
+        onclick: () => {
+          const scritto = { nome: nome.value, genere };
+          renderRecupero(null, false, '', { livello: 1, indietro: () => renderBenvenuto(false, scritto) });
+        },
+      }, 'Ho già un codice') : null,
     ),
   );
 }
@@ -288,6 +305,9 @@ function renderBenvenutoErrore(nomeScritto) {
 function renderDomandaOnline() {
   session = null;
   stopAudio();
+  // All'inizio si può tornare al punto di partenza (la domanda torna dopo); riaprendo l'app è la prima schermata.
+  const livello = inizio ? 2 : 0;
+  schermata(livello, inizio ? () => renderPartenza() : null);
   const rispondi = (si) => {
     online.imposta(si).catch(() => {}); // prima la risposta (subito registrata), poi la home
     renderHome();
@@ -298,7 +318,7 @@ function renderDomandaOnline() {
       azione({ ico: 'codice', titolo: 'Sì, con un codice personale', testo: 'Se cambi telefono li ritrovi. Si salvano solo il codice e i progressi.', onclick: () => rispondi(true) }),
       azione({ ico: 'lucchetto', titolo: 'No, solo su questo telefono', testo: 'Puoi cambiare idea quando vuoi, da Impostazioni.', onclick: () => rispondi(false) }),
     ),
-    h('button', { class: 'link-btn', onclick: () => renderInfo(renderDomandaOnline) }, 'Come usiamo i dati'),
+    h('button', { class: 'link-btn', onclick: () => renderInfo(renderDomandaOnline, livello + 1) }, 'Come usiamo i dati'),
   );
 }
 
@@ -316,6 +336,8 @@ const livelloDiPartenza = () => livelloEsistente(levels, progress.get().partenza
 function renderPartenza(daImpostazioni = false) {
   session = null;
   stopAudio();
+  if (daImpostazioni) schermata(2, () => renderImpostazioni());
+  else schermata(1, () => renderBenvenuto(false, { nome: profilo.nome, genere: profilo.genere }));
   const scelta = daImpostazioni ? livelloDiPartenza() : null;
   show(
     h('h1', {}, 'Da dove vuoi cominciare?'),
@@ -353,6 +375,7 @@ function renderConfermaPartenza(lv) {
   session = null;
   stopAudio();
   const y = window.scrollY;
+  schermata(2, () => renderAll(y));
   show(
     h('h1', {}, 'Vuoi cominciare da qui?'),
     h('div', { class: 'card testo-lungo' },
@@ -368,6 +391,7 @@ function renderImpostazioni(messaggio = null, errore = false) {
   if (typeof messaggio !== 'string') messaggio = null;
   session = null;
   stopAudio();
+  schermata(1, renderHome);
   const st = safeStorage();
   applicaTesto(document, leggiTesto(st)); // anche all'avvio: lo schema delle scelte compatte dipende dalla grandezza
   const nome = h('input', { type: 'text', id: 'nome', maxlength: '30', autocomplete: 'given-name', autocapitalize: 'words', spellcheck: 'false', placeholder: 'Il tuo nome' });
@@ -558,12 +582,14 @@ function sezioneOnline() {
 function renderCancellaCopia() {
   session = null;
   stopAudio();
+  schermata(2, () => renderImpostazioni());
   const btn = h('button', { class: 'pericolo' }, 'Sì, cancella la copia online');
   const msg = h('p', { class: 'feedback retry', role: 'alert' });
   btn.addEventListener('click', async () => {
     btn.disabled = true;
     msg.textContent = '';
     const ok = await online.elimina();
+    if (!btn.isConnected) return; // nel frattempo si è tornati indietro
     if (ok) return renderImpostazioni('Fatto: la copia online è cancellata.');
     btn.disabled = false;
     msg.textContent = 'Per cancellare la copia serve internet. Non è cambiato niente: riprova più tardi.';
@@ -635,6 +661,8 @@ async function salvaCopia(dica) {
 
 function renderConfermaCopia(dati) {
   session = null;
+  stopAudio();
+  schermata(2, () => renderImpostazioni());
   show(
     h('h1', {}, 'Riprendere questa copia?'),
     h('div', { class: 'card testo-lungo' },
@@ -644,6 +672,7 @@ function renderConfermaCopia(dati) {
     h('button', {
       onclick: () => {
         progress.sostituisci(unisciProgressi(progress.get(), dati));
+        schermata(2, renderHome);
         show(
           h('div', { class: 'card' }, h('p', { class: 'feedback ok', role: 'status' }, 'Fatto: ho ripreso i progressi dalla copia.')),
           h('button', { onclick: renderHome }, 'Vai alla home'),
@@ -654,10 +683,11 @@ function renderConfermaCopia(dati) {
   );
 }
 
-function renderInfo(indietro = null) {
+function renderInfo(indietro = null, livello = 2) {
   if (typeof indietro !== 'function') indietro = () => renderImpostazioni();
   session = null;
   stopAudio();
+  schermata(livello, indietro);
   const nLez = levels.reduce((n, l) => n + l.lessons.length, 0);
   show(
     h('h1', {}, 'Informazioni'),
@@ -693,10 +723,12 @@ function coloreBarra(tema) {
   });
 }
 
-function renderRecupero(messaggio = null, errore = false, valore = '') {
+// «da» = la schermata da cui si è arrivati: benvenuto oppure (di norma) Impostazioni.
+function renderRecupero(messaggio = null, errore = false, valore = '', da = { livello: 2, indietro: () => renderImpostazioni() }) {
   if (typeof messaggio !== 'string') messaggio = null;
   session = null;
   stopAudio();
+  schermata(da.livello, da.indietro);
   const input = h('input', {
     type: 'text', id: 'codice', class: 'codice-input', autocapitalize: 'characters', autocorrect: 'off',
     spellcheck: 'false', autocomplete: 'off', 'aria-label': 'Il tuo codice',
@@ -708,11 +740,13 @@ function renderRecupero(messaggio = null, errore = false, valore = '') {
     onsubmit: async (e) => {
       e.preventDefault();
       const nuovo = normalizzaCodice(input.value);
-      if (!nuovo) return renderRecupero('Il codice non è giusto: controlla le lettere.', true, input.value);
+      if (!nuovo) return renderRecupero('Il codice non è giusto: controlla le lettere.', true, input.value, da);
       btn.disabled = true;
       const esito = await online.recupera(nuovo);
-      if (esito === 'rete') return renderRecupero('Serve internet per recuperare i progressi.', true, input.value);
-      if (esito === 'sconosciuto') return renderRecupero('Non trovo questo codice. Controlla di averlo scritto bene.', true, input.value);
+      if (!form.isConnected) return; // nel frattempo si è tornati indietro
+      if (esito === 'rete') return renderRecupero('Serve internet per recuperare i progressi.', true, input.value, da);
+      if (esito === 'sconosciuto') return renderRecupero('Non trovo questo codice. Controlla di averlo scritto bene.', true, input.value, da);
+      schermata(da.livello, renderHome);
       show(
         h('div', { class: 'card' }, h('p', { class: 'feedback ok' }, 'Fatto! Ho ritrovato i tuoi progressi.')),
         h('button', { onclick: renderHome }, 'Vai alla home'),
@@ -726,7 +760,7 @@ function renderRecupero(messaggio = null, errore = false, valore = '') {
       messaggio ? h('p', { class: errore ? 'feedback retry' : 'muted', role: 'alert' }, messaggio) : null,
     ),
     form,
-    h('button', { class: 'secondary', onclick: renderHome }, 'Indietro'),
+    h('button', { class: 'secondary', onclick: () => da.indietro() }, 'Indietro'),
   );
   input.focus();
 }
@@ -783,6 +817,7 @@ function lessonRow(lesson, state, unlocked, onclick, onBloccata = null) {
 function renderTopics(giu = 0) {
   session = null;
   stopAudio();
+  schermata(1, renderHome);
   const done = progress.get().completed;
   const riga = (t) => {
     const tot = t.lessons.length;
@@ -808,6 +843,7 @@ function renderTopics(giu = 0) {
 function renderTopic(topic, giu = 0) {
   session = null;
   stopAudio();
+  schermata(2, () => renderTopics(giu));
   const state = progress.get();
   show(
     h('h1', {}, topic.title),
@@ -820,6 +856,7 @@ function renderTopic(topic, giu = 0) {
 function renderAll(giu = 0) {
   session = null;
   stopAudio();
+  schermata(1, renderHome);
   const state = progress.get();
   const nodes = [h('h1', {}, 'Tutte le lezioni')];
   levels.forEach((lv, i) => {
@@ -829,7 +866,7 @@ function renderAll(giu = 0) {
         barra(fatteIn(lv, state.completed), lv.lessons.length)),
       h('div', { class: 'elenco' },
         lv.lessons.map((lesson) => lessonRow(lesson, state, progress.isLessonUnlocked(lesson.id, levels),
-          () => startLesson(lesson, null, true), () => renderConfermaPartenza(lv))))));
+          () => startLesson(lesson, null, true, window.scrollY), () => renderConfermaPartenza(lv))))));
   });
   nodes.push(h('button', { onclick: renderHome }, 'Indietro'));
   show(...nodes);
@@ -856,13 +893,58 @@ function stopAudio() {
 
 function leave() {
   stopAudio();
-  if (session && session.fromAll) renderAll();
+  if (session && session.fromAll) renderAll(session.giu);
   else if (session && session.topic) renderTopic(session.topic, session.giu);
   else renderHome();
 }
 
+// La lezione sta un livello sotto la schermata da cui si è aperta.
+const livelloLezione = () => (session.topic ? 3 : session.fromAll ? 2 : 1);
+
+// Cosa si perde uscendo: le risposte si registrano solo alla fine (vedi renderDone).
+function testoUscita(lesson) {
+  if (lesson.isPractice) return ['Vuoi uscire dai numeri?', 'I numeri non si salvano: la prossima volta ne trovi di nuovi. I tuoi progressi restano.'];
+  if (lesson.isTraining) return ['Vuoi uscire dall\'allenamento?', 'Se esci, le risposte di questa volta non vengono salvate. I progressi di prima restano.'];
+  if (lesson.isReview) return ['Vuoi uscire dal ripasso?', 'Se esci, le risposte di questa volta non vengono salvate: queste parole restano da ripassare.'];
+  return ['Vuoi uscire dalla lezione?', 'Se esci, le risposte di questa volta non vengono salvate e la lezione ricomincia dall\'inizio. I progressi di prima restano.'];
+}
+
+const confermaAperta = () => document.querySelector('dialog.conferma');
+function chiudiConferma() {
+  const d = confermaAperta();
+  if (!d) return;
+  d.close?.(); // restituisce il fuoco a dov'era
+  d.remove();
+}
+
+// Uscita da una lezione (pulsante «Esci» o tasto indietro): si chiede solo se c'è qualcosa da perdere.
+// Restituisce false quando si resta nella lezione.
+function chiediUscita() {
+  if (!session.toccata) return leave();
+  stopAudio();
+  const [titolo, testo] = testoUscita(session.lesson);
+  const d = h('dialog', { class: 'conferma', 'aria-labelledby': 'conferma-titolo', 'aria-describedby': 'conferma-testo' },
+    h('h2', { id: 'conferma-titolo' }, titolo),
+    h('p', { id: 'conferma-testo' }, testo),
+    h('button', { onclick: chiudiConferma }, 'Continua'),
+    h('button', { class: 'secondary', onclick: () => { chiudiConferma(); leave(); } }, 'Esci'),
+  );
+  d.addEventListener('cancel', (e) => { e.preventDefault(); chiudiConferma(); }); // Esc: si continua
+  document.body.append(d);
+  if (d.showModal) d.showModal();
+  else d.setAttribute('open', '');
+  return false;
+}
+
+// Tasto indietro durante la lezione; con la domanda già aperta vale «Continua».
+function indietroLezione() {
+  if (!confermaAperta()) return chiediUscita();
+  chiudiConferma();
+  return false;
+}
+
 function exitButton(c = null) {
-  const esci = h('button', { class: 'exit secondary', onclick: leave }, icona('chiudi', { size: 22 }), 'Esci');
+  const esci = h('button', { class: 'exit secondary', onclick: chiediUscita }, icona('chiudi', { size: 22 }), 'Esci');
   const n = session?.lesson?.items?.length ?? 0;
   const i = c?.item ? session.lesson.items.indexOf(c.item) : -1;
   if (i < 0 || n < 2 || n > 12) return esci;
@@ -986,6 +1068,7 @@ function renderAscolto() {
 function renderLesson() {
   const { flow, lesson } = session;
   const c = flow.current();
+  schermata(livelloLezione(), indietroLezione);
 
   if (isAscolto(lesson)) {
     if (c.step === 'teoria') return renderTeoria(c);
@@ -1006,7 +1089,7 @@ function renderLesson() {
         h('p', { class: 'it' }, itT(c.item)),
         listenBlock(c.item),
       ),
-      h('button', { onclick: () => { clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti'),
+      h('button', { onclick: () => { session.toccata = true; clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti'),
     );
   }
 
@@ -1029,6 +1112,7 @@ function renderLesson() {
               lang: langCode(),
               disabled: answered,
               onclick: () => {
+                session.toccata = true;
                 const ok = flow.choose(opt);
                 if (ok) session.feedback = 'ok';
                 renderLesson();
@@ -1037,7 +1121,7 @@ function renderLesson() {
           })),
         answered ? h('p', { class: 'solution', lang: langCode() }, `La risposta giusta è: ${c.item.en}`) : null,
       ),
-      answered ? h('button', { onclick: () => { clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti') : null,
+      answered ? h('button', { onclick: () => { session.toccata = true; clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti') : null,
     );
     // Ascolto: la parola parte da sola una volta, quando compare la scelta (non dopo la risposta).
     if (ascolto && !answered) Promise.resolve(player.play(c.item)).catch(() => {});
@@ -1055,7 +1139,7 @@ function renderLesson() {
         c.dictation ? h('p', { class: 'it' }, `Significa: ${itT(c.item)}`) : null,
         c.dictation ? listenBlock(c.item) : null,
       ),
-      h('button', { onclick: () => { clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti'),
+      h('button', { onclick: () => { session.toccata = true; clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti'),
     );
   }
 
@@ -1070,6 +1154,7 @@ function renderLesson() {
       const value = input.value;
       if (value.trim() === '') return;
       session.lastAnswer = value;
+      session.toccata = true;
       const ok = flow.submit(value);
       session.feedback = ok ? 'ok' : 'retry';
       renderLesson();
@@ -1092,7 +1177,7 @@ function renderLesson() {
       fb,
     ),
     form,
-    h('button', { type: 'button', class: 'secondary', onclick: () => { flow.hint(); renderLesson(); } }, 'Non lo so'),
+    h('button', { type: 'button', class: 'secondary', onclick: () => { session.toccata = true; flow.hint(); renderLesson(); } }, 'Non lo so'),
   );
   if (session.feedback === 'retry' && session.lastAnswer) {
     input.value = session.lastAnswer;
@@ -1117,6 +1202,8 @@ function renderDone() {
   const weak = Object.entries(flow.results()).filter(([, ok]) => ok === false).map(([id]) => byId.get(id)).filter(Boolean);
   const lastOk = session.feedback === 'ok';
   session.feedback = null;
+  stopAudio();
+  schermata(1, renderHome); // lezione finita: «indietro» porta a casa
   const tipo = lesson.isPractice ? 'numeri' : lesson.isTraining ? 'allenamento' : lesson.isReview ? 'ripasso' : 'lezione';
   show(
     h('div', { class: 'card fine' },
@@ -1131,7 +1218,7 @@ function renderDone() {
     ) : null,
     lesson.isPractice ? h('button', { onclick: startNumbers }, 'Altri numeri') : null,
     lesson.isTraining ? h('button', { onclick: startTraining }, 'Ancora') : null,
-    session.fromAll ? h('button', { onclick: () => renderAll() }, 'Torna alle lezioni') : null,
+    session.fromAll ? h('button', { onclick: () => renderAll(session.giu) }, 'Torna alle lezioni') : null,
     session.topic ? h('button', { onclick: () => renderTopic(session.topic, session.giu) }, 'Torna all\'argomento') : null,
     h('button', { class: (session.topic || session.fromAll || lesson.isPractice || lesson.isTraining) ? 'secondary' : '', onclick: renderHome }, (lesson.isPractice || lesson.isTraining) ? 'Torna all\'inizio' : 'Torna alla home'),
   );

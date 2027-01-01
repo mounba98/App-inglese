@@ -19,6 +19,7 @@ const ASSETS = [
   './src/choice.js',
   './src/content.js',
   './src/copia.js',
+  './src/cronologia.js',
   './src/icone.js',
   './src/lingua.js',
   './src/lesson.js',
