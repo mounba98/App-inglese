@@ -25,3 +25,12 @@ export function dueCards(cards, today) {
     .sort(([, a], [, b]) => (a.due < b.due ? -1 : a.due > b.due ? 1 : a.box - b.box))
     .map(([id]) => id);
 }
+
+// Giorni passati dall'ultima risposta (null se non ce ne sono). Si ricavano dalle carte:
+// la scadenza meno l'intervallo del suo box è il giorno in cui si è risposto.
+export function giorniFermi(cards, today) {
+  const risposte = Object.values(cards).map((c) => addDays(c.due, -INTERVALS[c.box - 1])).sort();
+  if (risposte.length === 0) return null;
+  const giorno = (ymd) => Date.UTC(...ymd.split('-').map((x, i) => Number(x) - (i === 1 ? 1 : 0)));
+  return Math.round((giorno(today) - giorno(risposte[risposte.length - 1])) / 86_400_000);
+}

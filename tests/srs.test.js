@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { nextReview, dueCards, todayLocal } from '../src/srs.js';
+import { nextReview, dueCards, todayLocal, giorniFermi } from '../src/srs.js';
 
 const T = '2026-11-18';
 
@@ -42,4 +42,11 @@ test('dueCards: solo due <= today, ordinati per due poi box, poi ordine di input
 test('todayLocal usa la data locale', () => {
   assert.equal(todayLocal(new Date(2026, 10, 18, 23, 59)), '2026-11-18');
   assert.equal(todayLocal(new Date(2026, 0, 5, 0, 1)), '2026-01-05');
+});
+
+test('giorniFermi: giorni dall\'ultima risposta, ricavati dalle carte (box e scadenza)', () => {
+  assert.equal(giorniFermi({}, '2027-01-10'), null);
+  assert.equal(giorniFermi({ a: nextReview({ box: 1 }, false, '2027-01-07') }, '2027-01-10'), 3);
+  assert.equal(giorniFermi({ a: nextReview({ box: 4 }, true, '2026-12-31'), b: nextReview({ box: 1 }, true, '2027-01-08') }, '2027-01-10'), 2);
+  assert.equal(giorniFermi({ a: nextReview({ box: 2 }, true, '2027-01-10') }, '2027-01-10'), 0);
 });

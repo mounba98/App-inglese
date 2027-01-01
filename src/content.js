@@ -91,6 +91,11 @@ export function validateContent(levels, topics) {
             errors.push(`Lezione «${lesson.id}»: la teoria «${lang}» ha ${t[lang].length} caratteri, il massimo è ${MAX_TEORIA}.`);
           }
         }
+        // «it_m»: la teoria italiana al maschile, facoltativa.
+        if (t.it_m !== undefined) {
+          if (blank(t.it_m) || t.it_m === t.it) errors.push(`Lezione «${lesson.id}»: la teoria «it_m», se c'è, deve essere un testo non vuoto e diverso da «it».`);
+          else if (t.it_m.length > MAX_TEORIA) errors.push(`Lezione «${lesson.id}»: la teoria «it_m» ha ${t.it_m.length} caratteri, il massimo è ${MAX_TEORIA}.`);
+        }
       }
     }
     if (lesson.scelta !== undefined && lesson.scelta !== 'ascolto') {

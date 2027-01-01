@@ -56,3 +56,13 @@ export function dataOra(ms, adesso = new Date()) {
   const anno = d.getFullYear() === adesso.getFullYear() ? '' : ` ${d.getFullYear()}`;
   return `${d.getDate()} ${MESI[d.getMonth()]}${anno} alle ${z(d.getHours())}:${z(d.getMinutes())}`;
 }
+
+// Per chi torna dopo qualche giorno: «Bentornata, Anna!»; senza genere, un saluto che va bene a chiunque.
+export function bentornato(genere, nome) {
+  const n = pulisciNome(nome);
+  const frase = genere === 'f' ? 'Bentornata' : genere === 'm' ? 'Bentornato' : 'Che bello rivederti';
+  return n ? `${frase}, ${n}!` : `${frase}!`;
+}
+
+// Le parole da ripassare senza numeri che scoraggiano: oltre 20 si dice «20+».
+export const quante = (n) => (n > 20 ? '20+' : String(n));
