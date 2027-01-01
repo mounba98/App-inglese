@@ -62,3 +62,10 @@ export function distractorPool(lesson, groupLessons) {
 export function choiceMode(lesson, canPlay) {
   return lesson?.scelta === 'ascolto' && canPlay ? 'ascolto' : 'lettura';
 }
+
+// La teoria in paragrafi brevi, un esempio per riga: si va a capo prima di una frase che comincia
+// con un esempio tra virgolette, dopo «Esempi:» e tra un esempio e il successivo. Il testo non cambia.
+const PRIMA_DI_UN_ESEMPIO = /(?<=[.!?]["»”]?|(?:Esempi|Esempio|Examples|Example):)\s+(?=["«“])|(?<=»,)\s+(?="[^"]+" è )/;
+export function paragrafiTeoria(text) {
+  return paragraphs(text).flatMap((p) => p.split(PRIMA_DI_UN_ESEMPIO));
+}

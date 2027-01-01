@@ -83,8 +83,10 @@ Il campo `tipo` ha un solo valore ammesso: `"ascolto"`. Serve per le lezioni **s
 Il campo `teoria` è **obbligatorio per ogni lezione** (il test lo controlla).
 
 - `it`: italiano semplice, niente gergo grammaticale. **Nelle lezioni nuove preferisci parole neutre** (la teoria non ha una versione al maschile): scrivi «Sono stanca» come esempio solo se serve, e tra virgolette come frase di esempio; evita di rivolgerti a chi studia con aggettivi femminili («sei pronta»: meglio «puoi iniziare»). Le teorie già scritte non si riscrivono. 3–6 frasi brevi che spiegano la regola o il trucco della lezione, con 2–3 esempi tra virgolette.
-- `en`: le stesse cose in inglese molto semplice: frasi brevi, parole già insegnate quando possibile.
-- Massimo 1500 caratteri ciascuna.
+- `it_m`: facoltativo. La stessa teoria italiana **al maschile**, mostrata (e letta) al posto di `it` a chi sceglie «Al maschile». Serve quando `it` contiene un esempio al femminile che parla di chi studia («Ero stanca» → «Ero stanco»). Si copia tutto il testo e si cambiano solo quelle parole; deve essere diverso da `it`.
+- `en`: le stesse cose in inglese molto semplice: frasi brevi, parole già insegnate quando possibile. Si vede dal livello 4 in poi e negli argomenti.
+- A schermo l'app va a capo da sola prima di una frase che comincia con un esempio tra virgolette: scrivi una frase per esempio.
+- Massimo 1500 caratteri ciascuna (anche `it_m`).
 
 ### Livello
 

@@ -16,7 +16,7 @@ import { forma, senzaApostrofo } from './lingua.js';
 import { rango } from './partenza.js';
 import { createCronologia } from './cronologia.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
-import { lessonStatus, STATUS_LABEL, paragraphs, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
+import { lessonStatus, STATUS_LABEL, paragrafiTeoria, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
 import { icona, iconaArgomento, marchio, festa } from './icone.js';
 import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra, bentornato, quante } from './testi.js';
 import {
@@ -1026,7 +1026,7 @@ function teoriaListen(lang) {
     return h('button', { class: 'secondary', onclick: () => { player.play(item).catch(() => {}); } }, icona('ascolto', { size: 26 }), 'Ascolta');
   }
   if (!hasItalianVoice()) return null;
-  return h('button', { class: 'secondary', onclick: () => { stopAudio(); speak(t.it, window, 'it-IT').catch(() => {}); } }, icona('ascolto', { size: 26 }), 'Ascolta');
+  return h('button', { class: 'secondary', onclick: () => { stopAudio(); speak(itT(t), window, 'it-IT').catch(() => {}); } }, icona('ascolto', { size: 26 }), 'Ascolta');
 }
 
 // «So già scriverle»: per chi parte da «Me la cavo», e in tutte le lezioni dal livello 7.
@@ -1052,7 +1052,10 @@ function renderTeoria(c) {
   const { flow, lesson } = session;
   const lang = session.teoriaLang;
   const t = c.teoria;
-  const text = lang === 'en' ? t.en : t.it;
+  const text = lang === 'en' ? t.en : itT(t); // «it_m» per chi ha scelto il maschile, come per le parole
+  // La teoria in inglese serve a chi ha già un po' di basi: dal livello 4 in poi (e negli argomenti).
+  const livello = rango(levels.find((lv) => lv.lessons.includes(lesson))?.id);
+  const inInglese = livello === 0 || livello >= 4;
   const slot = h('div', { class: 'stack' });
   const fill = () => {
     const btn = teoriaListen(session.teoriaLang);
@@ -1063,8 +1066,8 @@ function renderTeoria(c) {
     exitButton(),
     h('div', { class: 'card teoria' },
       h('h1', {}, lesson.title),
-      h('div', { class: 'teoria-text', lang: lang === 'en' ? langCode() : null }, paragraphs(text).map((p) => h('p', {}, p))),
-      h('button', {
+      h('div', { class: 'teoria-text', lang: lang === 'en' ? langCode() : null }, paragrafiTeoria(text).map((p) => h('p', {}, p))),
+      inInglese && h('button', {
         class: 'secondary',
         onclick: () => { stopAudio(); session.teoriaLang = lang === 'en' ? 'it' : 'en'; renderLesson(); },
       }, lang === 'en' ? 'Leggi in italiano' : `Leggi in ${corso.nome}`),

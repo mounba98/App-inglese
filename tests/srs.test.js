@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { nextReview, dueCards, todayLocal , giorniFermi } from '../src/srs.js';
+import { nextReview, dueCards, todayLocal, giorniFermi } from '../src/srs.js';
 
 const T = '2026-11-18';
 
