@@ -1335,7 +1335,11 @@
      {
       "id": "l4-04-i-have-a-dog",
       "en": "I have a dog",
-      "it": "Ho un cane"
+      "it": "Ho un cane",
+      "accept": [
+       "I have a dog",
+       "I've got a dog"
+      ]
      },
      {
       "id": "l4-04-i-have-two-children",
@@ -1343,7 +1347,8 @@
       "it": "Ho due figli",
       "accept": [
        "I have two children",
-       "I have two kids"
+       "I have two kids",
+       "I've got two children"
       ]
      },
      {
@@ -1362,12 +1367,20 @@
      {
       "id": "l4-04-he-has-a-car",
       "en": "He has a car",
-      "it": "Lui ha una macchina"
+      "it": "Lui ha una macchina",
+      "accept": [
+       "He has a car",
+       "He's got a car"
+      ]
      },
      {
       "id": "l4-04-she-has-a-sister",
       "en": "She has a sister",
-      "it": "Lei ha una sorella"
+      "it": "Lei ha una sorella",
+      "accept": [
+       "She has a sister",
+       "She's got a sister"
+      ]
      },
      {
       "id": "l4-04-we-have-time",
@@ -1395,7 +1408,8 @@
       "accept": [
        "I don't have a car",
        "I do not have a car",
-       "I have no car"
+       "I have no car",
+       "I haven't got a car"
       ]
      },
      {
@@ -1405,7 +1419,8 @@
       "accept": [
        "She doesn't have time",
        "She does not have time",
-       "She has no time"
+       "She has no time",
+       "She hasn't got time"
       ]
      },
      {
@@ -1416,18 +1431,27 @@
        "Do you have children?",
        "Do you have any children",
        "Do you have kids?",
-       "Do you have any kids"
+       "Do you have any kids",
+       "Have you got children?"
       ]
      },
      {
       "id": "l4-05-do-you-have-a-dog",
       "en": "Do you have a dog?",
-      "it": "Hai un cane?"
+      "it": "Hai un cane?",
+      "accept": [
+       "Do you have a dog?",
+       "Have you got a dog?"
+      ]
      },
      {
       "id": "l4-05-does-he-have-a-car",
       "en": "Does he have a car?",
-      "it": "Lui ha una macchina?"
+      "it": "Lui ha una macchina?",
+      "accept": [
+       "Does he have a car?",
+       "Has he got a car?"
+      ]
      },
      {
       "id": "l4-05-i-have-a-question",
@@ -1445,7 +1469,8 @@
       "accept": [
        "Do you have time?",
        "Do you have some time?",
-       "Do you have any time?"
+       "Do you have any time?",
+       "Have you got time?"
       ]
      }
     ]
@@ -7810,7 +7835,8 @@
        "The line is noisy",
        "There's a bad connection",
        "The connection is poor",
-       "It's a poor connection"
+       "It's a poor connection",
+       "We've got a bad line"
       ]
      },
      {
@@ -11589,7 +11615,8 @@
        "I'd rather come over tomorrow",
        "I'd prefer to come over tomorrow",
        "I'd rather come by tomorrow",
-       "I'd prefer to come by tomorrow"
+       "I'd prefer to come by tomorrow",
+       "Tomorrow I'd rather come by"
       ]
      },
      {
@@ -12215,7 +12242,8 @@
        "I live in a house which has a backyard",
        "I live in a house with a garden",
        "I live in a house with a yard",
-       "I live in a house with a backyard"
+       "I live in a house with a backyard",
+       "I live in a house that's got a garden"
       ]
      },
      {

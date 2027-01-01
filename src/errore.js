@@ -1,5 +1,5 @@
 // Spiegare una risposta sbagliata: che tipo di errore è e dove sta la differenza. Logica pura, nessun DOM.
-import { forma } from './lingua.js';
+import { forma, tutteLeForme } from './lingua.js';
 
 // La chiave di una parola per il confronto («x» davanti: così anche «8» diventa «eight»).
 const chiave = (parola) => forma(`x ${parola}`).slice(2);
@@ -62,7 +62,7 @@ function lettera(a, b, voc) {
 export function tipoErrore(risposta, accettate, voc = new Set()) {
   const a = chiavi(risposta);
   if (a.length === 0) return 'altro';
-  const tutte = accettate.map(chiavi);
+  const tutte = tutteLeForme(accettate).map(chiavi);
   if (tutte.some((b) => lettera(a, b, voc))) return 'lettera';
   if (tutte.some((b) => unaInPiu(b, a))) return 'manca';
   if (tutte.some((b) => unaInPiu(a, b))) return 'inPiu';
@@ -82,7 +82,7 @@ export function confronto(risposta, accettate) {
   const tue = pezzi(risposta);
   const a = tue.map((p) => p.chiave);
   let scelta = null;
-  for (const frase of accettate) {
+  for (const frase of tutteLeForme(accettate)) {
     const b = chiavi(frase);
     const voto = distanza(a, b) * 1000 + distanza(a.join(' '), b.join(' '));
     if (!scelta || voto < scelta.voto) scelta = { frase, voto };

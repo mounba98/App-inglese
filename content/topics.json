@@ -176,7 +176,8 @@
        "Do you have wifi?",
        "Do you have internet?",
        "Do you have an internet connection?",
-       "Do you have the internet?"
+       "Do you have the internet?",
+       "Have you got Wi-Fi?"
       ]
      },
      {
@@ -629,7 +630,8 @@
       "it": "Quanti figli hai?",
       "accept": [
        "How many children do you have?",
-       "How many kids do you have?"
+       "How many kids do you have?",
+       "How many children have you got?"
       ]
      },
      {
@@ -1056,7 +1058,8 @@
        "I have a doctor appointment tomorrow",
        "I have an appointment at the doctor's tomorrow",
        "Tomorrow I have a doctor's appointment",
-       "Tomorrow I have a doctor appointment"
+       "Tomorrow I have a doctor appointment",
+       "I've got a doctor's appointment tomorrow"
       ]
      },
      {
@@ -1283,7 +1286,8 @@
        "I am on the afternoon shift",
        "I'm on the afternoon shift",
        "I work the afternoon shift",
-       "I have an afternoon shift"
+       "I have an afternoon shift",
+       "I've got the afternoon shift"
       ]
      },
      {
@@ -2075,7 +2079,8 @@
        "I'm sorry, we don't have that",
        "Sorry, we don't have that",
        "Sorry, we do not have it",
-       "I am sorry, we do not have it"
+       "I am sorry, we do not have it",
+       "I'm sorry, we haven't got it"
       ]
      },
      {
@@ -4817,7 +4822,8 @@
        "Is it hurting here?",
        "Does this hurt?",
        "Does that hurt?",
-       "Do you have pain here?"
+       "Do you have pain here?",
+       "Have you got pain here?"
       ]
      },
      {
@@ -5633,7 +5639,8 @@
        "Is there any dairy inside?",
        "Are there dairy products in it?",
        "Are there any dairy products in it?",
-       "Are there any dairy products in this?"
+       "Are there any dairy products in this?",
+       "Has it got dairy in it?"
       ]
      },
      {
@@ -6388,7 +6395,8 @@
        "Does the room have a private bathroom?",
        "Does the room have its own bathroom?",
        "Does the room have its own private bathroom?",
-       "Is there a private bathroom in the room?"
+       "Is there a private bathroom in the room?",
+       "Has the room got a private bathroom?"
       ]
      },
      {
@@ -7566,7 +7574,8 @@
        "Are there any night-time shifts?",
        "Do you have night shifts?",
        "Do you have any night shifts?",
-       "Is there a night shift?"
+       "Is there a night shift?",
+       "Have you got night shifts?"
       ]
      },
      {
@@ -7776,7 +7785,8 @@
        "Does it have an elevator?",
        "Does the building have an elevator?",
        "Does the building have a lift?",
-       "Do you have an elevator?"
+       "Do you have an elevator?",
+       "Has it got an elevator?"
       ]
      },
      {
@@ -8144,7 +8154,8 @@
        "Class starts at nine o'clock",
        "The class starts at nine o'clock",
        "The lesson starts at nine o'clock",
-       "The lesson begins at nine o'clock"
+       "The lesson begins at nine o'clock",
+       "At nine class starts"
       ]
      },
      {
@@ -11555,7 +11566,8 @@
        "Do you still have seats?",
        "Do you still have any seats?",
        "Do you have any seats left?",
-       "Do you have seats left?"
+       "Do you have seats left?",
+       "Have you got any seats left?"
       ]
      },
      {
@@ -12380,7 +12392,8 @@
        "Is there a monthly pass?",
        "Is there a monthly ticket?",
        "Do you have a monthly pass?",
-       "Do you have a monthly ticket?"
+       "Do you have a monthly ticket?",
+       "Have you got a monthly pass?"
       ]
      },
      {
@@ -12772,7 +12785,8 @@
        "Is there one that is cheaper?",
        "Is there one that's cheaper?",
        "Do you have a cheaper one?",
-       "Do you have a less expensive one?"
+       "Do you have a less expensive one?",
+       "Have you got a cheaper one?"
       ]
      },
      {
@@ -13830,7 +13844,8 @@
        "I have my part on the left",
        "I have a part on the left",
        "I have a side part on the left",
-       "I part my hair on the left side"
+       "I part my hair on the left side",
+       "I've got my part on the left"
       ]
      },
      {
@@ -14953,7 +14968,8 @@
        "Do you have the generic one?",
        "Is there a generic form?",
        "Do you have a generic?",
-       "Is there a generic version available?"
+       "Is there a generic version available?",
+       "Have you got a generic version?"
       ]
      },
      {
@@ -15153,7 +15169,8 @@
        "Are there any side effects with this medicine?",
        "Are there side effects with this medicine?",
        "Are there any side effects to this medicine?",
-       "Are there any side effects from this medicine?"
+       "Are there any side effects from this medicine?",
+       "Has this medicine got any side effects?"
       ]
      },
      {
@@ -15200,7 +15217,8 @@
        "I'm allergic to this drug",
        "I am allergic to this drug",
        "I have an allergy to this medicine",
-       "I have an allergy to this medication"
+       "I have an allergy to this medication",
+       "I've got an allergy to this medicine"
       ]
      },
      {
@@ -15324,7 +15342,8 @@
        "My tooth has broken",
        "One of my teeth has broken",
        "I broke my tooth",
-       "I have a broken tooth"
+       "I have a broken tooth",
+       "I've got a broken tooth"
       ]
      },
      {
@@ -15617,7 +15636,8 @@
        "I have to get a tooth removed",
        "I need a tooth pulled",
        "I need to have a tooth pulled out",
-       "I need to get a tooth pulled out"
+       "I need to get a tooth pulled out",
+       "I've got to have a tooth pulled"
       ]
      },
      {
@@ -18664,7 +18684,8 @@
        "I'm good with kids",
        "I am good with kids",
        "I have a way with children",
-       "I have a way with kids"
+       "I have a way with kids",
+       "I've got a way with children"
       ]
      },
      {
@@ -19624,7 +19645,8 @@
        "Are there any courses for beginners",
        "Are there ski lessons for beginners",
        "Do you have lessons for beginners",
-       "Are there lessons for absolute beginners"
+       "Are there lessons for absolute beginners",
+       "Have you got lessons for beginners"
       ]
      },
      {
@@ -19810,7 +19832,8 @@
        "I get vertigo",
        "I have vertigo",
        "I get dizzy at heights",
-       "Heights make me dizzy"
+       "Heights make me dizzy",
+       "I've got a fear of heights"
       ]
      },
      {
@@ -20335,7 +20358,8 @@
        "Is there a free trial session?",
        "Do you have a free trial class?",
        "Do you have a free trial lesson?",
-       "Do you offer a free trial class?"
+       "Do you offer a free trial class?",
+       "Have you got a free trial?"
       ]
      },
      {
