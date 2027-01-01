@@ -518,6 +518,54 @@ const prove = {
     await context.close();
   },
 
+  'accessibilità: fuoco sul titolo, esito annunciato, campo in vista con lo schermo basso': async () => {
+    const { context, page } = await telefono({
+      memoria: { 'inglese-profilo': JSON.stringify({ nome: 'Anna', genere: 'f' }), 'inglese-testo': 'enorme', 'inglese-v1-online': '0' },
+    });
+    await page.setViewportSize({ width: 360, height: 420 });
+    const fuoco = (testo) => page.waitForFunction((t) => document.activeElement?.tagName === 'H1' && document.activeElement.textContent === t, testo);
+    const annuncio = (testo) => page.locator('#annuncio').filter({ hasText: testo }).waitFor();
+    const inVista = async (dove) => {
+      const fuori = await page.evaluate(() => ['#risposta', 'form button[type="submit"]'].filter((s) => {
+        const r = document.querySelector(s).getBoundingClientRect();
+        return r.top < 0 || r.bottom > window.innerHeight + 1;
+      }));
+      assert.deepEqual(fuori, [], `${dove}: fuori dallo schermo`);
+    };
+    assert.equal(await page.evaluate(() => document.documentElement.getAttribute('data-testo')), 'enorme', 'la grandezza vale già all\'avvio');
+    const lezione = levels[1].lessons[0]; // livello 1 già aperto: si parte dai numeri
+    await tocca(page, /^Tutte le lezioni/);
+    await fuoco('Tutte le lezioni');
+    await tocca(page, 'Indietro');
+    await tocca(page, /^Impostazioni/);
+    await fuoco('Impostazioni');
+    await tocca(page, /^Cambia punto di partenza/);
+    await tocca(page, /^So le basi/);
+    await tocca(page, 'Indietro');
+    await tocca(page, /^Tutte le lezioni/);
+    await tocca(page, new RegExp(`^${lezione.title}`));
+    await fuoco(lezione.title);
+    await page.getByRole('button', { name: 'Inizia', exact: true }).click();
+    await fuoco('Ascolta e ripeti ad alta voce');
+    await tocca(page, 'Avanti');
+    await fuoco('Scegli la risposta giusta');
+    const giusta = lezione.items[0].en;
+    const testi = await page.locator('button.option').allInnerTexts();
+    await page.getByRole('button', { name: testi.find((t) => t.trim() !== giusta).trim(), exact: true }).click();
+    await annuncio(`Risposta giusta: ${giusta}`);
+    await page.getByRole('button', { name: new RegExp(`^${giusta}\\s*\\(risposta giusta\\)`) }).waitFor();
+    await tocca(page, 'Avanti');
+    await page.waitForFunction(() => document.activeElement?.id === 'risposta');
+    await page.locator('#risposta').fill('zzz');
+    await page.locator('#risposta').press('Enter');
+    await annuncio('Non ancora');
+    await inVista('dopo un errore');
+    await tocca(page, 'Un aiuto');
+    await page.locator('.hint-text').waitFor();
+    await inVista('dopo l\'aiuto');
+    await context.close();
+  },
+
   'la pagina della privacy si apre anche senza internet': async () => {
     const { context, page } = await telefono({ serviceWorker: true });
     await page.evaluate(() => navigator.serviceWorker.ready.then(() => true));

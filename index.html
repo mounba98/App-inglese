@@ -21,14 +21,16 @@
         var r = document.documentElement;
         var t = localStorage.getItem('inglese-tema');
         if (t === 'chiaro' || t === 'scuro') r.setAttribute('data-tema', t);
-        var f = { grande: 1.125, enorme: 1.25 }[localStorage.getItem('inglese-testo')];
-        if (f) r.style.setProperty('--scala', String(f));
+        var g = localStorage.getItem('inglese-testo');
+        var f = { grande: 1.125, enorme: 1.25 }[g];
+        if (f) { r.style.setProperty('--scala', String(f)); r.setAttribute('data-testo', g); }
       } catch (e) { /* ignora */ }
     })();
   </script>
 </head>
 <body>
-  <main id="app" aria-live="polite"><p class="msg">Caricamento…</p></main>
+  <div id="annuncio" class="solo-lettori" role="status"></div>
+  <main id="app"><p class="msg">Caricamento…</p></main>
   <script type="module" src="src/app.js"></script>
   <script>
     // Rete di sicurezza: se l'app non parte, niente «Caricamento…» infinito.

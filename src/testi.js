@@ -57,6 +57,17 @@ export function dataOra(ms, adesso = new Date()) {
   return `${d.getDate()} ${MESI[d.getMonth()]}${anno} alle ${z(d.getHours())}:${z(d.getMinutes())}`;
 }
 
+// La maschera dell'aiuto detta a voce: «I g_ t_» → quante lettere mancano a ogni parola.
+export function suggerimentoParlato(maschera) {
+  const parole = String(maschera).split(/[\s-]+/).filter(Boolean).map((p) => {
+    const mancano = (p.match(/_/g) ?? []).length;
+    if (!mancano) return p;
+    const inizio = p.slice(0, p.indexOf('_'));
+    return `${inizio}, poi ${mancano} ${mancano === 1 ? 'lettera' : 'lettere'}`;
+  });
+  return `Aiuto, parola per parola: ${parole.join('; ')}.`;
+}
+
 // Per chi torna dopo qualche giorno: «Bentornata, Anna!»; senza genere, un saluto che va bene a chiunque.
 export function bentornato(genere, nome) {
   const n = pulisciNome(nome);
