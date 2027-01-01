@@ -82,7 +82,9 @@ async function handleAudio(req, url) {
   let full = await cache.match(url.pathname);
   if (!full) {
     // Richiesta intera (senza Range) così il file si può mettere in cache; poi si risponde a misura.
-    const res = await fetch(new Request(url.href));
+    // no-cache: la cache HTTP (GitHub Pages: 10 minuti) potrebbe dare l'audio di prima
+    // dell'aggiornamento, che resterebbe poi salvato fino alla versione successiva.
+    const res = await fetch(new Request(url.href, { cache: 'no-cache' }));
     if (!(res.ok && res.status === 200 && res.type === 'basic')) return res;
     await cache.put(url.pathname, res.clone());
     full = res;

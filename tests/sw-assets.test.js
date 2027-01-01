@@ -46,3 +46,9 @@ test('sw.js: src/audio.js in precache; audio/ in cache al primo uso, index dalla
   assert.match(sw, /res\.ok && res\.status === 200 && res\.type === 'basic'/);
   assert.match(sw, /status: 206/);
 });
+
+test('sw.js: un aggiornamento non lascia audio vecchio (cache per versione, audio senza cache HTTP)', () => {
+  // I file audio stanno nella cache con il numero di versione, eliminata all'attivazione successiva.
+  assert.match(sw, /keys\.filter\(\(k\) => k !== CACHE\)\.map\(\(k\) => caches\.delete\(k\)\)/);
+  assert.match(sw, /new Request\(url\.href, \{ cache: 'no-cache' \}\)/);
+});
