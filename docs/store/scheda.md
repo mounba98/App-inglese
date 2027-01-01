@@ -1,6 +1,6 @@
 # Scheda Google Play (italiano) — bozza
 
-Preparata il 1/1/2027. I testi tra le righe `<!-- inizio:… -->` e `<!-- fine -->` sono quelli da incollare in Play Console.
+Preparata il 1/1/2027, aggiornata lo stesso giorno (scelta del salvataggio, punto di partenza, argomenti a gruppi). I testi tra le righe `<!-- inizio:… -->` e `<!-- fine -->` sono quelli da incollare in Play Console.
 Prima di pubblicare, ricontrollarli: altre modifiche in corso (argomenti nuovi, punto di partenza, argomenti aperti prima) possono renderli incompleti.
 
 ## Titolo (massimo 30 caratteri)
@@ -22,6 +22,9 @@ Inglese per principianti, a lezioni brevi: ascolti, ripeti e scrivi.
 <!-- inizio:completa -->
 Imparo l'inglese è un'app per chi parte da zero o quasi e vuole studiare un po' alla volta, in italiano.
 
+Scegli da dove cominciare
+Dall'alfabeto, se parti da zero; più avanti, se sai già le basi o te la cavi. Puoi cambiare quando vuoi.
+
 Come funziona una lezione
 • Leggi una breve spiegazione, quando c'è.
 • Ascolti la frase e la ripeti ad alta voce.
@@ -30,7 +33,7 @@ Come funziona una lezione
 
 Che cosa trovi
 • Un percorso a livelli: alfabeto e numeri, saluti, essere e avere, verbi di tutti i giorni, domande utili, passato, futuro, can e could.
-• Argomenti di vita quotidiana, come la casa, il cibo, la famiglia, la salute, il lavoro, i negozi, la città, i viaggi, il telefono e le emozioni.
+• Argomenti di vita quotidiana, divisi per gruppi: casa e famiglia, mangiare, salute, tempo libero, lavoro, viaggi, negozi e servizi.
 • Il ripasso, che ti ripropone le frasi dopo qualche tempo.
 • L'allenamento libero con le frasi già studiate.
 
@@ -44,7 +47,7 @@ Senza internet
 Dopo la prima apertura l'app funziona anche senza internet. La prima volta che ascolti una frase serve la connessione.
 
 I tuoi progressi
-Restano sul telefono. Per ritrovarli se cambi telefono c'è il salvataggio online con un codice personale: è acceso all'inizio, si può spegnere e la copia online si può cancellare. Il tuo nome resta sul telefono. Puoi anche salvare i progressi in un file.
+Restano sul telefono. Se vuoi ritrovarli quando cambi telefono puoi accendere il salvataggio online con un codice personale: è facoltativo, lo scegli tu prima che l'app invii qualcosa, si può spegnere e la copia online si può cancellare. Il tuo nome resta sul telefono. Puoi anche salvare i progressi in un file.
 
 Da sapere
 Le frasi sono lette da una voce sintetica. I contenuti sono scritti e controllati in modo automatico: qualche errore è possibile.
@@ -68,7 +71,7 @@ Risposte che seguono da quello che l'app fa oggi:
 | Acquisti digitali | No | Non ce ne sono |
 | Accesso libero a internet | No | Solo i link dell'informativa privacy |
 
-La classificazione finale la assegna il questionario (da verificare; ci si aspetta quella per tutti). Rivedere se gli argomenti nuovi (Dal medico, Croce Rossa) toccano ferite o farmaci.
+La classificazione finale la assegna il questionario (da verificare; ci si aspetta quella per tutti). Rivedere se gli argomenti nuovi (Dal medico, Chiedere e dare aiuto) toccano ferite o farmaci.
 
 **Pubblico di destinazione: da decidere con Nicola.** Proposta: solo adulti (18 anni e più), perché l'app è scritta per adulti. Indicare fasce di bambini porta regole aggiuntive (da verificare).
 
@@ -76,11 +79,11 @@ Altre dichiarazioni della console: nessun accesso con credenziali; non è un'app
 
 ## Sicurezza dei dati — bozza delle risposte
 
-Punto di partenza: il codice (`src/sync.js`, `src/online.js`). Con il salvataggio acceso partono verso Supabase: codice personale, lezioni finite, carte di ripasso, argomenti aperti. Il server aggiunge la data. Il nome e le preferenze non partono. «?» = incerto, da ricontrollare sulla guida ufficiale (answer/10787469).
+Punto di partenza: il codice (`src/sync.js`, `src/online.js`). Con il salvataggio acceso partono verso Supabase: codice personale, lezioni finite, carte di ripasso, argomenti aperti, punto di partenza. Il server aggiunge la data. Il nome e le preferenze non partono. Chi comincia adesso sceglie se accenderlo, prima di qualsiasi invio; chi usava già l'app tiene la sua impostazione. «?» = incerto, da ricontrollare sulla guida ufficiale (answer/10787469).
 
 | Domanda | Risposta proposta | Perché |
 |---|---|---|
-| L'app raccoglie o condivide dati? | Sì, raccoglie | I progressi lasciano il dispositivo |
+| L'app raccoglie o condivide dati? | Sì, raccoglie | I progressi lasciano il dispositivo, se il salvataggio online è acceso |
 | Dati cifrati in transito | Sì | Il sito è in https e l'app accetta solo un indirizzo https per il salvataggio |
 | Si può chiedere la cancellazione | Sì | Impostazioni → «Cancella la copia online». Limite: serve il codice; per chi l'ha perso manca ancora un contatto |
 | Condivisione con terzi | No ? | Supabase e GitHub trattano i dati per far funzionare l'app (fornitori di servizio) |
@@ -90,10 +93,10 @@ Dati raccolti da dichiarare:
 
 | Tipo in console | Che cos'è qui | Scopo | Obbligatorio o facoltativo | Effimero |
 |---|---|---|---|---|
-| Attività nell'app → altre azioni ? | Lezioni finite, carte di ripasso, argomenti aperti | Funzionalità dell'app | Obbligatorio ? | No |
-| Informazioni personali → ID utente ? | Codice personale di 12 caratteri | Funzionalità dell'app | Obbligatorio ? | No |
+| Attività nell'app → altre azioni ? | Lezioni finite, carte di ripasso, argomenti aperti, punto di partenza | Funzionalità dell'app | Facoltativo | No |
+| Informazioni personali → ID utente ? | Codice personale di 12 caratteri | Funzionalità dell'app | Facoltativo | No |
 
-- **Obbligatorio o facoltativo ?**: il salvataggio si può spegnere, ma il primo invio parte appena si tocca «Iniziamo», prima che si possa scegliere. Per dichiararlo «facoltativo» con sicurezza serve una scelta prima del primo invio (modifica all'app, da decidere). Finché non c'è, dichiarare «obbligatorio».
+- **Facoltativo**: l'app si usa per intero senza salvataggio online; chi comincia adesso lo sceglie prima del primo invio (nessuna risposta già scelta) e lo può spegnere da Impostazioni. Da ricontrollare sulla guida ufficiale la definizione di «facoltativo», anche per chi usava già l'app e lo ha acceso senza la domanda.
 - **Indirizzo IP ?**: lo ricevono GitHub e Supabase per la connessione. L'app non lo legge e non lo usa per localizzare o riconoscere nessuno. Proposta: non dichiarare un tipo di dato apposta; da verificare.
 - Non raccolti: nome (resta sul telefono), email, telefono, posizione, contatti, foto, audio e registrazioni (l'app non usa il microfono), file (la copia resta all'utente), informazioni finanziarie, dati sanitari, cronologia, identificativi del dispositivo, diagnostica e arresti (nessuno strumento nell'app).
 - Finalità di analisi, pubblicità, marketing, personalizzazione: nessuna.
