@@ -261,14 +261,22 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: Un invito a cena (fatto 2027-01-01)
 - [x] Argomento: Dormire e riposare (fatto 2027-01-01)
 - [x] Argomento: Progetti e sogni (fatto 2027-01-01)
-- [ ] Argomento: Prendersi cura di qualcuno
-- [ ] Argomento: Il volontariato
-- [ ] Argomento: Al mare
-- [ ] Argomento: In montagna e sulla neve
-- [ ] Argomento: Le stagioni e i mesi
-- [ ] Argomento: In palestra
-- [ ] Argomento: Comprare online
-- [ ] Argomento: Fare la valigia
+- [x] Argomento: Prendersi cura di qualcuno (fatto 2027-01-01)
+- [x] Argomento: Il volontariato (fatto 2027-01-01)
+- [x] Argomento: Al mare (fatto 2027-01-01)
+- [x] Argomento: In montagna e sulla neve (fatto 2027-01-01)
+- [x] Argomento: Le stagioni e i mesi (fatto 2027-01-01)
+- [x] Argomento: In palestra (fatto 2027-01-01)
+- [x] Argomento: Comprare online (fatto 2027-01-01)
+- [x] Argomento: Fare la valigia (fatto 2027-01-01)
+- [ ] Argomento: Al bar e in pasticceria
+- [ ] Argomento: Gli oggetti smarriti
+- [ ] Argomento: Raccontare una storia
+- [ ] Argomento: Fare un complimento
+- [ ] Argomento: Lamentarsi con gentilezza
+- [ ] Argomento: Le faccende di casa
+- [ ] Argomento: Gli strumenti e la musica
+- [ ] Argomento: Il compleanno di un amico
 
 ## Procedura per la sessione automatica
 
