@@ -426,3 +426,9 @@ mark.diversa { background: none; color: inherit; font-weight: 900; text-decorati
 .tua mark.diversa { text-decoration-style: wavy; text-decoration-thickness: 2px; }
 .nota-confronto { font-size: 1.0625rem; }
 .solo-lettori { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.esito-prima {
+  font-size: 1.1875rem; font-weight: 700; overflow-wrap: anywhere;
+  background: var(--ok-bg); color: var(--ok); border-radius: var(--r-s); padding: 0.625rem 0.875rem;
+}
+.feedback-piccolo:empty { display: none; }

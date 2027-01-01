@@ -16,7 +16,7 @@ Prima di tutto, **una volta per lezione**, legge (o ascolta) la **teoria**. Poi,
 
 1. **Impara**: vede `en` + `it`, sente l'audio e ripete a voce.
 2. **Sceglie** tra tre risposte in inglese. Le altre due vengono da altri elementi della lezione: per questo gli elementi di una lezione devono essere **diversi tra loro**.
-3. **Scrive**: vede **solo** `it` e deve digitare l'inglese. Con il pulsante «Non lo so» vede prima le iniziali e poi la soluzione.
+3. **Scrive**: vede **solo** `it` e deve digitare l'inglese. Con il pulsante «Un aiuto» vede prima le iniziali; con «Mostra la risposta» la soluzione.
 
 Nella pratica libera può anche arrivare in dettatura: sente `en` e lo scrive.
 

@@ -12,7 +12,8 @@ import { CACHE_AUDIO, chiaveAudio, testoPeso, idLivello, valoriDi, statoScaricat
 import { normalizzaCodice, unisciProgressi, createSync } from './sync.js';
 import { createOnline } from './online.js';
 import { tipoErrore, messaggioErrore, confronto, vocabolario } from './errore.js';
-import { forma } from './lingua.js';
+import { forma, senzaApostrofo } from './lingua.js';
+import { rango } from './partenza.js';
 import { createCronologia } from './cronologia.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
 import { lessonStatus, STATUS_LABEL, paragraphs, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
@@ -1014,6 +1015,25 @@ function teoriaListen(lang) {
   return h('button', { class: 'secondary', onclick: () => { stopAudio(); speak(t.it, window, 'it-IT').catch(() => {}); } }, icona('ascolto', { size: 26 }), 'Ascolta');
 }
 
+// «So già scriverle»: per chi parte da «Me la cavo», e in tutte le lezioni dal livello 7.
+function puoSaltareAScrivere(lesson) {
+  if (lesson.isReview || lesson.isPractice || lesson.isTraining || isAscolto(lesson)) return false;
+  const daCavo = rango(PARTENZE.cavo);
+  return rango(progress.get().partenza) >= daCavo || rango(levels.find((lv) => lv.lessons.includes(lesson))?.id) >= daCavo;
+}
+
+// La conferma dell'ultima risposta giusta, legata alla parola: sta sotto, mai sopra la domanda nuova.
+function esitoPrima() {
+  const u = session.ultima;
+  session.ultima = null;
+  if (!u) return null;
+  const en = h('span', { lang: langCode() }, u.en);
+  const testo = u.apostrofo ? ['Giusto! Si scrive: ', en, u.aiuto ? '. La ripassiamo.' : null]
+    : u.aiuto ? ['«', en, '»: giusto, con l\'aiuto: la ripassiamo']
+      : ['«', en, '»: giusto!'];
+  return h('p', { class: 'esito-prima', role: 'status' }, h('span', { 'aria-hidden': 'true' }, '✓ '), testo);
+}
+
 function renderTeoria(c) {
   const { flow, lesson } = session;
   const lang = session.teoriaLang;
@@ -1037,6 +1057,8 @@ function renderTeoria(c) {
       slot,
     ),
     h('button', { onclick: () => { stopAudio(); flow.advance(); renderLesson(); } }, 'Inizia'),
+    puoSaltareAScrivere(lesson)
+      ? h('button', { class: 'secondary', onclick: () => { stopAudio(); flow.soloScrittura(); renderLesson(); } }, 'So già scriverle') : null,
   );
   // Voci caricate dopo: il pulsante in italiano compare da solo.
   try {
@@ -1108,18 +1130,17 @@ function renderLesson() {
   if (c.step === 'teoria') return renderTeoria(c);
 
   if (c.step === 'learn') {
-    const ok = session.feedback === 'ok';
     session.feedback = null;
     return show(
       exitButton(c),
       h('div', { class: 'card' },
-        ok && h('p', { class: 'feedback ok' }, 'Giusto!'),
         h('p', { class: 'prompt' }, 'Ascolta e ripeti ad alta voce'),
         h('p', { class: 'en', lang: langCode() }, c.item.en),
         h('p', { class: 'it' }, itT(c.item)),
         listenBlock(c.item),
       ),
       h('button', { onclick: () => { session.toccata = true; clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti'),
+      esitoPrima(),
     );
   }
 
@@ -1182,35 +1203,52 @@ function renderLesson() {
     onsubmit: (e) => {
       e.preventDefault();
       const value = input.value;
-      if (value.trim() === '') return;
+      // Casi senza errore: si avvisa senza ridisegnare, così la tastiera resta aperta.
+      if (value.trim() === '') {
+        avviso.textContent = `Scrivi la risposta, oppure tocca «${aiuto}»`;
+        return input.focus();
+      }
+      if (flow.daScrivereAParole(value)) {
+        avviso.textContent = `Il numero è giusto. Ora scrivilo a parole, in ${corso.nome}.`;
+        return input.focus();
+      }
       session.lastAnswer = value;
       session.toccata = true;
+      const accettate = c.item.accept ?? [c.item.en];
+      const apostrofo = senzaApostrofo(value, accettate);
       const ok = flow.submit(value);
-      session.feedback = ok ? 'ok' : 'retry';
-      if (ok) session.lastAnswer = ''; // la risposta non deve comparire sulla parola dopo
+      session.feedback = ok ? null : 'retry';
+      if (ok) {
+        session.ultima = { en: apostrofo ?? confronto(value, accettate).corretta, apostrofo: !!apostrofo, aiuto: !!c.hint };
+        session.lastAnswer = ''; // la risposta non deve comparire sulla parola dopo
+      }
       renderLesson();
     },
   },
     input,
     h('button', { type: 'submit' }, 'Controlla'),
   );
-  const giusto = session.feedback === 'ok';
-  if (giusto) session.feedback = null;
+  const sceltaGiusta = session.feedback === 'ok'; // appena scelta la risposta giusta di questa parola
+  if (sceltaGiusta) session.feedback = null;
+  const aiuto = c.hint ? 'Mostra la risposta' : 'Un aiuto';
+  const avviso = h('p', { class: 'feedback-piccolo retry', role: 'alert' });
   const fb = session.feedback === 'retry'
     ? h('p', { class: 'feedback retry', role: 'status' }, messaggioErrore(tipoErrore(session.lastAnswer, c.item.accept ?? [c.item.en], paroleCorso)))
     : null;
   show(
     exitButton(c),
     h('div', { class: 'card' },
-      giusto ? h('p', { class: 'feedback ok' }, 'Giusto!') : null,
-      h('p', { class: 'prompt' }, c.dictation ? 'Ascolta e scrivi' : `Scrivi in ${corso.nome}`),
+      h('p', { class: 'prompt' }, c.dictation ? 'Ascolta e scrivi'
+        : sceltaGiusta ? `Scelta giusta! Ora scrivila in ${corso.nome}` : `Scrivi in ${corso.nome}`),
       c.dictation ? null : h('p', { class: 'it' }, itT(c.item)),
       (lesson.isReview || c.dictation) ? listenBlock(c.item) : null,
       c.hint ? h('p', { class: 'hint-text', lang: langCode() }, `Aiuto: ${c.hint}`) : null,
       fb,
+      avviso,
     ),
     form,
-    h('button', { type: 'button', class: 'secondary', onclick: () => { session.toccata = true; flow.hint(); renderLesson(); } }, 'Non lo so'),
+    esitoPrima(),
+    h('button', { type: 'button', class: 'secondary', onclick: () => { session.toccata = true; flow.hint(); renderLesson(); } }, aiuto),
   );
   if (session.feedback === 'retry' && session.lastAnswer) {
     input.value = session.lastAnswer;
@@ -1233,7 +1271,6 @@ function renderDone() {
   }
   const byId = new Map(lesson.items.map((it) => [it.id, it]));
   const weak = Object.entries(flow.results()).filter(([, ok]) => ok === false).map(([id]) => byId.get(id)).filter(Boolean);
-  const lastOk = session.feedback === 'ok';
   session.feedback = null;
   stopAudio();
   schermata(1, renderHome); // lezione finita: «indietro» porta a casa
@@ -1241,10 +1278,10 @@ function renderDone() {
   show(
     h('div', { class: 'card fine' },
       festa(),
-      lastOk && h('p', { class: 'feedback ok' }, 'Giusto!'),
       h('p', { class: 'prompt' }, `${FRASE_FINE[tipo]} ${bravo(profilo?.genere)}`),
       h('p', { class: 'muted' }, 'Puoi fermarti qui o continuare.'),
     ),
+    esitoPrima(),
     weak.length > 0 ? h('div', { class: 'card' },
       h('h2', {}, 'Queste le ripassiamo ancora:'),
       h('ul', { class: 'weak' }, weak.map((it) => h('li', {}, h('span', { lang: langCode() }, it.en), itT(it)))),

@@ -162,7 +162,7 @@ try {
   await scatta(page, '3-scegli.png', 'Poi scegli la risposta');
 
   await page.getByRole('button', { name: risposta, exact: true }).click();
-  await page.getByRole('button', { name: 'Non lo so' }).click();
+  await page.getByRole('button', { name: 'Un aiuto' }).click();
   await page.locator('.hint-text').waitFor();
   await scatta(page, '4-scrivi-aiuto.png', 'Scrivi, con un aiuto se serve');
   await context.close();
