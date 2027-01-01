@@ -17,8 +17,8 @@ Fatti controllati il 1/1/2027 sulle pagine ufficiali. Ciò che è segnato **da v
 3. **Apri l'account sviluppatore** su Play Console. Quota di iscrizione: **da verificare**. Quali tuoi dati di contatto sono mostrati al pubblico: **da verificare** prima di iscriverti.
 4. **Completa e pubblica la pagina della privacy.** Indirizzo dopo la pubblicazione del sito: `https://mounba98.github.io/App-inglese/privacy.html`.
 5. **Trova i tester:** almeno 12 persone con un telefono Android. Meglio qualcuna in più (15 o 20), così se una si toglie non scendi sotto 12.
-6. **Crea il pacchetto Android** (Trusted Web Activity, API 36). La chiave con cui è firmato va conservata con cura.
-7. **Pubblica `assetlinks.json`** con il nome del pacchetto e l'impronta della firma (quale impronta usare, se Google rifirma l'app: **da verificare** in console).
+6. **Crea il pacchetto Android** (Trusted Web Activity, API 36). Il pacchetto di prova è descritto in `android.md`. La chiave di caricamento va conservata con cura.
+7. **Pubblica `assetlinks.json`** con il nome del pacchetto e l'impronta SHA-256 della chiave di firma di Google (dove trovarla: `android.md`).
 8. **Compila la console:** testi e immagini (`docs/store/scheda.md`, `docs/store/immagini/`), Sicurezza dei dati, link alla privacy, classificazione dei contenuti, pubblico di destinazione.
 9. **Avvia la prova chiusa** e controlla che i 12 restino iscritti per 14 giorni di fila.
 10. **Chiedi l'accesso alla pubblicazione** e aspetta la risposta (di solito fino a 7 giorni).

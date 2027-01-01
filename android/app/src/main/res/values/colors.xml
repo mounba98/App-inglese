@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gli stessi colori di manifest.webmanifest, index.html e styles.css. -->
+<resources>
+    <color name="sfondo">#F1F5F0</color>
+    <color name="barra_stato">#176356</color>
+    <color name="barra_stato_scura">#0E1A1B</color>
+    <color name="barra_navigazione">#F1F5F0</color>
+    <color name="barra_navigazione_scura">#0E1A1B</color>
+</resources>

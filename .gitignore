@@ -4,3 +4,12 @@ node_modules/
 audio/
 __pycache__/
 cache-audio/
+# Pacchetto Android (android/): risultati della compilazione e chiavi, mai nel repository.
+.gradle/
+android/**/build/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
