@@ -5320,5 +5320,2705 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ristorante",
+  "title": "Al ristorante",
+  "lessons": [
+   {
+    "id": "ristorante-01",
+    "title": "Prenotare un tavolo",
+    "teoria": {
+     "it": "Per chiedere qualcosa con gentilezza si usa \"I'd like\", cioè «vorrei»: \"I'd like to book a table\". \"Book\" e \"reserve\" vogliono dire «prenotare», e la prenotazione è \"a reservation\". Per dire quante persone siete: \"There are four of us\". Per chiedere il permesso comincia con \"Can we\": \"Can we sit by the window?\".",
+     "en": "To ask for something in a polite way, use \"I'd like\": \"I'd like to book a table\". \"Book\" and \"reserve\" mean the same here. To say how many people you are, say \"There are four of us\". To ask if it is OK, start with \"Can we\": \"Can we sit by the window?\"."
+    },
+    "items": [
+     {
+      "id": "ristorante-01-book-table",
+      "en": "I'd like to book a table",
+      "it": "Vorrei prenotare un tavolo",
+      "accept": [
+       "I'd like to book a table",
+       "I'd like to reserve a table",
+       "I would like to book a table",
+       "I would like to reserve a table",
+       "I'd like to book a table, please",
+       "I'd like to reserve a table, please",
+       "I want to book a table",
+       "I want to reserve a table",
+       "Can I book a table?",
+       "Can I reserve a table?",
+       "Could I book a table?",
+       "Could I reserve a table?",
+       "I'd like to make a reservation",
+       "I would like to make a reservation"
+      ]
+     },
+     {
+      "id": "ristorante-01-tonight-eight",
+      "en": "For tonight at eight",
+      "it": "Per stasera alle otto",
+      "accept": [
+       "For tonight at eight",
+       "For tonight at 8",
+       "For tonight at eight o'clock",
+       "For tonight at 8 o'clock",
+       "For tonight at 8 pm",
+       "For this evening at eight",
+       "For this evening at 8",
+       "Tonight at eight",
+       "Tonight at 8",
+       "Tonight at 8 pm",
+       "For eight o'clock tonight",
+       "For 8 o'clock tonight",
+       "For 8 pm tonight",
+       "At eight tonight",
+       "At 8 tonight",
+       "This evening at eight"
+      ]
+     },
+     {
+      "id": "ristorante-01-four-of-us",
+      "en": "There are four of us",
+      "it": "Siamo in quattro",
+      "accept": [
+       "There are four of us",
+       "There are 4 of us",
+       "There's four of us",
+       "We are four",
+       "We're four",
+       "We are four people",
+       "We're four people",
+       "We are 4",
+       "We're 4",
+       "We are a party of four",
+       "We're a party of four",
+       "We're a party of 4",
+       "We're a group of four",
+       "Four of us",
+       "4 of us"
+      ]
+     },
+     {
+      "id": "ristorante-01-reservation",
+      "en": "I have a reservation",
+      "it": "Ho una prenotazione",
+      "accept": [
+       "I have a reservation",
+       "I have a booking",
+       "I've got a reservation",
+       "I've got a booking",
+       "I have got a reservation",
+       "I have got a booking"
+      ]
+     },
+     {
+      "id": "ristorante-01-under-my-name",
+      "en": "The reservation is under my name",
+      "it": "La prenotazione è a mio nome",
+      "accept": [
+       "The reservation is under my name",
+       "The reservation is in my name",
+       "The booking is under my name",
+       "The booking is in my name",
+       "It is under my name",
+       "It is in my name",
+       "It's under my name",
+       "It's in my name"
+      ]
+     },
+     {
+      "id": "ristorante-01-outside",
+      "en": "Do you have a table outside?",
+      "it": "Avete un tavolo all'aperto?",
+      "accept": [
+       "Do you have a table outside?",
+       "Do you have a table outdoors?",
+       "Do you have an outside table?",
+       "Do you have an outdoor table?",
+       "Do you have any tables outside?",
+       "Do you have outdoor seating?",
+       "Have you got a table outside?",
+       "Have you got a table outdoors?",
+       "Is there a table outside?",
+       "Is there a table outdoors?"
+      ]
+     },
+     {
+      "id": "ristorante-01-window",
+      "en": "Can we sit by the window?",
+      "it": "Possiamo sederci vicino alla finestra?",
+      "accept": [
+       "Can we sit by the window?",
+       "Can we sit near the window?",
+       "Can we sit next to the window?",
+       "Can we sit close to the window?",
+       "Could we sit by the window?",
+       "Could we sit near the window?",
+       "Could we sit next to the window?",
+       "Could we sit close to the window?",
+       "May we sit by the window?",
+       "May we sit near the window?",
+       "May we sit next to the window?"
+      ]
+     },
+     {
+      "id": "ristorante-01-wait",
+      "en": "How long is the wait?",
+      "it": "Quanto c'è da aspettare?",
+      "accept": [
+       "How long is the wait?",
+       "How long is the wait time?",
+       "How long is the waiting time?",
+       "How long will the wait be?",
+       "How long do we have to wait?",
+       "How long do we need to wait?",
+       "How long do I have to wait?",
+       "How long do I need to wait?",
+       "How long will we have to wait?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ristorante-02",
+    "title": "Ordinare e chiedere dei piatti",
+    "teoria": {
+     "it": "Per ordinare puoi dire \"I'll have\" e il nome del piatto: \"I'll have the soup\". Chi serve può chiedere \"What can I get you?\". Per sapere cosa c'è dentro un piatto: \"What's in this dish?\". Per le allergie usa \"I'm allergic to\" e il cibo: \"I'm allergic to shellfish\". È utile anche \"I can't eat gluten\".",
+     "en": "To order, say \"I'll have\" and the food: \"I'll have the soup\". The server may ask \"What can I get you?\". To know what is inside a dish, ask \"What's in this dish?\". For an allergy, say \"I'm allergic to\" and the food: \"I'm allergic to shellfish\". \"I can't eat gluten\" is useful too."
+    },
+    "items": [
+     {
+      "id": "ristorante-02-get-you",
+      "en": "What can I get you?",
+      "it": "Cosa vi porto?",
+      "accept": [
+       "What can I get you?",
+       "What can I get for you?",
+       "What can I bring you?",
+       "What would you like?",
+       "What would you like to have?",
+       "What would you like to order?",
+       "What will you have?"
+      ]
+     },
+     {
+      "id": "ristorante-02-soup",
+      "en": "I'll have the soup",
+      "it": "Per me la zuppa",
+      "accept": [
+       "I'll have the soup",
+       "I'll have the soup, please",
+       "I'll take the soup",
+       "I'll get the soup",
+       "I will have the soup",
+       "I'd like the soup",
+       "I'd like the soup, please",
+       "I would like the soup",
+       "Can I have the soup?",
+       "Can I get the soup?",
+       "Could I have the soup?",
+       "Could I get the soup?",
+       "The soup for me",
+       "The soup for me, please",
+       "Soup for me",
+       "For me, the soup"
+      ]
+     },
+     {
+      "id": "ristorante-02-recommend",
+      "en": "What do you recommend?",
+      "it": "Cosa ci consiglia?",
+      "accept": [
+       "What do you recommend?",
+       "What do you suggest?",
+       "What would you recommend?",
+       "What would you suggest?",
+       "What do you recommend for us?",
+       "What do you suggest for us?",
+       "What would you recommend for us?",
+       "What would you suggest for us?"
+      ]
+     },
+     {
+      "id": "ristorante-02-in-dish",
+      "en": "What's in this dish?",
+      "it": "Cosa c'è in questo piatto?",
+      "accept": [
+       "What's in this dish?",
+       "What is in this dish?",
+       "What's inside this dish?",
+       "What does this dish contain?",
+       "What does this dish have in it?",
+       "What are the ingredients in this dish?",
+       "What are the ingredients of this dish?"
+      ]
+     },
+     {
+      "id": "ristorante-02-dairy",
+      "en": "Does it have dairy in it?",
+      "it": "Ci sono latticini dentro?",
+      "accept": [
+       "Does it have dairy in it?",
+       "Does it have dairy?",
+       "Does it have any dairy?",
+       "Does it have any dairy in it?",
+       "Does it have dairy products?",
+       "Does it contain dairy?",
+       "Does it contain any dairy?",
+       "Does it contain dairy products?",
+       "Is there dairy in it?",
+       "Is there any dairy in it?",
+       "Is there dairy in this?",
+       "Is there any dairy in this?",
+       "Is there any dairy inside?",
+       "Are there dairy products in it?",
+       "Are there any dairy products in it?",
+       "Are there any dairy products in this?"
+      ]
+     },
+     {
+      "id": "ristorante-02-shellfish",
+      "en": "I'm allergic to shellfish",
+      "it_m": "Sono allergico a crostacei e molluschi",
+      "it": "Sono allergica a crostacei e molluschi",
+      "accept": [
+       "I'm allergic to shellfish",
+       "I am allergic to shellfish",
+       "I have a shellfish allergy",
+       "I've got a shellfish allergy",
+       "I'm allergic to crustaceans and mollusks",
+       "I'm allergic to crustaceans and molluscs",
+       "I am allergic to crustaceans and mollusks",
+       "I am allergic to crustaceans and molluscs"
+      ]
+     },
+     {
+      "id": "ristorante-02-gluten",
+      "en": "I can't eat gluten",
+      "it": "Non posso mangiare il glutine",
+      "accept": [
+       "I can't eat gluten",
+       "I cannot eat gluten",
+       "I can not eat gluten",
+       "I can't have gluten",
+       "I cannot have gluten"
+      ]
+     },
+     {
+      "id": "ristorante-02-more-bread",
+      "en": "Could we have some more bread?",
+      "it": "Potremmo avere ancora un po' di pane?",
+      "accept": [
+       "Could we have some more bread?",
+       "Can we have some more bread?",
+       "Could we have some more bread, please?",
+       "Can we have some more bread, please?",
+       "Could we have a little more bread?",
+       "Can we have a little more bread?",
+       "Could we have a bit more bread?",
+       "Can we have a bit more bread?",
+       "Could we have more bread?",
+       "Can we have more bread?",
+       "Could we get some more bread?",
+       "Can we get some more bread?",
+       "Can we get more bread?",
+       "May we have some more bread?",
+       "Could you bring us some more bread?",
+       "Can you bring us some more bread?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ristorante-03",
+    "title": "Il dolce e il conto",
+    "teoria": {
+     "it": "In America il conto del ristorante si chiama di solito \"check\"; in Gran Bretagna si dice \"bill\". Per chiederlo: \"Could we have the check, please?\". \"Dessert\" è il dolce a fine pasto. La mancia è \"tip\": negli Stati Uniti di solito si lascia, e spesso non è compresa nel conto. \"Keep the change\" vuol dire «tenga il resto».",
+     "en": "In America, people usually ask for the \"check\". In Britain, they say \"bill\". To ask for it, say \"Could we have the check, please?\". \"Dessert\" is the sweet food at the end of a meal. In the United States people usually leave a \"tip\", and it is often not in the check. \"Keep the change\" means the extra money is for you."
+    },
+    "items": [
+     {
+      "id": "ristorante-03-delicious",
+      "en": "Everything was delicious",
+      "it": "Era tutto buonissimo",
+      "accept": [
+       "Everything was delicious",
+       "It was all delicious",
+       "Everything was really delicious",
+       "Everything was very good",
+       "Everything was really good",
+       "Everything was so good",
+       "Everything was excellent",
+       "Everything was great",
+       "Everything was amazing",
+       "Everything was wonderful",
+       "It was all very good",
+       "It was all really good",
+       "It was all so good",
+       "It was all excellent"
+      ]
+     },
+     {
+      "id": "ristorante-03-dessert",
+      "en": "Would you like dessert?",
+      "it": "Volete il dolce?",
+      "accept": [
+       "Would you like dessert?",
+       "Would you like a dessert?",
+       "Would you like some dessert?",
+       "Would you like any dessert?",
+       "Would you like the dessert?",
+       "Do you want dessert?",
+       "Do you want a dessert?",
+       "Do you want some dessert?",
+       "Do you want the dessert?"
+      ]
+     },
+     {
+      "id": "ristorante-03-no-dessert",
+      "en": "No dessert for me, thanks",
+      "it": "Per me niente dolce, grazie",
+      "accept": [
+       "No dessert for me, thanks",
+       "No dessert for me, thank you",
+       "No dessert, thanks",
+       "No dessert, thank you",
+       "For me, no dessert, thanks",
+       "For me, no dessert, thank you",
+       "I'll skip dessert, thanks",
+       "I'll skip dessert, thank you",
+       "I won't have dessert, thanks",
+       "I won't have dessert, thank you"
+      ]
+     },
+     {
+      "id": "ristorante-03-check",
+      "en": "Could we have the check, please?",
+      "it": "Ci porta il conto, per favore?",
+      "accept": [
+       "Could we have the check, please?",
+       "Can we have the check, please?",
+       "Could we get the check, please?",
+       "Can we get the check, please?",
+       "Can I have the check, please?",
+       "Could I have the check, please?",
+       "Can you bring us the check, please?",
+       "Could you bring us the check, please?",
+       "Can you bring the check, please?",
+       "Could you bring the check, please?",
+       "Could we have the bill, please?",
+       "Can we have the bill, please?",
+       "Can you bring us the bill, please?",
+       "Could you bring us the bill, please?",
+       "Could we have the check?",
+       "Can we have the check?"
+      ]
+     },
+     {
+      "id": "ristorante-03-separately",
+      "en": "Can we pay separately?",
+      "it": "Possiamo pagare separatamente?",
+      "accept": [
+       "Can we pay separately?",
+       "Could we pay separately?",
+       "May we pay separately?",
+       "Can we have separate checks?",
+       "Can we have separate bills?",
+       "Could we have separate checks?",
+       "Could we have separate bills?",
+       "May we have separate checks?",
+       "May we have separate bills?"
+      ]
+     },
+     {
+      "id": "ristorante-03-tip",
+      "en": "Is the tip included?",
+      "it": "La mancia è compresa?",
+      "accept": [
+       "Is the tip included?",
+       "Is tip included?",
+       "Is the tip included in the check?",
+       "Is the tip included in the bill?",
+       "Is the tip included in the price?",
+       "Is the gratuity included?",
+       "Is gratuity included?",
+       "Is the gratuity included in the check?",
+       "Is the gratuity included in the bill?"
+      ]
+     },
+     {
+      "id": "ristorante-03-mistake",
+      "en": "I think there's a mistake",
+      "it": "Credo che ci sia un errore",
+      "accept": [
+       "I think there's a mistake",
+       "I think there is a mistake",
+       "I think there's an error",
+       "I think there is an error",
+       "I think that there's a mistake",
+       "I think that there is a mistake",
+       "I believe there's a mistake",
+       "I believe there is a mistake",
+       "I believe there's an error",
+       "I believe there is an error",
+       "I think there's been a mistake",
+       "I think there has been a mistake",
+       "I think there has been an error",
+       "I believe there has been a mistake"
+      ]
+     },
+     {
+      "id": "ristorante-03-change",
+      "en": "Keep the change",
+      "it": "Tenga pure il resto",
+      "accept": [
+       "Keep the change",
+       "Please keep the change",
+       "You can keep the change",
+       "Keep the change, please"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aeroporto",
+  "title": "In aeroporto",
+  "lessons": [
+   {
+    "id": "aeroporto-01",
+    "title": "Il banco e le valigie",
+    "teoria": {
+     "it": "All'aeroporto la valigia che viaggia nella stiva è \"checked bag\": \"to check a bag\" vuol dire consegnarla al banco. La borsa che porti in aereo è il \"carry-on\". Il posto vicino al finestrino è \"window seat\", quello sul corridoio è \"aisle seat\". In \"aisle\" la \"s\" non si pronuncia. Quando dai un documento a qualcuno puoi dire \"Here is\": \"Here is my passport\".",
+     "en": "At the airport, \"to check a bag\" means to give it at the desk. It then travels in the bottom part of the plane. The bag you take on the plane with you is your \"carry-on\". A \"window seat\" is next to the window. An \"aisle seat\" is next to the walkway. You do not say the \"s\" in \"aisle\". When you give something, say \"Here is\": \"Here is my passport\"."
+    },
+    "items": [
+     {
+      "id": "aeroporto-01-see-passport",
+      "en": "Can I see your passport, please?",
+      "it": "Posso vedere il Suo passaporto, per favore?",
+      "accept": [
+       "Can I see your passport, please?",
+       "Can I see your passport?",
+       "Could I see your passport, please?",
+       "Could I see your passport?",
+       "May I see your passport, please?",
+       "May I see your passport?",
+       "Can I please see your passport?",
+       "May I please see your passport?"
+      ]
+     },
+     {
+      "id": "aeroporto-01-here-passport",
+      "en": "Here is my passport",
+      "it": "Ecco il mio passaporto",
+      "accept": [
+       "Here is my passport",
+       "Here's my passport"
+      ]
+     },
+     {
+      "id": "aeroporto-01-to-check",
+      "en": "I have one suitcase to check",
+      "it": "Ho una valigia da imbarcare",
+      "accept": [
+       "I have one suitcase to check",
+       "I have a suitcase to check",
+       "I have one bag to check",
+       "I have a bag to check",
+       "I have one suitcase to check in",
+       "I have a suitcase to check in",
+       "I have one bag to check in",
+       "I have a bag to check in",
+       "I've got one suitcase to check",
+       "I've got a suitcase to check",
+       "I've got one bag to check",
+       "I've got a bag to check",
+       "I have got a suitcase to check",
+       "I have got a bag to check",
+       "I have one piece of luggage to check",
+       "I have one checked bag"
+      ]
+     },
+     {
+      "id": "aeroporto-01-carry-on",
+      "en": "This is my carry-on",
+      "it": "Questo è il mio bagaglio a mano",
+      "accept": [
+       "This is my carry-on",
+       "This is my carry on",
+       "This is my carry-on bag",
+       "This is my carry on bag",
+       "This is my carry-on luggage",
+       "This is my carry-on baggage",
+       "This is my hand luggage",
+       "This is my hand baggage",
+       "This is my cabin bag",
+       "It's my carry-on",
+       "It is my carry-on"
+      ]
+     },
+     {
+      "id": "aeroporto-01-window-aisle",
+      "en": "Window or aisle?",
+      "it": "Finestrino o corridoio?",
+      "accept": [
+       "Window or aisle?",
+       "Window or an aisle?",
+       "Window or aisle seat?",
+       "Window seat or aisle?",
+       "Window seat or aisle seat?",
+       "A window or an aisle?",
+       "A window or aisle?",
+       "A window or an aisle seat?",
+       "A window or aisle seat?",
+       "A window seat or an aisle seat?",
+       "Would you like a window or an aisle?",
+       "Would you like a window or an aisle seat?",
+       "Would you like a window or aisle seat?",
+       "Do you want a window or an aisle seat?"
+      ]
+     },
+     {
+      "id": "aeroporto-01-aisle-seat",
+      "en": "An aisle seat, please",
+      "it": "Un posto sul corridoio, per favore",
+      "accept": [
+       "An aisle seat, please",
+       "Aisle seat, please",
+       "Please, an aisle seat",
+       "A seat on the aisle, please",
+       "I'd like an aisle seat",
+       "I'd like an aisle seat, please",
+       "I would like an aisle seat",
+       "I would like an aisle seat, please",
+       "Can I have an aisle seat?",
+       "Can I have an aisle seat, please?",
+       "Could I have an aisle seat?",
+       "Could I have an aisle seat, please?",
+       "May I have an aisle seat, please?",
+       "Can I get an aisle seat, please?",
+       "Could I get an aisle seat, please?"
+      ]
+     },
+     {
+      "id": "aeroporto-01-heavy",
+      "en": "Is my bag too heavy?",
+      "it": "La mia valigia pesa troppo?",
+      "accept": [
+       "Is my bag too heavy?",
+       "Is my suitcase too heavy?",
+       "Is my luggage too heavy?",
+       "Does my bag weigh too much?",
+       "Does my suitcase weigh too much?",
+       "Does my luggage weigh too much?"
+      ]
+     },
+     {
+      "id": "aeroporto-01-pack",
+      "en": "Did you pack your bags yourself?",
+      "it": "Ha preparato Lei i bagagli?",
+      "accept": [
+       "Did you pack your bags yourself?",
+       "Did you pack your luggage yourself?",
+       "Did you pack your suitcases yourself?",
+       "Did you pack your baggage yourself?",
+       "Did you pack your own bags?",
+       "Did you pack your own luggage?",
+       "Did you pack your own suitcases?",
+       "Have you packed your bags yourself?",
+       "Have you packed your luggage yourself?",
+       "Have you packed your suitcases yourself?",
+       "Have you packed your own bags?",
+       "Did you personally pack your bags?",
+       "Did you personally pack your luggage?",
+       "Did you pack your bags personally?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aeroporto-02",
+    "title": "Controlli e imbarco",
+    "teoria": {
+     "it": "Ai controlli senti spesso frasi che cominciano con un verbo: \"Take off your belt\", «si tolga la cintura». \"Take off\" vuol dire togliere qualcosa che indossi, \"take out\" tirare fuori qualcosa da una borsa. L'uscita del volo si chiama \"gate\". La carta d'imbarco è \"boarding pass\" e l'imbarco è \"boarding\". In America la fila è \"line\".",
+     "en": "At security you often hear short orders: \"Take off your belt\". Use \"take off\" for things you wear. Use \"take out\" for things in a bag. You get on the plane at the \"gate\". You show your \"boarding pass\" there. \"Boarding\" means getting on the plane. In America, people waiting one behind the other are in a \"line\"."
+    },
+    "items": [
+     {
+      "id": "aeroporto-02-belt",
+      "en": "Take off your belt",
+      "it": "Si tolga la cintura",
+      "accept": [
+       "Take off your belt",
+       "Take your belt off",
+       "Take off your belt, please",
+       "Take your belt off, please",
+       "Please take off your belt",
+       "Please take your belt off",
+       "Remove your belt",
+       "Remove your belt, please",
+       "Please remove your belt"
+      ]
+     },
+     {
+      "id": "aeroporto-02-liquids",
+      "en": "Do you have any liquids?",
+      "it": "Ha dei liquidi?",
+      "accept": [
+       "Do you have any liquids?",
+       "Do you have some liquids?",
+       "Do you have liquids?",
+       "Do you have any liquids with you?",
+       "Have you got any liquids?",
+       "Have you got liquids?",
+       "Are you carrying any liquids?",
+       "Are you carrying liquids?"
+      ]
+     },
+     {
+      "id": "aeroporto-02-laptop",
+      "en": "Take your laptop out of your bag",
+      "it": "Tolga il computer portatile dalla borsa",
+      "accept": [
+       "Take your laptop out of your bag",
+       "Take your laptop out of your bag, please",
+       "Please take your laptop out of your bag",
+       "Take your laptop out of the bag",
+       "Please take your laptop out of the bag",
+       "Take the laptop out of your bag",
+       "Take the laptop out of the bag",
+       "Take your computer out of your bag",
+       "Take your computer out of the bag",
+       "Please take your computer out of your bag",
+       "Take out your laptop from your bag",
+       "Remove your laptop from your bag",
+       "Please remove your laptop from your bag",
+       "Remove your laptop from the bag",
+       "Remove your computer from your bag",
+       "Please remove your computer from your bag"
+      ]
+     },
+     {
+      "id": "aeroporto-02-gate",
+      "en": "Where is gate twelve?",
+      "it": "Dov'è l'uscita d'imbarco dodici?",
+      "accept": [
+       "Where is gate twelve?",
+       "Where is gate 12?",
+       "Where's gate twelve?",
+       "Where's gate 12?",
+       "Where is boarding gate twelve?",
+       "Where is boarding gate 12?",
+       "Where's boarding gate twelve?",
+       "Where's boarding gate 12?",
+       "Where is gate number twelve?",
+       "Where is gate number 12?",
+       "Where's gate number twelve?",
+       "Where's gate number 12?"
+      ]
+     },
+     {
+      "id": "aeroporto-02-boarding-time",
+      "en": "What time does boarding start?",
+      "it": "A che ora comincia l'imbarco?",
+      "accept": [
+       "What time does boarding start?",
+       "What time does boarding begin?",
+       "What time does the boarding start?",
+       "What time does the boarding begin?",
+       "When does boarding start?",
+       "When does boarding begin?",
+       "When does the boarding start?",
+       "At what time does boarding start?",
+       "At what time does boarding begin?",
+       "What time is boarding?",
+       "What time do we board?",
+       "When do we board?"
+      ]
+     },
+     {
+      "id": "aeroporto-02-boarding-pass",
+      "en": "May I see your boarding pass?",
+      "it": "Mi fa vedere la carta d'imbarco?",
+      "accept": [
+       "May I see your boarding pass?",
+       "May I see your boarding pass, please?",
+       "Can I see your boarding pass?",
+       "Can I see your boarding pass, please?",
+       "Could I see your boarding pass?",
+       "Could I see your boarding pass, please?",
+       "Can I please see your boarding pass?",
+       "Can you show me your boarding pass?",
+       "Can you show me your boarding pass, please?",
+       "Could you show me your boarding pass?",
+       "Could you show me your boarding pass, please?",
+       "Would you show me your boarding pass?"
+      ]
+     },
+     {
+      "id": "aeroporto-02-line",
+      "en": "Is this the line for London?",
+      "it": "È questa la fila per Londra?",
+      "accept": [
+       "Is this the line for London?",
+       "Is this the line to London?",
+       "Is this the queue for London?",
+       "Is this the queue to London?"
+      ]
+     },
+     {
+      "id": "aeroporto-02-documents",
+      "en": "Please have your documents ready",
+      "it": "Tenga pronti i documenti, per favore",
+      "accept": [
+       "Please have your documents ready",
+       "Have your documents ready, please",
+       "Please keep your documents ready",
+       "Please get your documents ready",
+       "Keep your documents ready",
+       "Get your documents ready",
+       "Keep your documents ready, please",
+       "Please have your papers ready"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aeroporto-03",
+    "title": "Ritardi e bagagli persi",
+    "teoria": {
+     "it": "Se un volo è in ritardo si dice \"delayed\" o \"late\"; se è in orario è \"on time\". \"Canceled\" vuol dire annullato. La \"connection\" è il volo successivo che devi prendere in una città di passaggio. Per un volo, un treno o un autobus, \"I missed\" vuol dire «ho perso». \"Luggage\" vuol dire bagagli e non si usa con la \"s\": per contare, di' \"two bags\" o \"two suitcases\".",
+     "en": "A late flight is \"delayed\". A flight that leaves at the planned time is \"on time\". A \"canceled\" flight does not leave at all. Your \"connection\" is the next flight you take to finish your trip. With a plane or a bus, \"I missed\" means you were too late for it. \"Luggage\" never has an \"s\". To count, say \"two bags\" or \"two suitcases\"."
+    },
+    "items": [
+     {
+      "id": "aeroporto-03-on-time",
+      "en": "Is the flight on time?",
+      "it": "Il volo è in orario?",
+      "accept": [
+       "Is the flight on time?",
+       "Is the flight on schedule?",
+       "Is the flight running on time?"
+      ]
+     },
+     {
+      "id": "aeroporto-03-delayed",
+      "en": "The flight is delayed",
+      "it": "Il volo è in ritardo",
+      "accept": [
+       "The flight is delayed",
+       "The flight is late",
+       "The flight is running late",
+       "The flight has been delayed",
+       "The flight's delayed",
+       "The flight's late"
+      ]
+     },
+     {
+      "id": "aeroporto-03-canceled",
+      "en": "My flight was canceled",
+      "it": "Hanno cancellato il mio volo",
+      "accept": [
+       "My flight was canceled",
+       "My flight was cancelled",
+       "My flight has been canceled",
+       "My flight has been cancelled",
+       "My flight got canceled",
+       "My flight got cancelled",
+       "My flight is canceled",
+       "My flight is cancelled",
+       "They canceled my flight",
+       "They cancelled my flight",
+       "They have canceled my flight",
+       "They have cancelled my flight",
+       "They've canceled my flight",
+       "They've cancelled my flight"
+      ]
+     },
+     {
+      "id": "aeroporto-03-connection",
+      "en": "I missed my connection",
+      "it": "Ho perso la coincidenza",
+      "accept": [
+       "I missed my connection",
+       "I missed my connecting flight",
+       "I missed the connection",
+       "I missed the connecting flight",
+       "I've missed my connection",
+       "I've missed my connecting flight",
+       "I've missed the connection",
+       "I've missed the connecting flight",
+       "I have missed my connection",
+       "I have missed my connecting flight",
+       "I have missed the connection",
+       "I have missed the connecting flight"
+      ]
+     },
+     {
+      "id": "aeroporto-03-next-flight",
+      "en": "When is the next flight?",
+      "it": "Quando parte il prossimo volo?",
+      "accept": [
+       "When is the next flight?",
+       "When does the next flight leave?",
+       "When does the next flight depart?",
+       "What time does the next flight leave?",
+       "What time does the next flight depart?",
+       "What time is the next flight?",
+       "When is the next flight leaving?"
+      ]
+     },
+     {
+      "id": "aeroporto-03-not-arrived",
+      "en": "My suitcase didn't arrive",
+      "it": "La mia valigia non è arrivata",
+      "accept": [
+       "My suitcase didn't arrive",
+       "My suitcase did not arrive",
+       "My bag didn't arrive",
+       "My bag did not arrive",
+       "My suitcase hasn't arrived",
+       "My suitcase has not arrived",
+       "My bag hasn't arrived",
+       "My bag has not arrived",
+       "My suitcase never arrived",
+       "My bag never arrived",
+       "My luggage didn't arrive",
+       "My luggage did not arrive",
+       "My luggage hasn't arrived",
+       "My luggage has not arrived"
+      ]
+     },
+     {
+      "id": "aeroporto-03-black-suitcase",
+      "en": "It's a black suitcase with a red ribbon",
+      "it": "È una valigia nera con un nastro rosso",
+      "accept": [
+       "It's a black suitcase with a red ribbon",
+       "It is a black suitcase with a red ribbon",
+       "It's a black bag with a red ribbon",
+       "It is a black bag with a red ribbon",
+       "It's a black suitcase with a red ribbon on it",
+       "It is a black suitcase with a red ribbon on it"
+      ]
+     },
+     {
+      "id": "aeroporto-03-report",
+      "en": "Where can I report lost luggage?",
+      "it": "Dove posso denunciare lo smarrimento dei bagagli?",
+      "accept": [
+       "Where can I report lost luggage?",
+       "Where can I report lost baggage?",
+       "Where can I report my lost luggage?",
+       "Where can I report my lost baggage?",
+       "Where can I report missing luggage?",
+       "Where can I report my missing luggage?",
+       "Where can I report lost bags?",
+       "Where can I report the loss of my luggage?",
+       "Where do I report lost luggage?",
+       "Where do I report lost baggage?",
+       "Where do I report my lost luggage?",
+       "Where do I report my lost baggage?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "albergo",
+  "title": "In albergo",
+  "lessons": [
+   {
+    "id": "albergo-01",
+    "title": "Prenotare una camera",
+    "teoria": {
+     "it": "La camera è \"room\". \"A single room\" è per una persona; \"a double room\" è per due, di solito con un letto grande. Per sapere se c'è posto: \"Do you have any rooms available?\". Per il prezzo di una notte: \"How much is it per night?\". \"Included\" vuol dire compreso: \"Is breakfast included?\".",
+     "en": "A \"single room\" is for one person. A \"double room\" is for two people, usually with one big bed. To ask if there is a room for you, say \"Do you have any rooms available?\". To ask the price, say \"How much is it per night?\". \"Included\" means you do not pay more for it: \"Is breakfast included?\"."
+    },
+    "items": [
+     {
+      "id": "albergo-01-available",
+      "en": "Do you have any rooms available?",
+      "it": "Avete camere libere?",
+      "accept": [
+       "Do you have any rooms available?",
+       "Do you have rooms available?",
+       "Do you have any available rooms?",
+       "Do you have available rooms?",
+       "Do you have any free rooms?",
+       "Do you have free rooms?",
+       "Do you have any vacant rooms?",
+       "Do you have any rooms free?",
+       "Do you have any vacancies?",
+       "Have you got any rooms available?",
+       "Have you got any free rooms?",
+       "Are there any rooms available?",
+       "Are there rooms available?",
+       "Are there any available rooms?",
+       "Are there any free rooms?"
+      ]
+     },
+     {
+      "id": "albergo-01-double",
+      "en": "I'd like a double room",
+      "it": "Vorrei una camera matrimoniale",
+      "accept": [
+       "I'd like a double room",
+       "I would like a double room",
+       "I want a double room",
+       "Can I have a double room?",
+       "Could I have a double room?",
+       "May I have a double room?",
+       "I'd like a room with a double bed",
+       "I would like a room with a double bed"
+      ]
+     },
+     {
+      "id": "albergo-01-three-nights",
+      "en": "For three nights",
+      "it": "Per tre notti",
+      "accept": [
+       "For three nights",
+       "For 3 nights"
+      ]
+     },
+     {
+      "id": "albergo-01-per-night",
+      "en": "How much is it per night?",
+      "it": "Quanto costa a notte?",
+      "accept": [
+       "How much is it per night?",
+       "How much is it a night?",
+       "How much per night?",
+       "How much is it for one night?",
+       "How much is it for a night?",
+       "How much is it each night?",
+       "How much does it cost per night?",
+       "How much does it cost a night?",
+       "How much does it cost for one night?",
+       "How much is one night?",
+       "How much is the room per night?",
+       "How much is the room a night?",
+       "How much does the room cost per night?"
+      ]
+     },
+     {
+      "id": "albergo-01-breakfast",
+      "en": "Is breakfast included?",
+      "it": "La colazione è compresa?",
+      "accept": [
+       "Is breakfast included?",
+       "Is the breakfast included?",
+       "Is breakfast included in the price?",
+       "Is breakfast included in the room rate?",
+       "Does it include breakfast?",
+       "Does the price include breakfast?"
+      ]
+     },
+     {
+      "id": "albergo-01-private-bathroom",
+      "en": "Does the room have a private bathroom?",
+      "it": "La camera ha il bagno privato?",
+      "accept": [
+       "Does the room have a private bathroom?",
+       "Does the room have its own bathroom?",
+       "Does the room have its own private bathroom?",
+       "Is there a private bathroom in the room?"
+      ]
+     },
+     {
+      "id": "albergo-01-cancel-free",
+      "en": "Can I cancel for free?",
+      "it": "Posso annullare gratis?",
+      "accept": [
+       "Can I cancel for free?",
+       "Can I cancel free of charge?",
+       "Can I cancel it for free?",
+       "Can I cancel it free of charge?",
+       "Could I cancel for free?",
+       "Could I cancel free of charge?",
+       "Could I cancel it for free?",
+       "May I cancel for free?",
+       "May I cancel free of charge?",
+       "Can I cancel without paying?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "albergo-02",
+    "title": "L'arrivo in albergo",
+    "teoria": {
+     "it": "Fare il \"check-in\" vuol dire registrarsi quando arrivi; il \"check-out\" è quando lasci la camera. In America il piano terra è il \"first floor\", quindi il \"third floor\" corrisponde al nostro secondo piano. L'ascensore è \"elevator\" (in Gran Bretagna \"lift\"). \"ID\" si legge «ai di» ed è un documento con il tuo nome e la tua foto.",
+     "en": "You \"check in\" when you arrive and \"check out\" when you leave. In America, the floor at street level is the \"first floor\". In Britain, it is the \"ground floor\". An \"elevator\" takes you up and down; in Britain it is a \"lift\". An \"ID\" is a card or a document that shows your name and your photo."
+    },
+    "items": [
+     {
+      "id": "albergo-02-checkin-time",
+      "en": "What time is check-in?",
+      "it": "Da che ora si può entrare in camera?",
+      "accept": [
+       "What time is check-in?",
+       "What time is check in?",
+       "What time is checkin?",
+       "When is check-in?",
+       "When is check in?",
+       "What time can I check in?",
+       "What time can we check in?",
+       "When can I check in?",
+       "When can we check in?",
+       "From what time can I check in?",
+       "What time can I get into the room?",
+       "What time can we get into the room?",
+       "When can I get into the room?",
+       "From what time can I get into the room?",
+       "What time can I go into the room?",
+       "What time can I enter the room?"
+      ]
+     },
+     {
+      "id": "albergo-02-id",
+      "en": "Could I see your ID?",
+      "it": "Posso vedere un Suo documento?",
+      "accept": [
+       "Could I see your ID?",
+       "Can I see your ID?",
+       "May I see your ID?",
+       "Could I see your ID, please?",
+       "Can I see your ID, please?",
+       "Could I see some ID?",
+       "Can I see some ID?",
+       "May I see some ID?",
+       "Could I see an ID?",
+       "Can I see an ID?",
+       "Could I see your identification?",
+       "Can I see your identification?",
+       "May I see your identification?",
+       "Can I see some identification?"
+      ]
+     },
+     {
+      "id": "albergo-02-form",
+      "en": "Please fill out this form",
+      "it": "Compili questo modulo, per favore",
+      "accept": [
+       "Please fill out this form",
+       "Fill out this form, please",
+       "Please fill this form out",
+       "Fill this form out, please",
+       "Please fill in this form",
+       "Fill in this form, please",
+       "Please complete this form",
+       "Complete this form, please",
+       "Fill out this form",
+       "Fill in this form",
+       "Complete this form",
+       "Could you fill out this form, please?",
+       "Can you fill out this form, please?"
+      ]
+     },
+     {
+      "id": "albergo-02-upstairs",
+      "en": "Your room is upstairs",
+      "it": "La Sua camera è al piano di sopra",
+      "accept": [
+       "Your room is upstairs",
+       "Your room's upstairs",
+       "Your room is on the floor above",
+       "Your room is on the upper floor"
+      ]
+     },
+     {
+      "id": "albergo-02-room-key",
+      "en": "Here's your room key",
+      "it": "Ecco la chiave della Sua camera",
+      "accept": [
+       "Here's your room key",
+       "Here is your room key",
+       "Here's your key card",
+       "Here is your key card",
+       "Here's your room key card",
+       "Here is your room key card",
+       "Here's the key to your room",
+       "Here is the key to your room",
+       "Here's the key for your room",
+       "Here is the key for your room"
+      ]
+     },
+     {
+      "id": "albergo-02-elevator",
+      "en": "Where is the elevator?",
+      "it": "Dov'è l'ascensore?",
+      "accept": [
+       "Where is the elevator?",
+       "Where's the elevator?",
+       "Where's the lift?",
+       "Where is the lift?"
+      ]
+     },
+     {
+      "id": "albergo-02-breakfast-time",
+      "en": "What time is breakfast?",
+      "it": "A che ora è la colazione?",
+      "accept": [
+       "What time is breakfast?",
+       "What time is breakfast served?",
+       "At what time is breakfast?",
+       "At what time is breakfast served?",
+       "When is breakfast?",
+       "When is breakfast served?",
+       "What time do you serve breakfast?"
+      ]
+     },
+     {
+      "id": "albergo-02-leave-bags",
+      "en": "Can I leave my bags here?",
+      "it": "Posso lasciare qui i bagagli?",
+      "accept": [
+       "Can I leave my bags here?",
+       "Can I leave my luggage here?",
+       "Can I leave my baggage here?",
+       "Can I leave my suitcases here?",
+       "Can I leave the bags here?",
+       "Can I leave the luggage here?",
+       "Can I leave the suitcases here?",
+       "Could I leave my bags here?",
+       "Could I leave my luggage here?",
+       "Could I leave my suitcases here?",
+       "Could I leave the bags here?",
+       "Could I leave the luggage here?",
+       "May I leave my bags here?",
+       "May I leave my luggage here?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "albergo-03",
+    "title": "Problemi in camera e partenza",
+    "teoria": {
+     "it": "Quando qualcosa è rotto si dice \"doesn't work\": \"The air conditioning doesn't work\". Quando qualcosa manca si usa \"There's no\": \"There's no hot water\". \"Too\" vuol dire «troppo»: \"too noisy\". \"Another\" vuol dire «un altro»: \"another towel\". Per l'ora di uscita: \"What time do I have to check out?\".",
+     "en": "When something is broken, say it \"doesn't work\": \"The air conditioning doesn't work\". When something is missing, say \"There's no\": \"There's no hot water\". \"Too\" means more than is good: \"too noisy\". \"Another\" means one more: \"another towel\". To ask when to leave, say \"What time do I have to check out?\"."
+    },
+    "items": [
+     {
+      "id": "albergo-03-ac",
+      "en": "The air conditioning doesn't work",
+      "it": "L'aria condizionata non funziona",
+      "accept": [
+       "The air conditioning doesn't work",
+       "The air conditioning does not work",
+       "The air conditioning isn't working",
+       "The air conditioning is not working",
+       "The air conditioning is broken",
+       "The air conditioner doesn't work",
+       "The air conditioner does not work",
+       "The air conditioner isn't working",
+       "The air conditioner is not working",
+       "The air conditioner is broken",
+       "The AC doesn't work",
+       "The AC does not work",
+       "The AC isn't working",
+       "The AC is not working",
+       "The AC is broken",
+       "The A/C doesn't work"
+      ]
+     },
+     {
+      "id": "albergo-03-hot-water",
+      "en": "There's no hot water",
+      "it": "Non c'è acqua calda",
+      "accept": [
+       "There's no hot water",
+       "There is no hot water",
+       "There isn't any hot water",
+       "We have no hot water",
+       "We don't have any hot water",
+       "We do not have any hot water",
+       "We don't have hot water"
+      ]
+     },
+     {
+      "id": "albergo-03-towel",
+      "en": "Could I have another towel?",
+      "it": "Potrei avere un altro asciugamano?",
+      "accept": [
+       "Could I have another towel?",
+       "Can I have another towel?",
+       "May I have another towel?",
+       "Could I have another towel, please?",
+       "Can I have another towel, please?",
+       "Could I get another towel?",
+       "Can I get another towel?",
+       "Can I get another towel, please?",
+       "Could I have one more towel?",
+       "Can I have one more towel?",
+       "Could I have an extra towel?",
+       "Can I have an extra towel?"
+      ]
+     },
+     {
+      "id": "albergo-03-noisy",
+      "en": "My room is too noisy",
+      "it": "La mia camera è troppo rumorosa",
+      "accept": [
+       "My room is too noisy",
+       "My room is too loud",
+       "My room's too noisy",
+       "My room's too loud"
+      ]
+     },
+     {
+      "id": "albergo-03-change-room",
+      "en": "Can I change rooms?",
+      "it": "Posso cambiare camera?",
+      "accept": [
+       "Can I change rooms?",
+       "Can I change my room?",
+       "Can I switch rooms?",
+       "Can I switch my room?",
+       "Could I change rooms?",
+       "Could I change my room?",
+       "Could I switch rooms?",
+       "Could I switch my room?",
+       "May I change rooms?",
+       "May I change my room?",
+       "May I switch rooms?"
+      ]
+     },
+     {
+      "id": "albergo-03-checkout-time",
+      "en": "What time do I have to check out?",
+      "it": "Entro che ora devo lasciare la camera?",
+      "accept": [
+       "What time do I have to check out?",
+       "What time do I need to check out?",
+       "What time must I check out?",
+       "By what time do I have to check out?",
+       "When do I have to check out?",
+       "When do I need to check out?",
+       "What time do I have to leave the room?",
+       "What time do I have to leave my room?",
+       "What time do I need to leave the room?",
+       "By what time do I have to leave the room?",
+       "When do I have to leave the room?",
+       "What time is check-out?",
+       "What time is check out?",
+       "What time is checkout?",
+       "When is check-out?",
+       "When is check out?"
+      ]
+     },
+     {
+      "id": "albergo-03-taxi",
+      "en": "Can you call me a taxi?",
+      "it": "Mi può chiamare un taxi?",
+      "accept": [
+       "Can you call me a taxi?",
+       "Can you call me a cab?",
+       "Could you call me a taxi?",
+       "Could you call me a cab?",
+       "Would you call me a taxi?",
+       "Would you call me a cab?",
+       "Can you call me a taxi, please?",
+       "Can you call me a cab, please?",
+       "Could you call me a taxi, please?",
+       "Could you call me a cab, please?",
+       "Can you call a taxi for me?",
+       "Can you call a cab for me?",
+       "Could you call a taxi for me?",
+       "Could you call a cab for me?"
+      ],
+      "uguale": true
+     },
+     {
+      "id": "albergo-03-stay",
+      "en": "We really enjoyed our stay",
+      "it": "Il soggiorno ci è piaciuto molto",
+      "accept": [
+       "We really enjoyed our stay",
+       "We really enjoyed the stay",
+       "We enjoyed our stay very much",
+       "We enjoyed our stay a lot",
+       "We enjoyed the stay very much",
+       "We enjoyed the stay a lot",
+       "We really liked our stay",
+       "We really liked the stay",
+       "We liked our stay very much",
+       "We liked our stay a lot",
+       "We liked the stay very much",
+       "We loved our stay",
+       "We loved the stay",
+       "We really enjoyed staying here"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "banca-posta",
+  "title": "In banca e in posta",
+  "lessons": [
+   {
+    "id": "banca-posta-01",
+    "title": "In banca",
+    "teoria": {
+     "it": "Per dire che cosa vuoi fare, inizia con \"I'd like to\", cioè «vorrei»: \"I'd like to open an account\". \"Account\" è il conto. Il bancomat, cioè la macchina dei soldi, è \"ATM\". Se qualcosa è rotto o non va, di' \"doesn't work\": \"My card doesn't work\".",
+     "en": "To say what you want to do, start with \"I'd like to\": \"I'd like to open an account\". An \"account\" is where the bank keeps your money. An \"ATM\" is the machine that gives you money. If something has a problem, say \"doesn't work\": \"My card doesn't work\"."
+    },
+    "items": [
+     {
+      "id": "banca-posta-01-open-account",
+      "en": "I'd like to open an account",
+      "it": "Vorrei aprire un conto",
+      "accept": [
+       "I'd like to open an account",
+       "I'd like to open a bank account",
+       "I would like to open an account",
+       "I would like to open a bank account",
+       "I want to open an account",
+       "I want to open a bank account",
+       "Can I open an account?",
+       "Can I open a bank account?",
+       "Could I open an account?",
+       "Could I open a bank account?",
+       "May I open an account?",
+       "May I open a bank account?"
+      ]
+     },
+     {
+      "id": "banca-posta-01-card-not-working",
+      "en": "My card doesn't work",
+      "it": "La mia carta non funziona",
+      "accept": [
+       "My card doesn't work",
+       "My card does not work",
+       "My card isn't working",
+       "My card is not working",
+       "My card's not working",
+       "My card won't work",
+       "My bank card doesn't work",
+       "My bank card isn't working",
+       "My debit card doesn't work",
+       "My debit card isn't working",
+       "My credit card doesn't work",
+       "My credit card isn't working"
+      ]
+     },
+     {
+      "id": "banca-posta-01-atm-kept-card",
+      "en": "The ATM kept my card",
+      "it": "Il bancomat mi ha trattenuto la carta",
+      "accept": [
+       "The ATM kept my card",
+       "The ATM took my card",
+       "The ATM swallowed my card",
+       "The ATM ate my card",
+       "The ATM has kept my card",
+       "The ATM has taken my card",
+       "The ATM has swallowed my card",
+       "The ATM has eaten my card",
+       "The ATM machine kept my card",
+       "The ATM machine took my card",
+       "The ATM machine swallowed my card",
+       "The ATM machine ate my card",
+       "The cash machine kept my card",
+       "The cash machine took my card",
+       "The cash machine swallowed my card",
+       "The cash machine ate my card"
+      ]
+     },
+     {
+      "id": "banca-posta-01-forgot-pin",
+      "en": "I forgot my PIN",
+      "it": "Ho dimenticato il codice segreto della carta",
+      "accept": [
+       "I forgot my PIN",
+       "I forgot my PIN number",
+       "I forgot my PIN code",
+       "I forgot my card PIN",
+       "I forgot the PIN for my card",
+       "I've forgotten my PIN",
+       "I've forgotten my PIN number",
+       "I've forgotten my PIN code",
+       "I've forgotten my card PIN",
+       "I've forgotten the PIN for my card",
+       "I have forgotten my PIN",
+       "I have forgotten my PIN number",
+       "I have forgotten my PIN code",
+       "I have forgotten my card PIN",
+       "I have forgotten the PIN for my card"
+      ]
+     },
+     {
+      "id": "banca-posta-01-withdraw-cash",
+      "en": "I need to withdraw some cash",
+      "it": "Devo prelevare dei contanti",
+      "accept": [
+       "I need to withdraw some cash",
+       "I need to withdraw cash",
+       "I need to withdraw some money",
+       "I need to withdraw money",
+       "I need to take out some cash",
+       "I need to take out cash",
+       "I need to take out some money",
+       "I need to get some cash",
+       "I need to get cash",
+       "I have to withdraw some cash",
+       "I have to withdraw cash",
+       "I have to withdraw some money",
+       "I have to take out some cash",
+       "I have to take out cash",
+       "I've got to withdraw some cash",
+       "I must withdraw some cash"
+      ]
+     },
+     {
+      "id": "banca-posta-01-where-sign",
+      "en": "Where do I sign?",
+      "it": "Dove devo firmare?",
+      "accept": [
+       "Where do I sign?",
+       "Where should I sign?",
+       "Where can I sign?",
+       "Where do I have to sign?",
+       "Where do I need to sign?"
+      ]
+     },
+     {
+      "id": "banca-posta-01-block-card",
+      "en": "Can you block my card?",
+      "it": "Può bloccare la mia carta?",
+      "accept": [
+       "Can you block my card?",
+       "Could you block my card?",
+       "Can you cancel my card?",
+       "Could you cancel my card?",
+       "Can you freeze my card?",
+       "Could you freeze my card?",
+       "Can you please block my card?",
+       "Could you please block my card?",
+       "Can you please cancel my card?",
+       "Can you block my card, please?",
+       "Could you block my card, please?",
+       "Can you cancel my card, please?",
+       "Can you freeze my card, please?"
+      ]
+     },
+     {
+      "id": "banca-posta-01-bank-opens",
+      "en": "What time does the bank open?",
+      "it": "A che ora apre la banca?",
+      "accept": [
+       "What time does the bank open?",
+       "When does the bank open?",
+       "At what time does the bank open?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "banca-posta-02",
+    "title": "Alla posta",
+    "teoria": {
+     "it": "Un pacco in inglese americano è \"package\". Per spedirlo puoi dire \"send\" oppure \"mail\". I francobolli sono \"stamps\". Il codice postale si chiama \"zip code\". Se vai a prendere qualcosa che ti aspetta, di' \"pick up\": \"I'm here to pick up a package\".",
+     "en": "In American English we say \"package\". You can \"send\" it or \"mail\" it. You put \"stamps\" on a letter. The \"zip code\" is the number for an area in an address. When you go to get something, say \"pick up\": \"I'm here to pick up a package\"."
+    },
+    "items": [
+     {
+      "id": "banca-posta-02-send-package",
+      "en": "I'd like to send this package",
+      "it": "Vorrei spedire questo pacco",
+      "accept": [
+       "I'd like to send this package",
+       "I'd like to mail this package",
+       "I'd like to ship this package",
+       "I'd like to send this parcel",
+       "I would like to send this package",
+       "I would like to mail this package",
+       "I would like to ship this package",
+       "I want to send this package",
+       "I want to mail this package",
+       "I want to ship this package",
+       "Can I send this package?",
+       "Can I mail this package?",
+       "Can I ship this package?",
+       "Could I send this package?",
+       "Could I mail this package?",
+       "I'd like to mail this parcel"
+      ]
+     },
+     {
+      "id": "banca-posta-02-cost-to-italy",
+      "en": "How much does it cost to send it to Italy?",
+      "it": "Quanto costa spedirlo in Italia?",
+      "accept": [
+       "How much does it cost to send it to Italy?",
+       "How much does it cost to mail it to Italy?",
+       "How much does it cost to ship it to Italy?",
+       "How much is it to send it to Italy?",
+       "How much is it to mail it to Italy?",
+       "How much is it to ship it to Italy?",
+       "How much would it cost to send it to Italy?",
+       "How much would it cost to mail it to Italy?",
+       "How much would it cost to ship it to Italy?",
+       "How much will it cost to send it to Italy?",
+       "How much will it cost to mail it to Italy?",
+       "How much will it cost to ship it to Italy?",
+       "How much to send it to Italy?",
+       "How much to mail it to Italy?",
+       "How much to ship it to Italy?"
+      ]
+     },
+     {
+      "id": "banca-posta-02-when-arrive",
+      "en": "When will the package arrive?",
+      "it": "Quando arriverà il pacco?",
+      "accept": [
+       "When will the package arrive?",
+       "When will the package get there?",
+       "When will the parcel arrive?",
+       "When will the parcel get there?",
+       "When is the package going to arrive?",
+       "When is the package going to get there?",
+       "When is the package arriving?",
+       "When is the parcel going to arrive?",
+       "When is the parcel going to get there?",
+       "When is the parcel arriving?",
+       "When does the package arrive?",
+       "When does the parcel arrive?"
+      ]
+     },
+     {
+      "id": "banca-posta-02-two-stamps",
+      "en": "I need two stamps",
+      "it": "Mi servono due francobolli",
+      "accept": [
+       "I need two stamps",
+       "I need two postage stamps",
+       "I need 2 stamps",
+       "I need 2 postage stamps"
+      ]
+     },
+     {
+      "id": "banca-posta-02-zip-code",
+      "en": "What's the zip code?",
+      "it": "Qual è il codice postale?",
+      "accept": [
+       "What's the zip code?",
+       "What's the zipcode?",
+       "What's the zip?",
+       "What's the postal code?",
+       "What's the postcode?",
+       "What's the post code?",
+       "What is the zip code?",
+       "What is the zipcode?",
+       "What is the zip?",
+       "What is the postal code?",
+       "What is the postcode?",
+       "What is the post code?"
+      ]
+     },
+     {
+      "id": "banca-posta-02-write-address",
+      "en": "Write your address here",
+      "it": "Scriva qui il suo indirizzo",
+      "accept": [
+       "Write your address here",
+       "Write down your address here",
+       "Put your address here",
+       "Fill in your address here",
+       "Please write your address here",
+       "Please write down your address here",
+       "Please put your address here",
+       "Please fill in your address here",
+       "Write your address here, please",
+       "Write down your address here, please",
+       "Put your address here, please",
+       "Fill in your address here, please",
+       "Write your address down here",
+       "Put your address down here",
+       "Please write your address down here"
+      ]
+     },
+     {
+      "id": "banca-posta-02-pick-up-package",
+      "en": "I'm here to pick up a package",
+      "it": "Sono qui per ritirare un pacco",
+      "accept": [
+       "I'm here to pick up a package",
+       "I'm here to pick up a parcel",
+       "I'm here to collect a package",
+       "I'm here to collect a parcel",
+       "I am here to pick up a package",
+       "I am here to pick up a parcel",
+       "I am here to collect a package",
+       "I am here to collect a parcel",
+       "I'm here to get a package",
+       "I am here to get a package",
+       "I've come to pick up a package",
+       "I have come to pick up a package"
+      ]
+     },
+     {
+      "id": "banca-posta-02-close-time",
+      "en": "What time do you close?",
+      "it": "A che ora chiudete?",
+      "accept": [
+       "What time do you close?",
+       "When do you close?",
+       "At what time do you close?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "banca-posta-03",
+    "title": "Allo sportello",
+    "teoria": {
+     "it": "Lo sportello si chiama \"window\", come la finestra, oppure \"counter\". Per sapere se un posto è aperto usa \"open\", per dire che è chiuso usa \"closed\". Per dire «il sabato» o «la domenica», cioè tutte le settimane, metti una s: \"on Saturdays\", \"on Sundays\". La bolletta è \"bill\" e la ricevuta è \"receipt\".",
+     "en": "The place where a worker helps you is a \"window\" or a \"counter\". A place can be \"open\" or \"closed\". To talk about every week, add an s to the day: \"on Saturdays\", \"on Sundays\". A \"bill\" tells you how much to pay. A \"receipt\" shows that you paid."
+    },
+    "items": [
+     {
+      "id": "banca-posta-03-take-number",
+      "en": "Do I have to take a number?",
+      "it": "Devo prendere il numerino?",
+      "accept": [
+       "Do I have to take a number?",
+       "Do I need to take a number?",
+       "Should I take a number?",
+       "Do I have to take a ticket?",
+       "Do I need to take a ticket?",
+       "Should I take a ticket?",
+       "Do I have to get a number?",
+       "Do I need to get a number?",
+       "Should I get a number?",
+       "Do I have to get a ticket?",
+       "Do I need to get a ticket?"
+      ]
+     },
+     {
+      "id": "banca-posta-03-open-saturdays",
+      "en": "Are you open on Saturdays?",
+      "it": "Siete aperti il sabato?",
+      "accept": [
+       "Are you open on Saturdays?",
+       "Are you open on Saturday?",
+       "Are you open Saturdays?",
+       "Do you open on Saturdays?",
+       "Do you open on Saturday?"
+      ]
+     },
+     {
+      "id": "banca-posta-03-closed-sundays",
+      "en": "We're closed on Sundays",
+      "it": "Siamo chiusi la domenica",
+      "accept": [
+       "We're closed on Sundays",
+       "We're closed on Sunday",
+       "We're closed Sundays",
+       "We are closed on Sundays",
+       "We are closed on Sunday",
+       "We are closed Sundays",
+       "On Sundays we're closed",
+       "On Sundays we are closed"
+      ]
+     },
+     {
+      "id": "banca-posta-03-photo-id",
+      "en": "Do you have a photo ID?",
+      "it": "Ha un documento con la foto?",
+      "accept": [
+       "Do you have a photo ID?",
+       "Do you have photo ID?",
+       "Do you have any photo ID?",
+       "Do you have a picture ID?",
+       "Do you have an ID with a photo?",
+       "Do you have an ID with your photo?",
+       "Do you have an ID with a picture?",
+       "Do you have a photo identification card?",
+       "Have you got a photo ID?",
+       "Have you got a picture ID?"
+      ]
+     },
+     {
+      "id": "banca-posta-03-which-window",
+      "en": "Which window do I go to?",
+      "it": "A quale sportello devo andare?",
+      "accept": [
+       "Which window do I go to?",
+       "Which window should I go to?",
+       "Which window do I have to go to?",
+       "Which window do I need to go to?",
+       "What window do I go to?",
+       "What window should I go to?",
+       "What window do I have to go to?",
+       "What window do I need to go to?",
+       "Which counter do I go to?",
+       "Which counter should I go to?",
+       "Which counter do I have to go to?",
+       "Which counter do I need to go to?",
+       "What counter do I go to?",
+       "What counter should I go to?",
+       "What counter do I need to go to?"
+      ]
+     },
+     {
+      "id": "banca-posta-03-pay-bill",
+      "en": "I'd like to pay this bill",
+      "it": "Vorrei pagare questa bolletta",
+      "accept": [
+       "I'd like to pay this bill",
+       "I'd like to pay this utility bill",
+       "I would like to pay this bill",
+       "I would like to pay this utility bill",
+       "I want to pay this bill",
+       "I want to pay this utility bill",
+       "Can I pay this bill?",
+       "Can I pay this utility bill?",
+       "Could I pay this bill?",
+       "Could I pay this utility bill?",
+       "May I pay this bill?",
+       "May I pay this utility bill?"
+      ]
+     },
+     {
+      "id": "banca-posta-03-receipt",
+      "en": "Can I have a receipt?",
+      "it": "Posso avere la ricevuta?",
+      "accept": [
+       "Can I have a receipt?",
+       "Can I have the receipt?",
+       "Can I get a receipt?",
+       "Can I get the receipt?",
+       "Could I have a receipt?",
+       "Could I have the receipt?",
+       "Could I get a receipt?",
+       "Could I get the receipt?",
+       "May I have a receipt?",
+       "May I have the receipt?",
+       "Can I have a receipt, please?",
+       "Can I have the receipt, please?",
+       "Can I get a receipt, please?",
+       "Could I have a receipt, please?",
+       "Could I have the receipt, please?",
+       "May I have the receipt, please?"
+      ]
+     },
+     {
+      "id": "banca-posta-03-question-account",
+      "en": "I have a question about my account",
+      "it": "Ho una domanda sul mio conto",
+      "accept": [
+       "I have a question about my account",
+       "I have a question about my bank account",
+       "I have a question on my account",
+       "I have a question regarding my account",
+       "I've got a question about my account",
+       "I've got a question about my bank account",
+       "I've got a question on my account"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "colloquio",
+  "title": "Il colloquio di lavoro",
+  "lessons": [
+   {
+    "id": "colloquio-01",
+    "title": "Presentarsi",
+    "teoria": {
+     "it": "Il colloquio di lavoro è \"job interview\". Per ringraziare di una cosa che l'altra persona ha fatto, usa \"thank you for\" e il verbo con -ing: \"Thank you for seeing me\". Per dire da quanto tempo fai un lavoro, e lo fai ancora, usa \"I've been\" e \"for\": \"I've been a cook for ten years\". Spesso la prima richiesta è \"Tell me about yourself\".",
+     "en": "A \"job interview\" is a meeting to get a job. To thank someone for a thing they did, say \"thank you for\" and a verb with -ing: \"Thank you for seeing me\". To say how long you have done a job that you still do, use \"I've been\" and \"for\": \"I've been a cook for ten years\". An interview often starts with \"Tell me about yourself\"."
+    },
+    "items": [
+     {
+      "id": "colloquio-01-here-interview",
+      "en": "I'm here for the job interview",
+      "it": "Sono qui per il colloquio di lavoro",
+      "accept": [
+       "I'm here for the job interview",
+       "I'm here for the interview",
+       "I'm here for my job interview",
+       "I'm here for my interview",
+       "I'm here for a job interview",
+       "I am here for the job interview",
+       "I am here for the interview",
+       "I am here for my job interview",
+       "I am here for my interview",
+       "I am here for a job interview"
+      ]
+     },
+     {
+      "id": "colloquio-01-thank-seeing",
+      "en": "Thank you for seeing me",
+      "it_m": "Grazie per avermi ricevuto",
+      "it": "Grazie per avermi ricevuta",
+      "accept": [
+       "Thank you for seeing me",
+       "Thank you for meeting me",
+       "Thank you for meeting with me",
+       "Thank you for having me",
+       "Thank you very much for seeing me",
+       "Thank you very much for meeting with me",
+       "Thanks for seeing me",
+       "Thanks for meeting me",
+       "Thanks for meeting with me",
+       "Thanks for having me",
+       "Thank you for seeing me today",
+       "Thank you for meeting with me today",
+       "Thank you for having me today",
+       "Thanks for seeing me today"
+      ]
+     },
+     {
+      "id": "colloquio-01-introduce-myself",
+      "en": "Let me introduce myself",
+      "it": "Mi presento",
+      "accept": [
+       "Let me introduce myself",
+       "Allow me to introduce myself",
+       "I'll introduce myself",
+       "I will introduce myself",
+       "I'd like to introduce myself",
+       "I would like to introduce myself",
+       "May I introduce myself?"
+      ]
+     },
+     {
+      "id": "colloquio-01-cook-ten-years",
+      "en": "I've been a cook for ten years",
+      "it_m": "Faccio il cuoco da dieci anni",
+      "it": "Faccio la cuoca da dieci anni",
+      "accept": [
+       "I've been a cook for ten years",
+       "I've been a cook for 10 years",
+       "I've been working as a cook for ten years",
+       "I've been working as a cook for 10 years",
+       "I've been a chef for ten years",
+       "I've been a chef for 10 years",
+       "I have been a cook for ten years",
+       "I have been a cook for 10 years",
+       "I have been working as a cook for ten years",
+       "I have been working as a cook for 10 years",
+       "I have been a chef for ten years",
+       "I have been a chef for 10 years",
+       "I've worked as a cook for ten years",
+       "I've worked as a cook for 10 years",
+       "I have worked as a cook for ten years",
+       "I have worked as a cook for 10 years"
+      ]
+     },
+     {
+      "id": "colloquio-01-live-nearby",
+      "en": "I live nearby",
+      "it": "Abito qui vicino",
+      "accept": [
+       "I live nearby",
+       "I live near here",
+       "I live close by",
+       "I live close to here",
+       "I live not far from here"
+      ]
+     },
+     {
+      "id": "colloquio-01-languages",
+      "en": "I speak Italian and a little English",
+      "it": "Parlo italiano e un po' di inglese",
+      "accept": [
+       "I speak Italian and a little English",
+       "I speak Italian and a bit of English",
+       "I speak Italian and a little bit of English",
+       "I speak Italian and some English"
+      ]
+     },
+     {
+      "id": "colloquio-01-full-time",
+      "en": "I'm looking for a full-time job",
+      "it": "Cerco un lavoro a tempo pieno",
+      "accept": [
+       "I'm looking for a full-time job",
+       "I'm looking for a full time job",
+       "I'm looking for a full-time position",
+       "I'm looking for a full time position",
+       "I'm looking for full-time work",
+       "I'm looking for full time work",
+       "I'm looking for full-time employment",
+       "I am looking for a full-time job",
+       "I am looking for a full time job",
+       "I am looking for a full-time position",
+       "I am looking for full-time work",
+       "I am looking for full time work",
+       "I'm searching for a full-time job",
+       "I'm searching for a full time job"
+      ]
+     },
+     {
+      "id": "colloquio-01-about-yourself",
+      "en": "Tell me about yourself",
+      "it": "Mi parli un po' di sé",
+      "accept": [
+       "Tell me about yourself",
+       "Tell me a little about yourself",
+       "Tell me a bit about yourself",
+       "Tell me a little bit about yourself",
+       "Please tell me about yourself",
+       "Please tell me a little about yourself",
+       "Can you tell me about yourself?",
+       "Can you tell me a little about yourself?",
+       "Can you tell me a bit about yourself?",
+       "Can you tell me a little bit about yourself?",
+       "Could you tell me about yourself?",
+       "Could you tell me a little about yourself?",
+       "Could you tell me a bit about yourself?",
+       "Talk to me about yourself",
+       "Talk to me a little about yourself"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "colloquio-02",
+    "title": "Esperienza e punti forti",
+    "teoria": {
+     "it": "Per parlare di quello che sai fare bene usa \"I'm good at\" e il verbo con -ing: \"I'm good at working with people\". Per quello che ti piace fare: \"I like working in a team\". I punti forti si chiamano \"strengths\". Quando parli di te, un esempio aiuta: \"I worked in a store for two years\".",
+     "en": "To talk about things you do well, say \"I'm good at\" and a verb with -ing: \"I'm good at working with people\". For things you like to do: \"I like working in a team\". Your \"strengths\" are your good points. An example helps: \"I worked in a store for two years\"."
+    },
+    "items": [
+     {
+      "id": "colloquio-02-experience-elderly",
+      "en": "I have experience with elderly people",
+      "it": "Ho esperienza con gli anziani",
+      "accept": [
+       "I have experience with elderly people",
+       "I have experience with the elderly",
+       "I have experience with older people",
+       "I have experience with seniors",
+       "I have experience with senior citizens",
+       "I have experience working with elderly people",
+       "I have experience working with the elderly",
+       "I have experience working with older people",
+       "I have experience working with seniors",
+       "I've got experience with elderly people",
+       "I've got experience with the elderly",
+       "I've got experience with older people",
+       "I've got experience working with elderly people",
+       "I've got experience working with the elderly"
+      ]
+     },
+     {
+      "id": "colloquio-02-store-two-years",
+      "en": "I worked in a store for two years",
+      "it": "Ho lavorato due anni in un negozio",
+      "accept": [
+       "I worked in a store for two years",
+       "I worked in a store for 2 years",
+       "I worked at a store for two years",
+       "I worked at a store for 2 years",
+       "I worked in a shop for two years",
+       "I worked at a shop for two years",
+       "I've worked in a store for two years",
+       "I've worked at a store for two years",
+       "I have worked in a store for two years",
+       "I have worked at a store for two years",
+       "I worked for two years in a store",
+       "I worked for two years at a store",
+       "I worked two years in a store",
+       "I worked two years at a store",
+       "I've worked in a shop for two years",
+       "I worked in a shop for 2 years"
+      ]
+     },
+     {
+      "id": "colloquio-02-good-with-people",
+      "en": "I'm good at working with people",
+      "it_m": "Sono bravo a lavorare con le persone",
+      "it": "Sono brava a lavorare con le persone",
+      "accept": [
+       "I'm good at working with people",
+       "I am good at working with people",
+       "I'm very good at working with people",
+       "I am very good at working with people",
+       "I'm great at working with people",
+       "I'm good at working with others",
+       "I am good at working with others",
+       "I'm good with people",
+       "I am good with people",
+       "I'm very good with people",
+       "I'm great with people"
+      ]
+     },
+     {
+      "id": "colloquio-02-patient",
+      "en": "I'm very patient",
+      "it": "Ho molta pazienza",
+      "accept": [
+       "I'm very patient",
+       "I am very patient",
+       "I'm really patient",
+       "I am really patient",
+       "I have a lot of patience",
+       "I have lots of patience",
+       "I've got a lot of patience",
+       "I've got lots of patience",
+       "I have got a lot of patience"
+      ]
+     },
+     {
+      "id": "colloquio-02-learn-quickly",
+      "en": "I learn quickly",
+      "it": "Imparo in fretta",
+      "accept": [
+       "I learn quickly",
+       "I learn fast",
+       "I learn very quickly",
+       "I learn very fast",
+       "I'm a quick learner",
+       "I'm a fast learner",
+       "I am a quick learner",
+       "I am a fast learner",
+       "I pick things up quickly"
+      ]
+     },
+     {
+      "id": "colloquio-02-team",
+      "en": "I like working in a team",
+      "it": "Mi piace lavorare in squadra",
+      "accept": [
+       "I like working in a team",
+       "I like working as part of a team",
+       "I like working as a team",
+       "I enjoy working in a team",
+       "I enjoy working as part of a team",
+       "I enjoy working as a team",
+       "I like to work in a team",
+       "I like to work as part of a team",
+       "I like to work as a team",
+       "I like teamwork",
+       "I enjoy teamwork"
+      ]
+     },
+     {
+      "id": "colloquio-02-organized",
+      "en": "I'm very organized",
+      "it_m": "Sono molto organizzato",
+      "it": "Sono molto organizzata",
+      "accept": [
+       "I'm very organized",
+       "I'm very organised",
+       "I am very organized",
+       "I am very organised",
+       "I'm really organized",
+       "I'm really organised",
+       "I am really organized",
+       "I am really organised",
+       "I'm very well organized",
+       "I'm very well-organized",
+       "I am very well organized",
+       "I am very well-organized"
+      ]
+     },
+     {
+      "id": "colloquio-02-your-strengths",
+      "en": "What are your strengths?",
+      "it": "Quali sono i suoi punti di forza?",
+      "accept": [
+       "What are your strengths?",
+       "What are your strong points?",
+       "What are your strongest points?",
+       "What are your main strengths?",
+       "What are your biggest strengths?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "colloquio-03",
+    "title": "Fare domande e salutare",
+    "teoria": {
+     "it": "Alla fine del colloquio puoi fare domande. Per sapere se una cosa c'è, usa \"Is there\" per una sola e \"Are there\" per più di una: \"Are there night shifts?\". \"Shift\" è il turno e \"training\" è la formazione. Per salutare con gentilezza di' \"I look forward to hearing from you\": vuol dire che aspetti con piacere una risposta.",
+     "en": "At the end of an interview you can ask questions. Use \"Is there\" for one thing and \"Are there\" for more than one: \"Are there night shifts?\". A \"shift\" is the hours you work, for example at night. \"Training\" is when they teach you the job. To say goodbye politely: \"I look forward to hearing from you\"."
+    },
+    "items": [
+     {
+      "id": "colloquio-03-working-hours",
+      "en": "What are the working hours?",
+      "it": "Qual è l'orario di lavoro?",
+      "accept": [
+       "What are the working hours?",
+       "What are the work hours?",
+       "What are the hours?",
+       "What are the hours of work?",
+       "What is the work schedule?",
+       "What is the working schedule?",
+       "What is the schedule?",
+       "What's the work schedule?",
+       "What's the working schedule?",
+       "What's the schedule?"
+      ]
+     },
+     {
+      "id": "colloquio-03-night-shifts",
+      "en": "Are there night shifts?",
+      "it": "Ci sono turni di notte?",
+      "accept": [
+       "Are there night shifts?",
+       "Are there any night shifts?",
+       "Are there night-time shifts?",
+       "Are there any night-time shifts?",
+       "Do you have night shifts?",
+       "Do you have any night shifts?",
+       "Is there a night shift?"
+      ]
+     },
+     {
+      "id": "colloquio-03-pay",
+      "en": "What's the salary?",
+      "it": "Quant'è lo stipendio?",
+      "accept": [
+       "What's the salary?",
+       "What is the salary?",
+       "What's the pay?",
+       "What is the pay?",
+       "What's the wage?",
+       "What is the wage?",
+       "How much is the salary?",
+       "How much is the pay?",
+       "How much is the wage?",
+       "How much does it pay?",
+       "How much does the job pay?",
+       "What does the job pay?"
+      ]
+     },
+     {
+      "id": "colloquio-03-when-start",
+      "en": "When could I start?",
+      "it": "Quando potrei iniziare?",
+      "accept": [
+       "When could I start?",
+       "When can I start?",
+       "When can I begin?",
+       "When could I begin?",
+       "When would I start?",
+       "When would I begin?",
+       "When would I be able to start?",
+       "When can I start working?",
+       "When could I start working?"
+      ]
+     },
+     {
+      "id": "colloquio-03-training",
+      "en": "Is there any training?",
+      "it": "È prevista una formazione?",
+      "accept": [
+       "Is there any training?",
+       "Is there training?",
+       "Is there some training?",
+       "Is there a training course?",
+       "Is there a training program?",
+       "Do you offer training?",
+       "Do you offer any training?",
+       "Do you provide training?",
+       "Do you provide any training?",
+       "Do you give training?",
+       "Is training provided?",
+       "Is training offered?"
+      ]
+     },
+     {
+      "id": "colloquio-03-start-next-week",
+      "en": "I can start next week",
+      "it": "Posso iniziare la prossima settimana",
+      "accept": [
+       "I can start next week",
+       "I can start work next week",
+       "I can start working next week",
+       "I can begin next week",
+       "I can begin work next week",
+       "I can begin working next week",
+       "Next week I can start",
+       "Next week I can begin"
+      ]
+     },
+     {
+      "id": "colloquio-03-hear-when",
+      "en": "When will I hear from you?",
+      "it": "Quando avrò vostre notizie?",
+      "accept": [
+       "When will I hear from you?",
+       "When will I hear back from you?",
+       "When am I going to hear from you?",
+       "When am I going to hear back from you?",
+       "When can I expect to hear from you?",
+       "When can I expect to hear back from you?"
+      ]
+     },
+     {
+      "id": "colloquio-03-look-forward",
+      "en": "I look forward to hearing from you",
+      "it": "Aspetto con piacere una vostra risposta",
+      "accept": [
+       "I look forward to hearing from you",
+       "I look forward to your reply",
+       "I look forward to your answer",
+       "I look forward to your response",
+       "I'm looking forward to hearing from you",
+       "I'm looking forward to your reply",
+       "I'm looking forward to your answer",
+       "I'm looking forward to your response",
+       "I am looking forward to hearing from you",
+       "I am looking forward to your reply",
+       "I am looking forward to your answer",
+       "I am looking forward to your response"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "affitto",
+  "title": "Affittare casa",
+  "lessons": [
+   {
+    "id": "affitto-01",
+    "title": "Visitare l'appartamento",
+    "teoria": {
+     "it": "In inglese americano l'appartamento è \"apartment\" e l'ascensore è \"elevator\". Per chiedere se una cosa c'è: \"Is there an elevator?\". Per sapere quante sono: \"How many bedrooms are there?\". Il piano è \"floor\". \"Available\" vuol dire libero, disponibile, e \"furnished\" vuol dire con i mobili.",
+     "en": "In American English we say \"apartment\" and \"elevator\". To ask if there is one: \"Is there an elevator?\". To ask the number: \"How many bedrooms are there?\". A \"floor\" is a level of a building. \"Available\" means you can still have it. \"Furnished\" means it has furniture, like a bed and a table."
+    },
+    "items": [
+     {
+      "id": "affitto-01-calling-about",
+      "en": "I'm calling about the apartment",
+      "it": "Chiamo per l'appartamento",
+      "accept": [
+       "I'm calling about the apartment",
+       "I am calling about the apartment",
+       "I'm calling regarding the apartment",
+       "I am calling regarding the apartment",
+       "I'm phoning about the apartment",
+       "I am phoning about the apartment",
+       "I'm calling about the flat",
+       "I am calling about the flat"
+      ]
+     },
+     {
+      "id": "affitto-01-still-available",
+      "en": "Is the apartment still available?",
+      "it": "L'appartamento è ancora libero?",
+      "accept": [
+       "Is the apartment still available?",
+       "Is it still available?",
+       "Is the apartment still vacant?",
+       "Is the flat still available?"
+      ]
+     },
+     {
+      "id": "affitto-01-see-tomorrow",
+      "en": "Can I see it tomorrow?",
+      "it": "Posso venire a vederlo domani?",
+      "accept": [
+       "Can I see it tomorrow?",
+       "Can I come see it tomorrow?",
+       "Can I come and see it tomorrow?",
+       "Can I come to see it tomorrow?",
+       "Can I view it tomorrow?",
+       "Can I come look at it tomorrow?",
+       "Can I come and look at it tomorrow?",
+       "Could I see it tomorrow?",
+       "Could I come see it tomorrow?",
+       "Could I come and see it tomorrow?",
+       "Could I come to see it tomorrow?",
+       "Could I view it tomorrow?",
+       "Could I come look at it tomorrow?",
+       "Could I come and look at it tomorrow?",
+       "May I come see it tomorrow?",
+       "May I see it tomorrow?"
+      ]
+     },
+     {
+      "id": "affitto-01-how-many-bedrooms",
+      "en": "How many bedrooms are there?",
+      "it": "Quante camere da letto ci sono?",
+      "accept": [
+       "How many bedrooms are there?",
+       "How many bedrooms does it have?",
+       "How many bedrooms does the apartment have?",
+       "How many bedrooms does the flat have?",
+       "How many bedrooms do you have?",
+       "How many bedrooms has it got?",
+       "How many bedrooms are there in the apartment?"
+      ]
+     },
+     {
+      "id": "affitto-01-bright-kitchen",
+      "en": "The kitchen is very bright",
+      "it": "La cucina è molto luminosa",
+      "accept": [
+       "The kitchen is very bright",
+       "The kitchen is very light",
+       "The kitchen is really bright",
+       "The kitchen is really light",
+       "The kitchen's very bright",
+       "The kitchen's very light",
+       "The kitchen's really bright",
+       "The kitchen's really light",
+       "The kitchen gets a lot of light"
+      ]
+     },
+     {
+      "id": "affitto-01-elevator",
+      "en": "Is there an elevator?",
+      "it": "C'è l'ascensore?",
+      "accept": [
+       "Is there an elevator?",
+       "Is there a lift?",
+       "Does it have an elevator?",
+       "Does the building have an elevator?",
+       "Does the building have a lift?",
+       "Do you have an elevator?"
+      ]
+     },
+     {
+      "id": "affitto-01-which-floor",
+      "en": "Which floor is it on?",
+      "it": "A che piano è?",
+      "accept": [
+       "Which floor is it on?",
+       "What floor is it on?",
+       "What floor is it?",
+       "Which floor is it?",
+       "Which floor is the apartment on?",
+       "What floor is the apartment on?",
+       "Which floor is the flat on?",
+       "What floor is the flat on?",
+       "On which floor is it?",
+       "On what floor is it?",
+       "On what floor is the apartment?"
+      ]
+     },
+     {
+      "id": "affitto-01-furnished",
+      "en": "Is the apartment furnished?",
+      "it": "L'appartamento è arredato?",
+      "accept": [
+       "Is the apartment furnished?",
+       "Is it furnished?",
+       "Is the flat furnished?",
+       "Does the apartment come furnished?",
+       "Does it come furnished?",
+       "Is it a furnished apartment?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "affitto-02",
+    "title": "Affitto e spese",
+    "teoria": {
+     "it": "L'affitto è \"rent\", il contratto d'affitto è \"lease\" e la caparra è \"deposit\". Per il prezzo di un mese metti \"a month\" dopo la cifra: \"It's eight hundred dollars a month\". Luce, acqua e gas si chiamano insieme \"utilities\". \"Included\" vuol dire compreso. Per chiedere entro quando si paga: \"When is the rent due?\".",
+     "en": "\"Rent\" is the money you pay to live there. A \"lease\" is the paper you sign to rent. A \"deposit\" is money you give at the start and can get back later. Put \"a month\" after the price: \"It's eight hundred dollars a month\". \"Utilities\" are things like water, gas and electricity. To ask the last day to pay: \"When is the rent due?\"."
+    },
+    "items": [
+     {
+      "id": "affitto-02-how-much-rent",
+      "en": "How much is the rent?",
+      "it": "Quant'è l'affitto?",
+      "accept": [
+       "How much is the rent?",
+       "How much is rent?",
+       "What is the rent?",
+       "What's the rent?"
+      ]
+     },
+     {
+      "id": "affitto-02-eight-hundred",
+      "en": "It's eight hundred dollars a month",
+      "it": "Sono ottocento dollari al mese",
+      "accept": [
+       "It's eight hundred dollars a month",
+       "It's eight hundred dollars per month",
+       "It's 800 dollars a month",
+       "It's 800 dollars per month",
+       "It's $800 a month",
+       "It's $800 per month",
+       "It is eight hundred dollars a month",
+       "It is 800 dollars a month",
+       "It is $800 a month",
+       "That's eight hundred dollars a month",
+       "That's 800 dollars a month",
+       "That's $800 a month",
+       "It's eight hundred a month",
+       "It's 800 a month",
+       "It's eight hundred dollars each month",
+       "It's eight hundred dollars monthly"
+      ]
+     },
+     {
+      "id": "affitto-02-deposit",
+      "en": "Is there a deposit?",
+      "it": "C'è una caparra da pagare?",
+      "accept": [
+       "Is there a deposit?",
+       "Is there a security deposit?",
+       "Is there a deposit to pay?",
+       "Is there a security deposit to pay?",
+       "Do I have to pay a deposit?",
+       "Do I have to pay a security deposit?",
+       "Do I need to pay a deposit?",
+       "Do I need to pay a security deposit?"
+      ]
+     },
+     {
+      "id": "affitto-02-utilities",
+      "en": "Are utilities included?",
+      "it": "Le bollette sono comprese?",
+      "accept": [
+       "Are utilities included?",
+       "Are the utilities included?",
+       "Are the bills included?",
+       "Are bills included?",
+       "Are the utility bills included?",
+       "Are utility bills included?",
+       "Are utilities included in the rent?",
+       "Are the utilities included in the rent?",
+       "Are the bills included in the rent?"
+      ]
+     },
+     {
+      "id": "affitto-02-heating-not-included",
+      "en": "Heating is not included",
+      "it": "Il riscaldamento non è compreso",
+      "accept": [
+       "Heating is not included",
+       "Heating isn't included",
+       "The heating is not included",
+       "The heating isn't included",
+       "Heat is not included",
+       "Heat isn't included",
+       "The heat is not included",
+       "The heat isn't included",
+       "The heating's not included",
+       "The heat's not included"
+      ]
+     },
+     {
+      "id": "affitto-02-rent-due",
+      "en": "When is the rent due?",
+      "it": "Entro quando si paga l'affitto?",
+      "accept": [
+       "When is the rent due?",
+       "When is rent due?",
+       "When do I have to pay the rent?",
+       "When do I need to pay the rent?",
+       "When should I pay the rent?",
+       "When do I pay the rent?",
+       "When do you pay the rent?",
+       "When do you have to pay the rent?",
+       "By when do I have to pay the rent?",
+       "By when do I need to pay the rent?"
+      ]
+     },
+     {
+      "id": "affitto-02-one-year",
+      "en": "The lease is for one year",
+      "it": "Il contratto dura un anno",
+      "accept": [
+       "The lease is for one year",
+       "The lease is for a year",
+       "The lease is for 1 year",
+       "The lease lasts one year",
+       "The lease lasts a year",
+       "The lease lasts for one year",
+       "The lease lasts for a year",
+       "It's a one-year lease",
+       "It's a one year lease",
+       "The contract is for one year",
+       "The contract is for a year",
+       "The contract lasts one year",
+       "The contract lasts a year",
+       "The contract lasts for one year",
+       "The contract lasts for a year",
+       "It's a one-year contract"
+      ]
+     },
+     {
+      "id": "affitto-02-move-in",
+      "en": "Can I move in next month?",
+      "it": "Posso trasferirmi lì il mese prossimo?",
+      "accept": [
+       "Can I move in next month?",
+       "Can I move in there next month?",
+       "Could I move in next month?",
+       "Could I move in there next month?",
+       "May I move in next month?",
+       "May I move in there next month?",
+       "Can I move there next month?",
+       "Could I move there next month?",
+       "May I move there next month?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "affitto-03",
+    "title": "Problemi in casa",
+    "teoria": {
+     "it": "Per un guasto puoi dire \"doesn't work\" oppure \"isn't working\": \"The heating isn't working\". Una cosa rotta è \"broken\". Se esce acqua dove non deve, si dice che \"is leaking\". Per chiedere aiuto con gentilezza: \"Can you send someone, please?\".",
+     "en": "When something has a problem, you can say \"doesn't work\" or \"isn't working\": \"The heating isn't working\". A \"broken\" thing is in pieces or does not work. If water comes out where it should not, something \"is leaking\". To ask for help politely: \"Can you send someone, please?\"."
+    },
+    "items": [
+     {
+      "id": "affitto-03-heating-broken",
+      "en": "The heating doesn't work",
+      "it": "Il riscaldamento non funziona",
+      "accept": [
+       "The heating doesn't work",
+       "The heating does not work",
+       "The heating isn't working",
+       "The heating is not working",
+       "The heating's not working",
+       "The heat doesn't work",
+       "The heat isn't working",
+       "The heat is not working",
+       "The heat's not working",
+       "The heater doesn't work",
+       "The heater isn't working",
+       "The heater is not working",
+       "The heating system doesn't work",
+       "The heating system isn't working"
+      ]
+     },
+     {
+      "id": "affitto-03-sink-leaking",
+      "en": "The sink is leaking",
+      "it": "Il lavandino perde acqua",
+      "accept": [
+       "The sink is leaking",
+       "The sink is leaking water",
+       "The sink's leaking",
+       "The sink's leaking water",
+       "The sink leaks",
+       "The sink leaks water",
+       "The sink has a leak",
+       "The sink has a water leak"
+      ]
+     },
+     {
+      "id": "affitto-03-toilet-clogged",
+      "en": "The toilet is clogged",
+      "it": "Il gabinetto è intasato",
+      "accept": [
+       "The toilet is clogged",
+       "The toilet is blocked",
+       "The toilet is clogged up",
+       "The toilet is blocked up",
+       "The toilet is stopped up",
+       "The toilet's clogged",
+       "The toilet's blocked",
+       "The toilet's clogged up",
+       "The toilet's blocked up",
+       "The toilet's stopped up"
+      ]
+     },
+     {
+      "id": "affitto-03-no-power",
+      "en": "There is no electricity",
+      "it": "Non c'è la corrente",
+      "accept": [
+       "There is no electricity",
+       "There is no power",
+       "There's no electricity",
+       "There's no power",
+       "There isn't any electricity",
+       "There isn't any power",
+       "The power is out",
+       "The power's out",
+       "We have no electricity",
+       "We have no power",
+       "We don't have electricity",
+       "We don't have power",
+       "We don't have any electricity",
+       "We don't have any power",
+       "I don't have electricity",
+       "I don't have power"
+      ]
+     },
+     {
+      "id": "affitto-03-window-broken",
+      "en": "The window is broken",
+      "it": "La finestra è rotta",
+      "accept": [
+       "The window is broken",
+       "The window's broken"
+      ]
+     },
+     {
+      "id": "affitto-03-send-someone",
+      "en": "Can you send someone?",
+      "it": "Può mandare qualcuno?",
+      "accept": [
+       "Can you send someone?",
+       "Can you send someone, please?",
+       "Can you send somebody?",
+       "Can you send somebody, please?",
+       "Could you send someone?",
+       "Could you send someone, please?",
+       "Could you send somebody?",
+       "Could you send somebody, please?",
+       "Can you please send someone?",
+       "Can you please send somebody?",
+       "Could you please send someone?",
+       "Could you please send somebody?"
+      ]
+     },
+     {
+      "id": "affitto-03-mold",
+      "en": "There's mold on the wall",
+      "it": "C'è della muffa sul muro",
+      "accept": [
+       "There's mold on the wall",
+       "There's mould on the wall",
+       "There's some mold on the wall",
+       "There's some mould on the wall",
+       "There is mold on the wall",
+       "There is mould on the wall",
+       "There is some mold on the wall",
+       "There is some mould on the wall"
+      ]
+     },
+     {
+      "id": "affitto-03-noisy-neighbors",
+      "en": "My neighbors are very noisy",
+      "it": "I miei vicini fanno molto rumore",
+      "accept": [
+       "My neighbors are very noisy",
+       "My neighbors are very loud",
+       "My neighbors are really noisy",
+       "My neighbors are really loud",
+       "My neighbors make a lot of noise",
+       "My neighbors make lots of noise",
+       "My neighbors make so much noise",
+       "My neighbors are making a lot of noise",
+       "My neighbours are very noisy",
+       "My neighbours are very loud",
+       "My neighbours are really noisy",
+       "My neighbours make a lot of noise",
+       "My neighbours make lots of noise"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
