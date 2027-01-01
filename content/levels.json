@@ -2167,8 +2167,8 @@
     "id": "l7-01",
     "title": "Io ero…",
     "teoria": {
-     "it": "Per parlare di ieri, di una settimana fa o di tanto tempo fa, «sono» diventa «was» quando parli di te. «I am» diventa «I was»: \"I was tired\" è «Ero stanca». Per dire quando, aggiungi «yesterday», che vuol dire «ieri»: \"I was tired yesterday\". Si usa anche per dire dove eri: \"I was at home\" è «Ero a casa». Nuove: «late» (in ritardo) e «sure» (sicura).",
-     "en": "Use \"was\" to talk about the past. \"I am\" becomes \"I was\". \"I was tired\" means you were tired before today. Add \"yesterday\" to say when: \"I was tired yesterday\". You can also say where you were: \"I was at home\"."
+     "it": "Per parlare di ieri, di una settimana fa o di tanto tempo fa, «sono» diventa «was» quando parli di te. «I am» diventa «I was»: \"I was tired\" è «Ero stanca». Per dire quando, aggiungi «yesterday», che vuol dire «ieri»: \"I was tired yesterday\". Si usa anche per dire dove eri: \"I was at home\" è «Ero a casa». Nuove: «late» (in ritardo) e «sure» (sicura, sicuro).",
+     "en": "Use \"was\" to talk about the past. \"I am\" becomes \"I was\". \"I was tired\" means you were tired in the past. Add \"yesterday\" to say when: \"I was tired yesterday\". You can also say where you were: \"I was at home\"."
     },
     "items": [
      {
@@ -2185,7 +2185,11 @@
       "id": "l7-01-happy",
       "en": "I was happy",
       "it_m": "Ero contento",
-      "it": "Ero contenta"
+      "it": "Ero contenta",
+      "accept": [
+       "I was happy",
+       "I was glad"
+      ]
      },
      {
       "id": "l7-01-at-home",
@@ -2209,13 +2213,21 @@
      {
       "id": "l7-01-late",
       "en": "I was late",
-      "it": "Ero in ritardo"
+      "it": "Ero in ritardo",
+      "accept": [
+       "I was late",
+       "I was running late"
+      ]
      },
      {
       "id": "l7-01-sure",
       "en": "I was sure",
       "it_m": "Ero sicuro",
-      "it": "Ero sicura"
+      "it": "Ero sicura",
+      "accept": [
+       "I was sure",
+       "I was certain"
+      ]
      }
     ]
    },
@@ -2233,13 +2245,18 @@
       "it": "Lui era un mio paziente",
       "accept": [
        "He was my patient",
-       "He was a patient of mine"
+       "He was a patient of mine",
+       "He was one of my patients"
       ]
      },
      {
       "id": "l7-02-my-friend",
       "en": "She was my friend",
-      "it": "Lei era mia amica"
+      "it": "Lei era mia amica",
+      "accept": [
+       "She was my friend",
+       "She was a friend of mine"
+      ]
      },
      {
       "id": "l7-02-he-at-home",
@@ -2256,13 +2273,21 @@
       "it": "Era una bella giornata",
       "accept": [
        "It was a nice day",
-       "It was a beautiful day"
+       "It was a beautiful day",
+       "It was a lovely day",
+       "It was a good day"
       ]
      },
      {
       "id": "l7-02-very-kind",
       "en": "She was very kind",
-      "it": "Lei era molto gentile"
+      "it": "Lei era molto gentile",
+      "accept": [
+       "She was very kind",
+       "She was very nice",
+       "She was really kind",
+       "She was really nice"
+      ]
      },
      {
       "id": "l7-02-food-good",
@@ -2276,7 +2301,11 @@
      {
       "id": "l7-02-it-far",
       "en": "It was far",
-      "it": "Era lontano"
+      "it": "(il posto) Era lontano",
+      "accept": [
+       "It was far",
+       "It was far away"
+      ]
      },
      {
       "id": "l7-02-at-hospital",
@@ -2293,8 +2322,8 @@
     "id": "l7-03",
     "title": "Tu, noi e loro: eri, eravamo, erano",
     "teoria": {
-     "it": "Con «you», «we» e «they» si usa «were»: \"You were kind\" è «Eri gentile», \"We were friends\" è «Eravamo amici», \"They were nurses\" è «Erano infermieri». «You were» vale sia per una persona sia per tante. Ricorda: «was» solo con I, he, she, it; «were» con tutti gli altri. Una parola nuova: «right» (ragione): \"You were right\" è «Avevi ragione».",
-     "en": "Use \"were\" with you, we and they. \"You were kind.\" \"We were friends.\" \"They were nurses.\" \"You were\" is for one person or many people. Remember: \"was\" is for I, he, she and it. \"Were\" is for the others."
+     "it": "Con «you», «we» e «they» si usa «were»: \"You were kind\" è «Eri gentile», \"We were friends\" è «Eravamo amici», \"They were nurses\" è «Erano infermieri». «You were» vale sia per una persona sia per tante. Ricorda: «was» con I, he, she, it e con una sola persona o cosa («the food was good»); «were» con you, we, they e con più persone o cose. Una parola nuova: «right» (ragione): \"You were right\" è «Avevi ragione».",
+     "en": "Use \"were\" with you, we and they. \"You were kind.\" \"We were friends.\" \"They were nurses.\" \"You were\" is for one person or many people. Remember: \"was\" is for I, he, she, it and for one person or thing (\"the food was good\"). \"Were\" is for you, we, they and for many people or things."
     },
     "items": [
      {
@@ -2303,7 +2332,8 @@
       "it": "Eri molto gentile",
       "accept": [
        "You were very kind",
-       "You were kind"
+       "You were really kind",
+       "You were so kind"
       ]
      },
      {
@@ -2333,17 +2363,29 @@
      {
       "id": "l7-03-you-right",
       "en": "You were right",
-      "it": "Avevi ragione"
+      "it": "Avevi ragione",
+      "accept": [
+       "You were right",
+       "You were correct"
+      ]
      },
      {
       "id": "l7-03-we-late",
       "en": "We were late",
-      "it": "Eravamo in ritardo"
+      "it": "Eravamo in ritardo",
+      "accept": [
+       "We were late",
+       "We were running late"
+      ]
      },
      {
       "id": "l7-03-they-happy",
       "en": "They were happy",
-      "it": "Erano contenti"
+      "it": "Erano contenti",
+      "accept": [
+       "They were happy",
+       "They were glad"
+      ]
      }
     ]
    },
@@ -2351,8 +2393,8 @@
     "id": "l7-04",
     "title": "Non ero, non era…",
     "teoria": {
-     "it": "Per dire di no, aggiungi «not»: «was not» e «were not». Di solito si accorcia: «wasn't» e «weren't». \"I wasn't tired\" è «Non ero stanca». \"They weren't happy\" è «Non erano contenti». Come al solito: «wasn't» con I, he, she, it; «weren't» con you, we, they. Una parola nuova: «ready» è «pronta».",
-     "en": "To say no, add \"not\": \"was not\" and \"were not\". We often say \"wasn't\" and \"weren't\". \"I wasn't tired.\" \"They weren't happy.\" Use \"wasn't\" with I, he, she and it. Use \"weren't\" with you, we and they."
+     "it": "Per dire di no, aggiungi «not»: «was not» e «were not». Di solito si accorcia: «wasn't» e «weren't». \"I wasn't tired\" è «Non ero stanca». \"They weren't happy\" è «Non erano contenti». Come al solito: «wasn't» con I, he, she, it e con una sola persona o cosa; «weren't» con you, we, they e con più persone o cose. Una parola nuova: «ready» vuol dire «pronta» o «pronto».",
+     "en": "To say no, add \"not\": \"was not\" and \"were not\". We often say \"wasn't\" and \"weren't\". \"I wasn't tired.\" \"They weren't happy.\" Use \"wasn't\" with I, he, she, it and one person or thing. Use \"weren't\" with you, we, they and many people or things."
     },
     "items": [
      {
@@ -2388,10 +2430,12 @@
      {
       "id": "l7-04-not-far",
       "en": "It wasn't far",
-      "it": "Non era lontano",
+      "it": "(il posto) Non era lontano",
       "accept": [
        "It wasn't far",
-       "It was not far"
+       "It was not far",
+       "It wasn't far away",
+       "It was not far away"
       ]
      },
      {
@@ -2437,7 +2481,7 @@
     "id": "l7-05",
     "title": "Domande al passato",
     "teoria": {
-     "it": "Per fare una domanda, metti «was» o «were» all'inizio: \"Were you at home?\" è «Eri a casa?». \"Was she here?\" è «Era qui?». Con «where» chiedi dove: \"Where were you?\" è «Dove eri?» e \"Where was he?\" è «Dov'era lui?». Con «you» e «they» usa «were», con I, he, she e it usa «was».",
+     "it": "Per fare una domanda, metti «was» o «were» all'inizio: \"Were you at home?\" è «Eri a casa?». \"Was she here?\" è «Era qui?». Con «where» chiedi dove: \"Where were you?\" è «Dove eri?» e \"Where was he?\" è «Dov'era lui?». Con «you», «we» e «they» usa «were», con I, he, she e it usa «was».",
      "en": "To ask a question, put \"was\" or \"were\" first. \"Were you at home?\" \"Was she here?\" Use \"where\" to ask about a place: \"Where were you?\" \"Where was he?\" Use \"were\" with you, we and they. Use \"was\" with I, he, she and it."
     },
     "items": [
@@ -2448,7 +2492,9 @@
       "accept": [
        "Were you at home yesterday?",
        "Were you home yesterday",
-       "Were you at home"
+       "Were you at home",
+       "Yesterday were you at home?",
+       "Yesterday were you home?"
       ]
      },
      {
@@ -2469,17 +2515,29 @@
      {
       "id": "l7-05-was-it-good",
       "en": "Was it good?",
-      "it": "Era buono?"
+      "it": "(il cibo) Era buono?",
+      "accept": [
+       "Was it good?",
+       "Was the food good?"
+      ]
      },
      {
       "id": "l7-05-was-it-far",
       "en": "Was it far?",
-      "it": "Era lontano?"
+      "it": "(il posto) Era lontano?",
+      "accept": [
+       "Was it far?",
+       "Was it far away?"
+      ]
      },
      {
       "id": "l7-05-were-you-late",
       "en": "Were you late?",
-      "it": "Eri in ritardo?"
+      "it": "Eri in ritardo?",
+      "accept": [
+       "Were you late?",
+       "Were you running late?"
+      ]
      },
      {
       "id": "l7-05-where-was-he",
@@ -2528,7 +2586,11 @@
      {
       "id": "l8-01-i-cleaned-the-kitchen",
       "en": "I cleaned the kitchen",
-      "it": "Ho pulito la cucina"
+      "it": "Ho pulito la cucina",
+      "accept": [
+       "I cleaned the kitchen",
+       "I cleaned up the kitchen"
+      ]
      },
      {
       "id": "l8-01-i-cooked-dinner",
@@ -2569,8 +2631,8 @@
     "id": "l8-02",
     "title": "Lui, lei, noi e loro",
     "teoria": {
-     "it": "Anche con «he», «she», «we» e «they» il passato non cambia: niente «s» e niente altre forme. «She called» è «Lei ha chiamato», «they arrived» è «sono arrivati». Qualche verbo cambia un po' nello scritto: «stop» diventa «stopped» (la «p» raddoppia) e «study» diventa «studied» (la «y» diventa «ied»). Esempi: \"He helped me\" è «Lui mi ha aiutata», \"We worked together\" è «Abbiamo lavorato insieme».",
-     "en": "In the past, \"he\", \"she\", \"we\" and \"they\" use the same verb as \"I\". There is no \"s\". \"She called\" and \"they arrived\" are right. Some verbs change a little when you write them: \"stop\" becomes \"stopped\" (two \"p\") and \"study\" becomes \"studied\" (\"y\" becomes \"ied\"). Example: \"He helped me\"."
+     "it": "Anche con «he», «she», «we» e «they» il passato non cambia: niente «s» e niente altre forme. «She called» è «Lei ha chiamato», «they arrived» è «sono arrivati». Qualche verbo cambia un po' nello scritto: «stop» diventa «stopped» (la «p» raddoppia) e «study» diventa «studied» (la «y» diventa «ied»). Esempi: \"She helped her sister\" è «Lei ha aiutato sua sorella», \"We worked together\" è «Abbiamo lavorato insieme».",
+     "en": "In the past, \"he\", \"she\", \"we\" and \"they\" use the same verb as \"I\". There is no \"s\". \"She called\" and \"they arrived\" are right. Some verbs change a little when you write them: \"stop\" becomes \"stopped\" (two \"p\") and \"study\" becomes \"studied\" (\"y\" becomes \"ied\"). Example: \"She helped her sister\"."
     },
     "items": [
      {
@@ -2596,7 +2658,11 @@
      {
       "id": "l8-02-they-arrived-late",
       "en": "They arrived late",
-      "it": "Sono arrivati tardi"
+      "it": "Sono arrivati tardi",
+      "accept": [
+       "They arrived late",
+       "They got here late"
+      ]
      },
      {
       "id": "l8-02-she-arrived-at-nine",
@@ -2604,7 +2670,10 @@
       "it": "Lei è arrivata alle nove",
       "accept": [
        "She arrived at nine",
-       "She arrived at 9"
+       "She arrived at 9",
+       "She got here at nine",
+       "She got here at 9",
+       "She arrived at nine o'clock"
       ]
      },
      {
@@ -2620,7 +2689,13 @@
      {
       "id": "l8-02-he-visited-his-mother",
       "en": "He visited his mother",
-      "it": "Lui è andato a trovare sua madre"
+      "it": "Lui è andato a trovare sua madre",
+      "accept": [
+       "He visited his mother",
+       "He visited his mom",
+       "He went to see his mother",
+       "He went to see his mom"
+      ]
      }
     ]
    },
@@ -2638,7 +2713,10 @@
       "it": "Ieri sera ho lavorato",
       "accept": [
        "I worked last night",
-       "Last night I worked"
+       "Last night I worked",
+       "I worked yesterday evening",
+       "Yesterday evening I worked",
+       "I worked last evening"
       ]
      },
      {
@@ -2647,7 +2725,11 @@
       "it": "Abbiamo fatto visita a mia madre la settimana scorsa",
       "accept": [
        "We visited my mother last week",
-       "Last week we visited my mother"
+       "Last week we visited my mother",
+       "We visited my mom last week",
+       "Last week we visited my mom",
+       "We went to see my mother last week",
+       "We went to see my mom last week"
       ]
      },
      {
@@ -2663,16 +2745,24 @@
      {
       "id": "l8-03-i-started-work-two-hours-ago",
       "en": "I started work two hours ago",
-      "it": "Ho iniziato il lavoro due ore fa",
+      "it": "Ho iniziato a lavorare due ore fa",
       "accept": [
        "I started work two hours ago",
-       "I started working two hours ago"
+       "I started working two hours ago",
+       "I started to work two hours ago",
+       "I started working 2 hours ago",
+       "I started work 2 hours ago"
       ]
      },
      {
       "id": "l8-03-he-arrived-two-days-ago",
       "en": "He arrived two days ago",
-      "it": "Lui è arrivato due giorni fa"
+      "it": "Lui è arrivato due giorni fa",
+      "accept": [
+       "He arrived two days ago",
+       "He got here two days ago",
+       "He arrived 2 days ago"
+      ]
      },
      {
       "id": "l8-03-i-cleaned-the-house-yesterday-morning",
@@ -2698,7 +2788,9 @@
       "it": "Ieri ti ho chiamato",
       "accept": [
        "I called you yesterday",
-       "Yesterday I called you"
+       "Yesterday I called you",
+       "I phoned you yesterday",
+       "Yesterday I phoned you"
       ]
      }
     ]
@@ -2707,8 +2799,8 @@
     "id": "l8-04",
     "title": "Non ho fatto",
     "teoria": {
-     "it": "Per dire di no, usa «didn't» (o «did not») prima del verbo. Dopo «didn't» il verbo torna come nel dizionario, senza «-ed»: \"I didn't work\", non «I didn't worked». Vale per tutti: I, you, he, she, we, they. Lo stesso vale per i verbi che già conosci: \"I didn't understand\" è «Non ho capito». Esempi: \"She didn't call me\" è «Lei non mi ha chiamata».",
-     "en": "To say no, put \"didn't\" (or \"did not\") before the verb. After \"didn't\", use the simple verb without \"-ed\": \"I didn't work\", not \"I didn't worked\". It is the same for I, you, he, she, we and they. It also works with verbs you already know: \"I didn't understand\". Example: \"She didn't call me\"."
+     "it": "Per dire di no, usa «didn't» (o «did not») prima del verbo. Dopo «didn't» il verbo torna come nel dizionario, senza «-ed»: \"I didn't work\", non «I didn't worked». Vale per tutti: I, you, he, she, we, they. Attenzione: con «was» e «were» non si usa «didn't», ma «wasn't» e «weren't». Vale invece per i verbi che già conosci: \"I didn't understand\" è «Non ho capito». Esempi: \"She didn't call her sister\" è «Lei non ha chiamato sua sorella».",
+     "en": "To say no, put \"didn't\" (or \"did not\") before the verb. After \"didn't\", use the simple verb without \"-ed\": \"I didn't work\", not \"I didn't worked\". It is the same for I, you, he, she, we and they. But not with \"was\" and \"were\": say \"I wasn't\". It works with other verbs you already know: \"I didn't understand\". Example: \"She didn't call her sister\"."
     },
     "items": [
      {
@@ -2729,7 +2821,9 @@
       "it": "Lei non mi ha chiamata",
       "accept": [
        "She didn't call me",
-       "She did not call me"
+       "She did not call me",
+       "She didn't phone me",
+       "She did not phone me"
       ]
      },
      {
@@ -2738,7 +2832,9 @@
       "it": "Non siamo rimasti a lungo",
       "accept": [
        "We didn't stay long",
-       "We did not stay long"
+       "We did not stay long",
+       "We didn't stay for long",
+       "We did not stay for long"
       ]
      },
      {
@@ -2747,7 +2843,9 @@
       "it": "Non sono arrivati in orario",
       "accept": [
        "They didn't arrive on time",
-       "They did not arrive on time"
+       "They did not arrive on time",
+       "They didn't get here on time",
+       "They did not get here on time"
       ]
      },
      {
@@ -2775,7 +2873,9 @@
       "it": "Non ho cucinato la cena",
       "accept": [
        "I didn't cook dinner",
-       "I did not cook dinner"
+       "I did not cook dinner",
+       "I didn't make dinner",
+       "I did not make dinner"
       ]
      },
      {
@@ -2793,14 +2893,19 @@
     "id": "l8-05",
     "title": "Hai fatto…? Le domande",
     "teoria": {
-     "it": "Per fare una domanda sul passato, metti «Did» all'inizio e poi il verbo senza «-ed»: \"Did you call the doctor?\" è «Hai chiamato il dottore?». Anche qui il verbo resta come nel dizionario: \"Did she arrive?\", non «Did she arrived?». Funziona con ogni verbo, anche con quelli che già conosci: \"Did you sleep well?\" è «Hai dormito bene?». Per rispondere basta dire «Yes, I did» o «No, I didn't». Con una parola per domandare, come «where» o «what», va prima di «did»: \"Where did you work?\".",
-     "en": "For a question about the past, put \"Did\" first and then the simple verb, without \"-ed\": \"Did you call the doctor?\". The verb stays simple: \"Did she arrive?\", not \"Did she arrived?\". It works with every verb, also the ones you know: \"Did you sleep well?\". Short answers: \"Yes, I did\" or \"No, I didn't\". Put \"where\" or \"what\" before \"did\": \"Where did you work?\"."
+     "it": "Per fare una domanda sul passato, metti «Did» all'inizio e poi il verbo senza «-ed»: \"Did you call the doctor?\" è «Hai chiamato il dottore?». Anche qui il verbo resta come nel dizionario: \"Did she arrive?\", non «Did she arrived?». Funziona con i verbi che già conosci, ma non con «was» e «were» (lì si dice \"Were you…?\"): \"Did you sleep well?\" è «Hai dormito bene?». Per rispondere basta dire «Yes, I did» o «No, I didn't». Con una parola per domandare, come «where» o «what», va prima di «did»: \"Where did you work?\".",
+     "en": "For a question about the past, put \"Did\" first and then the simple verb, without \"-ed\": \"Did you call the doctor?\". The verb stays simple: \"Did she arrive?\", not \"Did she arrived?\". It works with the verbs you know, but not with \"was\" and \"were\" (say \"Were you…?\"): \"Did you sleep well?\". Short answers: \"Yes, I did\" or \"No, I didn't\". Put \"where\" or \"what\" before \"did\": \"Where did you work?\"."
     },
     "items": [
      {
       "id": "l8-05-did-you-call-the-doctor",
       "en": "Did you call the doctor?",
-      "it": "Hai chiamato il dottore?"
+      "it": "Hai chiamato il dottore?",
+      "accept": [
+       "Did you call the doctor?",
+       "Did you phone the doctor?",
+       "Have you called the doctor?"
+      ]
      },
      {
       "id": "l8-05-did-you-sleep-well",
@@ -2813,13 +2918,19 @@
       "it": "Hai pranzato?",
       "accept": [
        "Did you eat lunch?",
-       "Did you have lunch?"
+       "Did you have lunch?",
+       "Have you had lunch?",
+       "Have you eaten lunch?"
       ]
      },
      {
       "id": "l8-05-did-she-arrive-on-time",
       "en": "Did she arrive on time?",
-      "it": "Lei è arrivata in orario?"
+      "it": "Lei è arrivata in orario?",
+      "accept": [
+       "Did she arrive on time?",
+       "Did she get here on time?"
+      ]
      },
      {
       "id": "l8-05-where-did-you-work",
@@ -2838,7 +2949,11 @@
      {
       "id": "l8-05-yes-i-did",
       "en": "Yes, I did",
-      "it": "Sì, l'ho fatto (risposta breve)"
+      "it": "Sì, l'ho fatto (risposta breve)",
+      "accept": [
+       "Yes, I did",
+       "Yes, I did it"
+      ]
      },
      {
       "id": "l8-05-no-i-didn-t",
@@ -2846,7 +2961,9 @@
       "it": "No, non l'ho fatto (risposta breve)",
       "accept": [
        "No, I didn't",
-       "No, I did not"
+       "No, I did not",
+       "No, I didn't do it",
+       "No, I did not do it"
       ]
      }
     ]
@@ -2859,7 +2976,7 @@
   "lessons": [
    {
     "id": "l9-01",
-    "title": "Sono andata, ho avuto, ho fatto",
+    "title": "Andare, avere, fare",
     "teoria": {
      "it": "Alcuni verbi non prendono «-ed»: cambiano in un modo tutto loro e vanno imparati uno per uno, a piccoli gruppi. In questa lezione: «go» diventa «went» (andare), «come» diventa «came» (venire), «have» diventa «had» (avere) e «make» diventa «made» (fare, preparare). Sono uguali per tutti: «I went», «she went», «we went». Esempi: \"I went to the park\" è «Sono andata al parco», \"I had a good day\" è «Ho avuto una bella giornata».",
      "en": "Some verbs do not take \"-ed\". They change in their own way, so learn them one by one, in small groups. Here: \"go\" becomes \"went\", \"come\" becomes \"came\", \"have\" becomes \"had\", \"make\" becomes \"made\". They are the same for I, you, he, she, we and they: \"I went\", \"she went\". Example: \"I went to the park\"."
@@ -2879,7 +2996,12 @@
      {
       "id": "l9-01-she-came-to-my-house",
       "en": "She came to my house",
-      "it": "Lei è venuta a casa mia"
+      "it": "Lei è venuta a casa mia",
+      "accept": [
+       "She came to my house",
+       "She came to my home",
+       "She came over to my house"
+      ]
      },
      {
       "id": "l9-01-they-came-here-yesterday",
@@ -2908,7 +3030,11 @@
      {
       "id": "l9-01-i-made-a-cake",
       "en": "I made a cake",
-      "it": "Ho fatto una torta"
+      "it": "Ho fatto una torta",
+      "accept": [
+       "I made a cake",
+       "I baked a cake"
+      ]
      },
      {
       "id": "l9-01-she-made-tea-for-me",
@@ -2917,7 +3043,9 @@
       "accept": [
        "She made tea for me",
        "She made me tea",
-       "She made some tea for me"
+       "She made some tea for me",
+       "She made me some tea",
+       "She prepared tea for me"
       ]
      }
     ]
@@ -2926,7 +3054,7 @@
     "id": "l9-02",
     "title": "Ho visto, ho preso, ho dato, ho mangiato",
     "teoria": {
-     "it": "Altri verbi che cambiano da soli: «see» diventa «saw» (vedere), «take» diventa «took» (prendere), «give» diventa «gave» (dare), «eat» diventa «ate» (mangiare), «get» diventa «got» (ricevere, ottenere). Anche questi sono uguali per tutti: «I saw», «he saw». «Saw» vuol dire anche «sono stata da» un medico: \"I saw the doctor\". Esempi: \"I took the bus\" è «Ho preso l'autobus», \"We ate soup\" è «Abbiamo mangiato la zuppa». «Ate» si legge «eit».",
+     "it": "Altri verbi che cambiano da soli: «see» diventa «saw» (vedere), «take» diventa «took» (prendere), «give» diventa «gave» (dare), «eat» diventa «ate» (mangiare), «get» diventa «got» (ricevere, ottenere). Anche questi sono uguali per tutti: «I saw», «he saw». «See the doctor» vuol dire anche «andare dal medico»: \"I saw the doctor\" è «Ho visto il dottore» oppure «Sono andato o andata dal dottore». Esempi: \"I took the bus\" è «Ho preso l'autobus», \"We ate soup\" è «Abbiamo mangiato la zuppa». «Ate» si legge «eit».",
      "en": "More verbs change in their own way: \"see\" becomes \"saw\", \"take\" becomes \"took\", \"give\" becomes \"gave\", \"eat\" becomes \"ate\", \"get\" becomes \"got\". They are the same for everyone: \"I saw\", \"he saw\". \"I saw the doctor\" can mean you went to the doctor. Example: \"I took the bus\"."
     },
     "items": [
@@ -2936,7 +3064,8 @@
       "it": "Oggi ho visto un'amica",
       "accept": [
        "I saw a friend today",
-       "Today I saw a friend"
+       "Today I saw a friend",
+       "I saw a friend of mine today"
       ]
      },
      {
@@ -2946,7 +3075,12 @@
       "it": "Ieri sono stata dal dottore",
       "accept": [
        "I saw the doctor yesterday",
-       "Yesterday I saw the doctor"
+       "Yesterday I saw the doctor",
+       "I went to the doctor yesterday",
+       "Yesterday I went to the doctor",
+       "I was at the doctor's yesterday",
+       "I went to see the doctor yesterday",
+       "Yesterday I was at the doctor's"
       ]
      },
      {
@@ -2973,7 +3107,8 @@
       "it": "Lui mi ha dato dell'acqua",
       "accept": [
        "He gave me water",
-       "He gave me some water"
+       "He gave me some water",
+       "He gave water to me"
       ]
      },
      {
@@ -2982,7 +3117,11 @@
       "it": "Abbiamo mangiato la zuppa",
       "accept": [
        "We ate soup",
-       "We ate some soup"
+       "We ate some soup",
+       "We had soup",
+       "We had some soup",
+       "We ate the soup",
+       "We had the soup"
       ]
      },
      {
@@ -3000,7 +3139,9 @@
       "it": "Ho ricevuto un messaggio",
       "accept": [
        "I got a message",
-       "I received a message"
+       "I received a message",
+       "I got a text",
+       "I got a text message"
       ]
      }
     ]
@@ -3009,8 +3150,8 @@
     "id": "l9-03",
     "title": "Ho dormito, mi sono sentita, ho detto",
     "teoria": {
-     "it": "Ancora cinque verbi da imparare: «sleep» diventa «slept» (dormire), «feel» diventa «felt» (sentirsi), «say» diventa «said» (dire) e «tell» diventa «told» (dire a qualcuno), «know» diventa «knew» (sapere, conoscere). Trucco: «said» si usa da solo, «told» vuole subito la persona: \"I told him\", \"he said yes\". Esempi: \"I slept well\" è «Ho dormito bene», \"I felt better\" è «Mi sono sentita meglio».",
-     "en": "Here are more verbs to learn: \"sleep\" becomes \"slept\", \"feel\" becomes \"felt\", \"say\" becomes \"said\", \"tell\" becomes \"told\", \"know\" becomes \"knew\". Tip: use \"said\" alone and \"told\" with a person: \"he said yes\", \"I told him\". Example: \"I slept well\"."
+     "it": "Ancora cinque verbi da imparare: «sleep» diventa «slept» (dormire), «feel» diventa «felt» (sentirsi), «say» diventa «said» (dire) e «tell» diventa «told» (dire a qualcuno), «know» diventa «knew» (sapere, conoscere). Trucco: dopo «told» va subito la persona, dopo «said» no: \"I told him\", \"he said yes\". Esempi: \"I slept well\" è «Ho dormito bene», \"I felt better\" è «Mi sono sentita meglio».",
+     "en": "Here are more verbs to learn: \"sleep\" becomes \"slept\", \"feel\" becomes \"felt\", \"say\" becomes \"said\", \"tell\" becomes \"told\", \"know\" becomes \"knew\". Tip: after \"told\" say the person. After \"said\", do not: \"he said yes\", \"I told him\". Example: \"I slept well\"."
     },
     "items": [
      {
@@ -3024,14 +3165,20 @@
       "it": "Lei ha dormito dieci ore",
       "accept": [
        "She slept ten hours",
-       "She slept for ten hours"
+       "She slept for ten hours",
+       "She slept 10 hours",
+       "She slept for 10 hours"
       ]
      },
      {
       "id": "l9-03-i-felt-tired",
       "en": "I felt tired",
       "it_m": "Mi sentivo stanco",
-      "it": "Mi sentivo stanca"
+      "it": "Mi sentivo stanca",
+      "accept": [
+       "I felt tired",
+       "I was feeling tired"
+      ]
      },
      {
       "id": "l9-03-he-felt-better",
@@ -3060,7 +3207,13 @@
      {
       "id": "l9-03-i-knew-your-mother",
       "en": "I knew your mother",
-      "it": "Conoscevo tua madre"
+      "it": "Conoscevo tua madre",
+      "accept": [
+       "I knew your mother",
+       "I knew your mom",
+       "I used to know your mother",
+       "I used to know your mom"
+      ]
      }
     ]
    },
@@ -3075,12 +3228,20 @@
      {
       "id": "l9-04-i-thought-about-you",
       "en": "I thought about you",
-      "it": "Ho pensato a te"
+      "it": "Ho pensato a te",
+      "accept": [
+       "I thought about you",
+       "I thought of you"
+      ]
      },
      {
       "id": "l9-04-i-thought-you-were-tired",
       "en": "I thought you were tired",
-      "it": "Pensavo che fossi stanca"
+      "it": "Pensavo che fossi stanca (a una donna)",
+      "accept": [
+       "I thought you were tired",
+       "I thought that you were tired"
+      ]
      },
      {
       "id": "l9-04-i-bought-bread",
@@ -3088,7 +3249,8 @@
       "it": "Ho comprato il pane",
       "accept": [
        "I bought bread",
-       "I bought some bread"
+       "I bought some bread",
+       "I bought the bread"
       ]
      },
      {
@@ -3111,13 +3273,18 @@
       "it": "Lui ha trovato lavoro",
       "accept": [
        "He found a job",
-       "He found work"
+       "He found work",
+       "He got a job"
       ]
      },
      {
       "id": "l9-04-she-found-her-phone",
       "en": "She found her phone",
-      "it": "Lei ha trovato il suo telefono"
+      "it": "Lei ha trovato il suo telefono",
+      "accept": [
+       "She found her phone",
+       "She found her cell phone"
+      ]
      }
     ]
    },
@@ -3125,8 +3292,8 @@
     "id": "l9-05",
     "title": "Non ho fatto e hai fatto?",
     "teoria": {
-     "it": "Con «didn't» e «Did…?» il verbo torna come sempre: la forma normale, senza cambiare. Il passato è già dentro «did». Quindi \"I went\" diventa \"I didn't go\", e \"you slept\" diventa \"Did you sleep?\". Mai \"I didn't went\". Esempi: \"I didn't eat\" è «Non ho mangiato», \"Did you sleep well?\" è «Hai dormito bene?». Vale per tutti i verbi, anche per quelli che cambiano da soli.",
-     "en": "With \"didn't\" and \"Did…?\" the verb goes back to its normal form. The past is already in \"did\". So \"I went\" becomes \"I didn't go\", and \"you slept\" becomes \"Did you sleep?\". Never \"I didn't went\". Example: \"Did you sleep well?\"."
+     "it": "Con «didn't» e «Did…?» il verbo torna come sempre: la forma normale, senza cambiare. Il passato è già dentro «did». Quindi \"I went\" diventa \"I didn't go\", e \"you slept\" diventa \"Did you sleep?\". Mai \"I didn't went\". Esempi: \"I didn't eat\" è «Non ho mangiato», \"Did you sleep well?\" è «Hai dormito bene?». Vale anche per i verbi che cambiano da soli, ma non per «was» e «were».",
+     "en": "With \"didn't\" and \"Did…?\" the verb goes back to its normal form. The past is already in \"did\". So \"I went\" becomes \"I didn't go\", and \"you slept\" becomes \"Did you sleep?\". Never \"I didn't went\". It is not used with \"was\" and \"were\". Example: \"Did you sleep well?\"."
     },
     "items": [
      {
@@ -3163,7 +3330,11 @@
      {
       "id": "l9-05-did-you-sleep-well-last-night",
       "en": "Did you sleep well last night?",
-      "it": "Hai dormito bene stanotte?"
+      "it": "Hai dormito bene stanotte?",
+      "accept": [
+       "Did you sleep well last night?",
+       "Did you sleep well?"
+      ]
      },
      {
       "id": "l9-05-did-you-have-breakfast",
@@ -3171,13 +3342,19 @@
       "it": "Hai fatto colazione?",
       "accept": [
        "Did you have breakfast?",
-       "Did you eat breakfast?"
+       "Did you eat breakfast?",
+       "Have you had breakfast?",
+       "Have you eaten breakfast?"
       ]
      },
      {
       "id": "l9-05-what-did-you-eat",
       "en": "What did you eat?",
-      "it": "Che cosa hai mangiato?"
+      "it": "Che cosa hai mangiato?",
+      "accept": [
+       "What did you eat?",
+       "What did you have?"
+      ]
      },
      {
       "id": "l9-05-where-did-you-go",
@@ -3191,7 +3368,9 @@
       "accept": [
        "Did you take your medicine?",
        "Did you take the medicine?",
-       "Did you take your medication?"
+       "Did you take your medication?",
+       "Have you taken your medicine?",
+       "Have you taken your medication?"
       ]
      }
     ]
@@ -3218,18 +3397,26 @@
        "I will call you tomorrow",
        "I'll call you tomorrow",
        "Tomorrow I will call you",
-       "Tomorrow I'll call you"
+       "Tomorrow I'll call you",
+       "I'm going to call you tomorrow",
+       "I'll phone you tomorrow",
+       "I am going to call you tomorrow",
+       "I will phone you tomorrow"
       ]
      },
      {
       "id": "l10-01-she-will-arrive-later",
       "en": "She will arrive later",
-      "it": "Arriverà più tardi",
+      "it": "Lei arriverà più tardi",
       "accept": [
        "She will arrive later",
        "She'll arrive later",
        "Later she will arrive",
-       "Later she'll arrive"
+       "Later she'll arrive",
+       "She's going to arrive later",
+       "She'll get here later",
+       "She is going to arrive later",
+       "She will get here later"
       ]
      },
      {
@@ -3240,7 +3427,9 @@
        "We will see you next week",
        "We'll see you next week",
        "Next week we will see you",
-       "Next week we'll see you"
+       "Next week we'll see you",
+       "We're going to see you next week",
+       "We are going to see you next week"
       ]
      },
      {
@@ -3251,7 +3440,11 @@
        "It will be sunny tomorrow",
        "It'll be sunny tomorrow",
        "Tomorrow it will be sunny",
-       "Tomorrow it'll be sunny"
+       "Tomorrow it'll be sunny",
+       "It's going to be sunny tomorrow",
+       "Tomorrow it's going to be sunny",
+       "It is going to be sunny tomorrow",
+       "Tomorrow it is going to be sunny"
       ]
      },
      {
@@ -3260,7 +3453,8 @@
       "it": "Il dottore sarà qui presto",
       "accept": [
        "The doctor will be here soon",
-       "Soon the doctor will be here"
+       "Soon the doctor will be here",
+       "The doctor is going to be here soon"
       ]
      },
      {
@@ -3271,7 +3465,11 @@
        "They will help us in an hour",
        "They'll help us in an hour",
        "In an hour they will help us",
-       "In an hour they'll help us"
+       "In an hour they'll help us",
+       "They're going to help us in an hour",
+       "In an hour they're going to help us",
+       "They are going to help us in an hour",
+       "In an hour they are going to help us"
       ]
      },
      {
@@ -3282,7 +3480,11 @@
        "I will be at work tomorrow",
        "I'll be at work tomorrow",
        "Tomorrow I will be at work",
-       "Tomorrow I'll be at work"
+       "Tomorrow I'll be at work",
+       "I'm going to be at work tomorrow",
+       "Tomorrow I'm going to be at work",
+       "I am going to be at work tomorrow",
+       "Tomorrow I am going to be at work"
       ]
      },
      {
@@ -3293,7 +3495,13 @@
        "You will feel better soon",
        "You'll feel better soon",
        "Soon you will feel better",
-       "Soon you'll feel better"
+       "Soon you'll feel better",
+       "You'll be better soon",
+       "You're going to feel better soon",
+       "You're going to be better soon",
+       "You will be better soon",
+       "You are going to feel better soon",
+       "You are going to be better soon"
       ]
      }
     ]
@@ -3322,7 +3530,14 @@
       "accept": [
        "I'll get you some water",
        "I will get you some water",
-       "I'll bring you some water"
+       "I'll bring you some water",
+       "I'll get some water for you",
+       "I'll get you a little water",
+       "I'll get you a bit of water",
+       "I will bring you some water",
+       "I will get some water for you",
+       "I will get you a little water",
+       "I will get you a bit of water"
       ]
      },
      {
@@ -3332,7 +3547,14 @@
       "accept": [
        "I'll be back in five minutes",
        "I will be back in five minutes",
-       "In five minutes I'll be back"
+       "In five minutes I'll be back",
+       "I'll be back in 5 minutes",
+       "I'll come back in five minutes",
+       "I'll come back in 5 minutes",
+       "In five minutes I will be back",
+       "I will be back in 5 minutes",
+       "I will come back in five minutes",
+       "I will come back in 5 minutes"
       ]
      },
      {
@@ -3343,7 +3565,9 @@
        "I'll call you later",
        "I will call you later",
        "Later I'll call you",
-       "Later I will call you"
+       "Later I will call you",
+       "I'll phone you later",
+       "I will phone you later"
       ]
      },
      {
@@ -3361,7 +3585,11 @@
       "it": "Lo faccio subito",
       "accept": [
        "I'll do it now",
-       "I will do it now"
+       "I will do it now",
+       "I'll do it right away",
+       "I'll do it right now",
+       "I will do it right away",
+       "I will do it right now"
       ]
      },
      {
@@ -3370,7 +3598,9 @@
       "it": "Ti porto una coperta",
       "accept": [
        "I'll bring you a blanket",
-       "I will bring you a blanket"
+       "I will bring you a blanket",
+       "I'll get you a blanket",
+       "I will get you a blanket"
       ]
      },
      {
@@ -3379,7 +3609,11 @@
       "it": "Ti accompagno a casa",
       "accept": [
        "I'll take you home",
-       "I will take you home"
+       "I will take you home",
+       "I'll walk you home",
+       "I'll drive you home",
+       "I will walk you home",
+       "I will drive you home"
       ]
      }
     ]
@@ -3400,7 +3634,25 @@
        "Don't worry, it will be fine",
        "Do not worry, it will be fine",
        "Don't worry, it'll be fine",
-       "Do not worry, it'll be fine"
+       "Do not worry, it'll be fine",
+       "Don't worry, everything will be fine",
+       "Don't worry, everything is going to be fine",
+       "Don't worry, it will be okay",
+       "Don't worry, everything will be okay",
+       "Don't worry, it will be all right",
+       "Don't worry, everything will be all right",
+       "Don't worry, it's going to be fine",
+       "Don't worry, everything will be OK",
+       "Do not worry, everything will be fine",
+       "Do not worry, everything is going to be fine",
+       "Don't worry, it'll be okay",
+       "Do not worry, it will be okay",
+       "Do not worry, everything will be okay",
+       "Don't worry, it'll be all right",
+       "Do not worry, it will be all right",
+       "Do not worry, everything will be all right",
+       "Do not worry, it is going to be fine",
+       "Do not worry, everything will be OK"
       ]
      },
      {
@@ -3409,7 +3661,10 @@
       "it": "Non ci vorrà molto",
       "accept": [
        "It won't take long",
-       "It will not take long"
+       "It will not take long",
+       "It isn't going to take long",
+       "It's not going to take long",
+       "It is not going to take long"
       ]
      },
      {
@@ -3418,7 +3673,10 @@
       "it": "Non farà male",
       "accept": [
        "It won't hurt",
-       "It will not hurt"
+       "It will not hurt",
+       "It isn't going to hurt",
+       "It's not going to hurt",
+       "It is not going to hurt"
       ]
      },
      {
@@ -3427,25 +3685,32 @@
       "it": "Non farò tardi",
       "accept": [
        "I won't be late",
-       "I will not be late"
+       "I will not be late",
+       "I'm not going to be late",
+       "I am not going to be late"
       ]
      },
      {
       "id": "l10-03-doctor-wont-be-long",
       "en": "The doctor won't be long",
-      "it": "Il dottore non tarderà",
+      "it": "Il dottore non ci metterà molto",
       "accept": [
        "The doctor won't be long",
-       "The doctor will not be long"
+       "The doctor will not be long",
+       "The doctor won't take long",
+       "The doctor will not take long"
       ]
      },
      {
       "id": "l10-03-wont-be-alone",
       "en": "You won't be alone",
-      "it": "Non sarai sola",
+      "it": "Non sarai sola (a una donna)",
       "accept": [
        "You won't be alone",
-       "You will not be alone"
+       "You will not be alone",
+       "You aren't going to be alone",
+       "You're not going to be alone",
+       "You are not going to be alone"
       ]
      },
      {
@@ -3456,7 +3721,10 @@
        "She won't be here tomorrow",
        "She will not be here tomorrow",
        "Tomorrow she won't be here",
-       "Tomorrow she will not be here"
+       "Tomorrow she will not be here",
+       "She isn't going to be here tomorrow",
+       "She's not going to be here tomorrow",
+       "She is not going to be here tomorrow"
       ]
      },
      {
@@ -3465,7 +3733,10 @@
       "it": "Non ti dimenticheremo",
       "accept": [
        "We won't forget you",
-       "We will not forget you"
+       "We will not forget you",
+       "We aren't going to forget you",
+       "We're not going to forget you",
+       "We are not going to forget you"
       ]
      }
     ]
@@ -3474,7 +3745,7 @@
     "id": "l10-04",
     "title": "Mi aiuterai? Che cosa farai?",
     "teoria": {
-     "it": "Per fare una domanda metti «will» prima del soggetto: \"Will you help me?\" è «Mi aiuterai?». Dopo «will» il verbo non cambia: \"Will you call me later?\". Se la domanda comincia con una parola come «what», «where» o «when», questa viene per prima: \"What will you do tomorrow?\" è «Che cosa farai domani?». Per rispondere basta «Yes, I will» (sì, lo farò) oppure «No, I won't» (no, non lo farò).",
+     "it": "Per fare una domanda metti «will» prima della persona o della cosa: \"Will you help me?\" è «Mi aiuterai?». Dopo «will» il verbo non cambia: \"Will you call me later?\". Se la domanda comincia con una parola come «what», «where» o «when», questa viene per prima: \"What will you do tomorrow?\" è «Che cosa farai domani?». Per rispondere basta «Yes, I will» (sì, lo farò) oppure «No, I won't» (no, non lo farò).",
      "en": "To ask a question, put \"will\" before the person: \"Will you help me?\". The verb does not change: \"Will you call me later?\". If the question starts with \"what\", \"where\" or \"when\", say that word first: \"What will you do tomorrow?\". Short answers: \"Yes, I will\" or \"No, I won't\"."
     },
     "items": [
@@ -3490,7 +3761,9 @@
       "accept": [
        "Will you be at home tomorrow?",
        "Will you be home tomorrow?",
-       "Tomorrow will you be at home?"
+       "Tomorrow will you be at home?",
+       "Are you going to be at home tomorrow?",
+       "Are you going to be home tomorrow?"
       ]
      },
      {
@@ -3499,28 +3772,48 @@
       "it": "Mi chiamerai più tardi?",
       "accept": [
        "Will you call me later?",
-       "Will you phone me later?"
+       "Will you phone me later?",
+       "Are you going to call me later?"
       ]
      },
      {
       "id": "l10-04-what-will-you-do",
       "en": "What will you do tomorrow?",
-      "it": "Che cosa farai domani?"
+      "it": "Che cosa farai domani?",
+      "accept": [
+       "What will you do tomorrow?",
+       "What are you going to do tomorrow?"
+      ]
      },
      {
       "id": "l10-04-where-will-you-be",
       "en": "Where will you be next week?",
-      "it": "Dove sarai la prossima settimana?"
+      "it": "Dove sarai la prossima settimana?",
+      "accept": [
+       "Where will you be next week?",
+       "Where are you going to be next week?"
+      ]
      },
      {
       "id": "l10-04-when-will-she-arrive",
       "en": "When will she arrive?",
-      "it": "Quando arriverà lei?"
+      "it": "Quando arriverà lei?",
+      "accept": [
+       "When will she arrive?",
+       "When is she going to arrive?",
+       "When will she get here?",
+       "When is she going to get here?"
+      ]
      },
      {
       "id": "l10-04-yes-i-will",
       "en": "Yes, I will",
-      "it": "Sì, lo farò"
+      "it": "Sì, lo farò",
+      "accept": [
+       "Yes, I will",
+       "Yes, I will do it",
+       "Yes, I'll do it"
+      ]
      },
      {
       "id": "l10-04-no-i-wont",
@@ -3528,7 +3821,9 @@
       "it": "No, non lo farò",
       "accept": [
        "No, I won't",
-       "No, I will not"
+       "No, I will not",
+       "No, I won't do it",
+       "No, I will not do it"
       ]
      }
     ]
@@ -3555,28 +3850,49 @@
        "I'm going to visit my mother on Sunday",
        "I am going to visit my mother on Sunday",
        "On Sunday I'm going to visit my mother",
-       "On Sunday I am going to visit my mother"
+       "On Sunday I am going to visit my mother",
+       "I'm going to visit my mom on Sunday",
+       "On Sunday I'm going to visit my mom",
+       "I'm going to see my mother on Sunday",
+       "I'm going to see my mom on Sunday",
+       "I'm visiting my mother on Sunday",
+       "I'm visiting my mom on Sunday",
+       "I am going to visit my mom on Sunday",
+       "On Sunday I am going to visit my mom",
+       "I am going to see my mother on Sunday",
+       "I am going to see my mom on Sunday",
+       "I am visiting my mother on Sunday",
+       "I am visiting my mom on Sunday"
       ]
      },
      {
       "id": "l11-01-cook-dinner",
       "en": "I'm going to cook dinner tonight",
-      "it": "Stasera preparo la cena, l'ho deciso",
+      "it": "Stasera ho intenzione di preparare la cena",
       "accept": [
        "I'm going to cook dinner tonight",
        "I am going to cook dinner tonight",
        "Tonight I'm going to cook dinner",
-       "Tonight I am going to cook dinner"
+       "Tonight I am going to cook dinner",
+       "I'm going to make dinner tonight",
+       "Tonight I'm going to make dinner",
+       "I'm going to prepare dinner tonight",
+       "I am going to make dinner tonight",
+       "Tonight I am going to make dinner",
+       "I am going to prepare dinner tonight"
       ]
      },
      {
       "id": "l11-01-she-call",
       "en": "She's going to call you tomorrow",
-      "it": "Domani ha intenzione di chiamarti",
+      "it": "Domani lei ha intenzione di chiamarti",
       "accept": [
        "She's going to call you tomorrow",
        "She is going to call you tomorrow",
-       "Tomorrow she's going to call you"
+       "Tomorrow she's going to call you",
+       "She's going to phone you tomorrow",
+       "Tomorrow she is going to call you",
+       "She is going to phone you tomorrow"
       ]
      },
      {
@@ -3586,7 +3902,16 @@
       "accept": [
        "We're going to see the doctor on Monday",
        "We are going to see the doctor on Monday",
-       "On Monday we're going to see the doctor"
+       "On Monday we're going to see the doctor",
+       "We're going to go to the doctor on Monday",
+       "We're going to the doctor on Monday",
+       "We're seeing the doctor on Monday",
+       "On Monday we're going to go to the doctor",
+       "On Monday we are going to see the doctor",
+       "We are going to go to the doctor on Monday",
+       "We are going to the doctor on Monday",
+       "We are seeing the doctor on Monday",
+       "On Monday we are going to go to the doctor"
       ]
      },
      {
@@ -3607,7 +3932,8 @@
       "accept": [
        "He's going to work tomorrow",
        "He is going to work tomorrow",
-       "Tomorrow he's going to work"
+       "Tomorrow he's going to work",
+       "Tomorrow he is going to work"
       ]
      },
      {
@@ -3625,7 +3951,9 @@
       "it": "Abbiamo intenzione di andare al parco",
       "accept": [
        "We're going to go to the park",
-       "We are going to go to the park"
+       "We are going to go to the park",
+       "We're going to the park",
+       "We are going to the park"
       ]
      }
     ]
@@ -3634,7 +3962,7 @@
     "id": "l11-02",
     "title": "Sta per succedere",
     "teoria": {
-     "it": "Si usa «going to» anche quando vedi qualcosa che sta per accadere, perché ci sono segnali: il cielo è nero, qualcuno sta per cadere. Allora dici «It's going to rain», «sta per piovere». Non è un programma: è quello che vedi adesso. Esempi: \"Look, it's going to rain\" è «Guarda, sta per piovere», \"Be careful, you're going to fall\" è «Attenta, stai per cadere». Per le cose che fanno un po' male, \"This is going to hurt a little\" è «Ti farà un po' male».",
+     "it": "Si usa «going to» anche quando vedi qualcosa che sta per accadere, perché ci sono segnali: il cielo è nero, qualcuno sta per cadere. Allora dici «It's going to rain», «sta per piovere». Non è un programma: è quello che vedi adesso. Esempi: \"Look, it's going to rain\" è «Guarda, sta per piovere», \"Be careful, you're going to fall\" è «Attenzione, stai per cadere». Per le cose che fanno un po' male, \"This is going to hurt a little\" è «Ti farà un po' male».",
      "en": "We also use \"going to\" when you can see that something is about to happen, because there are signs: the sky is dark, someone is about to fall. Then you say \"It's going to rain\". It is not a plan: it is what you see now. Examples: \"Look, it's going to rain\", \"Be careful, you're going to fall\". For things that hurt a little: \"This is going to hurt a little\"."
     },
     "items": [
@@ -3643,25 +3971,38 @@
       "en": "Look, it's going to rain",
       "it": "Guarda, sta per piovere",
       "accept": [
-       "Look, it's going to rain"
+       "Look, it's going to rain",
+       "Look, it's about to rain",
+       "Look, it is going to rain",
+       "Look, it is about to rain"
       ]
      },
      {
       "id": "l11-02-sunny",
       "en": "It's going to be sunny soon",
-      "it": "Presto uscirà il sole, si vede già",
+      "it": "Tra poco ci sarà il sole",
       "accept": [
        "It's going to be sunny soon",
-       "It is going to be sunny soon"
+       "It is going to be sunny soon",
+       "The sun is going to come out soon",
+       "Soon it's going to be sunny",
+       "It will be sunny soon",
+       "The sun will come out soon",
+       "Soon it is going to be sunny",
+       "It'll be sunny soon"
       ]
      },
      {
       "id": "l11-02-fall",
       "en": "Be careful, you're going to fall",
-      "it": "Attenta, stai per cadere",
+      "it": "Attenzione, stai per cadere",
       "accept": [
        "Be careful, you're going to fall",
-       "Careful, you're going to fall"
+       "Careful, you're going to fall",
+       "Watch out, you're going to fall",
+       "Be careful, you are going to fall",
+       "Careful, you are going to fall",
+       "Watch out, you are going to fall"
       ]
      },
      {
@@ -3669,7 +4010,8 @@
       "en": "The bus is going to leave",
       "it": "L'autobus sta per partire",
       "accept": [
-       "The bus is going to leave"
+       "The bus is going to leave",
+       "The bus is about to leave"
       ]
      },
      {
@@ -3677,27 +4019,46 @@
       "en": "This is going to hurt a little",
       "it": "Ti farà un po' male",
       "accept": [
-       "This is going to hurt a little"
+       "This is going to hurt a little",
+       "It's going to hurt a little",
+       "This will hurt a little",
+       "It will hurt a little",
+       "This is going to hurt a bit",
+       "It's going to hurt a bit",
+       "It is going to hurt a little",
+       "It'll hurt a little",
+       "It is going to hurt a bit"
       ]
      },
      {
       "id": "l11-02-late",
       "en": "We're going to be late",
-      "it": "Guarda l'ora: faremo tardi",
+      "it": "Di questo passo faremo tardi",
       "accept": [
        "We're going to be late",
        "We are going to be late",
-       "Look at the time, we're going to be late"
+       "We will be late",
+       "We'll be late"
       ]
      },
      {
       "id": "l11-02-sleep",
       "en": "I'm very tired, I'm going to sleep",
-      "it_m": "Sono distrutto, vado a dormire",
-      "it": "Sono distrutta, vado a dormire",
+      "it_m": "Sono molto stanco, vado a dormire",
+      "it": "Sono molto stanca, vado a dormire",
       "accept": [
        "I'm very tired, I'm going to sleep",
-       "I am very tired, I am going to sleep"
+       "I am very tired, I am going to sleep",
+       "I'm very tired, I'm going to bed",
+       "I'm exhausted, I'm going to sleep",
+       "I'm exhausted, I'm going to bed",
+       "I'm very tired, I'm going to go to sleep",
+       "I'm very tired, I'm going to go to bed",
+       "I am very tired, I am going to bed",
+       "I am exhausted, I am going to sleep",
+       "I am exhausted, I am going to bed",
+       "I am very tired, I am going to go to sleep",
+       "I am very tired, I am going to go to bed"
       ]
      },
      {
@@ -3706,7 +4067,9 @@
       "it": "Sarà una lunga giornata",
       "accept": [
        "It's going to be a long day",
-       "It is going to be a long day"
+       "It is going to be a long day",
+       "It will be a long day",
+       "It'll be a long day"
       ]
      }
     ]
@@ -3727,19 +4090,24 @@
        "I'm not going to cook tonight",
        "I am not going to cook tonight",
        "Tonight I'm not going to cook",
-       "Tonight I am not going to cook"
+       "Tonight I am not going to cook",
+       "I'm not cooking tonight",
+       "I am not cooking tonight"
       ]
      },
      {
       "id": "l11-03-not-come",
       "en": "She isn't going to come tomorrow",
-      "it": "Domani lei non verrà",
+      "it": "Domani lei non ha intenzione di venire",
       "accept": [
        "She isn't going to come tomorrow",
        "She is not going to come tomorrow",
        "She's not going to come tomorrow",
        "Tomorrow she isn't going to come",
-       "Tomorrow she is not going to come"
+       "Tomorrow she is not going to come",
+       "She isn't coming tomorrow",
+       "She's not coming tomorrow",
+       "She is not coming tomorrow"
       ]
      },
      {
@@ -3749,7 +4117,9 @@
       "accept": [
        "He isn't going to work today",
        "He is not going to work today",
-       "He's not going to work today"
+       "He's not going to work today",
+       "Today he isn't going to work",
+       "Today he is not going to work"
       ]
      },
      {
@@ -3759,7 +4129,9 @@
       "accept": [
        "We aren't going to be late",
        "We are not going to be late",
-       "We're not going to be late"
+       "We're not going to be late",
+       "We won't be late",
+       "We will not be late"
       ]
      },
      {
@@ -3781,7 +4153,11 @@
        "It is not going to rain today",
        "It's not going to rain today",
        "Today it isn't going to rain",
-       "Today it is not going to rain"
+       "Today it is not going to rain",
+       "It won't rain today",
+       "Today it won't rain",
+       "It will not rain today",
+       "Today it will not rain"
       ]
      },
      {
@@ -3790,7 +4166,9 @@
       "it": "Non ti dimenticherò",
       "accept": [
        "I'm not going to forget you",
-       "I am not going to forget you"
+       "I am not going to forget you",
+       "I won't forget you",
+       "I will not forget you"
       ]
      },
      {
@@ -3800,7 +4178,13 @@
       "accept": [
        "It isn't going to hurt",
        "It is not going to hurt",
-       "It's not going to hurt"
+       "It's not going to hurt",
+       "It won't hurt",
+       "This isn't going to hurt",
+       "This won't hurt",
+       "It will not hurt",
+       "This is not going to hurt",
+       "This will not hurt"
       ]
      }
     ]
@@ -3809,8 +4193,8 @@
     "id": "l11-04",
     "title": "Hai intenzione di…?",
     "teoria": {
-     "it": "Per fare una domanda metti «am / is / are» prima del soggetto: \"Are you going to eat lunch?\" è «Hai intenzione di pranzare?». Se la domanda comincia con «what», «where», «who» o «what time», questa parola viene per prima: \"What are you going to do tomorrow?\". Il verbo dopo «to» non cambia. Per rispondere basta «Yes, I am» (sì) oppure «No, I'm not» (no): non serve ripetere il verbo.",
-     "en": "To ask a question, put \"am / is / are\" before the person: \"Are you going to eat lunch?\". If the question starts with \"what\", \"where\", \"who\" or \"what time\", that word comes first: \"What are you going to do tomorrow?\". The verb after \"to\" does not change. To answer, just say \"Yes, I am\" or \"No, I'm not\": you do not need to say the verb again."
+     "it": "Per fare una domanda metti «am / is / are» prima della persona: \"Are you going to eat lunch?\" è «Hai intenzione di pranzare?». Se la domanda comincia con «what», «where», «who» o «what time», questa parola viene per prima: \"What are you going to do tomorrow?\". Con «who» che vuol dire «chi lo farà», l'ordine è \"Who is going to help you?\". Il verbo dopo «to» non cambia. Per rispondere basta «Yes, I am» (sì) oppure «No, I'm not» (no): non serve ripetere il verbo.",
+     "en": "To ask a question, put \"am / is / are\" before the person: \"Are you going to eat lunch?\". If the question starts with \"what\", \"where\", \"who\" or \"what time\", that word comes first: \"What are you going to do tomorrow?\". When \"who\" does the action, say \"Who is going to help you?\". The verb after \"to\" does not change. To answer, just say \"Yes, I am\" or \"No, I'm not\": you do not need to say the verb again."
     },
     "items": [
      {
@@ -3818,7 +4202,8 @@
       "en": "Are you going to eat lunch?",
       "it": "Hai intenzione di pranzare?",
       "accept": [
-       "Are you going to eat lunch?"
+       "Are you going to eat lunch?",
+       "Are you going to have lunch?"
       ]
      },
      {
@@ -3826,7 +4211,9 @@
       "en": "What are you going to do tomorrow?",
       "it": "Che cosa hai in programma per domani?",
       "accept": [
-       "What are you going to do tomorrow?"
+       "What are you going to do tomorrow?",
+       "What are you doing tomorrow?",
+       "What are your plans for tomorrow?"
       ]
      },
      {
@@ -3834,7 +4221,11 @@
       "en": "Is the doctor going to come this afternoon?",
       "it": "Il dottore passerà questo pomeriggio?",
       "accept": [
-       "Is the doctor going to come this afternoon?"
+       "Is the doctor going to come this afternoon?",
+       "Will the doctor come this afternoon?",
+       "Is the doctor coming this afternoon?",
+       "Is the doctor going to stop by this afternoon?",
+       "Will the doctor stop by this afternoon?"
       ]
      },
      {
@@ -3842,16 +4233,18 @@
       "en": "Where are you going to stay?",
       "it": "Dove hai intenzione di stare?",
       "accept": [
-       "Where are you going to stay?"
+       "Where are you going to stay?",
+       "Where are you staying?"
       ]
      },
      {
       "id": "l11-04-what-time",
       "en": "What time is she going to arrive?",
-      "it": "A che ora pensa di arrivare lei?",
+      "it": "Lei a che ora ha intenzione di arrivare? (parlando di una donna)",
       "accept": [
        "What time is she going to arrive?",
-       "What time is she going to get here?"
+       "What time is she going to get here?",
+       "What time is she going to get there?"
       ]
      },
      {
@@ -3859,24 +4252,33 @@
       "en": "Who is going to help you?",
       "it": "Chi ti aiuterà?",
       "accept": [
-       "Who is going to help you?"
+       "Who is going to help you?",
+       "Who will help you?"
       ]
      },
      {
       "id": "l11-04-yes-i-am",
       "en": "Yes, I am",
-      "it": "Sì, ho intenzione di farlo",
+      "it": "Sì, ho intenzione di farlo (risposta breve)",
       "accept": [
-       "Yes, I am"
+       "Yes, I am",
+       "Yes, I am going to",
+       "Yes, I'm going to",
+       "Yes, I am going to do it",
+       "Yes, I'm going to do it"
       ]
      },
      {
       "id": "l11-04-no-im-not",
       "en": "No, I'm not",
-      "it": "No, non ho intenzione di farlo",
+      "it": "No, non ho intenzione di farlo (risposta breve)",
       "accept": [
        "No, I'm not",
-       "No, I am not"
+       "No, I am not",
+       "No, I'm not going to",
+       "No, I'm not going to do it",
+       "No, I am not going to",
+       "No, I am not going to do it"
       ]
      }
     ]
@@ -3895,7 +4297,11 @@
       "it": "Adesso ti controllo la pressione",
       "accept": [
        "I'm going to check your blood pressure",
-       "I am going to check your blood pressure"
+       "I am going to check your blood pressure",
+       "I'm going to check your blood pressure now",
+       "Now I'm going to check your blood pressure",
+       "I am going to check your blood pressure now",
+       "Now I am going to check your blood pressure"
       ]
      },
      {
@@ -3906,7 +4312,12 @@
        "The doctor is going to visit you this afternoon",
        "The doctor is going to see you this afternoon",
        "This afternoon the doctor is going to visit you",
-       "This afternoon the doctor is going to see you"
+       "This afternoon the doctor is going to see you",
+       "The doctor is going to come see you this afternoon",
+       "The doctor is coming to see you this afternoon",
+       "The doctor will see you this afternoon",
+       "The doctor will visit you this afternoon",
+       "This afternoon the doctor will see you"
       ]
      },
      {
@@ -3917,7 +4328,9 @@
        "I'm going to call my sister tonight",
        "I am going to call my sister tonight",
        "Tonight I'm going to call my sister",
-       "Tonight I am going to call my sister"
+       "Tonight I am going to call my sister",
+       "I'm calling my sister tonight",
+       "I am calling my sister tonight"
       ]
      },
      {
@@ -3946,7 +4359,13 @@
       "it": "Ceniamo con mia madre, è già stabilito",
       "accept": [
        "We're going to have dinner with my mother",
-       "We are going to have dinner with my mother"
+       "We are going to have dinner with my mother",
+       "We're going to have dinner with my mom",
+       "We're having dinner with my mother",
+       "We're having dinner with my mom",
+       "We are going to have dinner with my mom",
+       "We are having dinner with my mother",
+       "We are having dinner with my mom"
       ]
      },
      {
@@ -3955,7 +4374,9 @@
       "it": "Guarda il cielo! Sta per piovere",
       "accept": [
        "Look at the sky! It's going to rain",
-       "Look at the sky! It is going to rain"
+       "Look at the sky! It is going to rain",
+       "Look at the sky! It's about to rain",
+       "Look at the sky! It is about to rain"
       ]
      },
      {
@@ -3964,7 +4385,11 @@
       "it": "Prometto che torno presto",
       "accept": [
        "I promise, I'll be back soon",
-       "I promise, I will be back soon"
+       "I promise, I will be back soon",
+       "I promise that I'll be back soon",
+       "I promise I'll come back soon",
+       "I promise that I will be back soon",
+       "I promise I will come back soon"
       ]
      }
     ]
@@ -3979,8 +4404,8 @@
     "id": "l12-01",
     "title": "Quello che so fare",
     "teoria": {
-     "it": "Per dire che sai fare una cosa metti «can» prima del verbo: \"I can swim\" è «So nuotare». «Can» è uguale per tutti e il verbo dopo non cambia mai: \"She can drive\", senza «-s» e senza «to». Per il «non» si dice «can't», oppure «cannot», più formale. Per chiedere, metti «can» all'inizio: \"Can you swim?\". Attenzione quando ascolti: «can» e «can't» si assomigliano molto, quindi ascolta bene la fine della parola.",
-     "en": "To say that you know how to do something, put \"can\" before the verb: \"I can swim\". \"Can\" is the same for everyone, and the verb after it never changes: \"She can drive\", with no \"-s\" and no \"to\". To say \"not\", use \"can't\", or \"cannot\", which is more formal. To ask, put \"can\" first: \"Can you swim?\". Be careful when you listen: \"can\" and \"can't\" sound very similar, so listen to the end of the word."
+     "it": "Per dire che sai fare una cosa metti «can» prima del verbo: \"I can swim\" è «So nuotare». «Can» è uguale per tutti e il verbo dopo non cambia mai: \"She can drive\", senza «-s» e senza «to». Per il «non» si dice «can't», oppure «cannot», più formale. Per chiedere, metti «can» all'inizio: \"Can you swim?\". Attenzione quando ascolti: in americano «can» di solito è breve e debole («ken»), mentre «can't» ha una «a» piena e chiara («kent»), e la «t» si sente poco.",
+     "en": "To say that you know how to do something, put \"can\" before the verb: \"I can swim\". \"Can\" is the same for everyone, and the verb after it never changes: \"She can drive\", with no \"-s\" and no \"to\". To say \"not\", use \"can't\", or \"cannot\", which is more formal. To ask, put \"can\" first: \"Can you swim?\". Be careful when you listen: in American English \"can\" is usually short and weak, and \"can't\" has a long, clear \"a\". The \"t\" is often very soft."
     },
     "items": [
      {
@@ -3988,7 +4413,8 @@
       "en": "I can swim",
       "it": "So nuotare",
       "accept": [
-       "I can swim"
+       "I can swim",
+       "I know how to swim"
       ]
      },
      {
@@ -3996,7 +4422,8 @@
       "en": "I can cook",
       "it": "So cucinare",
       "accept": [
-       "I can cook"
+       "I can cook",
+       "I know how to cook"
       ]
      },
      {
@@ -4005,7 +4432,8 @@
       "it": "Lei sa guidare",
       "accept": [
        "She can drive",
-       "She can drive a car"
+       "She can drive a car",
+       "She knows how to drive"
       ]
      },
      {
@@ -4014,7 +4442,11 @@
       "it": "Lui sa parlare un po' di italiano",
       "accept": [
        "He can speak a little Italian",
-       "He can speak a bit of Italian"
+       "He can speak a bit of Italian",
+       "He knows how to speak a little Italian",
+       "He speaks a little Italian",
+       "He speaks a bit of Italian",
+       "He can speak some Italian"
       ]
      },
      {
@@ -4024,7 +4456,10 @@
       "accept": [
        "I can't drive",
        "I cannot drive",
-       "I can't drive a car"
+       "I can't drive a car",
+       "I don't know how to drive",
+       "I cannot drive a car",
+       "I do not know how to drive"
       ]
      },
      {
@@ -4033,7 +4468,9 @@
       "it": "Lei non sa cucinare",
       "accept": [
        "She can't cook",
-       "She cannot cook"
+       "She cannot cook",
+       "She doesn't know how to cook",
+       "She does not know how to cook"
       ]
      },
      {
@@ -4041,7 +4478,8 @@
       "en": "Can you swim?",
       "it": "Sai nuotare?",
       "accept": [
-       "Can you swim?"
+       "Can you swim?",
+       "Do you know how to swim?"
       ]
      },
      {
@@ -4050,7 +4488,9 @@
       "it": "So andare in bicicletta",
       "accept": [
        "I can ride a bike",
-       "I can ride a bicycle"
+       "I can ride a bicycle",
+       "I know how to ride a bike",
+       "I know how to ride a bicycle"
       ]
      }
     ]
@@ -4059,8 +4499,8 @@
     "id": "l12-02",
     "title": "Riesci a muoverti?",
     "teoria": {
-     "it": "«Can» vuol dire anche «riuscire»: \"Can you move your arm?\" è «Riesci a muovere il braccio?». Con «can't» dici che non ci riesci: \"I can't sleep\" è «Non riesco a dormire». Il verbo dopo «can» e «can't» resta com'è. Per rispondere basta \"Yes, I can\" oppure \"No, I can't\". Ascolta bene la fine: «can» e «can't» suonano quasi uguali.",
-     "en": "\"Can\" also asks or says if someone is able to do something: \"Can you move your arm?\". With \"can't\" you say that you are not able to: \"I can't sleep\". The verb after \"can\" and \"can't\" does not change. To answer, just say \"Yes, I can\" or \"No, I can't\". Listen to the end: \"can\" and \"can't\" sound almost the same."
+     "it": "«Can» vuol dire anche «riuscire»: \"Can you move your arm?\" è «Riesci a muovere il braccio?». Con «can't» dici che non ci riesci: \"I can't sleep\" è «Non riesco a dormire». Il verbo dopo «can» e «can't» resta com'è. Per rispondere basta \"Yes, I can\" oppure \"No, I can't\". Ascolta bene la vocale: «can» di solito è breve e debole, «can't» ha un suono pieno e chiaro.",
+     "en": "\"Can\" also asks or says if someone is able to do something: \"Can you move your arm?\". With \"can't\" you say that you are not able to: \"I can't sleep\". The verb after \"can\" and \"can't\" does not change. To answer, just say \"Yes, I can\" or \"No, I can't\". Listen to the \"a\": \"can\" is usually short and weak, \"can't\" is long and clear."
     },
     "items": [
      {
@@ -4068,7 +4508,8 @@
       "en": "Can you move your arm?",
       "it": "Riesci a muovere il braccio?",
       "accept": [
-       "Can you move your arm?"
+       "Can you move your arm?",
+       "Are you able to move your arm?"
       ]
      },
      {
@@ -4077,7 +4518,9 @@
       "it": "Riesci ad alzarti in piedi?",
       "accept": [
        "Can you stand up?",
-       "Can you get up?"
+       "Can you get up?",
+       "Are you able to stand up?",
+       "Are you able to get up?"
       ]
      },
      {
@@ -4085,7 +4528,8 @@
       "en": "Can you walk?",
       "it": "Riesci a camminare?",
       "accept": [
-       "Can you walk?"
+       "Can you walk?",
+       "Are you able to walk?"
       ]
      },
      {
@@ -4178,7 +4622,9 @@
       "accept": [
        "Can I come in?",
        "May I come in?",
-       "Could I come in?"
+       "Could I come in?",
+       "Can I enter?",
+       "May I enter?"
       ]
      },
      {
@@ -4189,7 +4635,10 @@
        "Can I use the bathroom?",
        "May I use the bathroom?",
        "Could I use the bathroom?",
-       "Can I use the restroom?"
+       "Can I use the restroom?",
+       "May I use the restroom?",
+       "Could I use the restroom?",
+       "Can I use the toilet?"
       ]
      },
      {
@@ -4199,7 +4648,10 @@
       "accept": [
        "You can get dressed now",
        "Now you can get dressed",
-       "You may get dressed now"
+       "You may get dressed now",
+       "You can get dressed again now",
+       "You can put your clothes back on now",
+       "Now you can get dressed again"
       ]
      },
      {
@@ -4219,7 +4671,15 @@
        "You can't smoke here",
        "You cannot smoke here",
        "You can't smoke in here",
-       "You may not smoke here"
+       "You may not smoke here",
+       "You're not allowed to smoke here",
+       "No smoking here",
+       "Smoking is not allowed here",
+       "We can't smoke here",
+       "You cannot smoke in here",
+       "You are not allowed to smoke here",
+       "Smoking isn't allowed here",
+       "We cannot smoke here"
       ]
      }
     ]
@@ -4242,7 +4702,10 @@
        "Can you repeat that, please?",
        "Can you repeat, please?",
        "Could you please repeat that?",
-       "Could you say that again, please?"
+       "Could you say that again, please?",
+       "Could you repeat it, please?",
+       "Can you say that again, please?",
+       "Can you please repeat that?"
       ]
      },
      {
@@ -4253,7 +4716,10 @@
        "Could you sit down, please?",
        "Can you sit down, please?",
        "Could you please sit down?",
-       "Could you take a seat, please?"
+       "Could you take a seat, please?",
+       "Can you please sit down?",
+       "Could you have a seat, please?",
+       "Can you take a seat, please?"
       ]
      },
      {
@@ -4264,7 +4730,10 @@
        "Could you wait a moment, please?",
        "Can you wait a moment, please?",
        "Could you please wait a moment?",
-       "Could you wait a minute, please?"
+       "Could you wait a minute, please?",
+       "Can you please wait a moment?",
+       "Could you wait a second, please?",
+       "Can you wait a minute, please?"
       ]
      },
      {
@@ -4274,7 +4743,8 @@
       "accept": [
        "Could you open your mouth, please?",
        "Can you open your mouth, please?",
-       "Could you please open your mouth?"
+       "Could you please open your mouth?",
+       "Can you please open your mouth?"
       ]
      },
      {
@@ -4284,7 +4754,8 @@
       "accept": [
        "Could you come with me, please?",
        "Can you come with me, please?",
-       "Could you please come with me?"
+       "Could you please come with me?",
+       "Can you please come with me?"
       ]
      },
      {
@@ -4293,7 +4764,10 @@
       "it": "Potresti aiutarmi con questa borsa?",
       "accept": [
        "Could you help me with this bag?",
-       "Can you help me with this bag?"
+       "Can you help me with this bag?",
+       "Could you help me with this bag, please?",
+       "Can you help me with this bag, please?",
+       "Could you please help me with this bag?"
       ]
      },
      {
@@ -4305,7 +4779,11 @@
        "Can you speak a little louder, please?",
        "Could you speak a bit louder, please?",
        "Could you speak up, please?",
-       "Could you please speak a little louder?"
+       "Could you please speak a little louder?",
+       "Could you speak more loudly, please?",
+       "Could you talk a little louder, please?",
+       "Can you please speak a little louder?",
+       "Can you speak up, please?"
       ]
      },
      {
@@ -4315,7 +4793,11 @@
       "accept": [
        "Could I have a glass of water, please?",
        "Can I have a glass of water, please?",
-       "May I have a glass of water, please?"
+       "May I have a glass of water, please?",
+       "Could I get a glass of water, please?",
+       "Can I get a glass of water, please?",
+       "Can I please have a glass of water?",
+       "Could I please have a glass of water?"
       ]
      }
     ]
@@ -4324,8 +4806,8 @@
     "id": "l12-05",
     "title": "Sapevo fare e potremmo",
     "teoria": {
-     "it": "«Could» è anche il passato di «can»: \"I could swim\" è «Sapevo nuotare», \"I couldn't sleep\" è «Non riuscivo a dormire». «Couldn't» è la forma breve di «could not». «Could» serve anche per proporre un'idea: \"We could go for a walk\" è «Potremmo fare una passeggiata». Vale anche per una cosa possibile: \"It could rain\" è «Potrebbe piovere». Il verbo dopo non cambia mai.",
-     "en": "\"Could\" is also the past of \"can\": \"I could swim\", \"I couldn't sleep\". \"Couldn't\" is the short form of \"could not\". You can also use \"could\" to give an idea: \"We could go for a walk\". And for something that is possible: \"It could rain\". The verb after it never changes."
+     "it": "«Could» è anche il passato di «can»: \"I could swim\" è «Sapevo nuotare», \"I couldn't sleep\" è «Non riuscivo a dormire». Si usa per quello che sapevi fare in generale, o con il «non». «Couldn't» è la forma breve di «could not». «Could» serve anche per proporre un'idea: \"We could go for a walk\" è «Potremmo fare una passeggiata». Vale anche per una cosa possibile: \"It could rain\" è «Potrebbe piovere». Il verbo dopo non cambia mai.",
+     "en": "\"Could\" is also the past of \"can\": \"I could swim\", \"I couldn't sleep\". Use it for things you knew how to do, or with \"not\". \"Couldn't\" is the short form of \"could not\". You can also use \"could\" to give an idea: \"We could go for a walk\". And for something that is possible: \"It could rain\". The verb after it never changes."
     },
     "items": [
      {
@@ -4337,7 +4819,14 @@
        "I could swim when I was a child",
        "When I was a child, I could swim",
        "I could swim as a child",
-       "I could swim when I was a kid"
+       "I could swim when I was a kid",
+       "As a child, I could swim",
+       "As a kid, I could swim",
+       "I could swim as a kid",
+       "I knew how to swim when I was a child",
+       "I knew how to swim when I was a kid",
+       "When I was a kid, I could swim",
+       "I could swim when I was little"
       ]
      },
      {
@@ -4349,7 +4838,11 @@
        "I couldn't sleep last night",
        "I could not sleep last night",
        "Last night I couldn't sleep",
-       "I wasn't able to sleep last night"
+       "I wasn't able to sleep last night",
+       "Last night I wasn't able to sleep",
+       "Last night I could not sleep",
+       "I was not able to sleep last night",
+       "Last night I was not able to sleep"
       ]
      },
      {
@@ -4360,7 +4853,9 @@
        "She couldn't come yesterday",
        "She could not come yesterday",
        "Yesterday she couldn't come",
-       "She wasn't able to come yesterday"
+       "She wasn't able to come yesterday",
+       "Yesterday she could not come",
+       "She was not able to come yesterday"
       ]
      },
      {
@@ -4369,7 +4864,9 @@
       "it": "Non riuscivo a trovare le mie chiavi",
       "accept": [
        "I couldn't find my keys",
-       "I could not find my keys"
+       "I could not find my keys",
+       "I wasn't able to find my keys",
+       "I was not able to find my keys"
       ]
      },
      {
@@ -4379,7 +4876,11 @@
       "accept": [
        "Could you drive when you were twenty?",
        "When you were twenty, could you drive?",
-       "Could you drive at twenty?"
+       "Could you drive at twenty?",
+       "Did you know how to drive when you were twenty?",
+       "Could you drive when you were 20?",
+       "Did you know how to drive when you were 20?",
+       "Could you drive at age twenty?"
       ]
      },
      {
@@ -4388,7 +4889,8 @@
       "it": "Potremmo fare una passeggiata",
       "accept": [
        "We could go for a walk",
-       "We could take a walk"
+       "We could take a walk",
+       "We could go on a walk"
       ]
      },
      {
@@ -4397,7 +4899,8 @@
       "it": "Potresti chiamare tua figlia",
       "accept": [
        "You could call your daughter",
-       "You could phone your daughter"
+       "You could phone your daughter",
+       "Maybe you could call your daughter"
       ]
      },
      {

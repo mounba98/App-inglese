@@ -4435,5 +4435,890 @@
     ]
    }
   ]
+ },
+ {
+  "id": "corpo",
+  "title": "Il corpo",
+  "lessons": [
+   {
+    "id": "corpo-01",
+    "title": "La testa e il viso",
+    "teoria": {
+     "it": "Per le parti del corpo l'inglese usa spesso \"my\" (mio) e \"your\" (tuo): \"Close your eyes\" è \"Chiudi gli occhi\". I capelli si dicono \"hair\", senza la s finale: \"Her hair is long\". Un dente è \"tooth\", tanti denti sono \"teeth\". Per dire com'è il viso di una persona puoi usare \"You have\": \"You have beautiful eyes\".",
+     "en": "With parts of the body, English often uses \"my\" and \"your\": \"Close your eyes\". \"Hair\" has no s: \"Her hair is long\". One \"tooth\", two \"teeth\". To talk about a person's face, you can use \"You have\": \"You have beautiful eyes\"."
+    },
+    "items": [
+     {
+      "id": "corpo-01-my-eyes",
+      "en": "These are my eyes",
+      "it": "Questi sono i miei occhi",
+      "accept": [
+       "These are my eyes"
+      ]
+     },
+     {
+      "id": "corpo-01-close-eyes",
+      "en": "Close your eyes",
+      "it": "Chiudi gli occhi",
+      "accept": [
+       "Close your eyes",
+       "Shut your eyes"
+      ]
+     },
+     {
+      "id": "corpo-01-long-hair",
+      "en": "She has long hair",
+      "it": "Lei ha i capelli lunghi",
+      "accept": [
+       "She has long hair",
+       "She's got long hair",
+       "Her hair is long",
+       "She has got long hair"
+      ]
+     },
+     {
+      "id": "corpo-01-small-ears",
+      "en": "I have small ears",
+      "it": "Ho le orecchie piccole",
+      "accept": [
+       "I have small ears",
+       "I've got small ears",
+       "My ears are small",
+       "I have got small ears"
+      ]
+     },
+     {
+      "id": "corpo-01-brush-teeth",
+      "en": "I brush my teeth",
+      "it": "Mi lavo i denti",
+      "accept": [
+       "I brush my teeth",
+       "I'm brushing my teeth",
+       "I am brushing my teeth",
+       "I clean my teeth"
+      ]
+     },
+     {
+      "id": "corpo-01-beautiful-eyes",
+      "en": "You have beautiful eyes",
+      "it": "Hai degli occhi bellissimi",
+      "accept": [
+       "You have beautiful eyes",
+       "You've got beautiful eyes",
+       "Your eyes are beautiful",
+       "You have got beautiful eyes"
+      ]
+     },
+     {
+      "id": "corpo-01-red-nose",
+      "en": "Your nose is red",
+      "it": "Hai il naso rosso",
+      "accept": [
+       "Your nose is red",
+       "You have a red nose",
+       "You've got a red nose",
+       "You have got a red nose"
+      ]
+     },
+     {
+      "id": "corpo-01-wash-face",
+      "en": "Wash your face",
+      "it": "Lavati la faccia",
+      "accept": [
+       "Wash your face"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "corpo-02",
+    "title": "Mani, piedi e ginocchia",
+    "teoria": {
+     "it": "La mano è \"hand\" e le mani sono \"hands\". Il piede è \"foot\", ma i piedi sono \"feet\". L'inglese ha due parole per le dita: \"fingers\" sono quelle delle mani, \"toes\" quelle dei piedi. Per chiedere un movimento si mette il verbo all'inizio: \"Give me your hand\". Con \"please\" è più gentile.",
+     "en": "One \"hand\", two \"hands\". One \"foot\", two \"feet\". \"Fingers\" are on your hands and \"toes\" are on your feet. To ask someone to move, start with the action: \"Give me your hand\". \"Please\" makes it kind."
+    },
+    "items": [
+     {
+      "id": "corpo-02-give-hand",
+      "en": "Give me your hand",
+      "it": "Dammi la mano",
+      "accept": [
+       "Give me your hand"
+      ]
+     },
+     {
+      "id": "corpo-02-wash-hands",
+      "en": "Wash your hands",
+      "it": "Lavati le mani",
+      "accept": [
+       "Wash your hands"
+      ]
+     },
+     {
+      "id": "corpo-02-feet-tired",
+      "en": "My feet are tired",
+      "it": "Ho i piedi stanchi",
+      "accept": [
+       "My feet are tired",
+       "I have tired feet",
+       "I've got tired feet"
+      ]
+     },
+     {
+      "id": "corpo-02-raise-hand",
+      "en": "Raise your right hand",
+      "it": "Alza la mano destra",
+      "accept": [
+       "Raise your right hand",
+       "Lift your right hand",
+       "Put your right hand up",
+       "Put up your right hand",
+       "Hold up your right hand",
+       "Hold your right hand up"
+      ]
+     },
+     {
+      "id": "corpo-02-bend-knees",
+      "en": "Bend your knees",
+      "it": "Piega le ginocchia",
+      "accept": [
+       "Bend your knees"
+      ]
+     },
+     {
+      "id": "corpo-02-big-hands",
+      "en": "He has big hands",
+      "it": "Lui ha le mani grandi",
+      "accept": [
+       "He has big hands",
+       "He's got big hands",
+       "His hands are big",
+       "He has got big hands",
+       "He has large hands",
+       "His hands are large"
+      ]
+     },
+     {
+      "id": "corpo-02-fingers-cold",
+      "en": "My fingers are cold",
+      "it": "Ho le dita delle mani fredde",
+      "accept": [
+       "My fingers are cold",
+       "I have cold fingers",
+       "I've got cold fingers"
+      ]
+     },
+     {
+      "id": "corpo-02-toes-freezing",
+      "en": "My toes are freezing",
+      "it": "Ho le dita dei piedi gelate",
+      "accept": [
+       "My toes are freezing",
+       "My toes are frozen",
+       "I have freezing toes"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "corpo-03",
+    "title": "Come si sente il corpo",
+    "teoria": {
+     "it": "Per dire che una parte del corpo fa male si usa \"hurts\": \"My back hurts\". Se le parti sono due o più, si dice \"hurt\": \"My feet hurt\". Per alcuni dolori c'è anche \"I have\": \"I have a toothache\", \"I have a sore throat\". Per dire come senti una parte del corpo puoi usare \"feel\": \"My legs feel heavy\".",
+     "en": "To say that a part of the body is in pain, use \"hurts\": \"My back hurts\". With two or more, say \"hurt\": \"My feet hurt\". You can also use \"I have\": \"I have a toothache\". You can use \"feel\" too: \"My legs feel heavy\"."
+    },
+    "items": [
+     {
+      "id": "corpo-03-back-hurts",
+      "en": "My back hurts",
+      "it": "Mi fa male la schiena",
+      "accept": [
+       "My back hurts",
+       "My back is hurting",
+       "I have a backache",
+       "I have back pain",
+       "I've got a backache",
+       "My back aches",
+       "My back is sore",
+       "I've got back pain"
+      ]
+     },
+     {
+      "id": "corpo-03-stiff-shoulders",
+      "en": "My shoulders are stiff",
+      "it": "Ho le spalle rigide",
+      "accept": [
+       "My shoulders are stiff",
+       "My shoulders feel stiff",
+       "I have stiff shoulders",
+       "I've got stiff shoulders"
+      ]
+     },
+     {
+      "id": "corpo-03-sore-throat",
+      "en": "I have a sore throat",
+      "it": "Ho mal di gola",
+      "accept": [
+       "I have a sore throat",
+       "I've got a sore throat",
+       "My throat hurts",
+       "My throat is sore",
+       "I have got a sore throat"
+      ]
+     },
+     {
+      "id": "corpo-03-neck-hurts",
+      "en": "My neck hurts",
+      "it": "Mi fa male il collo",
+      "accept": [
+       "My neck hurts",
+       "My neck is sore",
+       "I have a sore neck",
+       "My neck is hurting",
+       "I have neck pain",
+       "I've got a sore neck"
+      ]
+     },
+     {
+      "id": "corpo-03-toothache",
+      "en": "I have a toothache",
+      "it": "Ho mal di denti",
+      "accept": [
+       "I have a toothache",
+       "I've got a toothache",
+       "My tooth hurts",
+       "My teeth hurt",
+       "I have toothache"
+      ]
+     },
+     {
+      "id": "corpo-03-out-of-breath",
+      "en": "I'm out of breath",
+      "it": "Ho il fiatone",
+      "accept": [
+       "I'm out of breath",
+       "I am out of breath",
+       "I'm short of breath",
+       "I am short of breath"
+      ]
+     },
+     {
+      "id": "corpo-03-sleepy",
+      "en": "I'm sleepy",
+      "it": "Ho sonno",
+      "accept": [
+       "I'm sleepy",
+       "I am sleepy",
+       "I feel sleepy",
+       "I'm feeling sleepy",
+       "I am feeling sleepy"
+      ]
+     },
+     {
+      "id": "corpo-03-heavy-legs",
+      "en": "My legs feel heavy",
+      "it": "Mi sento le gambe pesanti",
+      "accept": [
+       "My legs feel heavy",
+       "My legs are heavy"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "medico",
+  "title": "Dal medico",
+  "lessons": [
+   {
+    "id": "medico-01",
+    "title": "Dove fa male?",
+    "teoria": {
+     "it": "La domanda più utile è \"Where does it hurt?\", cioè \"Dove ti fa male?\". Si può rispondere indicando il punto e dicendo \"It hurts here\". Molte domande da sì o no cominciano con \"Does\" o \"Do\": \"Does it hurt here?\", \"Do you have a fever?\". \"Since when?\" serve per chiedere da quando.",
+     "en": "A very useful question is \"Where does it hurt?\". You can point and answer \"It hurts here\". Many yes or no questions start with \"Does\" or \"Do\": \"Does it hurt here?\", \"Do you have a fever?\". \"Since when?\" asks when it started."
+    },
+    "items": [
+     {
+      "id": "medico-01-where-hurt",
+      "en": "Where does it hurt?",
+      "it": "Dove ti fa male?",
+      "accept": [
+       "Where does it hurt?",
+       "Where is it hurting?",
+       "Where is the pain?",
+       "Where do you feel pain?",
+       "Where does it hurt you?"
+      ]
+     },
+     {
+      "id": "medico-01-hurt-here",
+      "en": "Does it hurt here?",
+      "it": "Ti fa male qui?",
+      "accept": [
+       "Does it hurt here?",
+       "Is it hurting here?",
+       "Does this hurt?",
+       "Does that hurt?",
+       "Do you have pain here?"
+      ]
+     },
+     {
+      "id": "medico-01-show-me",
+      "en": "Show me where",
+      "it": "Fammi vedere dove",
+      "accept": [
+       "Show me where",
+       "Let me see where"
+      ]
+     },
+     {
+      "id": "medico-01-hurts-here",
+      "en": "It hurts here",
+      "it": "Mi fa male qui",
+      "accept": [
+       "It hurts here",
+       "It hurts right here",
+       "I have pain here",
+       "This is where it hurts"
+      ]
+     },
+     {
+      "id": "medico-01-hurts-a-lot",
+      "en": "It hurts a lot",
+      "it": "Fa molto male",
+      "accept": [
+       "It hurts a lot",
+       "It really hurts",
+       "It hurts very much",
+       "It hurts so much",
+       "It really hurts a lot"
+      ]
+     },
+     {
+      "id": "medico-01-since-when",
+      "en": "Since when?",
+      "it": "Da quando?",
+      "accept": [
+       "Since when?"
+      ]
+     },
+     {
+      "id": "medico-01-fever",
+      "en": "Do you have a fever?",
+      "it": "Hai la febbre?",
+      "accept": [
+       "Do you have a fever?",
+       "Have you got a fever?",
+       "Do you have a temperature?"
+      ]
+     },
+     {
+      "id": "medico-01-dizzy",
+      "en": "I feel dizzy",
+      "it": "Mi gira la testa",
+      "accept": [
+       "I feel dizzy",
+       "I'm dizzy",
+       "I am dizzy",
+       "I'm feeling dizzy",
+       "I am feeling dizzy",
+       "My head is spinning",
+       "My head's spinning",
+       "I feel lightheaded",
+       "I'm lightheaded"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "medico-02",
+    "title": "Allo sportello",
+    "teoria": {
+     "it": "Allo sportello si usano frasi gentili. \"I'd like\" vuol dire \"vorrei\": \"I'd like to see a doctor\". Per invitare qualcuno a sedersi si dice \"Please have a seat\". In inglese \"you\" vale sia per il \"tu\" sia per il \"Lei\". Se la lingua è un problema, puoi chiedere \"Can someone translate for me?\".",
+     "en": "At the front desk, use polite words. \"I'd like\" is a kind way to say \"I want\": \"I'd like to see a doctor\". To ask someone to sit, say \"Please have a seat\". If the language is hard, ask \"Can someone translate for me?\"."
+    },
+    "items": [
+     {
+      "id": "medico-02-see-doctor",
+      "en": "I'd like to see a doctor",
+      "it": "Vorrei vedere un medico",
+      "accept": [
+       "I'd like to see a doctor",
+       "I would like to see a doctor",
+       "I'd like to see the doctor",
+       "I would like to see the doctor"
+      ]
+     },
+     {
+      "id": "medico-02-appointment",
+      "en": "Do you have an appointment?",
+      "it": "Hai un appuntamento?",
+      "accept": [
+       "Do you have an appointment?",
+       "Have you got an appointment?"
+      ]
+     },
+     {
+      "id": "medico-02-date-of-birth",
+      "en": "What's your date of birth?",
+      "it": "Qual è la tua data di nascita?",
+      "accept": [
+       "What's your date of birth?",
+       "What is your date of birth?",
+       "What's your birth date?",
+       "What is your birth date?",
+       "When were you born?"
+      ]
+     },
+     {
+      "id": "medico-02-have-a-seat",
+      "en": "Please have a seat",
+      "it": "Prego, si sieda",
+      "accept": [
+       "Please have a seat",
+       "Have a seat, please",
+       "Please take a seat",
+       "Take a seat, please",
+       "Please sit down",
+       "Sit down, please"
+      ]
+     },
+     {
+      "id": "medico-02-see-you-now",
+      "en": "The doctor will see you now",
+      "it": "Adesso il medico ti può ricevere",
+      "accept": [
+       "The doctor will see you now",
+       "The doctor can see you now",
+       "Now the doctor can see you",
+       "The doctor can see you right now"
+      ]
+     },
+     {
+      "id": "medico-02-allergies",
+      "en": "Do you have any allergies?",
+      "it": "Hai qualche allergia?",
+      "accept": [
+       "Do you have any allergies?",
+       "Are you allergic to anything?",
+       "Have you got any allergies?",
+       "Do you have an allergy?"
+      ]
+     },
+     {
+      "id": "medico-02-no-insurance",
+      "en": "I don't have health insurance",
+      "it": "Non ho l'assicurazione sanitaria",
+      "accept": [
+       "I don't have health insurance",
+       "I do not have health insurance",
+       "I don't have medical insurance",
+       "I do not have medical insurance",
+       "I have no health insurance",
+       "I haven't got health insurance",
+       "I have no medical insurance"
+      ]
+     },
+     {
+      "id": "medico-02-translate",
+      "en": "Can someone translate for me?",
+      "it": "Qualcuno può farmi da interprete?",
+      "accept": [
+       "Can someone translate for me?",
+       "Can somebody translate for me?",
+       "Could someone translate for me?",
+       "Can someone interpret for me?",
+       "Could somebody translate for me?",
+       "Can anyone translate for me?",
+       "Can somebody interpret for me?",
+       "Could someone interpret for me?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "medico-03",
+    "title": "Spiegare come va",
+    "teoria": {
+     "it": "Per dire che qualcosa non va puoi iniziare con \"I don't feel well\". Per far sapere una cosa importante si usa \"I have\" o \"I'm\": \"I have asthma\", \"I'm diabetic\". Per dire quando è cominciato: \"It started yesterday\". Se non capisci una parola, chiedi \"Can you write it down, please?\".",
+     "en": "To say that something is wrong, you can start with \"I don't feel well\". To share something important, use \"I have\" or \"I'm\": \"I have asthma\", \"I'm diabetic\". To say when: \"It started yesterday\". If a word is hard, ask \"Can you write it down, please?\"."
+    },
+    "items": [
+     {
+      "id": "medico-03-not-well",
+      "en": "I don't feel well",
+      "it": "Non mi sento bene",
+      "accept": [
+       "I don't feel well",
+       "I do not feel well",
+       "I'm not feeling well",
+       "I am not feeling well",
+       "I don't feel good",
+       "I'm not feeling good",
+       "I am not feeling good",
+       "I do not feel good"
+      ]
+     },
+     {
+      "id": "medico-03-diabetic",
+      "en": "I'm diabetic",
+      "it": "Ho il diabete",
+      "accept": [
+       "I'm diabetic",
+       "I am diabetic",
+       "I have diabetes",
+       "I've got diabetes"
+      ]
+     },
+     {
+      "id": "medico-03-asthma",
+      "en": "I have asthma",
+      "it": "Ho l'asma",
+      "accept": [
+       "I have asthma",
+       "I've got asthma",
+       "I have got asthma",
+       "I'm asthmatic",
+       "I am asthmatic"
+      ]
+     },
+     {
+      "id": "medico-03-every-day",
+      "en": "I take this medicine every day",
+      "it": "Prendo questa medicina tutti i giorni",
+      "accept": [
+       "I take this medicine every day",
+       "I take this medication every day",
+       "Every day I take this medicine",
+       "Every day I take this medication",
+       "I take this medicine each day"
+      ]
+     },
+     {
+      "id": "medico-03-write-down",
+      "en": "Can you write it down, please?",
+      "it": "Me lo puoi scrivere, per favore?",
+      "accept": [
+       "Can you write it down, please?",
+       "Could you write it down, please?",
+       "Can you write that down, please?",
+       "Could you write that down, please?",
+       "Can you write it down for me, please?",
+       "Could you write it down for me, please?",
+       "Can you please write it down?",
+       "Could you please write it down?",
+       "Can you write it, please?"
+      ]
+     },
+     {
+      "id": "medico-03-started",
+      "en": "It started yesterday",
+      "it": "È cominciato ieri",
+      "accept": [
+       "It started yesterday",
+       "It began yesterday"
+      ]
+     },
+     {
+      "id": "medico-03-son-cough",
+      "en": "My son has a cough",
+      "it": "Mio figlio ha la tosse",
+      "accept": [
+       "My son has a cough",
+       "My son's got a cough",
+       "My son has got a cough",
+       "My son is coughing"
+      ]
+     },
+     {
+      "id": "medico-03-serious",
+      "en": "Is it serious?",
+      "it": "È una cosa grave?",
+      "accept": [
+       "Is it serious?",
+       "Is this serious?",
+       "Is it something serious?",
+       "Is that serious?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aiuto",
+  "title": "Chiedere e dare aiuto",
+  "lessons": [
+   {
+    "id": "aiuto-01",
+    "title": "Chiedere aiuto",
+    "teoria": {
+     "it": "Per chiedere aiuto basta gridare \"Help!\". Per far chiamare i soccorsi si dice \"Call an ambulance!\". Il numero per le emergenze cambia da un Paese all'altro: nell'Unione europea è il 112, negli Stati Uniti e in Canada il 911. Altri Paesi hanno altri numeri: conviene informarsi prima. Per chiedere il numero: \"What's the emergency number?\".",
+     "en": "To ask for help, shout \"Help!\". To ask someone to call, say \"Call an ambulance!\". The emergency number is not the same in every country: it is 112 in the European Union, and 911 in the United States and Canada. Other countries have other numbers. To ask for it, say \"What's the emergency number?\"."
+    },
+    "items": [
+     {
+      "id": "aiuto-01-help",
+      "en": "Help!",
+      "it": "Aiuto!",
+      "accept": [
+       "Help!",
+       "Help me!"
+      ]
+     },
+     {
+      "id": "aiuto-01-ambulance",
+      "en": "Call an ambulance!",
+      "it": "Chiamate un'ambulanza!",
+      "accept": [
+       "Call an ambulance!",
+       "Call for an ambulance!"
+      ]
+     },
+     {
+      "id": "aiuto-01-emergency",
+      "en": "It's an emergency",
+      "it": "È un'emergenza",
+      "accept": [
+       "It's an emergency",
+       "It is an emergency",
+       "This is an emergency"
+      ]
+     },
+     {
+      "id": "aiuto-01-number",
+      "en": "What's the emergency number?",
+      "it": "Qual è il numero per le emergenze?",
+      "accept": [
+       "What's the emergency number?",
+       "What is the emergency number?",
+       "What's the number for emergencies?",
+       "What is the number for emergencies?",
+       "What's the emergency phone number?",
+       "What is the emergency phone number?"
+      ]
+     },
+     {
+      "id": "aiuto-01-112",
+      "en": "In the European Union you can call 112",
+      "it": "Nell'Unione europea puoi chiamare il 112",
+      "accept": [
+       "In the European Union you can call 112",
+       "You can call 112 in the European Union",
+       "In the EU you can call 112",
+       "You can call 112 in the EU",
+       "In the European Union you can call one one two",
+       "In the European Union you can call one hundred twelve"
+      ]
+     },
+     {
+      "id": "aiuto-01-need-doctor",
+      "en": "I need a doctor",
+      "it": "Mi serve un medico",
+      "accept": [
+       "I need a doctor"
+      ]
+     },
+     {
+      "id": "aiuto-01-accident",
+      "en": "There's been an accident",
+      "it": "C'è stato un incidente",
+      "accept": [
+       "There's been an accident",
+       "There has been an accident",
+       "There was an accident",
+       "An accident happened"
+      ]
+     },
+     {
+      "id": "aiuto-01-doctor-here",
+      "en": "Is there a doctor here?",
+      "it": "C'è un medico qui?",
+      "accept": [
+       "Is there a doctor here?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aiuto-02",
+    "title": "Stare vicino",
+    "teoria": {
+     "it": "Accanto a una persona spaventata servono frasi brevi e calme. Con il verbo all'inizio chiedi qualcosa: \"Stay with me\", \"Hold my hand\". Con \"I won't\" puoi promettere di non fare qualcosa: \"I won't leave you\". Per capire la situazione puoi chiedere \"What happened?\".",
+     "en": "With a scared person, use short and calm sentences. Start with the action: \"Stay with me\", \"Hold my hand\". \"I won't\" can be a promise not to do something: \"I won't leave you\". To understand, ask \"What happened?\"."
+    },
+    "items": [
+     {
+      "id": "aiuto-02-stay",
+      "en": "Stay with me",
+      "it": "Resta con me",
+      "accept": [
+       "Stay with me"
+      ]
+     },
+     {
+      "id": "aiuto-02-help-coming",
+      "en": "Help is coming",
+      "it": "I soccorsi stanno arrivando",
+      "accept": [
+       "Help is coming",
+       "Help is on the way",
+       "Help is on its way",
+       "The rescuers are coming"
+      ]
+     },
+     {
+      "id": "aiuto-02-wont-leave",
+      "en": "I won't leave you",
+      "it": "Non ti lascerò",
+      "accept": [
+       "I won't leave you",
+       "I will not leave you",
+       "I'm not going to leave you",
+       "I am not going to leave you"
+      ]
+     },
+     {
+      "id": "aiuto-02-hear-me",
+      "en": "Can you hear me?",
+      "it": "Mi senti?",
+      "accept": [
+       "Can you hear me?",
+       "Do you hear me?"
+      ]
+     },
+     {
+      "id": "aiuto-02-hold-hand",
+      "en": "Hold my hand",
+      "it": "Tienimi la mano",
+      "accept": [
+       "Hold my hand"
+      ]
+     },
+     {
+      "id": "aiuto-02-what-happened",
+      "en": "What happened?",
+      "it": "Che cosa è successo?",
+      "accept": [
+       "What happened?",
+       "What's happened?",
+       "What has happened?"
+      ]
+     },
+     {
+      "id": "aiuto-02-anything-hurt",
+      "en": "Does anything hurt?",
+      "it": "Ti fa male qualcosa?",
+      "accept": [
+       "Does anything hurt?",
+       "Is anything hurting?",
+       "Does something hurt?",
+       "Does it hurt anywhere?"
+      ]
+     },
+     {
+      "id": "aiuto-02-volunteer",
+      "en": "I'm a volunteer",
+      "it": "Faccio volontariato",
+      "accept": [
+       "I'm a volunteer",
+       "I am a volunteer",
+       "I volunteer",
+       "I do volunteer work",
+       "I'm volunteering",
+       "I am volunteering"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aiuto-03",
+    "title": "Dare una mano",
+    "teoria": {
+     "it": "Quando si offre qualcosa, \"Here is\" vuol dire \"ecco\": \"Here is a blanket\". Per sapere di cosa ha bisogno una persona puoi cominciare con \"Do you\": \"Do you need something to eat?\". \"Free\" qui vuol dire \"gratis\". Per farsi seguire: \"Follow me, please\".",
+     "en": "When you give something, say \"Here is\": \"Here is a blanket\". To ask what a person needs, you can start with \"Do you\": \"Do you need something to eat?\". \"Free\" here means you do not pay. To lead the way, say \"Follow me, please\"."
+    },
+    "items": [
+     {
+      "id": "aiuto-03-cold",
+      "en": "Are you cold?",
+      "it": "Hai freddo?",
+      "accept": [
+       "Are you cold?",
+       "Do you feel cold?",
+       "Are you feeling cold?"
+      ]
+     },
+     {
+      "id": "aiuto-03-blanket",
+      "en": "Here is a blanket",
+      "it": "Ecco una coperta",
+      "accept": [
+       "Here is a blanket",
+       "Here's a blanket"
+      ]
+     },
+     {
+      "id": "aiuto-03-eat",
+      "en": "Do you need something to eat?",
+      "it": "Ti serve qualcosa da mangiare?",
+      "accept": [
+       "Do you need something to eat?",
+       "Do you need anything to eat?",
+       "Do you need some food?"
+      ]
+     },
+     {
+      "id": "aiuto-03-water-free",
+      "en": "The water is free",
+      "it": "L'acqua è gratis",
+      "accept": [
+       "The water is free",
+       "Water is free",
+       "The water's free",
+       "The water is free of charge"
+      ]
+     },
+     {
+      "id": "aiuto-03-parents",
+      "en": "Where are your parents?",
+      "it": "Dove sono i tuoi genitori?",
+      "accept": [
+       "Where are your parents?"
+      ]
+     },
+     {
+      "id": "aiuto-03-follow",
+      "en": "Follow me, please",
+      "it": "Seguimi, per favore",
+      "accept": [
+       "Follow me, please",
+       "Please follow me"
+      ]
+     },
+     {
+      "id": "aiuto-03-wait-here",
+      "en": "Wait here with me",
+      "it": "Aspetta qui con me",
+      "accept": [
+       "Wait here with me",
+       "Wait with me here"
+      ]
+     },
+     {
+      "id": "aiuto-03-call-family",
+      "en": "Do you want to call your family?",
+      "it": "Vuoi chiamare la tua famiglia?",
+      "accept": [
+       "Do you want to call your family?",
+       "Would you like to call your family?",
+       "Do you want to phone your family?",
+       "Would you like to phone your family?"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
