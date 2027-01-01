@@ -18,6 +18,10 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] Rilettura di tutte le lezioni pubblicate fino all'1/1: 12 livelli e 16 argomenti. (1/1)
 - [x] Pagina della privacy in italiano e in inglese. (1/1) Mancano il contatto e chi gestisce l'app.
 - [x] Prova automatica nel browser del percorso principale, a ogni pull request (`tests-browser/percorso.mjs`). (1/1)
+- [x] Audio che restano sul telefono dopo gli aggiornamenti, e «Scarica gli audio». (1/1)
+- [x] Il tasto Indietro del telefono risale di una schermata, con conferma dentro le lezioni. (1/1)
+- [ ] Correzioni dalla prova di tre utenti nuovi (1/1): errori spiegati, apostrofi, ritorno dopo una pausa, codice dopo la prima lezione.
+- [ ] Correzioni dal controllo di accessibilità.
 - [ ] Passato prossimo: accettare anche «I've called the doctor» dove l'italiano lo permette.
 
 ## Argomenti
@@ -25,14 +29,15 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] In coda: animali, orari, feste, corpo, medico, «Chiedere e dare aiuto» (al posto di «Croce Rossa»: in un'app pubblica il nome farebbe pensare a un legame). (1/1)
 - [x] Ristorante, aeroporto, albergo, banca e posta, colloquio, affitto. (1/1)
 - [x] Scuola, sport, cucinare, computer, natura, amicizia, auto, bambini, musica film e libri: con un disegno ciascuno. (1/1)
-- [x] Livelli 13–18. (1/1)
+- [x] Livelli 13–24. (1/1)
+- [x] Aspetto e carattere, colori, mezzi pubblici, soldi, trasloco, parrucchiere, giardino, notizie. (1/1)
 
 ## Store
 
 - [x] Requisiti di Google Play verificati sulle pagine ufficiali (`docs/store/pubblicazione.md`). Da verificare: quota di iscrizione, contatti mostrati, Apple. (1/1)
 - [x] Testi della scheda. (1/1)
 - [x] Immagini della scheda. (1/1) Da rifare con `node scripts/store-immagini.mjs` quando cambia la grafica.
-- [ ] Pacchetto Android di prova.
+- [x] Pacchetto Android di prova, costruito da GitHub Actions (`docs/store/android.md`). (1/1) Mai provato su un telefono.
 
 ## Blocca la pubblicazione (serve Nicola)
 

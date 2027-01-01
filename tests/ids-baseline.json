@@ -3031,6 +3031,728 @@
      ]
     }
    ]
+  },
+  {
+   "id": "l19",
+   "lessons": [
+    {
+     "id": "l19-01",
+     "items": [
+      {
+       "id": "l19-01-eaten",
+       "en": "I've already eaten"
+      },
+      {
+       "id": "l19-01-paid",
+       "en": "I've already paid"
+      },
+      {
+       "id": "l19-01-booked",
+       "en": "I've already booked"
+      },
+      {
+       "id": "l19-01-done",
+       "en": "We've already done it"
+      },
+      {
+       "id": "l19-01-train",
+       "en": "The train has already left"
+      },
+      {
+       "id": "l19-01-finished",
+       "en": "Have you already finished?"
+      }
+     ]
+    },
+    {
+     "id": "l19-02",
+     "items": [
+      {
+       "id": "l19-02-not-finished",
+       "en": "I haven't finished yet"
+      },
+      {
+       "id": "l19-02-not-arrived",
+       "en": "She hasn't arrived yet"
+      },
+      {
+       "id": "l19-02-breakfast",
+       "en": "I haven't had breakfast yet"
+      },
+      {
+       "id": "l19-02-called",
+       "en": "Have you called yet?"
+      },
+      {
+       "id": "l19-02-not-yet",
+       "en": "Not yet"
+      },
+      {
+       "id": "l19-02-bus",
+       "en": "Has the bus come yet?"
+      }
+     ]
+    },
+    {
+     "id": "l19-03",
+     "items": [
+      {
+       "id": "l19-03-arrived",
+       "en": "I've just arrived"
+      },
+      {
+       "id": "l19-03-he-called",
+       "en": "He just called"
+      },
+      {
+       "id": "l19-03-lunch",
+       "en": "We've just finished lunch"
+      },
+      {
+       "id": "l19-03-movie",
+       "en": "The movie has just started"
+      },
+      {
+       "id": "l19-03-heard",
+       "en": "I've just heard"
+      },
+      {
+       "id": "l19-03-gone-out",
+       "en": "She has just gone out"
+      }
+     ]
+    },
+    {
+     "id": "l19-04",
+     "items": [
+      {
+       "id": "l19-04-london",
+       "en": "Have you ever been to London?"
+      },
+      {
+       "id": "l19-04-japan",
+       "en": "I've never been to Japan"
+      },
+      {
+       "id": "l19-04-indian",
+       "en": "Have you ever tried Indian food?"
+      },
+      {
+       "id": "l19-04-snow",
+       "en": "I've never seen snow"
+      },
+      {
+       "id": "l19-04-horse",
+       "en": "Have you ever ridden a horse?"
+      },
+      {
+       "id": "l19-04-no-never",
+       "en": "No, never"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "lessons": [
+    {
+     "id": "l20-01",
+     "items": [
+      {
+       "id": "l20-01-lived",
+       "en": "I've lived here for ten years"
+      },
+      {
+       "id": "l20-01-married",
+       "en": "We've been married for five years"
+      },
+      {
+       "id": "l20-01-known",
+       "en": "I've known her for a long time"
+      },
+      {
+       "id": "l20-01-worked",
+       "en": "She has worked here for two months"
+      },
+      {
+       "id": "l20-01-waiting",
+       "en": "I've been waiting for an hour"
+      },
+      {
+       "id": "l20-01-car",
+       "en": "He's had that car for years"
+      }
+     ]
+    },
+    {
+     "id": "l20-02",
+     "items": [
+      {
+       "id": "l20-02-monday",
+       "en": "I've been here since Monday"
+      },
+      {
+       "id": "l20-02-sick",
+       "en": "She's been sick since yesterday"
+      },
+      {
+       "id": "l20-02-raining",
+       "en": "It has been raining since this morning"
+      },
+      {
+       "id": "l20-02-work-may",
+       "en": "I've worked there since May"
+      },
+      {
+       "id": "l20-02-school",
+       "en": "We've known each other since school"
+      },
+      {
+       "id": "l20-02-phone",
+       "en": "He has been on the phone since eight"
+      }
+     ]
+    },
+    {
+     "id": "l20-03",
+     "items": [
+      {
+       "id": "l20-03-here",
+       "en": "How long have you been here?"
+      },
+      {
+       "id": "l20-03-waiting",
+       "en": "How long have you been waiting?"
+      },
+      {
+       "id": "l20-03-he-works",
+       "en": "How long has he worked here?"
+      },
+      {
+       "id": "l20-03-each-other",
+       "en": "How long have you known each other?"
+      },
+      {
+       "id": "l20-03-about-weeks",
+       "en": "For about three weeks"
+      },
+      {
+       "id": "l20-03-summer",
+       "en": "Since last summer"
+      }
+     ]
+    },
+    {
+     "id": "l20-04",
+     "items": [
+      {
+       "id": "l20-04-ages",
+       "en": "I haven't seen you for ages"
+      },
+      {
+       "id": "l20-04-christmas",
+       "en": "We haven't talked since Christmas"
+      },
+      {
+       "id": "l20-04-noon",
+       "en": "I haven't eaten since noon"
+      },
+      {
+       "id": "l20-04-rain",
+       "en": "It hasn't rained for weeks"
+      },
+      {
+       "id": "l20-04-drive",
+       "en": "I haven't driven for a long time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "lessons": [
+    {
+     "id": "l21-01",
+     "items": [
+      {
+       "id": "l21-01-rain",
+       "en": "If it rains, I'll stay home"
+      },
+      {
+       "id": "l21-01-sunny",
+       "en": "If it's sunny, we'll go to the beach"
+      },
+      {
+       "id": "l21-01-time",
+       "en": "If I have time, I'll call you"
+      },
+      {
+       "id": "l21-01-train",
+       "en": "If you leave now, you'll catch the train"
+      },
+      {
+       "id": "l21-01-late",
+       "en": "If it's too late, we'll go tomorrow"
+      },
+      {
+       "id": "l21-01-ask",
+       "en": "If she asks me, I'll say yes"
+      }
+     ]
+    },
+    {
+     "id": "l21-02",
+     "items": [
+      {
+       "id": "l21-02-come",
+       "en": "If you can, come with us"
+      },
+      {
+       "id": "l21-02-help",
+       "en": "If you want, I can help you"
+      },
+      {
+       "id": "l21-02-saturday",
+       "en": "If I can, I'll come on Saturday"
+      },
+      {
+       "id": "l21-02-outside",
+       "en": "If it's nice, we can eat outside"
+      },
+      {
+       "id": "l21-02-tired",
+       "en": "If you're tired, you can rest here"
+      },
+      {
+       "id": "l21-02-cannot",
+       "en": "If you can't, don't worry"
+      },
+      {
+       "id": "l21-02-need",
+       "en": "If you need anything, you can call me"
+      }
+     ]
+    },
+    {
+     "id": "l21-03",
+     "items": [
+      {
+       "id": "l21-03-hurry",
+       "en": "If you don't hurry, you'll be late"
+      },
+      {
+       "id": "l21-03-walk",
+       "en": "If the bus doesn't come, we'll walk"
+      },
+      {
+       "id": "l21-03-unwell",
+       "en": "If I don't feel well, I won't go to work"
+      },
+      {
+       "id": "l21-03-change",
+       "en": "If you don't like it, you can change it"
+      },
+      {
+       "id": "l21-03-walk-rain",
+       "en": "If it doesn't rain, we'll go for a walk"
+      },
+      {
+       "id": "l21-03-not-go",
+       "en": "If you don't come, I won't go"
+      }
+     ]
+    },
+    {
+     "id": "l21-04",
+     "items": [
+      {
+       "id": "l21-04-what-rain",
+       "en": "What will you do if it rains?"
+      },
+      {
+       "id": "l21-04-call-late",
+       "en": "Will you call me if you're late?"
+      },
+      {
+       "id": "l21-04-pick-up",
+       "en": "If I miss the bus, can you pick me up?"
+      },
+      {
+       "id": "l21-04-store",
+       "en": "What will we eat if the store is closed?"
+      },
+      {
+       "id": "l21-04-dog",
+       "en": "If I come, can I bring my dog?"
+      },
+      {
+       "id": "l21-04-answer",
+       "en": "If she doesn't answer, I'll send her a message"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "lessons": [
+    {
+     "id": "l22-01",
+     "items": [
+      {
+       "id": "l22-01-learn-cook",
+       "en": "I'd like to learn to cook"
+      },
+      {
+       "id": "l22-01-sleep-more",
+       "en": "I'd like to sleep a little more"
+      },
+      {
+       "id": "l22-01-see-sea",
+       "en": "I'd like to see the sea"
+      },
+      {
+       "id": "l22-01-live-country",
+       "en": "I'd like to live in the country"
+      },
+      {
+       "id": "l22-01-ask-question",
+       "en": "I'd like to ask you a question"
+      },
+      {
+       "id": "l22-01-what-tonight",
+       "en": "What would you like to do tonight?"
+      }
+     ]
+    },
+    {
+     "id": "l22-02",
+     "items": [
+      {
+       "id": "l22-02-help-you",
+       "en": "Would you like me to help you?"
+      },
+      {
+       "id": "l22-02-open-window",
+       "en": "Would you like me to open the window?"
+      },
+      {
+       "id": "l22-02-call-tomorrow",
+       "en": "Would you like me to call you tomorrow?"
+      },
+      {
+       "id": "l22-02-make-coffee",
+       "en": "Would you like me to make coffee?"
+      },
+      {
+       "id": "l22-02-come-with",
+       "en": "Would you like me to come with you?"
+      },
+      {
+       "id": "l22-02-walk-home",
+       "en": "Would you like me to take you home?"
+      },
+      {
+       "id": "l22-02-what-do",
+       "en": "What would you like me to do?"
+      }
+     ]
+    },
+    {
+     "id": "l22-03",
+     "items": [
+      {
+       "id": "l22-03-stay-home",
+       "en": "I'd rather stay home"
+      },
+      {
+       "id": "l22-03-walk",
+       "en": "I'd rather walk"
+      },
+      {
+       "id": "l22-03-wait-outside",
+       "en": "I'd rather wait outside"
+      },
+      {
+       "id": "l22-03-not-go-out",
+       "en": "I'd rather not go out tonight"
+      },
+      {
+       "id": "l22-03-not-talk",
+       "en": "I'd rather not talk about it"
+      },
+      {
+       "id": "l22-03-tea-coffee",
+       "en": "Would you rather have tea or coffee?"
+      }
+     ]
+    },
+    {
+     "id": "l22-04",
+     "items": [
+      {
+       "id": "l22-04-table-window",
+       "en": "I'd prefer a table by the window"
+      },
+      {
+       "id": "l22-04-another-date",
+       "en": "I'd prefer another date"
+      },
+      {
+       "id": "l22-04-something-hot",
+       "en": "I'd prefer something hot"
+      },
+      {
+       "id": "l22-04-pay-card",
+       "en": "I'd rather pay by card"
+      },
+      {
+       "id": "l22-04-come-tomorrow",
+       "en": "I'd rather come tomorrow"
+      },
+      {
+       "id": "l22-04-do-myself",
+       "en": "I'd rather do it myself"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l23",
+   "lessons": [
+    {
+     "id": "l23-01",
+     "items": [
+      {
+       "id": "l23-01-smoke",
+       "en": "I used to smoke"
+      },
+      {
+       "id": "l23-01-volleyball",
+       "en": "I used to play volleyball"
+      },
+      {
+       "id": "l23-01-she-lived",
+       "en": "She used to live here"
+      },
+      {
+       "id": "l23-01-had-dog",
+       "en": "We used to have a dog"
+      },
+      {
+       "id": "l23-01-he-shy",
+       "en": "He used to be very shy"
+      },
+      {
+       "id": "l23-01-liked-dancing",
+       "en": "I used to like dancing"
+      }
+     ]
+    },
+    {
+     "id": "l23-02",
+     "items": [
+      {
+       "id": "l23-02-not-fish",
+       "en": "I didn't use to like fish"
+      },
+      {
+       "id": "l23-02-not-coffee",
+       "en": "I didn't use to drink coffee"
+      },
+      {
+       "id": "l23-02-not-early",
+       "en": "I didn't use to get up early"
+      },
+      {
+       "id": "l23-02-not-glasses",
+       "en": "She didn't use to wear glasses"
+      },
+      {
+       "id": "l23-02-not-eat-out",
+       "en": "We didn't use to eat out"
+      }
+     ]
+    },
+    {
+     "id": "l23-03",
+     "items": [
+      {
+       "id": "l23-03-play-soccer",
+       "en": "Did you use to play soccer?"
+      },
+      {
+       "id": "l23-03-live-city",
+       "en": "Did you use to live in the city?"
+      },
+      {
+       "id": "l23-03-beard",
+       "en": "Did he use to have a beard?"
+      },
+      {
+       "id": "l23-03-work-here",
+       "en": "Did she use to work here?"
+      },
+      {
+       "id": "l23-03-where-live",
+       "en": "Where did you use to live?"
+      },
+      {
+       "id": "l23-03-free-time",
+       "en": "What did you use to do in your free time?"
+      }
+     ]
+    },
+    {
+     "id": "l23-04",
+     "items": [
+      {
+       "id": "l23-04-no-smoke",
+       "en": "I don't smoke anymore"
+      },
+      {
+       "id": "l23-04-she-not-here",
+       "en": "She doesn't live here anymore"
+      },
+      {
+       "id": "l23-04-not-work-there",
+       "en": "I don't work there anymore"
+      },
+      {
+       "id": "l23-04-call-every-day",
+       "en": "He used to call me every day"
+      },
+      {
+       "id": "l23-04-run-morning",
+       "en": "I used to run every morning"
+      },
+      {
+       "id": "l23-04-was-cinema",
+       "en": "This used to be a movie theater"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l24",
+   "lessons": [
+    {
+     "id": "l24-01",
+     "items": [
+      {
+       "id": "l24-01-woman-next-door",
+       "en": "This is the woman who lives next door"
+      },
+      {
+       "id": "l24-01-friend-chinese",
+       "en": "I have a friend who speaks Chinese"
+      },
+      {
+       "id": "l24-01-someone-help",
+       "en": "I know someone who can help you"
+      },
+      {
+       "id": "l24-01-found-keys",
+       "en": "He's the man who found my keys"
+      },
+      {
+       "id": "l24-01-looking-cook",
+       "en": "I'm looking for someone who can cook"
+      },
+      {
+       "id": "l24-01-people-upstairs",
+       "en": "The people who live above us are kind"
+      }
+     ]
+    },
+    {
+     "id": "l24-02",
+     "items": [
+      {
+       "id": "l24-02-bus-center",
+       "en": "I'm looking for a bus that goes downtown"
+      },
+      {
+       "id": "l24-02-key-cellar",
+       "en": "This is the key that opens the cellar"
+      },
+      {
+       "id": "l24-02-house-garden",
+       "en": "I live in a house that has a garden"
+      },
+      {
+       "id": "l24-02-train-nine",
+       "en": "The train that leaves at nine is full"
+      },
+      {
+       "id": "l24-02-shop-bread",
+       "en": "Is there a store that sells bread?"
+      },
+      {
+       "id": "l24-02-road-station",
+       "en": "Where's the road that goes to the station?"
+      }
+     ]
+    },
+    {
+     "id": "l24-03",
+     "items": [
+      {
+       "id": "l24-03-movie-boring",
+       "en": "The movie I saw was boring"
+      },
+      {
+       "id": "l24-03-cake-made",
+       "en": "The cake you made is delicious"
+      },
+      {
+       "id": "l24-03-song-listening",
+       "en": "The song you're listening to is old"
+      },
+      {
+       "id": "l24-03-book-told",
+       "en": "This is the book I told you about"
+      },
+      {
+       "id": "l24-03-person-met",
+       "en": "The person I met yesterday was nice"
+      },
+      {
+       "id": "l24-03-shoes-tight",
+       "en": "The shoes I bought are tight"
+      }
+     ]
+    },
+    {
+     "id": "l24-04",
+     "items": [
+      {
+       "id": "l24-04-boy-singing",
+       "en": "Who's the boy who's singing?"
+      },
+      {
+       "id": "l24-04-man-helped",
+       "en": "That's the man who helped me"
+      },
+      {
+       "id": "l24-04-neighbor-plants",
+       "en": "She's the neighbor who waters my plants"
+      },
+      {
+       "id": "l24-04-man-came-in",
+       "en": "I don't know the man who just came in"
+      },
+      {
+       "id": "l24-04-brother-glasses",
+       "en": "My brother is the one who wears glasses"
+      }
+     ]
+    }
+   ]
   }
  ],
  "topics": [
@@ -6715,6 +7437,918 @@
       {
        "id": "cultura-03-ending",
        "en": "I loved the ending"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "persone",
+   "lessons": [
+    {
+     "id": "persone-01",
+     "items": [
+      {
+       "id": "persone-01-look-like",
+       "en": "What does she look like?"
+      },
+      {
+       "id": "persone-01-tall",
+       "en": "He is tall"
+      },
+      {
+       "id": "persone-01-curly-hair",
+       "en": "She has short curly hair"
+      },
+      {
+       "id": "persone-01-brown-hair",
+       "en": "She has brown hair"
+      },
+      {
+       "id": "persone-01-beard",
+       "en": "He has a beard"
+      },
+      {
+       "id": "persone-01-glasses",
+       "en": "She wears glasses"
+      },
+      {
+       "id": "persone-01-smile",
+       "en": "He has a nice smile"
+      },
+      {
+       "id": "persone-01-father",
+       "en": "He looks like his father"
+      }
+     ]
+    },
+    {
+     "id": "persone-02",
+     "items": [
+      {
+       "id": "persone-02-what-like",
+       "en": "What is he like?"
+      },
+      {
+       "id": "persone-02-friendly",
+       "en": "She is very friendly"
+      },
+      {
+       "id": "persone-02-funny",
+       "en": "He is very funny"
+      },
+      {
+       "id": "persone-02-shy",
+       "en": "I'm a bit shy"
+      },
+      {
+       "id": "persone-02-cheerful",
+       "en": "She is always cheerful"
+      },
+      {
+       "id": "persone-02-generous",
+       "en": "He is very generous"
+      },
+      {
+       "id": "persone-02-count-on",
+       "en": "You can always count on her"
+      },
+      {
+       "id": "persone-02-listener",
+       "en": "He is a good listener"
+      }
+     ]
+    },
+    {
+     "id": "persone-03",
+     "items": [
+      {
+       "id": "persone-03-great-person",
+       "en": "You are a great person"
+      },
+      {
+       "id": "persone-03-heart-of-gold",
+       "en": "You have a heart of gold"
+      },
+      {
+       "id": "persone-03-polite",
+       "en": "He is very polite"
+      },
+      {
+       "id": "persone-03-patient",
+       "en": "She is very patient with everyone"
+      },
+      {
+       "id": "persone-03-reminds-me",
+       "en": "She reminds me of my sister"
+      },
+      {
+       "id": "persone-03-haircut",
+       "en": "I like your new haircut"
+      },
+      {
+       "id": "persone-03-get-along",
+       "en": "We get along very well"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colori",
+   "lessons": [
+    {
+     "id": "colori-01",
+     "items": [
+      {
+       "id": "colori-01-what-color",
+       "en": "What color is it?"
+      },
+      {
+       "id": "colori-01-sky",
+       "en": "The sky is blue"
+      },
+      {
+       "id": "colori-01-leaves",
+       "en": "The leaves are green in spring"
+      },
+      {
+       "id": "colori-01-black-bag",
+       "en": "My bag is black"
+      },
+      {
+       "id": "colori-01-red-one",
+       "en": "I'd like the red one"
+      },
+      {
+       "id": "colori-01-in-white",
+       "en": "Do you have it in white?"
+      },
+      {
+       "id": "colori-01-favorite",
+       "en": "My favorite color is yellow"
+      },
+      {
+       "id": "colori-01-pink-dress",
+       "en": "She's wearing a pink dress"
+      }
+     ]
+    },
+    {
+     "id": "colori-02",
+     "items": [
+      {
+       "id": "colori-02-light-colors",
+       "en": "I prefer light colors"
+      },
+      {
+       "id": "colori-02-dark-blue",
+       "en": "It's dark blue"
+      },
+      {
+       "id": "colori-02-looks-great",
+       "en": "That color looks great on you"
+      },
+      {
+       "id": "colori-02-go-together",
+       "en": "These two colors go well together"
+      },
+      {
+       "id": "colori-02-too-bright",
+       "en": "This color is too bright"
+      },
+      {
+       "id": "colori-02-gray-sweater",
+       "en": "I need a gray sweater"
+      },
+      {
+       "id": "colori-02-white-walls",
+       "en": "The walls are white"
+      },
+      {
+       "id": "colori-02-paint-green",
+       "en": "Let's paint the kitchen green"
+      }
+     ]
+    },
+    {
+     "id": "colori-03",
+     "items": [
+      {
+       "id": "colori-03-what-shape",
+       "en": "What shape is it?"
+      },
+      {
+       "id": "colori-03-round-table",
+       "en": "The table is round"
+      },
+      {
+       "id": "colori-03-square-window",
+       "en": "The window is square"
+      },
+      {
+       "id": "colori-03-circle",
+       "en": "Draw a circle"
+      },
+      {
+       "id": "colori-03-straight-line",
+       "en": "Draw a straight line"
+      },
+      {
+       "id": "colori-03-heart",
+       "en": "It's shaped like a heart"
+      },
+      {
+       "id": "colori-03-box",
+       "en": "A big rectangular box"
+      },
+      {
+       "id": "colori-03-triangles",
+       "en": "Cut it into triangles"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mezzi",
+   "lessons": [
+    {
+     "id": "mezzi-01",
+     "items": [
+      {
+       "id": "mezzi-01-buy",
+       "en": "Where can I buy a ticket?"
+      },
+      {
+       "id": "mezzi-01-round-trip",
+       "en": "A round-trip ticket, please"
+      },
+      {
+       "id": "mezzi-01-one-way",
+       "en": "A one-way ticket to the airport"
+      },
+      {
+       "id": "mezzi-01-pass",
+       "en": "Is there a monthly pass?"
+      },
+      {
+       "id": "mezzi-01-valid",
+       "en": "How long is this ticket valid?"
+      },
+      {
+       "id": "mezzi-01-validate",
+       "en": "Do I need to validate my ticket?"
+      },
+      {
+       "id": "mezzi-01-machine",
+       "en": "The ticket machine doesn't work"
+      }
+     ]
+    },
+    {
+     "id": "mezzi-02",
+     "items": [
+      {
+       "id": "mezzi-02-downtown",
+       "en": "Does this bus go downtown?"
+      },
+      {
+       "id": "mezzi-02-which-line",
+       "en": "Which line should I take?"
+      },
+      {
+       "id": "mezzi-02-subway",
+       "en": "Where is the subway station?"
+      },
+      {
+       "id": "mezzi-02-how-often",
+       "en": "How often does the bus come?"
+      },
+      {
+       "id": "mezzi-02-last-train",
+       "en": "What time is the last train?"
+      },
+      {
+       "id": "mezzi-02-change",
+       "en": "Do I have to change trains?"
+      },
+      {
+       "id": "mezzi-02-platform",
+       "en": "Which platform does it leave from?"
+      }
+     ]
+    },
+    {
+     "id": "mezzi-03",
+     "items": [
+      {
+       "id": "mezzi-03-seat",
+       "en": "Is this seat taken?"
+      },
+      {
+       "id": "mezzi-03-want-to-sit",
+       "en": "Would you like to sit down?"
+      },
+      {
+       "id": "mezzi-03-getting-off",
+       "en": "Excuse me, I'm getting off here"
+      },
+      {
+       "id": "mezzi-03-tell-me",
+       "en": "Can you tell me when to get off?"
+      },
+      {
+       "id": "mezzi-03-next-stop",
+       "en": "The next stop is mine"
+      },
+      {
+       "id": "mezzi-03-missed",
+       "en": "I missed the bus"
+      },
+      {
+       "id": "mezzi-03-strike",
+       "en": "There's a strike today"
+      },
+      {
+       "id": "mezzi-03-late",
+       "en": "The train is ten minutes late"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soldi",
+   "lessons": [
+    {
+     "id": "soldi-01",
+     "items": [
+      {
+       "id": "soldi-01-very-cheap",
+       "en": "It's very cheap"
+      },
+      {
+       "id": "soldi-01-good-price",
+       "en": "That's a good price"
+      },
+      {
+       "id": "soldi-01-afford",
+       "en": "I can't afford it"
+      },
+      {
+       "id": "soldi-01-on-sale",
+       "en": "It's on sale"
+      },
+      {
+       "id": "soldi-01-costs-more",
+       "en": "Everything costs more now"
+      },
+      {
+       "id": "soldi-01-cheaper",
+       "en": "Is there a cheaper one?"
+      },
+      {
+       "id": "soldi-01-how-much-paid",
+       "en": "How much did you pay for it?"
+      },
+      {
+       "id": "soldi-01-not-worth",
+       "en": "It's not worth it"
+      }
+     ]
+    },
+    {
+     "id": "soldi-02",
+     "items": [
+      {
+       "id": "soldi-02-split",
+       "en": "Let's split the bill"
+      },
+      {
+       "id": "soldi-02-my-treat",
+       "en": "It's my treat"
+      },
+      {
+       "id": "soldi-02-pay-back",
+       "en": "I'll pay you back tomorrow"
+      },
+      {
+       "id": "soldi-02-lend",
+       "en": "Can you lend me ten dollars?"
+      },
+      {
+       "id": "soldi-02-owe",
+       "en": "How much do I owe you?"
+      },
+      {
+       "id": "soldi-02-owe-nothing",
+       "en": "You don't owe me anything"
+      },
+      {
+       "id": "soldi-02-change",
+       "en": "Do you have change for twenty dollars?"
+      }
+     ]
+    },
+    {
+     "id": "soldi-03",
+     "items": [
+      {
+       "id": "soldi-03-saving-trip",
+       "en": "I'm saving for a trip"
+      },
+      {
+       "id": "soldi-03-save-monthly",
+       "en": "I try to save a little every month"
+      },
+      {
+       "id": "soldi-03-too-much",
+       "en": "I spend too much"
+      },
+      {
+       "id": "soldi-03-spend-less",
+       "en": "We need to spend less"
+      },
+      {
+       "id": "soldi-03-wallet",
+       "en": "I left my wallet at home"
+      },
+      {
+       "id": "soldi-03-no-cash",
+       "en": "I don't have any cash"
+      },
+      {
+       "id": "soldi-03-get-paid",
+       "en": "I get paid on Friday"
+      },
+      {
+       "id": "soldi-03-waste",
+       "en": "It was a waste of money"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trasloco",
+   "lessons": [
+    {
+     "id": "trasloco-01",
+     "items": [
+      {
+       "id": "trasloco-01-moving",
+       "en": "We're moving next month"
+      },
+      {
+       "id": "trasloco-01-boxes",
+       "en": "I need some boxes"
+      },
+      {
+       "id": "trasloco-01-tape",
+       "en": "Do you have any packing tape?"
+      },
+      {
+       "id": "trasloco-01-wrap",
+       "en": "Wrap the glasses in newspaper"
+      },
+      {
+       "id": "trasloco-01-heavy",
+       "en": "Careful, this box is heavy"
+      },
+      {
+       "id": "trasloco-01-inside",
+       "en": "What's in this box?"
+      },
+      {
+       "id": "trasloco-01-still",
+       "en": "We still have a lot to pack"
+      },
+      {
+       "id": "trasloco-01-throw",
+       "en": "I'm throwing away old things"
+      }
+     ]
+    },
+    {
+     "id": "trasloco-02",
+     "items": [
+      {
+       "id": "trasloco-02-movers",
+       "en": "The movers are coming at eight"
+      },
+      {
+       "id": "trasloco-02-hand",
+       "en": "Can you give me a hand?"
+      },
+      {
+       "id": "trasloco-02-bedroom",
+       "en": "This goes in the bedroom"
+      },
+      {
+       "id": "trasloco-02-door",
+       "en": "Can you hold the door for me?"
+      },
+      {
+       "id": "trasloco-02-lift",
+       "en": "Let's lift it together"
+      },
+      {
+       "id": "trasloco-02-couch",
+       "en": "The couch won't fit through the door"
+      },
+      {
+       "id": "trasloco-02-where-put",
+       "en": "Where should I put this?"
+      },
+      {
+       "id": "trasloco-02-drop",
+       "en": "Don't drop it!"
+      }
+     ]
+    },
+    {
+     "id": "trasloco-03",
+     "items": [
+      {
+       "id": "trasloco-03-moved-in",
+       "en": "We finally moved in"
+      },
+      {
+       "id": "trasloco-03-unpack",
+       "en": "I have to unpack all the boxes"
+      },
+      {
+       "id": "trasloco-03-address",
+       "en": "I need to change my address"
+      },
+      {
+       "id": "trasloco-03-shelf",
+       "en": "Can you help me put up this shelf?"
+      },
+      {
+       "id": "trasloco-03-bulb",
+       "en": "The light bulb is burned out"
+      },
+      {
+       "id": "trasloco-03-neighbors",
+       "en": "We're your new neighbors"
+      },
+      {
+       "id": "trasloco-03-at-home",
+       "en": "I already feel at home here"
+      },
+      {
+       "id": "trasloco-03-come-see",
+       "en": "Come see our new place"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parrucchiere",
+   "lessons": [
+    {
+     "id": "parrucchiere-01",
+     "items": [
+      {
+       "id": "parrucchiere-01-haircut",
+       "en": "I'd like a haircut"
+      },
+      {
+       "id": "parrucchiere-01-trim",
+       "en": "Just a trim, please"
+      },
+      {
+       "id": "parrucchiere-01-not-short",
+       "en": "Not too short, please"
+      },
+      {
+       "id": "parrucchiere-01-sides",
+       "en": "A little shorter on the sides"
+      },
+      {
+       "id": "parrucchiere-01-bangs",
+       "en": "Can you cut my bangs?"
+      },
+      {
+       "id": "parrucchiere-01-keep-long",
+       "en": "I'd like to keep it long"
+      },
+      {
+       "id": "parrucchiere-01-last-time",
+       "en": "Same as last time"
+      },
+      {
+       "id": "parrucchiere-01-need-appointment",
+       "en": "Do I need an appointment?"
+      }
+     ]
+    },
+    {
+     "id": "parrucchiere-02",
+     "items": [
+      {
+       "id": "parrucchiere-02-wash",
+       "en": "Can you wash my hair?"
+      },
+      {
+       "id": "parrucchiere-02-water",
+       "en": "The water is a little too hot"
+      },
+      {
+       "id": "parrucchiere-02-color",
+       "en": "I'd like to color my hair"
+      },
+      {
+       "id": "parrucchiere-02-lighter",
+       "en": "Something a little lighter"
+      },
+      {
+       "id": "parrucchiere-02-blow-dry",
+       "en": "Can you blow-dry my hair straight?"
+      },
+      {
+       "id": "parrucchiere-02-curly",
+       "en": "My hair is very curly"
+      },
+      {
+       "id": "parrucchiere-02-part",
+       "en": "I part my hair on the left"
+      },
+      {
+       "id": "parrucchiere-02-spray",
+       "en": "No hairspray, thank you"
+      }
+     ]
+    },
+    {
+     "id": "parrucchiere-03",
+     "items": [
+      {
+       "id": "parrucchiere-03-see-back",
+       "en": "Can I see the back?"
+      },
+      {
+       "id": "parrucchiere-03-looks-great",
+       "en": "It looks great!"
+      },
+      {
+       "id": "parrucchiere-03-too-short",
+       "en": "It's a little too short"
+      },
+      {
+       "id": "parrucchiere-03-more-off",
+       "en": "Can you take a little more off?"
+      },
+      {
+       "id": "parrucchiere-03-price",
+       "en": "How much is the haircut?"
+      },
+      {
+       "id": "parrucchiere-03-book",
+       "en": "Can I book for next month?"
+      },
+      {
+       "id": "parrucchiere-03-love",
+       "en": "I love my new haircut"
+      },
+      {
+       "id": "parrucchiere-03-next-time",
+       "en": "See you next time!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giardino",
+   "lessons": [
+    {
+     "id": "giardino-01",
+     "items": [
+      {
+       "id": "giardino-01-mow",
+       "en": "I need to mow the lawn"
+      },
+      {
+       "id": "giardino-01-tall",
+       "en": "The grass is very tall"
+      },
+      {
+       "id": "giardino-01-weeds",
+       "en": "I'm pulling weeds"
+      },
+      {
+       "id": "giardino-01-hedge",
+       "en": "We need to trim the hedge"
+      },
+      {
+       "id": "giardino-01-rake",
+       "en": "Can you rake the leaves?"
+      },
+      {
+       "id": "giardino-01-falling",
+       "en": "The leaves are falling"
+      },
+      {
+       "id": "giardino-01-hose",
+       "en": "Where is the hose?"
+      },
+      {
+       "id": "giardino-01-watering-can",
+       "en": "The watering can is empty"
+      }
+     ]
+    },
+    {
+     "id": "giardino-02",
+     "items": [
+      {
+       "id": "giardino-02-tomatoes",
+       "en": "I'm planting tomatoes"
+      },
+      {
+       "id": "giardino-02-vegetable",
+       "en": "We have a small vegetable garden"
+      },
+      {
+       "id": "giardino-02-soil",
+       "en": "The soil is dry"
+      },
+      {
+       "id": "giardino-02-water-much",
+       "en": "Don't water them too much"
+      },
+      {
+       "id": "giardino-02-seeds",
+       "en": "The seeds are starting to grow"
+      },
+      {
+       "id": "giardino-02-sun",
+       "en": "These plants need more sun"
+      },
+      {
+       "id": "giardino-02-ripe",
+       "en": "The tomatoes are ripe"
+      },
+      {
+       "id": "giardino-02-basil",
+       "en": "Would you like some fresh basil?"
+      }
+     ]
+    },
+    {
+     "id": "giardino-03",
+     "items": [
+      {
+       "id": "giardino-03-apples",
+       "en": "The tree is full of apples"
+      },
+      {
+       "id": "giardino-03-blooming",
+       "en": "The flowers are blooming"
+      },
+      {
+       "id": "giardino-03-shovel",
+       "en": "Can I borrow your shovel?"
+      },
+      {
+       "id": "giardino-03-gloves",
+       "en": "Put on your gloves"
+      },
+      {
+       "id": "giardino-03-thorns",
+       "en": "Watch out for the thorns"
+      },
+      {
+       "id": "giardino-03-eat-garden",
+       "en": "Let's eat in the garden!"
+      },
+      {
+       "id": "giardino-03-shade",
+       "en": "Let's sit in the shade"
+      },
+      {
+       "id": "giardino-03-gate",
+       "en": "The gate is open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notizie",
+   "lessons": [
+    {
+     "id": "notizie-01",
+     "items": [
+      {
+       "id": "notizie-01-heard",
+       "en": "Did you hear the news?"
+      },
+      {
+       "id": "notizie-01-online",
+       "en": "I read it online"
+      },
+      {
+       "id": "notizie-01-tv",
+       "en": "I saw it on TV"
+      },
+      {
+       "id": "notizie-01-every-evening",
+       "en": "I watch the news every evening"
+      },
+      {
+       "id": "notizie-01-told",
+       "en": "Someone told me"
+      },
+      {
+       "id": "notizie-01-whats-new",
+       "en": "What's new?"
+      },
+      {
+       "id": "notizie-01-newspaper",
+       "en": "I don't read the newspaper"
+      },
+      {
+       "id": "notizie-01-nothing",
+       "en": "I haven't heard anything about it"
+      }
+     ]
+    },
+    {
+     "id": "notizie-02",
+     "items": [
+      {
+       "id": "notizie-02-true",
+       "en": "Is it true?"
+      },
+      {
+       "id": "notizie-02-not-sure",
+       "en": "I'm not sure it's true"
+      },
+      {
+       "id": "notizie-02-where-read",
+       "en": "Where did you read that?"
+      },
+      {
+       "id": "notizie-02-look-up",
+       "en": "I'll look it up"
+      },
+      {
+       "id": "notizie-02-believe",
+       "en": "Don't believe everything you read"
+      },
+      {
+       "id": "notizie-02-rumor",
+       "en": "It's just a rumor"
+      },
+      {
+       "id": "notizie-02-another-site",
+       "en": "I checked another website"
+      },
+      {
+       "id": "notizie-02-headline",
+       "en": "The headline is misleading"
+      }
+     ]
+    },
+    {
+     "id": "notizie-03",
+     "items": [
+      {
+       "id": "notizie-03-what-think",
+       "en": "What do you think?"
+      },
+      {
+       "id": "notizie-03-good-news",
+       "en": "I think it's good news"
+      },
+      {
+       "id": "notizie-03-not-so-sure",
+       "en": "I'm not so sure"
+      },
+      {
+       "id": "notizie-03-disagree",
+       "en": "I see your point, but I disagree"
+      },
+      {
+       "id": "notizie-03-may-be-right",
+       "en": "You may be right"
+      },
+      {
+       "id": "notizie-03-something-else",
+       "en": "Let's talk about something else"
+      },
+      {
+       "id": "notizie-03-great-news",
+       "en": "That's great news!"
+      },
+      {
+       "id": "notizie-03-sorry",
+       "en": "I'm sorry to hear that"
       }
      ]
     }
