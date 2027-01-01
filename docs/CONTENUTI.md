@@ -78,7 +78,7 @@ Il campo `tipo` ha un solo valore ammesso: `"ascolto"`. Serve per le lezioni **s
 
 #### Teoria
 
-Il campo `teoria` è **obbligatorio per ogni lezione nuova** (il test lo controlla).
+Il campo `teoria` è **obbligatorio per ogni lezione** (il test lo controlla).
 
 - `it`: italiano semplice, niente gergo grammaticale. **Nelle lezioni nuove preferisci parole neutre** (la teoria non ha una versione al maschile): scrivi «Sono stanca» come esempio solo se serve, e tra virgolette come frase di esempio; evita di rivolgerti a chi studia con aggettivi femminili («sei pronta»: meglio «puoi iniziare»). Le teorie già scritte non si riscrivono. 3–6 frasi brevi che spiegano la regola o il trucco della lezione, con 2–3 esempi tra virgolette.
 - `en`: le stesse cose in inglese molto semplice: frasi brevi, parole già insegnate quando possibile.
@@ -153,6 +153,8 @@ npm test
 ```
 
 (Node 22). Fa due cose: il validatore di formato (`src/content.js`) e i controlli di qualità (`tests/content-quality.test.js`): la risposta non compare in `it`, `accept` contiene `en` e non ha voci vuote o doppie, nessun `en` ripetuto in una lezione, titoli diversi, numero di lezioni, forma degli id. **Se un test fallisce, correggi il contenuto**, mai il test.
+
+Per le correzioni fatte con una persona c'è anche `node scripts/applica-correzioni.mjs correzioni.json` (il formato è in testa al file): **la sessione automatica non lo usa**.
 
 ## Coda
 

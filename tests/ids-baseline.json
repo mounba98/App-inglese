@@ -923,6 +923,1101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "l7",
+   "lessons": [
+    {
+     "id": "l7-01",
+     "items": [
+      {
+       "id": "l7-01-tired-yesterday",
+       "en": "I was tired yesterday"
+      },
+      {
+       "id": "l7-01-happy",
+       "en": "I was happy"
+      },
+      {
+       "id": "l7-01-at-home",
+       "en": "I was at home"
+      },
+      {
+       "id": "l7-01-hungry",
+       "en": "I was hungry"
+      },
+      {
+       "id": "l7-01-at-work",
+       "en": "I was at work"
+      },
+      {
+       "id": "l7-01-late",
+       "en": "I was late"
+      },
+      {
+       "id": "l7-01-sure",
+       "en": "I was sure"
+      }
+     ]
+    },
+    {
+     "id": "l7-02",
+     "items": [
+      {
+       "id": "l7-02-my-patient",
+       "en": "He was my patient"
+      },
+      {
+       "id": "l7-02-my-friend",
+       "en": "She was my friend"
+      },
+      {
+       "id": "l7-02-he-at-home",
+       "en": "He was at home"
+      },
+      {
+       "id": "l7-02-nice-day",
+       "en": "It was a nice day"
+      },
+      {
+       "id": "l7-02-very-kind",
+       "en": "She was very kind"
+      },
+      {
+       "id": "l7-02-food-good",
+       "en": "The food was good"
+      },
+      {
+       "id": "l7-02-it-far",
+       "en": "It was far"
+      },
+      {
+       "id": "l7-02-at-hospital",
+       "en": "She was at the hospital"
+      }
+     ]
+    },
+    {
+     "id": "l7-03",
+     "items": [
+      {
+       "id": "l7-03-you-kind",
+       "en": "You were very kind"
+      },
+      {
+       "id": "l7-03-we-friends",
+       "en": "We were friends"
+      },
+      {
+       "id": "l7-03-they-nurses",
+       "en": "They were nurses"
+      },
+      {
+       "id": "l7-03-we-hospital",
+       "en": "We were at the hospital"
+      },
+      {
+       "id": "l7-03-they-here",
+       "en": "They were here"
+      },
+      {
+       "id": "l7-03-you-right",
+       "en": "You were right"
+      },
+      {
+       "id": "l7-03-we-late",
+       "en": "We were late"
+      },
+      {
+       "id": "l7-03-they-happy",
+       "en": "They were happy"
+      }
+     ]
+    },
+    {
+     "id": "l7-04",
+     "items": [
+      {
+       "id": "l7-04-not-tired",
+       "en": "I wasn't tired"
+      },
+      {
+       "id": "l7-04-he-not-home",
+       "en": "He wasn't at home"
+      },
+      {
+       "id": "l7-04-she-not-here",
+       "en": "She wasn't here"
+      },
+      {
+       "id": "l7-04-not-far",
+       "en": "It wasn't far"
+      },
+      {
+       "id": "l7-04-we-not-alone",
+       "en": "We weren't alone"
+      },
+      {
+       "id": "l7-04-they-not-happy",
+       "en": "They weren't happy"
+      },
+      {
+       "id": "l7-04-not-ready",
+       "en": "I wasn't ready"
+      },
+      {
+       "id": "l7-04-we-not-late",
+       "en": "We weren't late"
+      }
+     ]
+    },
+    {
+     "id": "l7-05",
+     "items": [
+      {
+       "id": "l7-05-were-you-home",
+       "en": "Were you at home yesterday?"
+      },
+      {
+       "id": "l7-05-where-were-you",
+       "en": "Where were you?"
+      },
+      {
+       "id": "l7-05-was-he-work",
+       "en": "Was he at work?"
+      },
+      {
+       "id": "l7-05-was-she-here",
+       "en": "Was she here?"
+      },
+      {
+       "id": "l7-05-was-it-good",
+       "en": "Was it good?"
+      },
+      {
+       "id": "l7-05-was-it-far",
+       "en": "Was it far?"
+      },
+      {
+       "id": "l7-05-were-you-late",
+       "en": "Were you late?"
+      },
+      {
+       "id": "l7-05-where-was-he",
+       "en": "Where was he?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "lessons": [
+    {
+     "id": "l8-01",
+     "items": [
+      {
+       "id": "l8-01-i-worked-yesterday",
+       "en": "I worked yesterday"
+      },
+      {
+       "id": "l8-01-i-called-the-doctor",
+       "en": "I called the doctor"
+      },
+      {
+       "id": "l8-01-i-helped-a-patient",
+       "en": "I helped a patient"
+      },
+      {
+       "id": "l8-01-i-cleaned-the-kitchen",
+       "en": "I cleaned the kitchen"
+      },
+      {
+       "id": "l8-01-i-cooked-dinner",
+       "en": "I cooked dinner"
+      },
+      {
+       "id": "l8-01-i-stayed-at-home",
+       "en": "I stayed at home"
+      },
+      {
+       "id": "l8-01-i-walked-in-the-park",
+       "en": "I walked in the park"
+      },
+      {
+       "id": "l8-01-i-watched-tv",
+       "en": "I watched TV"
+      }
+     ]
+    },
+    {
+     "id": "l8-02",
+     "items": [
+      {
+       "id": "l8-02-she-called-her-sister",
+       "en": "She called her sister"
+      },
+      {
+       "id": "l8-02-he-helped-me",
+       "en": "He helped me"
+      },
+      {
+       "id": "l8-02-we-worked-together",
+       "en": "We worked together"
+      },
+      {
+       "id": "l8-02-they-arrived-late",
+       "en": "They arrived late"
+      },
+      {
+       "id": "l8-02-she-arrived-at-nine",
+       "en": "She arrived at nine"
+      },
+      {
+       "id": "l8-02-she-studied-english",
+       "en": "She studied English"
+      },
+      {
+       "id": "l8-02-the-bus-stopped-here",
+       "en": "The bus stopped here"
+      },
+      {
+       "id": "l8-02-he-visited-his-mother",
+       "en": "He visited his mother"
+      }
+     ]
+    },
+    {
+     "id": "l8-03",
+     "items": [
+      {
+       "id": "l8-03-i-worked-last-night",
+       "en": "I worked last night"
+      },
+      {
+       "id": "l8-03-we-visited-my-mother-last-week",
+       "en": "We visited my mother last week"
+      },
+      {
+       "id": "l8-03-she-called-an-hour-ago",
+       "en": "She called an hour ago"
+      },
+      {
+       "id": "l8-03-i-started-work-two-hours-ago",
+       "en": "I started work two hours ago"
+      },
+      {
+       "id": "l8-03-he-arrived-two-days-ago",
+       "en": "He arrived two days ago"
+      },
+      {
+       "id": "l8-03-i-cleaned-the-house-yesterday-morning",
+       "en": "I cleaned the house yesterday morning"
+      },
+      {
+       "id": "l8-03-they-stayed-here-last-week",
+       "en": "They stayed here last week"
+      },
+      {
+       "id": "l8-03-i-called-you-yesterday",
+       "en": "I called you yesterday"
+      }
+     ]
+    },
+    {
+     "id": "l8-04",
+     "items": [
+      {
+       "id": "l8-04-i-didn-t-work-yesterday",
+       "en": "I didn't work yesterday"
+      },
+      {
+       "id": "l8-04-she-didn-t-call-me",
+       "en": "She didn't call me"
+      },
+      {
+       "id": "l8-04-we-didn-t-stay-long",
+       "en": "We didn't stay long"
+      },
+      {
+       "id": "l8-04-they-didn-t-arrive-on-time",
+       "en": "They didn't arrive on time"
+      },
+      {
+       "id": "l8-04-i-didn-t-clean-the-kitchen",
+       "en": "I didn't clean the kitchen"
+      },
+      {
+       "id": "l8-04-he-didn-t-help-me",
+       "en": "He didn't help me"
+      },
+      {
+       "id": "l8-04-i-didn-t-cook-dinner",
+       "en": "I didn't cook dinner"
+      },
+      {
+       "id": "l8-04-i-didn-t-understand",
+       "en": "I didn't understand"
+      }
+     ]
+    },
+    {
+     "id": "l8-05",
+     "items": [
+      {
+       "id": "l8-05-did-you-call-the-doctor",
+       "en": "Did you call the doctor?"
+      },
+      {
+       "id": "l8-05-did-you-sleep-well",
+       "en": "Did you sleep well?"
+      },
+      {
+       "id": "l8-05-did-you-eat-lunch",
+       "en": "Did you eat lunch?"
+      },
+      {
+       "id": "l8-05-did-she-arrive-on-time",
+       "en": "Did she arrive on time?"
+      },
+      {
+       "id": "l8-05-where-did-you-work",
+       "en": "Where did you work?"
+      },
+      {
+       "id": "l8-05-what-did-you-cook",
+       "en": "What did you cook?"
+      },
+      {
+       "id": "l8-05-yes-i-did",
+       "en": "Yes, I did"
+      },
+      {
+       "id": "l8-05-no-i-didn-t",
+       "en": "No, I didn't"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "lessons": [
+    {
+     "id": "l9-01",
+     "items": [
+      {
+       "id": "l9-01-i-went-to-the-park",
+       "en": "I went to the park"
+      },
+      {
+       "id": "l9-01-we-went-to-the-hospital",
+       "en": "We went to the hospital"
+      },
+      {
+       "id": "l9-01-she-came-to-my-house",
+       "en": "She came to my house"
+      },
+      {
+       "id": "l9-01-they-came-here-yesterday",
+       "en": "They came here yesterday"
+      },
+      {
+       "id": "l9-01-i-had-a-good-day",
+       "en": "I had a good day"
+      },
+      {
+       "id": "l9-01-he-had-a-cold",
+       "en": "He had a cold"
+      },
+      {
+       "id": "l9-01-i-made-a-cake",
+       "en": "I made a cake"
+      },
+      {
+       "id": "l9-01-she-made-tea-for-me",
+       "en": "She made tea for me"
+      }
+     ]
+    },
+    {
+     "id": "l9-02",
+     "items": [
+      {
+       "id": "l9-02-i-saw-a-friend-today",
+       "en": "I saw a friend today"
+      },
+      {
+       "id": "l9-02-i-saw-the-doctor-yesterday",
+       "en": "I saw the doctor yesterday"
+      },
+      {
+       "id": "l9-02-i-took-the-bus",
+       "en": "I took the bus"
+      },
+      {
+       "id": "l9-02-she-took-her-medicine",
+       "en": "She took her medicine"
+      },
+      {
+       "id": "l9-02-he-gave-me-water",
+       "en": "He gave me water"
+      },
+      {
+       "id": "l9-02-we-ate-soup",
+       "en": "We ate soup"
+      },
+      {
+       "id": "l9-02-i-ate-breakfast",
+       "en": "I ate breakfast"
+      },
+      {
+       "id": "l9-02-i-got-a-message",
+       "en": "I got a message"
+      }
+     ]
+    },
+    {
+     "id": "l9-03",
+     "items": [
+      {
+       "id": "l9-03-i-slept-well",
+       "en": "I slept well"
+      },
+      {
+       "id": "l9-03-she-slept-ten-hours",
+       "en": "She slept ten hours"
+      },
+      {
+       "id": "l9-03-i-felt-tired",
+       "en": "I felt tired"
+      },
+      {
+       "id": "l9-03-he-felt-better",
+       "en": "He felt better"
+      },
+      {
+       "id": "l9-03-she-said-hello",
+       "en": "She said hello"
+      },
+      {
+       "id": "l9-03-he-said-yes",
+       "en": "He said yes"
+      },
+      {
+       "id": "l9-03-i-told-him-my-name",
+       "en": "I told him my name"
+      },
+      {
+       "id": "l9-03-i-knew-your-mother",
+       "en": "I knew your mother"
+      }
+     ]
+    },
+    {
+     "id": "l9-04",
+     "items": [
+      {
+       "id": "l9-04-i-thought-about-you",
+       "en": "I thought about you"
+      },
+      {
+       "id": "l9-04-i-thought-you-were-tired",
+       "en": "I thought you were tired"
+      },
+      {
+       "id": "l9-04-i-bought-bread",
+       "en": "I bought bread"
+      },
+      {
+       "id": "l9-04-she-bought-some-milk",
+       "en": "She bought some milk"
+      },
+      {
+       "id": "l9-04-i-found-my-keys",
+       "en": "I found my keys"
+      },
+      {
+       "id": "l9-04-he-found-a-job",
+       "en": "He found a job"
+      },
+      {
+       "id": "l9-04-she-found-her-phone",
+       "en": "She found her phone"
+      }
+     ]
+    },
+    {
+     "id": "l9-05",
+     "items": [
+      {
+       "id": "l9-05-i-didn-t-go-to-work",
+       "en": "I didn't go to work"
+      },
+      {
+       "id": "l9-05-she-didn-t-eat-lunch",
+       "en": "She didn't eat lunch"
+      },
+      {
+       "id": "l9-05-he-didn-t-see-me",
+       "en": "He didn't see me"
+      },
+      {
+       "id": "l9-05-did-you-sleep-well-last-night",
+       "en": "Did you sleep well last night?"
+      },
+      {
+       "id": "l9-05-did-you-have-breakfast",
+       "en": "Did you have breakfast?"
+      },
+      {
+       "id": "l9-05-what-did-you-eat",
+       "en": "What did you eat?"
+      },
+      {
+       "id": "l9-05-where-did-you-go",
+       "en": "Where did you go?"
+      },
+      {
+       "id": "l9-05-did-you-take-your-medicine",
+       "en": "Did you take your medicine?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "lessons": [
+    {
+     "id": "l10-01",
+     "items": [
+      {
+       "id": "l10-01-call-you-tomorrow",
+       "en": "I will call you tomorrow"
+      },
+      {
+       "id": "l10-01-she-will-arrive-later",
+       "en": "She will arrive later"
+      },
+      {
+       "id": "l10-01-see-you-next-week",
+       "en": "We will see you next week"
+      },
+      {
+       "id": "l10-01-sunny-tomorrow",
+       "en": "It will be sunny tomorrow"
+      },
+      {
+       "id": "l10-01-doctor-here-soon",
+       "en": "The doctor will be here soon"
+      },
+      {
+       "id": "l10-01-help-us-in-an-hour",
+       "en": "They will help us in an hour"
+      },
+      {
+       "id": "l10-01-at-work-tomorrow",
+       "en": "I will be at work tomorrow"
+      },
+      {
+       "id": "l10-01-feel-better-soon",
+       "en": "You will feel better soon"
+      }
+     ]
+    },
+    {
+     "id": "l10-02",
+     "items": [
+      {
+       "id": "l10-02-help-you",
+       "en": "I'll help you"
+      },
+      {
+       "id": "l10-02-get-you-water",
+       "en": "I'll get you some water"
+      },
+      {
+       "id": "l10-02-back-in-five-minutes",
+       "en": "I'll be back in five minutes"
+      },
+      {
+       "id": "l10-02-call-you-later",
+       "en": "I'll call you later"
+      },
+      {
+       "id": "l10-02-stay-with-you",
+       "en": "I'll stay with you"
+      },
+      {
+       "id": "l10-02-do-it-now",
+       "en": "I'll do it now"
+      },
+      {
+       "id": "l10-02-bring-you-a-blanket",
+       "en": "I'll bring you a blanket"
+      },
+      {
+       "id": "l10-02-take-you-home",
+       "en": "I'll take you home"
+      }
+     ]
+    },
+    {
+     "id": "l10-03",
+     "items": [
+      {
+       "id": "l10-03-dont-worry",
+       "en": "Don't worry, it will be fine"
+      },
+      {
+       "id": "l10-03-wont-take-long",
+       "en": "It won't take long"
+      },
+      {
+       "id": "l10-03-wont-hurt",
+       "en": "It won't hurt"
+      },
+      {
+       "id": "l10-03-wont-be-late",
+       "en": "I won't be late"
+      },
+      {
+       "id": "l10-03-doctor-wont-be-long",
+       "en": "The doctor won't be long"
+      },
+      {
+       "id": "l10-03-wont-be-alone",
+       "en": "You won't be alone"
+      },
+      {
+       "id": "l10-03-she-wont-be-here",
+       "en": "She won't be here tomorrow"
+      },
+      {
+       "id": "l10-03-wont-forget-you",
+       "en": "We won't forget you"
+      }
+     ]
+    },
+    {
+     "id": "l10-04",
+     "items": [
+      {
+       "id": "l10-04-will-you-help-me",
+       "en": "Will you help me?"
+      },
+      {
+       "id": "l10-04-will-you-be-at-home",
+       "en": "Will you be at home tomorrow?"
+      },
+      {
+       "id": "l10-04-will-you-call-me-later",
+       "en": "Will you call me later?"
+      },
+      {
+       "id": "l10-04-what-will-you-do",
+       "en": "What will you do tomorrow?"
+      },
+      {
+       "id": "l10-04-where-will-you-be",
+       "en": "Where will you be next week?"
+      },
+      {
+       "id": "l10-04-when-will-she-arrive",
+       "en": "When will she arrive?"
+      },
+      {
+       "id": "l10-04-yes-i-will",
+       "en": "Yes, I will"
+      },
+      {
+       "id": "l10-04-no-i-wont",
+       "en": "No, I won't"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "lessons": [
+    {
+     "id": "l11-01",
+     "items": [
+      {
+       "id": "l11-01-visit-mother",
+       "en": "I'm going to visit my mother on Sunday"
+      },
+      {
+       "id": "l11-01-cook-dinner",
+       "en": "I'm going to cook dinner tonight"
+      },
+      {
+       "id": "l11-01-she-call",
+       "en": "She's going to call you tomorrow"
+      },
+      {
+       "id": "l11-01-see-doctor",
+       "en": "We're going to see the doctor on Monday"
+      },
+      {
+       "id": "l11-01-stay-home",
+       "en": "They're going to stay at home"
+      },
+      {
+       "id": "l11-01-he-work",
+       "en": "He's going to work tomorrow"
+      },
+      {
+       "id": "l11-01-study-english",
+       "en": "I'm going to study English"
+      },
+      {
+       "id": "l11-01-go-park",
+       "en": "We're going to go to the park"
+      }
+     ]
+    },
+    {
+     "id": "l11-02",
+     "items": [
+      {
+       "id": "l11-02-rain",
+       "en": "Look, it's going to rain"
+      },
+      {
+       "id": "l11-02-sunny",
+       "en": "It's going to be sunny soon"
+      },
+      {
+       "id": "l11-02-fall",
+       "en": "Be careful, you're going to fall"
+      },
+      {
+       "id": "l11-02-bus-leave",
+       "en": "The bus is going to leave"
+      },
+      {
+       "id": "l11-02-hurt-little",
+       "en": "This is going to hurt a little"
+      },
+      {
+       "id": "l11-02-late",
+       "en": "We're going to be late"
+      },
+      {
+       "id": "l11-02-sleep",
+       "en": "I'm very tired, I'm going to sleep"
+      },
+      {
+       "id": "l11-02-long-day",
+       "en": "It's going to be a long day"
+      }
+     ]
+    },
+    {
+     "id": "l11-03",
+     "items": [
+      {
+       "id": "l11-03-not-cook",
+       "en": "I'm not going to cook tonight"
+      },
+      {
+       "id": "l11-03-not-come",
+       "en": "She isn't going to come tomorrow"
+      },
+      {
+       "id": "l11-03-not-work",
+       "en": "He isn't going to work today"
+      },
+      {
+       "id": "l11-03-not-late",
+       "en": "We aren't going to be late"
+      },
+      {
+       "id": "l11-03-not-eat-here",
+       "en": "They aren't going to eat here"
+      },
+      {
+       "id": "l11-03-not-rain",
+       "en": "It isn't going to rain today"
+      },
+      {
+       "id": "l11-03-not-forget",
+       "en": "I'm not going to forget you"
+      },
+      {
+       "id": "l11-03-not-hurt",
+       "en": "It isn't going to hurt"
+      }
+     ]
+    },
+    {
+     "id": "l11-04",
+     "items": [
+      {
+       "id": "l11-04-eat-lunch",
+       "en": "Are you going to eat lunch?"
+      },
+      {
+       "id": "l11-04-what-tomorrow",
+       "en": "What are you going to do tomorrow?"
+      },
+      {
+       "id": "l11-04-doctor-come",
+       "en": "Is the doctor going to come this afternoon?"
+      },
+      {
+       "id": "l11-04-where-stay",
+       "en": "Where are you going to stay?"
+      },
+      {
+       "id": "l11-04-what-time",
+       "en": "What time is she going to arrive?"
+      },
+      {
+       "id": "l11-04-who-help",
+       "en": "Who is going to help you?"
+      },
+      {
+       "id": "l11-04-yes-i-am",
+       "en": "Yes, I am"
+      },
+      {
+       "id": "l11-04-no-im-not",
+       "en": "No, I'm not"
+      }
+     ]
+    },
+    {
+     "id": "l11-05",
+     "items": [
+      {
+       "id": "l11-05-blood-pressure",
+       "en": "I'm going to check your blood pressure"
+      },
+      {
+       "id": "l11-05-doctor-visit",
+       "en": "The doctor is going to visit you this afternoon"
+      },
+      {
+       "id": "l11-05-call-sister",
+       "en": "I'm going to call my sister tonight"
+      },
+      {
+       "id": "l11-05-wait-help",
+       "en": "Wait, I'll help you"
+      },
+      {
+       "id": "l11-05-stay-with-you",
+       "en": "Don't worry, I'll stay with you"
+      },
+      {
+       "id": "l11-05-dinner-mother",
+       "en": "We're going to have dinner with my mother"
+      },
+      {
+       "id": "l11-05-look-sky",
+       "en": "Look at the sky! It's going to rain"
+      },
+      {
+       "id": "l11-05-promise-back",
+       "en": "I promise, I'll be back soon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "lessons": [
+    {
+     "id": "l12-01",
+     "items": [
+      {
+       "id": "l12-01-swim",
+       "en": "I can swim"
+      },
+      {
+       "id": "l12-01-cook",
+       "en": "I can cook"
+      },
+      {
+       "id": "l12-01-she-drive",
+       "en": "She can drive"
+      },
+      {
+       "id": "l12-01-he-italian",
+       "en": "He can speak a little Italian"
+      },
+      {
+       "id": "l12-01-cant-drive",
+       "en": "I can't drive"
+      },
+      {
+       "id": "l12-01-she-cant-cook",
+       "en": "She can't cook"
+      },
+      {
+       "id": "l12-01-can-you-swim",
+       "en": "Can you swim?"
+      },
+      {
+       "id": "l12-01-bike",
+       "en": "I can ride a bike"
+      }
+     ]
+    },
+    {
+     "id": "l12-02",
+     "items": [
+      {
+       "id": "l12-02-move-arm",
+       "en": "Can you move your arm?"
+      },
+      {
+       "id": "l12-02-stand-up",
+       "en": "Can you stand up?"
+      },
+      {
+       "id": "l12-02-can-you-walk",
+       "en": "Can you walk?"
+      },
+      {
+       "id": "l12-02-cant-move-leg",
+       "en": "I can't move my leg"
+      },
+      {
+       "id": "l12-02-cant-sleep",
+       "en": "I can't sleep"
+      },
+      {
+       "id": "l12-02-cant-open-bottle",
+       "en": "I can't open the bottle"
+      },
+      {
+       "id": "l12-02-yes-i-can",
+       "en": "Yes, I can"
+      },
+      {
+       "id": "l12-02-no-i-cant",
+       "en": "No, I can't"
+      }
+     ]
+    },
+    {
+     "id": "l12-03",
+     "items": [
+      {
+       "id": "l12-03-sit-here",
+       "en": "Can I sit here?"
+      },
+      {
+       "id": "l12-03-yes-you-can",
+       "en": "Yes, you can"
+      },
+      {
+       "id": "l12-03-no-you-cant",
+       "en": "No, you can't"
+      },
+      {
+       "id": "l12-03-come-in",
+       "en": "Can I come in?"
+      },
+      {
+       "id": "l12-03-use-bathroom",
+       "en": "Can I use the bathroom?"
+      },
+      {
+       "id": "l12-03-get-dressed",
+       "en": "You can get dressed now"
+      },
+      {
+       "id": "l12-03-wait-here",
+       "en": "You can wait here"
+      },
+      {
+       "id": "l12-03-no-smoking",
+       "en": "You can't smoke here"
+      }
+     ]
+    },
+    {
+     "id": "l12-04",
+     "items": [
+      {
+       "id": "l12-04-repeat",
+       "en": "Could you repeat that, please?"
+      },
+      {
+       "id": "l12-04-sit-down",
+       "en": "Could you sit down, please?"
+      },
+      {
+       "id": "l12-04-wait-moment",
+       "en": "Could you wait a moment, please?"
+      },
+      {
+       "id": "l12-04-open-mouth",
+       "en": "Could you open your mouth, please?"
+      },
+      {
+       "id": "l12-04-come-with-me",
+       "en": "Could you come with me, please?"
+      },
+      {
+       "id": "l12-04-help-bag",
+       "en": "Could you help me with this bag?"
+      },
+      {
+       "id": "l12-04-louder",
+       "en": "Could you speak a little louder, please?"
+      },
+      {
+       "id": "l12-04-glass-water",
+       "en": "Could I have a glass of water, please?"
+      }
+     ]
+    },
+    {
+     "id": "l12-05",
+     "items": [
+      {
+       "id": "l12-05-swim-child",
+       "en": "I could swim when I was a child"
+      },
+      {
+       "id": "l12-05-couldnt-sleep",
+       "en": "I couldn't sleep last night"
+      },
+      {
+       "id": "l12-05-she-couldnt-come",
+       "en": "She couldn't come yesterday"
+      },
+      {
+       "id": "l12-05-couldnt-find-keys",
+       "en": "I couldn't find my keys"
+      },
+      {
+       "id": "l12-05-drive-twenty",
+       "en": "Could you drive when you were twenty?"
+      },
+      {
+       "id": "l12-05-go-walk",
+       "en": "We could go for a walk"
+      },
+      {
+       "id": "l12-05-call-daughter",
+       "en": "You could call your daughter"
+      },
+      {
+       "id": "l12-05-rain-later",
+       "en": "It could rain later"
+      }
+     ]
+    }
+   ]
   }
  ],
  "topics": [
@@ -958,7 +2053,7 @@
       },
       {
        "id": "casa-01-flat",
-       "en": "I live in a flat"
+       "en": "I live in an apartment"
       }
      ]
     },
@@ -1028,7 +2123,7 @@
       },
       {
        "id": "casa-03-neighbour",
-       "en": "My neighbour is very kind"
+       "en": "My neighbor is very kind"
       }
      ]
     }
@@ -1249,7 +2344,7 @@
       },
       {
        "id": "tempo-02-season",
-       "en": "My favourite season is spring"
+       "en": "My favorite season is spring"
       },
       {
        "id": "tempo-02-summer",
@@ -1423,7 +2518,7 @@
       },
       {
        "id": "lavoro-02-holiday",
-       "en": "I am on holiday next week"
+       "en": "I am on vacation next week"
       }
      ]
     }
@@ -1465,7 +2560,7 @@
       },
       {
        "id": "tempo-libero-01-travel",
-       "en": "I love travelling"
+       "en": "I love traveling"
       }
      ]
     },
@@ -1503,6 +2598,682 @@
       {
        "id": "tempo-libero-02-see",
        "en": "See you on Sunday"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vestiti",
+   "lessons": [
+    {
+     "id": "vestiti-01",
+     "items": [
+      {
+       "id": "vestiti-01-coat",
+       "en": "Put on your coat"
+      },
+      {
+       "id": "vestiti-01-jacket",
+       "en": "Take off your jacket"
+      },
+      {
+       "id": "vestiti-01-sweater",
+       "en": "This is my sweater"
+      },
+      {
+       "id": "vestiti-01-pants",
+       "en": "These are my pants"
+      },
+      {
+       "id": "vestiti-01-socks",
+       "en": "Here are your socks"
+      },
+      {
+       "id": "vestiti-01-shoes",
+       "en": "Where are my shoes?"
+      },
+      {
+       "id": "vestiti-01-hat",
+       "en": "Do you want your hat?"
+      },
+      {
+       "id": "vestiti-01-scarf",
+       "en": "Put on a scarf, it's cold"
+      }
+     ]
+    },
+    {
+     "id": "vestiti-02",
+     "items": [
+      {
+       "id": "vestiti-02-help",
+       "en": "Can I help you get dressed?"
+      },
+      {
+       "id": "vestiti-02-arm",
+       "en": "Lift your arm, please"
+      },
+      {
+       "id": "vestiti-02-sleeve",
+       "en": "Put your arm in here"
+      },
+      {
+       "id": "vestiti-02-tight",
+       "en": "Is it too tight?"
+      },
+      {
+       "id": "vestiti-02-loose",
+       "en": "Is it too loose?"
+      },
+      {
+       "id": "vestiti-02-comfy",
+       "en": "Is it comfortable?"
+      },
+      {
+       "id": "vestiti-02-buttons",
+       "en": "Do you need help with the buttons?"
+      },
+      {
+       "id": "vestiti-02-laces",
+       "en": "Let me tie your shoes"
+      }
+     ]
+    },
+    {
+     "id": "vestiti-03",
+     "items": [
+      {
+       "id": "vestiti-03-size",
+       "en": "What size are you?"
+      },
+      {
+       "id": "vestiti-03-medium",
+       "en": "My size is medium"
+      },
+      {
+       "id": "vestiti-03-small",
+       "en": "It's too small"
+      },
+      {
+       "id": "vestiti-03-shoes-tight",
+       "en": "These shoes are too tight"
+      },
+      {
+       "id": "vestiti-03-wet",
+       "en": "Your pants are wet"
+      },
+      {
+       "id": "vestiti-03-change",
+       "en": "Let's change your clothes"
+      },
+      {
+       "id": "vestiti-03-nice",
+       "en": "What a nice sweater!"
+      },
+      {
+       "id": "vestiti-03-warm",
+       "en": "Are you warm enough?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "negozi",
+   "lessons": [
+    {
+     "id": "negozi-01",
+     "items": [
+      {
+       "id": "negozi-01-store",
+       "en": "I'm going to the store"
+      },
+      {
+       "id": "negozi-01-pharmacy",
+       "en": "The pharmacy is open"
+      },
+      {
+       "id": "negozi-01-closed",
+       "en": "The supermarket is closed today"
+      },
+      {
+       "id": "negozi-01-where",
+       "en": "Where is the supermarket?"
+      },
+      {
+       "id": "negozi-01-looking",
+       "en": "I'm looking for a pharmacy"
+      },
+      {
+       "id": "negozi-01-bread",
+       "en": "I need to buy some bread"
+      },
+      {
+       "id": "negozi-01-opens",
+       "en": "The store opens at nine"
+      },
+      {
+       "id": "negozi-01-groceries",
+       "en": "I'm going grocery shopping"
+      }
+     ]
+    },
+    {
+     "id": "negozi-02",
+     "items": [
+      {
+       "id": "negozi-02-how-much",
+       "en": "How much is it?"
+      },
+      {
+       "id": "negozi-02-five",
+       "en": "It's five dollars"
+      },
+      {
+       "id": "negozi-02-apples",
+       "en": "How much are the apples?"
+      },
+      {
+       "id": "negozi-02-expensive",
+       "en": "It's too expensive"
+      },
+      {
+       "id": "negozi-02-milk",
+       "en": "Do you have milk?"
+      },
+      {
+       "id": "negozi-02-sorry",
+       "en": "I'm sorry, we don't have it"
+      },
+      {
+       "id": "negozi-02-card",
+       "en": "Can I pay by card?"
+      },
+      {
+       "id": "negozi-02-cash",
+       "en": "Cash or card?"
+      }
+     ]
+    },
+    {
+     "id": "negozi-03",
+     "items": [
+      {
+       "id": "negozi-03-receipt",
+       "en": "Here is your receipt"
+      },
+      {
+       "id": "negozi-03-bag",
+       "en": "Do you need a bag?"
+      },
+      {
+       "id": "negozi-03-change",
+       "en": "Here is your change"
+      },
+      {
+       "id": "negozi-03-medicine",
+       "en": "I need medicine for a client"
+      },
+      {
+       "id": "negozi-03-excuse",
+       "en": "Excuse me, can you help me?"
+      },
+      {
+       "id": "negozi-03-just",
+       "en": "I'm just looking, thank you"
+      },
+      {
+       "id": "negozi-03-corner",
+       "en": "The pharmacy is on the corner"
+      },
+      {
+       "id": "negozi-03-day",
+       "en": "Have a nice day"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "citta",
+   "lessons": [
+    {
+     "id": "citta-01",
+     "items": [
+      {
+       "id": "citta-01-bus-stop",
+       "en": "Excuse me, where is the bus stop?"
+      },
+      {
+       "id": "citta-01-station",
+       "en": "Where is the train station?"
+      },
+      {
+       "id": "citta-01-hospital",
+       "en": "Is there a hospital near here?"
+      },
+      {
+       "id": "citta-01-post-office",
+       "en": "The post office is across the street"
+      },
+      {
+       "id": "citta-01-square",
+       "en": "The market is in the main square"
+      },
+      {
+       "id": "citta-01-long-street",
+       "en": "This street is very long"
+      },
+      {
+       "id": "citta-01-next-to",
+       "en": "The bank is next to the pharmacy"
+      },
+      {
+       "id": "citta-01-nearest",
+       "en": "Where is the nearest pharmacy?"
+      }
+     ]
+    },
+    {
+     "id": "citta-02",
+     "items": [
+      {
+       "id": "citta-02-straight",
+       "en": "Go straight ahead"
+      },
+      {
+       "id": "citta-02-turn-left",
+       "en": "Turn left at the corner"
+      },
+      {
+       "id": "citta-02-turn-right",
+       "en": "Turn right at the traffic light"
+      },
+      {
+       "id": "citta-02-on-right",
+       "en": "It's on the right"
+      },
+      {
+       "id": "citta-02-on-left",
+       "en": "It's on your left"
+      },
+      {
+       "id": "citta-02-across-from",
+       "en": "It's across from the hospital"
+      },
+      {
+       "id": "citta-02-second-street",
+       "en": "Take the second street on the right"
+      },
+      {
+       "id": "citta-02-cant-miss",
+       "en": "You can't miss it"
+      }
+     ]
+    },
+    {
+     "id": "citta-03",
+     "items": [
+      {
+       "id": "citta-03-far",
+       "en": "Is it far from here?"
+      },
+      {
+       "id": "citta-03-not-far",
+       "en": "It's not far from here"
+      },
+      {
+       "id": "citta-03-walk",
+       "en": "It's a five-minute walk"
+      },
+      {
+       "id": "citta-03-bus-number",
+       "en": "Take the number 3 bus"
+      },
+      {
+       "id": "citta-03-bus-stops",
+       "en": "The bus stops in front of the station"
+      },
+      {
+       "id": "citta-03-get-off",
+       "en": "Get off at the second stop"
+      },
+      {
+       "id": "citta-03-walk-close",
+       "en": "You can walk, it's close"
+      },
+      {
+       "id": "citta-03-show-way",
+       "en": "I'll show you the way"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viaggi",
+   "lessons": [
+    {
+     "id": "viaggi-01",
+     "items": [
+      {
+       "id": "viaggi-01-come-from",
+       "en": "Where do you come from?"
+      },
+      {
+       "id": "viaggi-01-country",
+       "en": "Which country are you from?"
+      },
+      {
+       "id": "viaggi-01-morocco",
+       "en": "I come from Morocco"
+      },
+      {
+       "id": "viaggi-01-welcome",
+       "en": "Welcome to Italy!"
+      },
+      {
+       "id": "viaggi-01-first-time",
+       "en": "Is this your first time in Italy?"
+      },
+      {
+       "id": "viaggi-01-arrive",
+       "en": "When did you arrive?"
+      },
+      {
+       "id": "viaggi-01-syria",
+       "en": "My family is in Syria"
+      }
+     ]
+    },
+    {
+     "id": "viaggi-02",
+     "items": [
+      {
+       "id": "viaggi-02-how-was",
+       "en": "How was your trip?"
+      },
+      {
+       "id": "viaggi-02-long",
+       "en": "It was a long trip"
+      },
+      {
+       "id": "viaggi-02-train",
+       "en": "I traveled by train"
+      },
+      {
+       "id": "viaggi-02-plane",
+       "en": "Did you come by plane?"
+      },
+      {
+       "id": "viaggi-02-bus",
+       "en": "I came by bus"
+      },
+      {
+       "id": "viaggi-02-difficult",
+       "en": "Was the trip difficult?"
+      },
+      {
+       "id": "viaggi-02-tired",
+       "en": "Are you tired after the trip?"
+      }
+     ]
+    },
+    {
+     "id": "viaggi-03",
+     "items": [
+      {
+       "id": "viaggi-03-suitcase",
+       "en": "Where is your suitcase?"
+      },
+      {
+       "id": "viaggi-03-passport",
+       "en": "I lost my passport"
+      },
+      {
+       "id": "viaggi-03-ticket",
+       "en": "I need my ticket"
+      },
+      {
+       "id": "viaggi-03-airport",
+       "en": "The airport is far from here"
+      },
+      {
+       "id": "viaggi-03-luggage",
+       "en": "Do you have any luggage?"
+      },
+      {
+       "id": "viaggi-03-good-trip",
+       "en": "Have a good trip!"
+      },
+      {
+       "id": "viaggi-03-visit",
+       "en": "I'd like to visit your country"
+      },
+      {
+       "id": "viaggi-03-vacation",
+       "en": "Are you here on vacation?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "telefono",
+   "lessons": [
+    {
+     "id": "telefono-01",
+     "items": [
+      {
+       "id": "telefono-01-dead",
+       "en": "My phone is dead"
+      },
+      {
+       "id": "telefono-01-low",
+       "en": "My battery is low"
+      },
+      {
+       "id": "telefono-01-charger",
+       "en": "Do you have a charger?"
+      },
+      {
+       "id": "telefono-01-charge",
+       "en": "Can I charge my phone here?"
+      },
+      {
+       "id": "telefono-01-password",
+       "en": "What's the Wi-Fi password?"
+      },
+      {
+       "id": "telefono-01-turn-off",
+       "en": "Turn off your phone, please"
+      },
+      {
+       "id": "telefono-01-turn-on",
+       "en": "Can you turn on your phone?"
+      },
+      {
+       "id": "telefono-01-where",
+       "en": "Where is my phone?"
+      }
+     ]
+    },
+    {
+     "id": "telefono-02",
+     "items": [
+      {
+       "id": "telefono-02-send",
+       "en": "Send me a message"
+      },
+      {
+       "id": "telefono-02-text",
+       "en": "I'll text you tonight"
+      },
+      {
+       "id": "telefono-02-get",
+       "en": "Did you get my message?"
+      },
+      {
+       "id": "telefono-02-sent",
+       "en": "I sent you a photo"
+      },
+      {
+       "id": "telefono-02-picture",
+       "en": "Can you take a picture of us?"
+      },
+      {
+       "id": "telefono-02-not-seen",
+       "en": "I didn't see your message"
+      }
+     ]
+    },
+    {
+     "id": "telefono-03",
+     "items": [
+      {
+       "id": "telefono-03-number",
+       "en": "What's your phone number?"
+      },
+      {
+       "id": "telefono-03-here",
+       "en": "Here is my number"
+      },
+      {
+       "id": "telefono-03-save",
+       "en": "Save my number"
+      },
+      {
+       "id": "telefono-03-can-call",
+       "en": "Can I call you?"
+      },
+      {
+       "id": "telefono-03-call-back",
+       "en": "I'll call you back"
+      },
+      {
+       "id": "telefono-03-hear",
+       "en": "I can't hear you"
+      },
+      {
+       "id": "telefono-03-missed",
+       "en": "I missed your call"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emozioni",
+   "lessons": [
+    {
+     "id": "emozioni-01",
+     "items": [
+      {
+       "id": "emozioni-01-worried",
+       "en": "I'm worried"
+      },
+      {
+       "id": "emozioni-01-sad",
+       "en": "I feel sad today"
+      },
+      {
+       "id": "emozioni-01-lonely",
+       "en": "I feel lonely"
+      },
+      {
+       "id": "emozioni-01-scared",
+       "en": "I'm scared"
+      },
+      {
+       "id": "emozioni-01-angry",
+       "en": "I'm angry"
+      },
+      {
+       "id": "emozioni-01-nervous",
+       "en": "I'm a little nervous"
+      },
+      {
+       "id": "emozioni-01-relieved",
+       "en": "I'm so relieved"
+      },
+      {
+       "id": "emozioni-01-proud",
+       "en": "I'm proud of you"
+      }
+     ]
+    },
+    {
+     "id": "emozioni-02",
+     "items": [
+      {
+       "id": "emozioni-02-wrong",
+       "en": "What's wrong?"
+      },
+      {
+       "id": "emozioni-02-worried",
+       "en": "Are you worried about something?"
+      },
+      {
+       "id": "emozioni-02-sad",
+       "en": "Are you feeling sad?"
+      },
+      {
+       "id": "emozioni-02-scared",
+       "en": "Are you scared?"
+      },
+      {
+       "id": "emozioni-02-lonely",
+       "en": "Do you feel lonely?"
+      },
+      {
+       "id": "emozioni-02-crying",
+       "en": "Why are you crying?"
+      },
+      {
+       "id": "emozioni-02-talk",
+       "en": "Do you want to talk about it?"
+      },
+      {
+       "id": "emozioni-02-better",
+       "en": "Do you feel a little better?"
+      }
+     ]
+    },
+    {
+     "id": "emozioni-03",
+     "items": [
+      {
+       "id": "emozioni-03-here",
+       "en": "I'm here for you"
+      },
+      {
+       "id": "emozioni-03-listening",
+       "en": "I'm listening"
+      },
+      {
+       "id": "emozioni-03-time",
+       "en": "Take your time"
+      },
+      {
+       "id": "emozioni-03-cry",
+       "en": "It's okay to cry"
+      },
+      {
+       "id": "emozioni-03-understand",
+       "en": "I understand how you feel"
+      },
+      {
+       "id": "emozioni-03-safe",
+       "en": "You're safe here"
+      },
+      {
+       "id": "emozioni-03-breathe",
+       "en": "Breathe slowly with me"
+      },
+      {
+       "id": "emozioni-03-hug",
+       "en": "Would you like a hug?"
       }
      ]
     }
