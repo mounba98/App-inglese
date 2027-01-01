@@ -101,7 +101,8 @@ async function telefono({ memoria = null, serviceWorker = false, audio = false, 
 }
 
 const titolo = (page, nome) => page.getByRole('heading', { name: nome, exact: true }).waitFor();
-const tocca = (page, nome) => page.getByRole('button', { name: nome }).click();
+// «Indietro» c'è in cima e in fondo nelle pagine lunghe: basta il primo.
+const tocca = (page, nome) => (nome === 'Indietro' ? page.getByRole('button', { name: nome }).first() : page.getByRole('button', { name: nome })).click();
 
 // Nessuno scorrimento orizzontale a 360 px.
 async function entraNelloSchermo(page, dove) {
@@ -126,7 +127,7 @@ async function nuovoUtente(page, partenza) {
   await page.locator('.hero').waitFor();
 }
 
-// Una lezione normale: al primo elemento una scelta sbagliata e due volte «Non lo so».
+// Una lezione normale: al primo elemento una scelta sbagliata, poi «Un aiuto» e «Mostra la risposta».
 async function lezioneNormale(page, lezione) {
   await tocca(page, 'Inizia la lezione');
   await page.locator('.teoria').waitFor();
@@ -152,15 +153,18 @@ async function lezioneNormale(page, lezione) {
     const campo = page.locator('#risposta');
     await campo.waitFor();
     if (i === 0) {
-      await tocca(page, 'Non lo so');
+      await tocca(page, 'Controlla');
+      await page.getByText('Scrivi la risposta, oppure tocca «Un aiuto»').waitFor();
+      await tocca(page, 'Un aiuto');
       await page.locator('.hint-text').waitFor();
       await entraNelloSchermo(page, 'scrivi con aiuto');
-      await tocca(page, 'Non lo so');
+      await tocca(page, 'Mostra la risposta');
       await page.getByText(`La risposta è: ${item.en}`).waitFor();
       await tocca(page, 'Avanti');
     } else {
       await campo.fill(item.en);
       await tocca(page, 'Controlla');
+      await page.locator('.esito-prima').filter({ hasText: `«${item.en}»: giusto!` }).waitFor();
     }
   }
   await page.locator('.card.fine').waitFor();
@@ -450,6 +454,67 @@ const prove = {
     // Da casa «indietro» lascia l'app.
     await page.goBack();
     assert.equal(page.url(), 'about:blank');
+    await context.close();
+  },
+
+  'risposte sbagliate: «So già scriverle», suggerimento, confronto, apostrofo e aiuto': async () => {
+    const { context, page } = await telefono();
+    await nuovoUtente(page, /^Me la cavo/);
+    const lezione = levels[6].lessons.find((l) => l.items.some((i) => i.en === 'I wasn\'t tired'));
+    await tocca(page, /^Tutte le lezioni/);
+    await tocca(page, new RegExp(`^${lezione.title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`));
+    await page.locator('.teoria').waitFor();
+    await tocca(page, 'So già scriverle');
+    const campo = page.locator('#risposta');
+    const scrivi = async (testo) => { await campo.fill(testo); await tocca(page, 'Controlla'); };
+    const [primo, secondo] = lezione.items;
+    assert.equal(primo.en, 'I wasn\'t tired');
+
+    await scrivi('I wasn\'t tred');
+    await page.getByText('Quasi! Controlla come è scritto').waitFor();
+    await scrivi('I was tired');
+    await page.locator('.riga-confronto.giusta mark').filter({ hasText: 'wasn\'t' }).waitFor();
+    await page.locator('.riga-confronto.tua mark').filter({ hasText: 'was' }).waitFor();
+    await page.getByText('Le parole sottolineate sono diverse.').waitFor();
+    assert.equal(await page.locator('#app').getByRole('button', { name: 'Ascolta' }).count() + await page.locator('.card .note').count(), 1);
+    await entraNelloSchermo(page, 'confronto');
+    await tocca(page, 'Avanti');
+
+    await scrivi(secondo.en.replace(/'/g, ''));
+    const chip = page.locator('.esito-prima');
+    if (secondo.en.includes('\'')) await chip.filter({ hasText: `Giusto! Si scrive: ${secondo.en}` }).waitFor();
+    else await chip.filter({ hasText: 'giusto!' }).waitFor();
+    await tocca(page, 'Un aiuto');
+    await scrivi(lezione.items[2].en.replace(/'/g, ''));
+    await chip.filter({ hasText: 'con l\'aiuto' }).waitFor();
+    assert.ok(await chip.evaluate((e) => e.getBoundingClientRect().top > document.querySelector('.prompt').getBoundingClientRect().bottom), 'la conferma non sta sopra la domanda nuova');
+    await context.close();
+  },
+
+  'ritorno dopo 10 giorni: si ricomincia con 8 parole, e il codice sta su una riga': async () => {
+    const giorno = (n) => new Date(Date.now() - n * 86_400_000).toLocaleDateString('sv-SE');
+    const fatte = levels.slice(0, 4).flatMap((l) => l.lessons.map((x) => x.id));
+    const parole = levels.slice(1, 4).flatMap((l) => l.lessons.flatMap((x) => x.items)).slice(0, 30);
+    const { context, page } = await telefono({
+      memoria: {
+        'inglese-v1': JSON.stringify({ completed: fatte, cards: Object.fromEntries(parole.map((p) => [p.id, { box: 1, due: giorno(10) }])), topicsOpen: true }),
+        'inglese-profilo': JSON.stringify({ nome: 'Luca', genere: 'm' }),
+        'inglese-testo': 'enorme',
+        'inglese-v1-codice': 'ABCD-EFGH-JKLM',
+        'inglese-v1-ultimo': '1',
+      },
+    });
+    await titolo(page, 'Bentornato, Luca!');
+    await titolo(page, 'Ricominciamo con 8 parole');
+    await page.getByRole('button', { name: /^Lezione di oggi/ }).waitFor();
+    assert.equal(await page.getByRole('button', { name: /^Ripasso/ }).count(), 0);
+    assert.ok(!(await page.locator('#app').innerText()).includes('30'), 'niente numeri grandi');
+    const codice = page.locator('.codice');
+    assert.ok(await codice.evaluate((e) => e.scrollWidth <= e.clientWidth && e.clientHeight < 2 * parseFloat(getComputedStyle(e).lineHeight)), 'il codice sta su una riga');
+    assert.ok(await page.evaluate(() => document.querySelector('.hero').compareDocumentPosition(document.querySelector('.card-codice')) & Node.DOCUMENT_POSITION_FOLLOWING));
+    await entraNelloSchermo(page, 'ritorno');
+    await tocca(page, 'Inizia il ripasso');
+    await page.locator('#risposta').waitFor();
     await context.close();
   },
 

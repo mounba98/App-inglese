@@ -20,9 +20,9 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] Prova automatica nel browser del percorso principale, a ogni pull request (`tests-browser/percorso.mjs`). (1/1)
 - [x] Audio che restano sul telefono dopo gli aggiornamenti, e «Scarica gli audio». (1/1)
 - [x] Il tasto Indietro del telefono risale di una schermata, con conferma dentro le lezioni. (1/1)
-- [ ] Correzioni dalla prova di tre utenti nuovi (1/1): errori spiegati, apostrofi, ritorno dopo una pausa, codice dopo la prima lezione.
+- [x] Correzioni dalla prova di tre utenti nuovi: errori spiegati, apostrofi, ritorno dopo una pausa, codice dopo la prima lezione, teoria al maschile. (1/1)
 - [ ] Correzioni dal controllo di accessibilità.
-- [ ] Passato prossimo: accettare anche «I've called the doctor» dove l'italiano lo permette.
+- [x] Passato prossimo: accettato anche «I've called the doctor» dove l'italiano lo permette, 333 risposte su 72 frasi. (1/1)
 
 ## Argomenti
 
@@ -31,6 +31,7 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] Scuola, sport, cucinare, computer, natura, amicizia, auto, bambini, musica film e libri: con un disegno ciascuno. (1/1)
 - [x] Livelli 13–24. (1/1)
 - [x] Aspetto e carattere, colori, mezzi pubblici, soldi, trasloco, parrucchiere, giardino, notizie. (1/1)
+- [x] Farmacia, dentista, riparazioni, mercato, vicini, invito a cena, dormire, progetti. (1/1)
 
 ## Store
 

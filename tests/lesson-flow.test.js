@@ -265,3 +265,43 @@ test('clearFeedback azzera feedback e ultima risposta', () => {
   assert.equal(session.lastAnswer, '');
   assert.equal(session.recorded, false);
 });
+
+test('soloScrittura: dal primo passo si va direttamente a scrivere, per tutti gli elementi', () => {
+  const f = mk({}, { ...lesson, teoria: { it: 'a', en: 'b' } });
+  assert.equal(step(f), 'teoria');
+  f.soloScrittura();
+  let c = f.current();
+  assert.equal(c.step, 'write');
+  assert.equal(c.item.id, 'a');
+  assert.equal(f.submit('Hello'), true);
+  c = f.current();
+  assert.equal(c.step, 'write');
+  assert.equal(c.item.id, 'b');
+});
+
+test('soloScrittura: a lezione avviata non fa nulla', () => {
+  const f = mk();
+  toWrite(f);
+  f.submit('Hello'); f.current();
+  f.soloScrittura();
+  assert.equal(step(f), 'learn');
+});
+
+const numeri = (it) => ({ id: 'n', items: [{ id: 'n-3', en: 'three', it, accept: ['three'] }] });
+
+test('un numero in cifre non vale se le cifre sono già nella domanda (non conta come errore)', () => {
+  const f = mk({ startAt: 'write' }, numeri('3 — tre'));
+  assert.equal(f.daScrivereAParole('3'), true);
+  assert.equal(f.daScrivereAParole('4'), false);
+  assert.equal(f.daScrivereAParole('three'), false);
+  assert.equal(f.submit('three'), true);
+  assert.deepEqual(f.results(), { 'n-3': true });
+});
+
+test('un numero in cifre vale nel dettato, o se la domanda non ha le cifre', () => {
+  for (const f of [mk({ startAt: 'write', dictation: true }, numeri('3 — tre')), mk({ startAt: 'write' }, numeri('tre'))]) {
+    f.current();
+    assert.equal(f.daScrivereAParole('3'), false);
+    assert.equal(f.submit('3'), true);
+  }
+});

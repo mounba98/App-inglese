@@ -1,5 +1,5 @@
 // Logica pura del flusso di una lezione: nessun DOM.
-import { regoleLingua, maskAnswer } from './lingua.js';
+import { regoleLingua, maskAnswer, normalize, numeroInCifre } from './lingua.js';
 import { pickOptions } from './choice.js';
 
 // L'aiuto e il confronto stanno in lingua.js; maskAnswer resta esportata da qui.
@@ -13,7 +13,7 @@ export function createLessonFlow(
   const { isCorrect, maskAnswer: mask } = regoleLingua(regole);
   const items = lesson.items;
   const fromLearn = startAt !== 'write';
-  const firstStep = fromLearn ? 'learn' : 'write';
+  let firstStep = fromLearn ? 'learn' : 'write';
   let index = 0;
   let step = fromLearn && lesson.teoria ? 'teoria' : firstStep;
   let wrong = 0;
@@ -34,6 +34,10 @@ export function createLessonFlow(
 
   const solutionShown = () => wrong >= 2 || hintLevel >= 2;
 
+  // Un numero in cifre vale se non si può copiare dalla domanda: nel dettato, o se «it» non ha quelle cifre.
+  const cifre = (answer, item) => numeroInCifre(answer, item.accept ?? [item.en]);
+  const cifreVisibili = (answer, item) => !dictation && String(item.it).includes(normalize(answer));
+
   return {
     current() {
       locked = false;
@@ -53,6 +57,18 @@ export function createLessonFlow(
         if (dictation) c.dictation = true;
       }
       return c;
+    },
+    // «So già scriverle»: solo all'inizio, si salta dritti alla scrittura.
+    soloScrittura() {
+      if (index !== 0 || (step !== 'teoria' && step !== 'learn')) return;
+      firstStep = 'write';
+      step = 'write';
+      locked = true;
+    },
+    // Vero se la risposta è il numero giusto ma va scritto a parole (non è un errore).
+    daScrivereAParole(answer) {
+      const item = items[index];
+      return !!item && step === 'write' && cifre(answer, item) && cifreVisibili(answer, item);
     },
     advance() {
       if (locked || index >= items.length) return;
@@ -92,7 +108,7 @@ export function createLessonFlow(
       if (locked || index >= items.length || step !== 'write' || solutionShown()) return false;
       const item = items[index];
       locked = true;
-      if (isCorrect(answer, item.accept ?? [item.en])) {
+      if (isCorrect(answer, item.accept ?? [item.en]) || (cifre(answer, item) && !cifreVisibili(answer, item))) {
         results[item.id] = results[item.id] === false ? false : wrong === 0 && hintLevel === 0;
         nextItem();
         return true;

@@ -16,7 +16,7 @@ Prima di tutto, **una volta per lezione**, legge (o ascolta) la **teoria**. Poi,
 
 1. **Impara**: vede `en` + `it`, sente l'audio e ripete a voce.
 2. **Sceglie** tra tre risposte in inglese. Le altre due vengono da altri elementi della lezione: per questo gli elementi di una lezione devono essere **diversi tra loro**.
-3. **Scrive**: vede **solo** `it` e deve digitare l'inglese. Con il pulsante «Non lo so» vede prima le iniziali e poi la soluzione.
+3. **Scrive**: vede **solo** `it` e deve digitare l'inglese. Con il pulsante «Un aiuto» vede prima le iniziali; con «Mostra la risposta» la soluzione.
 
 Nella pratica libera può anche arrivare in dettatura: sente `en` e lo scrive.
 
@@ -83,8 +83,10 @@ Il campo `tipo` ha un solo valore ammesso: `"ascolto"`. Serve per le lezioni **s
 Il campo `teoria` è **obbligatorio per ogni lezione** (il test lo controlla).
 
 - `it`: italiano semplice, niente gergo grammaticale. **Nelle lezioni nuove preferisci parole neutre** (la teoria non ha una versione al maschile): scrivi «Sono stanca» come esempio solo se serve, e tra virgolette come frase di esempio; evita di rivolgerti a chi studia con aggettivi femminili («sei pronta»: meglio «puoi iniziare»). Le teorie già scritte non si riscrivono. 3–6 frasi brevi che spiegano la regola o il trucco della lezione, con 2–3 esempi tra virgolette.
-- `en`: le stesse cose in inglese molto semplice: frasi brevi, parole già insegnate quando possibile.
-- Massimo 1500 caratteri ciascuna.
+- `it_m`: facoltativo. La stessa teoria italiana **al maschile**, mostrata (e letta) al posto di `it` a chi sceglie «Al maschile». Serve quando `it` contiene un esempio al femminile che parla di chi studia («Ero stanca» → «Ero stanco»). Si copia tutto il testo e si cambiano solo quelle parole; deve essere diverso da `it`.
+- `en`: le stesse cose in inglese molto semplice: frasi brevi, parole già insegnate quando possibile. Si vede dal livello 4 in poi e negli argomenti.
+- A schermo l'app va a capo da sola prima di una frase che comincia con un esempio tra virgolette: scrivi una frase per esempio.
+- Massimo 1500 caratteri ciascuna (anche `it_m`).
 
 ### Livello
 
@@ -139,7 +141,7 @@ Un test controlla che **ogni** argomento abbia il suo `gruppo`. L'icona di un ar
 - **`it` è sempre al femminile** quando parla di chi studia: stanca, contenta, pronta, sicura (mai «stanco», «contento»).
 - **Se `it` è al femminile perché parla di chi studia, aggiungi `it_m`** (la stessa frase al maschile). Vale per chi **parla** («Sono stanca» → «Sono stanco», «Sono un'infermiera» → «Sono un infermiere», «Sono andata al parco» → «Sono andato al parco») e per chi studia quando è oggetto («Lui mi ha aiutata» → «Lui mi ha aiutato»). **Non** aggiungerlo quando il femminile riguarda un'altra persona o una cosa («Lei è la mia amica», «Una bella giornata», «Lei è arrivata»), né quando la frase si rivolge esplicitamente a un'altra donna («(a una donna)»). Se la frase è già neutra («Come stai?», «Ho fame»), non serve. Nel dubbio, preferisci scrivere frasi neutre.
 - **`it` è italiano naturale**, come lo direbbe una persona: non una traduzione parola per parola. E **non contiene mai la risposta**: nessuna parola inglese di almeno 4 lettere di `en` può comparire in `it` (salvo `"uguale": true`).
-- **`accept` elenca le alternative vere**: forme contratte e non (`I'm` / `I am`), sinonimi (`rubbish` / `trash`), varianti comuni (`Can I have` / `Could I have`). Non servono varianti solo di punteggiatura o maiuscole: il confronto ignora maiuscole, `, . ! ?` e apostrofi curvi. Ogni voce deve essere diversa dalle altre **dopo** questa normalizzazione (il test lo controlla).
+- **`accept` elenca le alternative vere**: forme contratte e non (`I'm` / `I am`), sinonimi (`rubbish` / `trash`), varianti comuni (`Can I have` / `Could I have`). Non servono varianti solo di punteggiatura o maiuscole: il confronto ignora maiuscole, punteggiatura (`, . ! ? ; : - – — " … ( )`, ma non i due punti di un orario), il trattino nei numeri (`twenty one` = `twenty-one`) e ogni tipo di apostrofo; dentro una frase `8` vale `eight`. Anche un apostrofo dimenticato è accettato (`Im fine`), con la nota «Si scrive: …», tranne quando senza apostrofo esce un'altra parola (`its`, `were`, `well`, `ill`, `shell`, `hell`, o un nome come `the dogs`). Ogni voce deve essere diversa dalle altre **dopo** questa normalizzazione (il test lo controlla).
 - **Inglese americano**: scrivi `color`, `bathroom`, `apartment`, `trash`, `vacation` come risposta principale; le forme britanniche (`colour`, `rubbish`, `holiday`) possono stare solo in `accept`.
 - **Niente gergo grammaticale**: non scrivere «present perfect», «verbo ausiliare», «complemento». Nei titoli e nelle frasi usa parole semplici («Che cosa ho fatto ieri»).
 - **Difficoltà progressiva**: riusa le parole già insegnate nei livelli e negli argomenti precedenti, e aggiungine poche nuove per lezione. Non inserire di colpo parole e strutture che chi studia non ha mai visto.
@@ -245,14 +247,22 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: I mezzi pubblici (fatto 2027-01-01)
 - [x] Argomento: Le notizie (fatto 2027-01-01)
 - [x] Argomento: I soldi di tutti i giorni (fatto 2027-01-01)
-- [ ] Argomento: In farmacia
-- [ ] Argomento: Dal dentista
-- [ ] Argomento: Riparazioni in casa
-- [ ] Argomento: Al mercato
-- [ ] Argomento: I vicini di casa
-- [ ] Argomento: Un invito a cena
-- [ ] Argomento: Dormire e riposare
-- [ ] Argomento: Progetti e sogni
+- [x] Argomento: In farmacia (fatto 2027-01-01)
+- [x] Argomento: Dal dentista (fatto 2027-01-01)
+- [x] Argomento: Riparazioni in casa (fatto 2027-01-01)
+- [x] Argomento: Al mercato (fatto 2027-01-01)
+- [x] Argomento: I vicini di casa (fatto 2027-01-01)
+- [x] Argomento: Un invito a cena (fatto 2027-01-01)
+- [x] Argomento: Dormire e riposare (fatto 2027-01-01)
+- [x] Argomento: Progetti e sogni (fatto 2027-01-01)
+- [ ] Argomento: Prendersi cura di qualcuno
+- [ ] Argomento: Il volontariato
+- [ ] Argomento: Al mare
+- [ ] Argomento: In montagna e sulla neve
+- [ ] Argomento: Le stagioni e i mesi
+- [ ] Argomento: In palestra
+- [ ] Argomento: Comprare online
+- [ ] Argomento: Fare la valigia
 
 ## Procedura per la sessione automatica
 

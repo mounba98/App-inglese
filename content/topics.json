@@ -188,7 +188,8 @@
        "I've lost my keys",
        "I have lost my keys",
        "I lost the keys",
-       "I've lost the keys"
+       "I've lost the keys",
+       "I have lost the keys"
       ]
      }
     ]
@@ -1533,7 +1534,15 @@
        "We had a lot of fun",
        "We had so much fun",
        "We had lots of fun",
-       "We had a great time"
+       "We had a great time",
+       "We've had a lot of fun",
+       "We have had a lot of fun",
+       "We've had so much fun",
+       "We have had so much fun",
+       "We've had lots of fun",
+       "We have had lots of fun",
+       "We've had a great time",
+       "We have had a great time"
       ]
      },
      {
@@ -2643,7 +2652,9 @@
        "It was a long trip",
        "It was a long journey",
        "The trip was long",
-       "The journey was long"
+       "The journey was long",
+       "It's been a long trip",
+       "It's been a long journey"
       ]
      },
      {
@@ -2656,7 +2667,13 @@
        "I took the train",
        "I traveled on the train",
        "I traveled on a train",
-       "I went by train"
+       "I went by train",
+       "I've traveled by train",
+       "I have traveled by train",
+       "I've travelled by train",
+       "I have travelled by train",
+       "I've taken the train",
+       "I have taken the train"
       ]
      },
      {
@@ -2991,7 +3008,10 @@
        "Have you received my message?",
        "Did you receive my text?",
        "Have you gotten my message?",
-       "Have you got my message?"
+       "Have you got my message?",
+       "Have you got my text?",
+       "Have you gotten my text?",
+       "Have you received my text?"
       ]
      },
      {
@@ -3032,7 +3052,8 @@
        "I didn't see your text",
        "I haven't seen your message",
        "I haven't seen your text",
-       "I have not seen your message"
+       "I have not seen your message",
+       "I have not seen your text"
       ]
      }
     ]
@@ -4445,7 +4466,25 @@
        "I had a really great time",
        "I had lots of fun",
        "I enjoyed myself so much",
-       "I really enjoyed myself"
+       "I really enjoyed myself",
+       "I've had a great time",
+       "I have had a great time",
+       "I've had a really good time",
+       "I have had a really good time",
+       "I've had a lot of fun",
+       "I have had a lot of fun",
+       "I've had so much fun",
+       "I have had so much fun",
+       "I've had a wonderful time",
+       "I have had a wonderful time",
+       "I've had a really great time",
+       "I have had a really great time",
+       "I've had lots of fun",
+       "I have had lots of fun",
+       "I've enjoyed myself so much",
+       "I have enjoyed myself so much",
+       "I've really enjoyed myself",
+       "I have really enjoyed myself"
       ]
      }
     ]
@@ -6675,7 +6714,29 @@
        "We liked the stay very much",
        "We loved our stay",
        "We loved the stay",
-       "We really enjoyed staying here"
+       "We really enjoyed staying here",
+       "We've really enjoyed our stay",
+       "We have really enjoyed our stay",
+       "We've really enjoyed the stay",
+       "We have really enjoyed the stay",
+       "We've enjoyed our stay very much",
+       "We have enjoyed our stay very much",
+       "We've enjoyed our stay a lot",
+       "We have enjoyed our stay a lot",
+       "We've enjoyed the stay very much",
+       "We have enjoyed the stay very much",
+       "We've enjoyed the stay a lot",
+       "We have enjoyed the stay a lot",
+       "We've really liked our stay",
+       "We have really liked our stay",
+       "We've really liked the stay",
+       "We have really liked the stay",
+       "We've loved our stay",
+       "We have loved our stay",
+       "We've loved the stay",
+       "We have loved the stay",
+       "We've really enjoyed staying here",
+       "We have really enjoyed staying here"
       ]
      }
     ]
@@ -7359,7 +7420,11 @@
        "I worked two years in a store",
        "I worked two years at a store",
        "I've worked in a shop for two years",
-       "I worked in a shop for 2 years"
+       "I worked in a shop for 2 years",
+       "I've worked in a store for 2 years",
+       "I have worked in a store for 2 years",
+       "I've worked two years in a store",
+       "I have worked two years in a store"
       ]
      },
      {
@@ -8270,7 +8335,12 @@
        "My son received a good mark",
        "My son has gotten a good grade",
        "My son has received a good grade",
-       "My son got a great grade"
+       "My son got a great grade",
+       "My son's gotten a good grade",
+       "My son's got a good grade",
+       "My son has got a good grade",
+       "My son has got a good mark",
+       "My son's received a good grade"
       ]
      },
      {
@@ -8560,7 +8630,9 @@
        "We have lost but it was fun",
        "We lost but it was a lot of fun",
        "We lost but it was enjoyable",
-       "We lost, but we had fun"
+       "We lost, but we had fun",
+       "We've lost, but it's been fun",
+       "We have lost, but it has been fun"
       ]
      },
      {
@@ -8687,7 +8759,13 @@
        "The game was a tie",
        "The match was a tie",
        "The game was a draw",
-       "The match was a draw"
+       "The match was a draw",
+       "The game has ended in a tie",
+       "The match has ended in a tie",
+       "The game has ended in a draw",
+       "The match has ended in a draw",
+       "The game has finished in a tie",
+       "The match has finished in a draw"
       ]
      },
      {
@@ -10029,7 +10107,9 @@
        "They told me a lot about you",
        "They've told me so much about you",
        "I've been told a lot about you",
-       "I have been told a lot about you"
+       "I have been told a lot about you",
+       "I heard a lot about you",
+       "I heard so much about you"
       ]
      },
      {
@@ -10650,7 +10730,21 @@
        "I parked my car in the city center",
        "I've left the car downtown",
        "I've parked the car downtown",
-       "I've left my car downtown"
+       "I've left my car downtown",
+       "I've left the car in the center",
+       "I have left the car in the center",
+       "I've left the car in the city center",
+       "I have left the car in the city center",
+       "I've left my car in the center",
+       "I have left my car in the center",
+       "I've left my car in the city center",
+       "I have left my car in the city center",
+       "I've parked my car downtown",
+       "I have parked my car downtown",
+       "I've parked the car in the center",
+       "I have parked the car in the center",
+       "I've parked the car in the city center",
+       "I have parked the car in the city center"
       ]
      }
     ]
@@ -12923,7 +13017,11 @@
        "I've left my wallet at home",
        "I have left my wallet at home",
        "I left my wallet home",
-       "I forgot my wallet at home"
+       "I forgot my wallet at home",
+       "I've left my wallet home",
+       "I have left my wallet home",
+       "I've forgotten my wallet at home",
+       "I have forgotten my wallet at home"
       ]
      },
      {
@@ -12968,7 +13066,9 @@
        "It's been a waste of money",
        "It was money wasted",
        "It was wasted money",
-       "That was money wasted"
+       "That was money wasted",
+       "That's been a waste of money",
+       "That has been a waste of money"
       ]
      }
     ]
@@ -14352,7 +14452,11 @@
        "I watched it on television",
        "I saw that on TV",
        "I saw this on TV",
-       "I saw that on television"
+       "I saw that on television",
+       "I've watched it on TV",
+       "I have watched it on TV",
+       "I've seen that on TV",
+       "I have seen that on TV"
       ]
      },
      {
@@ -14387,7 +14491,11 @@
        "Somebody told me so",
        "Someone told me about it",
        "Somebody told me about it",
-       "Someone has told me"
+       "Someone has told me",
+       "Someone's told me",
+       "Somebody has told me",
+       "Someone has told me that",
+       "Someone has told me about it"
       ]
      },
      {
@@ -14743,6 +14851,3238 @@
        "I am sorry to hear it",
        "I'm sorry to hear this",
        "Sorry to hear that"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "farmacia",
+  "title": "In farmacia",
+  "gruppo": "salute",
+  "lessons": [
+   {
+    "id": "farmacia-01",
+    "title": "Chiedere al banco",
+    "teoria": {
+     "it": "Per chiedere se c'è un prodotto usa «Do you have»: \"Do you have a thermometer?\". Per dire di che cosa hai bisogno usa «I need something for», seguito dal disturbo: \"I need something for a sore throat\". La «ricetta» del medico è \"prescription\"; la ricetta di cucina invece è \"recipe\". \"Without a prescription\" vuol dire «senza ricetta».",
+     "en": "Use \"Do you have\" to ask for a thing: \"Do you have a thermometer?\". Use \"I need something for\" and then the problem: \"I need something for a sore throat\". A \"prescription\" is what the doctor writes so you can get a medicine. A \"recipe\" is for cooking."
+    },
+    "items": [
+     {
+      "id": "farmacia-01-cough",
+      "en": "Do you have something for a cough?",
+      "it": "Avete qualcosa per la tosse?",
+      "accept": [
+       "Do you have something for a cough?",
+       "Do you have anything for a cough?",
+       "Do you have something for coughs?",
+       "Do you have anything for coughs?",
+       "Do you have something for a cough, please?",
+       "Have you got something for a cough?",
+       "Have you got anything for a cough?",
+       "Do you have something for the cough?",
+       "Do you have any cough medicine?"
+      ]
+     },
+     {
+      "id": "farmacia-01-sore-throat",
+      "en": "I need something for a sore throat",
+      "it": "Mi serve qualcosa per il mal di gola",
+      "accept": [
+       "I need something for a sore throat",
+       "I need something for my sore throat",
+       "I need something for the sore throat"
+      ]
+     },
+     {
+      "id": "farmacia-01-without-prescription",
+      "en": "Can I buy it without a prescription?",
+      "it": "Posso comprarlo senza ricetta?",
+      "accept": [
+       "Can I buy it without a prescription?",
+       "Can I get it without a prescription?",
+       "Can I buy this without a prescription?",
+       "Can I get this without a prescription?",
+       "Could I buy it without a prescription?",
+       "Could I get it without a prescription?",
+       "Can I buy that without a prescription?",
+       "Can I get that without a prescription?",
+       "May I buy it without a prescription?",
+       "Can I have it without a prescription?"
+      ]
+     },
+     {
+      "id": "farmacia-01-prescription",
+      "en": "Here is my prescription",
+      "it": "Ecco la mia ricetta",
+      "accept": [
+       "Here is my prescription",
+       "Here's my prescription",
+       "This is my prescription",
+       "Here's my script",
+       "Here you go, here's my prescription"
+      ]
+     },
+     {
+      "id": "farmacia-01-thermometer",
+      "en": "Do you have a thermometer?",
+      "it": "Avete un termometro?",
+      "accept": [
+       "Do you have a thermometer?",
+       "Have you got a thermometer?",
+       "Do you sell thermometers?",
+       "Do you have any thermometers?",
+       "Do you carry thermometers?"
+      ]
+     },
+     {
+      "id": "farmacia-01-generic",
+      "en": "Is there a generic version?",
+      "it": "C'è la versione generica?",
+      "accept": [
+       "Is there a generic version?",
+       "Is there a generic one?",
+       "Is there a generic?",
+       "Is there a generic version of it?",
+       "Is there a generic version of this?",
+       "Do you have a generic version?",
+       "Do you have a generic one?",
+       "Do you have the generic version?",
+       "Do you have the generic one?",
+       "Is there a generic form?",
+       "Do you have a generic?",
+       "Is there a generic version available?"
+      ]
+     },
+     {
+      "id": "farmacia-01-for-daughter",
+      "en": "It's for my daughter",
+      "it": "È per mia figlia",
+      "accept": [
+       "It's for my daughter",
+       "It is for my daughter",
+       "This is for my daughter",
+       "That's for my daughter"
+      ]
+     },
+     {
+      "id": "farmacia-01-order",
+      "en": "Can you order it for me?",
+      "it": "Me lo può ordinare?",
+      "accept": [
+       "Can you order it for me?",
+       "Could you order it for me?",
+       "Can you order it for me, please?",
+       "Could you order it for me, please?",
+       "Would you order it for me?",
+       "Will you order it for me?",
+       "Can you order that for me?",
+       "Can you order this for me?",
+       "Can you order it?",
+       "Could you order it?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "farmacia-02",
+    "title": "Come si prende",
+    "teoria": {
+     "it": "Per sapere ogni quanto prendere una medicina chiedi \"How often should I take it?\". Per sapere per quanto tempo chiedi \"How long should I take it?\". «Due volte al giorno» si dice \"twice a day\"; «tre volte al giorno» si dice \"three times a day\". \"Before meals\" vuol dire «prima dei pasti» e \"after meals\" vuol dire «dopo i pasti». Segui sempre le indicazioni di chi te la dà o del foglietto.",
+     "en": "\"How often\" asks how many times: once a day, twice a day. \"How long\" asks for how many days. \"Before meals\" means before you eat. \"After meals\" means after you eat. Always follow the instructions you get."
+    },
+    "items": [
+     {
+      "id": "farmacia-02-how-often",
+      "en": "How often should I take it?",
+      "it": "Ogni quanto lo devo prendere?",
+      "accept": [
+       "How often should I take it?",
+       "How often do I have to take it?",
+       "How often do I need to take it?",
+       "How often must I take it?",
+       "How often do I take it?",
+       "How often should I take this?",
+       "How often do I have to take this?",
+       "How often do I need to take this?",
+       "How often do I take this?",
+       "How often am I supposed to take it?",
+       "How often should I be taking it?"
+      ]
+     },
+     {
+      "id": "farmacia-02-twice-a-day",
+      "en": "Take it twice a day",
+      "it": "Lo prenda due volte al giorno",
+      "accept": [
+       "Take it twice a day",
+       "Take it two times a day",
+       "Take this twice a day",
+       "Take this two times a day",
+       "Take it twice daily",
+       "Take that twice a day",
+       "Please take it twice a day",
+       "Take it twice per day",
+       "Please take it two times a day"
+      ]
+     },
+     {
+      "id": "farmacia-02-meals",
+      "en": "Should I take it before or after meals?",
+      "it": "Va preso prima o dopo i pasti?",
+      "accept": [
+       "Should I take it before or after meals?",
+       "Do I take it before or after meals?",
+       "Do I have to take it before or after meals?",
+       "Should it be taken before or after meals?",
+       "Should I take it before or after eating?",
+       "Should I take it before or after food?",
+       "Do I take it before or after eating?",
+       "Should I take this before or after meals?",
+       "Do I take this before or after meals?",
+       "Is it taken before or after meals?",
+       "Do you take it before or after meals?",
+       "Should I take it before meals or after meals?",
+       "Should this be taken before or after meals?"
+      ]
+     },
+     {
+      "id": "farmacia-02-how-long",
+      "en": "How long should I take it?",
+      "it": "Per quanto tempo devo prenderlo?",
+      "accept": [
+       "How long should I take it?",
+       "How long do I have to take it?",
+       "How long do I need to take it?",
+       "How long must I take it?",
+       "How long should I take it for?",
+       "How long do I have to take it for?",
+       "How long do I need to take it for?",
+       "For how long should I take it?",
+       "For how long do I have to take it?",
+       "How long should I take this?",
+       "How long do I have to take this?",
+       "How long do I take it for?",
+       "How long should I be taking it?",
+       "How long should I take this for?"
+      ]
+     },
+     {
+      "id": "farmacia-02-empty-stomach",
+      "en": "Can I take it on an empty stomach?",
+      "it": "Posso prenderlo a stomaco vuoto?",
+      "accept": [
+       "Can I take it on an empty stomach?",
+       "Can I take this on an empty stomach?",
+       "Could I take it on an empty stomach?",
+       "May I take it on an empty stomach?",
+       "Can it be taken on an empty stomach?"
+      ]
+     },
+     {
+      "id": "farmacia-02-shake",
+      "en": "Shake the bottle before use",
+      "it": "Agiti il flacone prima dell'uso",
+      "accept": [
+       "Shake the bottle before use",
+       "Shake the bottle before using it",
+       "Shake the bottle before using",
+       "Shake the bottle before you use it",
+       "Shake the bottle before taking it",
+       "Shake the bottle before you take it",
+       "Please shake the bottle before use"
+      ]
+     },
+     {
+      "id": "farmacia-02-fridge",
+      "en": "Keep it in the fridge",
+      "it": "Lo tenga in frigo",
+      "accept": [
+       "Keep it in the fridge",
+       "Keep it in the refrigerator",
+       "Keep this in the fridge",
+       "Keep this in the refrigerator",
+       "Keep that in the fridge",
+       "Store it in the fridge",
+       "Store it in the refrigerator",
+       "Please keep it in the fridge",
+       "Keep it refrigerated"
+      ]
+     },
+     {
+      "id": "farmacia-02-leaflet",
+      "en": "Read the leaflet",
+      "it": "Legga il foglietto illustrativo",
+      "accept": [
+       "Read the leaflet",
+       "Read the instructions",
+       "Read the package leaflet",
+       "Read the package insert",
+       "Read the information leaflet",
+       "Read the instruction leaflet",
+       "Read the leaflet inside",
+       "Please read the leaflet",
+       "Please read the instructions",
+       "Read the insert",
+       "Read the medication guide"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "farmacia-03",
+    "title": "Domande e dubbi",
+    "teoria": {
+     "it": "Per chiedere che cosa succederà usa «Will»: \"Will it make me sleepy?\" vuol dire «mi farà venire sonno?». \"Side effects\" sono gli effetti collaterali. Per chiedere che cosa succede se qualcosa va storto inizia con «What if»: \"What if I forget to take it?\". Se hai un'allergia dillo subito: \"I'm allergic to this medicine\".",
+     "en": "Use \"Will\" to ask about what happens next: \"Will it make me sleepy?\". \"Side effects\" are the other things a medicine can do to you. \"What if\" asks about a possible problem: \"What if I forget to take it?\". Say at once if you have an allergy."
+    },
+    "items": [
+     {
+      "id": "farmacia-03-side-effects",
+      "en": "Does this medicine have any side effects?",
+      "it": "Questa medicina ha effetti collaterali?",
+      "accept": [
+       "Does this medicine have any side effects?",
+       "Does this medicine have side effects?",
+       "Does this medication have any side effects?",
+       "Does this medication have side effects?",
+       "Does this drug have any side effects?",
+       "Does this drug have side effects?",
+       "Are there any side effects with this medicine?",
+       "Are there side effects with this medicine?",
+       "Are there any side effects to this medicine?",
+       "Are there any side effects from this medicine?"
+      ]
+     },
+     {
+      "id": "farmacia-03-sleepy",
+      "en": "Will it make me sleepy?",
+      "it": "Mi farà venire sonno?",
+      "accept": [
+       "Will it make me sleepy?",
+       "Will it make me drowsy?",
+       "Will this make me sleepy?",
+       "Will this make me drowsy?",
+       "Is it going to make me sleepy?",
+       "Is it going to make me drowsy?",
+       "Will it make me feel sleepy?",
+       "Will it make me feel drowsy?",
+       "Will that make me sleepy?"
+      ]
+     },
+     {
+      "id": "farmacia-03-drive",
+      "en": "Can I drive after taking it?",
+      "it": "Posso guidare dopo averlo preso?",
+      "accept": [
+       "Can I drive after taking it?",
+       "Can I drive after I take it?",
+       "Can I drive after taking this?",
+       "Can I drive after I take this?",
+       "Can I drive after I've taken it?",
+       "Can I drive after I have taken it?",
+       "Could I drive after taking it?",
+       "May I drive after taking it?"
+      ]
+     },
+     {
+      "id": "farmacia-03-allergic",
+      "en": "I'm allergic to this medicine",
+      "it_m": "Sono allergico a questa medicina",
+      "it": "Sono allergica a questa medicina",
+      "accept": [
+       "I'm allergic to this medicine",
+       "I am allergic to this medicine",
+       "I'm allergic to this medication",
+       "I am allergic to this medication",
+       "I'm allergic to this drug",
+       "I am allergic to this drug",
+       "I have an allergy to this medicine",
+       "I have an allergy to this medication"
+      ]
+     },
+     {
+      "id": "farmacia-03-other-medicines",
+      "en": "Can I take it with other medicines?",
+      "it": "Posso prenderlo insieme ad altre medicine?",
+      "accept": [
+       "Can I take it with other medicines?",
+       "Can I take it with other medications?",
+       "Can I take it with other medicine?",
+       "Can I take this with other medicines?",
+       "Can I take this with other medications?",
+       "Can I take it together with other medicines?",
+       "Can I take it together with other medications?",
+       "Can I take it along with other medicines?",
+       "Can I take it along with other medications?",
+       "Could I take it with other medicines?",
+       "May I take it with other medicines?",
+       "Can it be taken with other medicines?"
+      ]
+     },
+     {
+      "id": "farmacia-03-children",
+      "en": "Is it safe for children?",
+      "it": "È adatto ai bambini?",
+      "accept": [
+       "Is it safe for children?",
+       "Is it suitable for children?",
+       "Is it safe for kids?",
+       "Is it suitable for kids?",
+       "Is it OK for children?",
+       "Is it okay for children?",
+       "Is it OK for kids?",
+       "Is it okay for kids?",
+       "Is this suitable for children?",
+       "Is this safe for children?",
+       "Is it appropriate for children?",
+       "Can children take it?",
+       "Can kids take it?"
+      ]
+     },
+     {
+      "id": "farmacia-03-forget",
+      "en": "What if I forget to take it?",
+      "it": "E se mi dimentico di prenderlo?",
+      "accept": [
+       "What if I forget to take it?",
+       "What if I forget to take this?",
+       "What happens if I forget to take it?",
+       "What if I forget it?",
+       "What if I forget to take the medicine?",
+       "What happens if I forget it?",
+       "And what if I forget to take it?"
+      ]
+     },
+     {
+      "id": "farmacia-03-night",
+      "en": "Is there a pharmacy open at night?",
+      "it": "C'è una farmacia aperta di notte?",
+      "accept": [
+       "Is there a pharmacy open at night?",
+       "Is there a pharmacy that's open at night?",
+       "Is there a pharmacy that is open at night?",
+       "Is there a drugstore open at night?",
+       "Is there a drugstore that's open at night?",
+       "Is there a drugstore that is open at night?",
+       "Is there an all-night pharmacy?",
+       "Is there an all-night drugstore?",
+       "Is there a night pharmacy?",
+       "Is there a pharmacy that stays open at night?",
+       "Are there any pharmacies open at night?",
+       "Is there a 24-hour pharmacy?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dentista",
+  "title": "Dal dentista",
+  "gruppo": "salute",
+  "lessons": [
+   {
+    "id": "dentista-01",
+    "title": "Che cosa è successo",
+    "teoria": {
+     "it": "Per dire che una parte del corpo fa male usa «hurts»: \"My tooth hurts\". Un dente è \"tooth\", ma due o più denti sono \"teeth\". Per raccontare un guaio appena successo usa il passato: \"I broke a tooth\", «mi si è rotto un dente». In inglese si dice spesso \"my\" dove in italiano diciamo solo «il» o «la»: \"My cheek is swollen\".",
+     "en": "Use \"hurts\" for pain: \"My tooth hurts\". One \"tooth\", two \"teeth\". Use the past for something that happened: \"I broke a tooth\". English often says \"my\" with parts of the body: \"My cheek is swollen\"."
+    },
+    "items": [
+     {
+      "id": "dentista-01-tooth-hurts",
+      "en": "My tooth hurts",
+      "it": "Mi fa male un dente",
+      "accept": [
+       "My tooth hurts",
+       "One of my teeth hurts",
+       "I have a toothache",
+       "I've got a toothache",
+       "I have a tooth that hurts",
+       "My tooth is hurting",
+       "One of my teeth is hurting",
+       "I have toothache",
+       "I have a sore tooth",
+       "My tooth aches"
+      ]
+     },
+     {
+      "id": "dentista-01-broke",
+      "en": "I broke a tooth",
+      "it": "Mi si è rotto un dente",
+      "accept": [
+       "I broke a tooth",
+       "I've broken a tooth",
+       "I have broken a tooth",
+       "I broke one of my teeth",
+       "I've broken one of my teeth",
+       "My tooth broke",
+       "One of my teeth broke",
+       "My tooth has broken",
+       "One of my teeth has broken",
+       "I broke my tooth",
+       "I have a broken tooth"
+      ]
+     },
+     {
+      "id": "dentista-01-filling",
+      "en": "I lost a filling",
+      "it": "Ho perso un'otturazione",
+      "accept": [
+       "I lost a filling",
+       "I've lost a filling",
+       "I have lost a filling",
+       "A filling fell out",
+       "A filling has fallen out",
+       "A filling came out",
+       "A filling has come out",
+       "My filling fell out",
+       "My filling has fallen out",
+       "My filling came out",
+       "One of my fillings fell out",
+       "I lost one of my fillings"
+      ]
+     },
+     {
+      "id": "dentista-01-gums",
+      "en": "My gums are bleeding",
+      "it": "Mi sanguinano le gengive",
+      "accept": [
+       "My gums are bleeding",
+       "My gums bleed",
+       "I have bleeding gums",
+       "I've got bleeding gums"
+      ]
+     },
+     {
+      "id": "dentista-01-sensitive",
+      "en": "This tooth is sensitive to cold",
+      "it": "Questo dente è sensibile al freddo",
+      "accept": [
+       "This tooth is sensitive to cold",
+       "This tooth is sensitive to the cold",
+       "This tooth is sensitive to cold things"
+      ]
+     },
+     {
+      "id": "dentista-01-chew",
+      "en": "It hurts when I chew",
+      "it": "Mi fa male quando mastico",
+      "accept": [
+       "It hurts when I chew",
+       "It hurts when I'm chewing",
+       "It hurts when I am chewing",
+       "When I chew, it hurts",
+       "It hurts to chew",
+       "I feel pain when I chew"
+      ]
+     },
+     {
+      "id": "dentista-01-cheek",
+      "en": "My cheek is swollen",
+      "it": "Ho la guancia gonfia",
+      "accept": [
+       "My cheek is swollen",
+       "I have a swollen cheek",
+       "I've got a swollen cheek",
+       "My cheek is swollen up",
+       "My cheek has swollen",
+       "My cheek has swollen up",
+       "My cheek swelled up"
+      ]
+     },
+     {
+      "id": "dentista-01-back",
+      "en": "It's the tooth at the back",
+      "it": "(Quale ti fa male?) È il dente in fondo",
+      "accept": [
+       "It's the tooth at the back",
+       "It is the tooth at the back",
+       "It's the tooth in the back",
+       "It is the tooth in the back",
+       "It's the back tooth",
+       "That's the tooth at the back",
+       "That's the tooth in the back",
+       "That's the back tooth",
+       "It's the tooth all the way in the back",
+       "It's the tooth at the back of my mouth",
+       "It's the tooth in the back of my mouth",
+       "It's the one at the back",
+       "It's the one in the back",
+       "It's the last tooth"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dentista-02",
+    "title": "Sulla poltrona",
+    "teoria": {
+     "it": "Il dentista dà indicazioni brevi che iniziano con il verbo: \"Open your mouth\", \"Raise your hand\". Per chiedere che cosa succederà usa «Will»: \"Will it hurt?\" vuol dire «farà male?». \"Cavity\" è la carie e \"X-ray\" è la radiografia. Per dire che hai paura usa «I'm afraid of»: \"I'm a little afraid of the dentist\".",
+     "en": "The dentist gives short instructions that start with a verb: \"Open your mouth\", \"Raise your hand\". \"Will it hurt?\" asks about what comes next. A \"cavity\" is a hole in a tooth. Use \"I'm afraid of\" to say what scares you."
+    },
+    "items": [
+     {
+      "id": "dentista-02-open",
+      "en": "Open your mouth, please",
+      "it": "Apra la bocca, per favore",
+      "accept": [
+       "Open your mouth, please",
+       "Please open your mouth",
+       "Open your mouth",
+       "Can you open your mouth, please?",
+       "Could you open your mouth, please?",
+       "Open wide, please"
+      ]
+     },
+     {
+      "id": "dentista-02-rinse",
+      "en": "You can rinse now",
+      "it": "Adesso può sciacquare",
+      "accept": [
+       "You can rinse now",
+       "Now you can rinse",
+       "You can rinse your mouth now",
+       "Now you can rinse your mouth",
+       "You can rinse out now",
+       "You may rinse now",
+       "Now you may rinse",
+       "You may rinse your mouth now",
+       "You can rinse your mouth out now"
+      ]
+     },
+     {
+      "id": "dentista-02-x-ray",
+      "en": "I'm going to take an X-ray",
+      "it": "Adesso faccio una radiografia",
+      "accept": [
+       "I'm going to take an X-ray",
+       "I am going to take an X-ray",
+       "Now I'm going to take an X-ray",
+       "I'm going to take an X-ray now",
+       "I'll take an X-ray now",
+       "Now I'll take an X-ray",
+       "I will take an X-ray now",
+       "Now I will take an X-ray",
+       "I'm taking an X-ray now",
+       "Now I'm taking an X-ray",
+       "I'm going to do an X-ray now",
+       "Now I'm going to do an X-ray",
+       "I'll do an X-ray now",
+       "Now I'll do an X-ray"
+      ]
+     },
+     {
+      "id": "dentista-02-cavity",
+      "en": "There's a cavity",
+      "it": "C'è una carie",
+      "accept": [
+       "There's a cavity",
+       "There is a cavity",
+       "You have a cavity",
+       "You've got a cavity",
+       "There's some decay",
+       "There is some decay",
+       "There's tooth decay",
+       "There is tooth decay"
+      ]
+     },
+     {
+      "id": "dentista-02-will-hurt",
+      "en": "Will it hurt?",
+      "it": "Farà male?",
+      "accept": [
+       "Will it hurt?",
+       "Is it going to hurt?",
+       "Is this going to hurt?",
+       "Will this hurt?",
+       "Will that hurt?",
+       "Is that going to hurt?",
+       "Will it be painful?",
+       "Is it going to be painful?"
+      ]
+     },
+     {
+      "id": "dentista-02-anesthetic",
+      "en": "Can you give me an anesthetic?",
+      "it": "Può farmi l'anestesia?",
+      "accept": [
+       "Can you give me an anesthetic?",
+       "Could you give me an anesthetic?",
+       "Can you give me anesthesia?",
+       "Could you give me anesthesia?",
+       "Can you give me an anaesthetic?",
+       "Can I have an anesthetic?",
+       "Could I have an anesthetic?",
+       "Can you numb it?",
+       "Could you numb it?",
+       "Can you numb the tooth?",
+       "Can I have anesthesia?",
+       "Can you numb my tooth?",
+       "Can you give me a shot to numb it?"
+      ]
+     },
+     {
+      "id": "dentista-02-afraid",
+      "en": "I'm a little afraid of the dentist",
+      "it": "Ho un po' paura del dentista",
+      "accept": [
+       "I'm a little afraid of the dentist",
+       "I am a little afraid of the dentist",
+       "I'm a bit afraid of the dentist",
+       "I am a bit afraid of the dentist",
+       "I'm a little scared of the dentist",
+       "I am a little scared of the dentist",
+       "I'm a bit scared of the dentist",
+       "I am a bit scared of the dentist",
+       "I'm a little bit afraid of the dentist",
+       "I'm a little bit scared of the dentist",
+       "I'm kind of scared of the dentist",
+       "I'm kind of afraid of the dentist"
+      ]
+     },
+     {
+      "id": "dentista-02-raise-hand",
+      "en": "Raise your hand if it hurts",
+      "it": "Alzi la mano se fa male",
+      "accept": [
+       "Raise your hand if it hurts",
+       "Put your hand up if it hurts",
+       "Lift your hand if it hurts",
+       "If it hurts, raise your hand",
+       "If it hurts, put your hand up",
+       "If it hurts, lift your hand",
+       "Raise your hand if it is hurting",
+       "Raise your hand if you feel pain"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dentista-03",
+    "title": "Dopo e al banco",
+    "teoria": {
+     "it": "Per dire «tra sei mesi» usa «in»: \"Come back in six months\". Per dire per quanto tempo usa «for»: \"Don't eat for two hours\". Quando un lavoro lo fa un'altra persona per te, puoi dire «have» + la cosa + quello che viene fatto: \"I need to have a tooth pulled\" vuol dire «devo farmi togliere un dente». \"In installments\" vuol dire «a rate».",
+     "en": "\"In six months\" means six months from now. \"For two hours\" tells how long. \"I need to have a tooth pulled\" means a dentist will take the tooth out. \"In installments\" means you pay a little at a time."
+    },
+    "items": [
+     {
+      "id": "dentista-03-no-eating",
+      "en": "Don't eat for two hours",
+      "it": "Non mangi per due ore",
+      "accept": [
+       "Don't eat for two hours",
+       "Do not eat for two hours",
+       "Don't eat for 2 hours",
+       "Do not eat for 2 hours",
+       "Don't eat anything for two hours",
+       "Do not eat anything for two hours",
+       "Please don't eat for two hours",
+       "Don't eat for the next two hours"
+      ]
+     },
+     {
+      "id": "dentista-03-numb",
+      "en": "My mouth is still numb",
+      "it": "Ho ancora la bocca addormentata",
+      "accept": [
+       "My mouth is still numb",
+       "My mouth still feels numb",
+       "My mouth is still asleep",
+       "My mouth still feels asleep",
+       "My mouth's still numb"
+      ]
+     },
+     {
+      "id": "dentista-03-pulled",
+      "en": "I need to have a tooth pulled",
+      "it": "Devo farmi togliere un dente",
+      "accept": [
+       "I need to have a tooth pulled",
+       "I have to have a tooth pulled",
+       "I need to have a tooth taken out",
+       "I have to have a tooth taken out",
+       "I need to have a tooth removed",
+       "I have to have a tooth removed",
+       "I need to have a tooth extracted",
+       "I have to have a tooth extracted",
+       "I need to get a tooth pulled",
+       "I have to get a tooth pulled",
+       "I need to get a tooth taken out",
+       "I have to get a tooth taken out",
+       "I need to get a tooth removed",
+       "I have to get a tooth removed",
+       "I need a tooth pulled",
+       "I need to have a tooth pulled out",
+       "I need to get a tooth pulled out"
+      ]
+     },
+     {
+      "id": "dentista-03-cost",
+      "en": "How much will it cost?",
+      "it": "Quanto verrà a costare?",
+      "accept": [
+       "How much will it cost?",
+       "How much is it going to cost?",
+       "How much will this cost?",
+       "How much is this going to cost?",
+       "What will it cost?",
+       "What is it going to cost?",
+       "How much will that cost?",
+       "How much is that going to cost?",
+       "How much will it come to?",
+       "How much will it be?"
+      ]
+     },
+     {
+      "id": "dentista-03-installments",
+      "en": "Can I pay in installments?",
+      "it": "Posso pagare a rate?",
+      "accept": [
+       "Can I pay in installments?",
+       "Could I pay in installments?",
+       "May I pay in installments?",
+       "Can I pay in instalments?",
+       "Can I pay by installments?",
+       "Can I pay in monthly installments?",
+       "Is it possible to pay in installments?",
+       "Can I pay it in installments?"
+      ]
+     },
+     {
+      "id": "dentista-03-cleaning",
+      "en": "I'd like a cleaning",
+      "it": "Vorrei fare la pulizia dei denti",
+      "accept": [
+       "I'd like a cleaning",
+       "I would like a cleaning",
+       "I'd like to get a cleaning",
+       "I'd like to have a cleaning",
+       "I'd like a teeth cleaning",
+       "I would like a teeth cleaning",
+       "I'd like to have my teeth cleaned",
+       "I would like to have my teeth cleaned",
+       "I'd like to get my teeth cleaned",
+       "I would like to get my teeth cleaned",
+       "I'd like to have a teeth cleaning"
+      ]
+     },
+     {
+      "id": "dentista-03-floss",
+      "en": "Floss every day",
+      "it": "Usi il filo interdentale ogni giorno",
+      "accept": [
+       "Floss every day",
+       "Use dental floss every day",
+       "Use floss every day",
+       "Floss daily",
+       "Use dental floss daily",
+       "Floss your teeth every day",
+       "Floss your teeth daily"
+      ]
+     },
+     {
+      "id": "dentista-03-come-back",
+      "en": "Come back in six months",
+      "it": "Torni tra sei mesi",
+      "accept": [
+       "Come back in six months",
+       "Come back in 6 months",
+       "Please come back in six months",
+       "Come again in six months",
+       "Come back in six months' time"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "riparazioni",
+  "title": "Riparazioni in casa",
+  "gruppo": "casa",
+  "lessons": [
+   {
+    "id": "riparazioni-01",
+    "title": "Acqua che perde",
+    "teoria": {
+     "it": "Per dire che c'è un guaio inizia con «There's»: \"There's a leak in the bathroom\". Per quello che sta succedendo adesso usa «is» e il verbo con -ing: \"The faucet is dripping\". \"Turn off\" vuol dire chiudere o spegnere: \"I turned off the water\". \"Leak\" è la perdita. \"Drain\" è lo scarico.",
+     "en": "Use \"There's\" to report a problem: \"There's a leak in the bathroom\". Use \"is\" and \"-ing\" for what is happening now: \"The faucet is dripping\". \"Turn off\" means to stop water or light. A \"drain\" takes the water away."
+    },
+    "items": [
+     {
+      "id": "riparazioni-01-leak",
+      "en": "There's a leak in the bathroom",
+      "it": "C'è una perdita in bagno",
+      "accept": [
+       "There's a leak in the bathroom",
+       "There is a leak in the bathroom",
+       "We have a leak in the bathroom",
+       "I have a leak in the bathroom",
+       "We've got a leak in the bathroom",
+       "I've got a leak in the bathroom",
+       "There's a water leak in the bathroom",
+       "There is a water leak in the bathroom",
+       "In the bathroom there's a leak",
+       "The bathroom has a leak"
+      ]
+     },
+     {
+      "id": "riparazioni-01-ceiling",
+      "en": "Water is coming from the ceiling",
+      "it": "Scende acqua dal soffitto",
+      "accept": [
+       "Water is coming from the ceiling",
+       "Water is coming through the ceiling",
+       "Water is coming down from the ceiling",
+       "Water is dripping from the ceiling",
+       "Water is leaking from the ceiling",
+       "There's water coming from the ceiling",
+       "There is water coming from the ceiling",
+       "There's water coming through the ceiling",
+       "There's water dripping from the ceiling",
+       "Water's coming from the ceiling",
+       "The ceiling is leaking",
+       "Water is coming out of the ceiling",
+       "Water is falling from the ceiling",
+       "There is water leaking from the ceiling"
+      ]
+     },
+     {
+      "id": "riparazioni-01-faucet",
+      "en": "The faucet is dripping",
+      "it": "Il rubinetto gocciola",
+      "accept": [
+       "The faucet is dripping",
+       "The tap is dripping",
+       "The faucet drips",
+       "The tap drips",
+       "The faucet is leaking",
+       "The tap is leaking"
+      ]
+     },
+     {
+      "id": "riparazioni-01-floor",
+      "en": "The floor is all wet",
+      "it": "Il pavimento è tutto bagnato",
+      "accept": [
+       "The floor is all wet",
+       "The floor is completely wet",
+       "The floor's all wet",
+       "The whole floor is wet",
+       "The floor is totally wet",
+       "The floor is soaked",
+       "The floor is soaking wet"
+      ]
+     },
+     {
+      "id": "riparazioni-01-drain",
+      "en": "The shower drain is clogged",
+      "it": "Lo scarico della doccia è intasato",
+      "accept": [
+       "The shower drain is clogged",
+       "The shower drain is blocked",
+       "The drain in the shower is clogged",
+       "The drain in the shower is blocked",
+       "The shower drain is clogged up",
+       "The shower drain is blocked up"
+      ]
+     },
+     {
+      "id": "riparazioni-01-valve",
+      "en": "Where is the main water valve?",
+      "it": "Dov'è il rubinetto generale dell'acqua?",
+      "accept": [
+       "Where is the main water valve?",
+       "Where's the main water valve?",
+       "Where is the main valve?",
+       "Where's the main valve?",
+       "Where is the main water tap?",
+       "Where is the main water shutoff valve?",
+       "Where is the main shutoff valve?",
+       "Where is the water shutoff valve?",
+       "Where is the main water shut-off valve?"
+      ]
+     },
+     {
+      "id": "riparazioni-01-water-off",
+      "en": "I turned off the water",
+      "it": "Ho chiuso l'acqua",
+      "accept": [
+       "I turned off the water",
+       "I've turned off the water",
+       "I have turned off the water",
+       "I turned the water off",
+       "I've turned the water off",
+       "I have turned the water off",
+       "I shut off the water",
+       "I've shut off the water",
+       "I have shut off the water",
+       "I shut the water off",
+       "I've shut the water off"
+      ]
+     },
+     {
+      "id": "riparazioni-01-washer",
+      "en": "The washing machine is leaking",
+      "it": "La lavatrice perde acqua",
+      "accept": [
+       "The washing machine is leaking",
+       "The washer is leaking",
+       "The washing machine leaks",
+       "The washer leaks",
+       "The washing machine is leaking water",
+       "The washer is leaking water",
+       "The washing machine leaks water"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "riparazioni-02",
+    "title": "Freddo, luce e gas",
+    "teoria": {
+     "it": "Per dire che qualcosa non c'è puoi usare «no»: \"We have no heat\". Quando un apparecchio proprio non parte si usa spesso «won't»: \"The boiler won't turn on\". \"The power went out\" vuol dire che è andata via la corrente. \"Keeps\" e il verbo con -ing dicono che una cosa succede di continuo: \"The main breaker keeps tripping\".",
+     "en": "\"We have no heat\" means the house is cold because the heating does not work. \"Won't turn on\" means it does not start. \"The power went out\" means there is no electricity. \"Keeps\" with \"-ing\" means again and again."
+    },
+    "items": [
+     {
+      "id": "riparazioni-02-no-heating",
+      "en": "We have no heat",
+      "it": "Siamo senza riscaldamento",
+      "accept": [
+       "We have no heat",
+       "We have no heating",
+       "We don't have any heating",
+       "We don't have any heat",
+       "We don't have heating",
+       "We don't have heat",
+       "We are without heating",
+       "We're without heating",
+       "We are without heat",
+       "We're without heat",
+       "We've got no heating",
+       "We've got no heat",
+       "The house has no heat"
+      ]
+     },
+     {
+      "id": "riparazioni-02-boiler",
+      "en": "The boiler won't turn on",
+      "it": "La caldaia non si accende",
+      "accept": [
+       "The boiler won't turn on",
+       "The boiler doesn't turn on",
+       "The boiler will not turn on",
+       "The boiler does not turn on",
+       "The boiler won't start",
+       "The boiler doesn't start",
+       "The boiler is not turning on",
+       "The boiler isn't turning on",
+       "The boiler won't come on",
+       "The furnace won't turn on",
+       "The furnace doesn't turn on",
+       "The boiler won't switch on"
+      ]
+     },
+     {
+      "id": "riparazioni-02-radiators",
+      "en": "The radiators are cold",
+      "it": "I termosifoni sono freddi",
+      "accept": [
+       "The radiators are cold",
+       "The heaters are cold"
+      ]
+     },
+     {
+      "id": "riparazioni-02-power",
+      "en": "The power went out",
+      "it": "È andata via la corrente",
+      "accept": [
+       "The power went out",
+       "The power has gone out",
+       "The power's gone out",
+       "The electricity went out",
+       "The electricity has gone out",
+       "We lost power",
+       "We've lost power",
+       "We have lost power",
+       "There's been a power outage",
+       "There was a power outage",
+       "The power is out",
+       "The power's out",
+       "There's a power outage",
+       "There was a power cut",
+       "The power went off",
+       "The electricity is out"
+      ]
+     },
+     {
+      "id": "riparazioni-02-breaker",
+      "en": "The main breaker keeps tripping",
+      "it": "L'interruttore generale salta continuamente",
+      "accept": [
+       "The main breaker keeps tripping",
+       "The main switch keeps tripping",
+       "The main circuit breaker keeps tripping",
+       "The main breaker keeps switching off",
+       "The main switch keeps switching off",
+       "The breaker keeps tripping",
+       "The circuit breaker keeps tripping",
+       "The main breaker is always tripping",
+       "The main breaker trips all the time",
+       "The main breaker keeps shutting off"
+      ]
+     },
+     {
+      "id": "riparazioni-02-outlet",
+      "en": "This outlet doesn't work",
+      "it": "Questa presa non funziona",
+      "accept": [
+       "This outlet doesn't work",
+       "This outlet does not work",
+       "This outlet isn't working",
+       "This outlet is not working",
+       "This socket doesn't work",
+       "This socket does not work",
+       "This socket isn't working",
+       "This socket is not working"
+      ]
+     },
+     {
+      "id": "riparazioni-02-gas",
+      "en": "I smell gas",
+      "it": "Sento odore di gas",
+      "accept": [
+       "I smell gas",
+       "I can smell gas",
+       "It smells like gas",
+       "It smells of gas",
+       "There's a smell of gas",
+       "There is a smell of gas",
+       "There's a gas smell",
+       "There is a gas smell"
+      ]
+     },
+     {
+      "id": "riparazioni-02-noise",
+      "en": "The fridge is making a strange noise",
+      "it": "Il frigo fa un rumore strano",
+      "accept": [
+       "The fridge is making a strange noise",
+       "The refrigerator is making a strange noise",
+       "The fridge is making a weird noise",
+       "The refrigerator is making a weird noise",
+       "The fridge makes a strange noise",
+       "The refrigerator makes a strange noise",
+       "The fridge makes a weird noise",
+       "The fridge is making a funny noise",
+       "The fridge is making an odd noise",
+       "The fridge is making a strange sound",
+       "The refrigerator is making a strange sound",
+       "There's a strange noise coming from the fridge",
+       "The fridge is making a weird sound"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "riparazioni-03",
+    "title": "Chiamare qualcuno",
+    "teoria": {
+     "it": "L'idraulico è il \"plumber\" (la b non si pronuncia) e l'elettricista è l'\"electrician\". Per chiedere un favore usa «Can you»: \"Can you come today?\". Per chiedere il prezzo di un lavoro puoi dire \"How much do you charge?\". \"Fix\" vuol dire «riparare» e \"replace\" vuol dire «sostituire».",
+     "en": "A \"plumber\" fixes pipes and water. The \"b\" is silent. An \"electrician\" fixes electric things. \"How much do you charge?\" asks the price of the work. \"Fix\" means repair. \"Replace\" means put a new one."
+    },
+    "items": [
+     {
+      "id": "riparazioni-03-plumber",
+      "en": "I need a plumber",
+      "it": "Mi serve un idraulico",
+      "accept": [
+       "I need a plumber"
+      ]
+     },
+     {
+      "id": "riparazioni-03-electrician",
+      "en": "Do you know a good electrician?",
+      "it": "Conosci un bravo elettricista?",
+      "accept": [
+       "Do you know a good electrician?",
+       "Do you know of a good electrician?",
+       "Do you know any good electricians?"
+      ]
+     },
+     {
+      "id": "riparazioni-03-come-today",
+      "en": "Can you come today?",
+      "it": "Può venire oggi?",
+      "accept": [
+       "Can you come today?",
+       "Could you come today?",
+       "Are you able to come today?",
+       "Can you come over today?",
+       "Could you come over today?",
+       "Would you be able to come today?",
+       "Can you make it today?",
+       "Can you come by today?",
+       "Could you come by today?"
+      ]
+     },
+     {
+      "id": "riparazioni-03-urgent",
+      "en": "It's urgent",
+      "it": "È urgente",
+      "accept": [
+       "It's urgent",
+       "It is urgent",
+       "This is urgent",
+       "That's urgent"
+      ]
+     },
+     {
+      "id": "riparazioni-03-charge",
+      "en": "How much do you charge?",
+      "it": "(all'idraulico) Quanto si fa pagare?",
+      "accept": [
+       "How much do you charge?",
+       "How much do you charge for it?",
+       "What do you charge?",
+       "How much will you charge?",
+       "How much would you charge?",
+       "How much are you going to charge?",
+       "What's your rate?",
+       "What is your rate?",
+       "How much do you charge for the job?"
+      ]
+     },
+     {
+      "id": "riparazioni-03-fix",
+      "en": "Can you fix it?",
+      "it": "Riesce a ripararlo?",
+      "accept": [
+       "Can you fix it?",
+       "Can you repair it?",
+       "Are you able to fix it?",
+       "Are you able to repair it?",
+       "Will you be able to fix it?",
+       "Will you be able to repair it?",
+       "Can you fix that?",
+       "Can you manage to fix it?"
+      ]
+     },
+     {
+      "id": "riparazioni-03-replace",
+      "en": "We need to replace this part",
+      "it": "Bisogna sostituire questo pezzo",
+      "accept": [
+       "We need to replace this part",
+       "This part needs to be replaced",
+       "This part needs replacing",
+       "We have to replace this part",
+       "You need to replace this part",
+       "You have to replace this part",
+       "This part has to be replaced",
+       "This part must be replaced",
+       "We need to change this part",
+       "This part needs to be changed",
+       "We need to replace this piece",
+       "This part has to be changed"
+      ]
+     },
+     {
+      "id": "riparazioni-03-home",
+      "en": "I'll be home all afternoon",
+      "it": "Sarò a casa tutto il pomeriggio",
+      "accept": [
+       "I'll be home all afternoon",
+       "I will be home all afternoon",
+       "I'll be at home all afternoon",
+       "I will be at home all afternoon",
+       "I'll be home the whole afternoon",
+       "I'll be at home the whole afternoon",
+       "I'm going to be home all afternoon",
+       "I'm going to be at home all afternoon",
+       "All afternoon I'll be home",
+       "All afternoon I'll be at home"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mercato",
+  "title": "Al mercato",
+  "gruppo": "cibo",
+  "lessons": [
+   {
+    "id": "mercato-01",
+    "title": "Roba fresca",
+    "teoria": {
+     "it": "Per una sola cosa si usa «this», per più cose «these»: \"Is this fish fresh?\", \"Are these peaches ripe?\". \"Ripe\" vuol dire maturo. \"In season\" vuol dire di stagione. \"Local\" vuol dire prodotto in zona. Per chiedere un assaggio puoi dire \"Can I taste it?\".",
+     "en": "Use \"this\" for one thing and \"these\" for more than one: \"this fish\", \"these peaches\". \"Ripe\" means ready to eat. \"In season\" means it grows now. \"Local\" means from near here. \"Can I taste it?\" asks to try a little."
+    },
+    "items": [
+     {
+      "id": "mercato-01-peaches",
+      "en": "Are these peaches ripe?",
+      "it": "Sono mature queste pesche?",
+      "accept": [
+       "Are these peaches ripe?",
+       "Are these peaches ready to eat?"
+      ]
+     },
+     {
+      "id": "mercato-01-fish",
+      "en": "Is this fish fresh?",
+      "it": "È fresco questo pesce?",
+      "accept": [
+       "Is this fish fresh?"
+      ]
+     },
+     {
+      "id": "mercato-01-picked",
+      "en": "When were they picked?",
+      "it": "Quando sono state raccolte?",
+      "accept": [
+       "When were they picked?",
+       "When were they harvested?",
+       "When were these picked?",
+       "When were these harvested?"
+      ]
+     },
+     {
+      "id": "mercato-01-strawberries",
+      "en": "These strawberries look delicious",
+      "it": "Queste fragole hanno un aspetto buonissimo",
+      "accept": [
+       "These strawberries look delicious",
+       "These strawberries look great",
+       "These strawberries look really good",
+       "These strawberries look very good",
+       "These strawberries look so good",
+       "These strawberries look amazing",
+       "These strawberries look wonderful",
+       "These strawberries look lovely",
+       "These strawberries look fantastic"
+      ]
+     },
+     {
+      "id": "mercato-01-taste",
+      "en": "Can I taste it?",
+      "it": "Posso assaggiarlo?",
+      "accept": [
+       "Can I taste it?",
+       "Can I try it?",
+       "Could I taste it?",
+       "Could I try it?",
+       "May I taste it?",
+       "May I try it?",
+       "Can I try some?",
+       "Can I taste some?",
+       "Can I try a bit?",
+       "Can I taste this?",
+       "Can I try this?",
+       "Can I have a taste?"
+      ]
+     },
+     {
+      "id": "mercato-01-eggs",
+      "en": "Are these eggs local?",
+      "it": "Queste uova sono di queste parti?",
+      "accept": [
+       "Are these eggs local?",
+       "Are these eggs from around here?",
+       "Are these local eggs?",
+       "Are these eggs from this area?",
+       "Do these eggs come from around here?",
+       "Are these eggs from nearby?"
+      ]
+     },
+     {
+      "id": "mercato-01-season",
+      "en": "What's in season?",
+      "it": "Che cosa c'è di stagione?",
+      "accept": [
+       "What's in season?",
+       "What is in season?",
+       "What's in season now?",
+       "What is in season now?",
+       "What do you have that's in season?",
+       "What do you have that is in season?",
+       "What do you have in season?",
+       "What's in season right now?"
+      ]
+     },
+     {
+      "id": "mercato-01-melon",
+      "en": "I'd like a melon to eat today",
+      "it": "Vorrei un melone da mangiare oggi",
+      "accept": [
+       "I'd like a melon to eat today",
+       "I would like a melon to eat today",
+       "I'd like a melon for today",
+       "I would like a melon for today",
+       "I want a melon to eat today",
+       "I'd like a melon I can eat today",
+       "I would like a melon I can eat today",
+       "I'd like a melon that I can eat today",
+       "I'd like a melon that's ready to eat today"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mercato-02",
+    "title": "Quanto ne vuole?",
+    "teoria": {
+     "it": "Per ordinare basta dire la quantità, «of», il prodotto e poi «please»: \"A kilo of potatoes, please\". \"Half a dozen\" vuol dire mezza dozzina. In \"Half a dozen eggs\" non si usa «of». \"A bunch\" è un mazzetto e \"a slice\" è una fetta. Chi vende può chiedere \"Anything else?\", cioè «altro?». Per dire che hai finito rispondi \"That's all, thank you\".",
+     "en": "To order, say how much, then \"of\", the food and \"please\": \"A kilo of potatoes, please\". \"Half a dozen\" means six. There is no \"of\" in \"Half a dozen eggs\". \"Anything else?\" asks if you want more things. \"That's all, thank you\" means you are done."
+    },
+    "items": [
+     {
+      "id": "mercato-02-potatoes",
+      "en": "A kilo of potatoes, please",
+      "it": "Un chilo di patate, per favore",
+      "accept": [
+       "A kilo of potatoes, please",
+       "One kilo of potatoes, please",
+       "A kilogram of potatoes, please",
+       "One kilogram of potatoes, please",
+       "Can I have a kilo of potatoes, please?",
+       "Could I have a kilo of potatoes, please?",
+       "I'd like a kilo of potatoes, please"
+      ]
+     },
+     {
+      "id": "mercato-02-half-dozen",
+      "en": "Half a dozen eggs, please",
+      "it": "Mezza dozzina di uova, per favore",
+      "accept": [
+       "Half a dozen eggs, please",
+       "A half dozen eggs, please",
+       "A half-dozen eggs, please",
+       "Can I have half a dozen eggs, please?",
+       "Could I have half a dozen eggs, please?",
+       "I'd like half a dozen eggs, please"
+      ]
+     },
+     {
+      "id": "mercato-02-parsley",
+      "en": "A bunch of parsley, please",
+      "it": "Un mazzetto di prezzemolo, per favore",
+      "accept": [
+       "A bunch of parsley, please",
+       "One bunch of parsley, please",
+       "A small bunch of parsley, please",
+       "Can I have a bunch of parsley, please?",
+       "Could I have a bunch of parsley, please?",
+       "I'd like a bunch of parsley, please"
+      ]
+     },
+     {
+      "id": "mercato-02-slices",
+      "en": "Two slices of that cheese, please",
+      "it": "Due fette di quel formaggio, per favore",
+      "accept": [
+       "Two slices of that cheese, please",
+       "2 slices of that cheese, please",
+       "Can I have two slices of that cheese, please?",
+       "Could I have two slices of that cheese, please?",
+       "I'd like two slices of that cheese, please",
+       "I'll have two slices of that cheese, please"
+      ]
+     },
+     {
+      "id": "mercato-02-more",
+      "en": "A little more, please",
+      "it": "Ancora un po', per favore",
+      "accept": [
+       "A little more, please",
+       "A bit more, please",
+       "A little bit more, please",
+       "Some more, please",
+       "Just a little more, please",
+       "Just a bit more, please"
+      ]
+     },
+     {
+      "id": "mercato-02-anything-else",
+      "en": "Anything else?",
+      "it": "Serve altro?",
+      "accept": [
+       "Anything else?",
+       "Do you need anything else?",
+       "Would you like anything else?",
+       "Can I get you anything else?",
+       "Is there anything else?",
+       "Do you want anything else?",
+       "Will there be anything else?",
+       "Is that everything?",
+       "Is that all?",
+       "Anything else for you?"
+      ]
+     },
+     {
+      "id": "mercato-02-thats-all",
+      "en": "That's all, thank you",
+      "it": "Basta così, grazie",
+      "accept": [
+       "That's all, thank you",
+       "That is all, thank you",
+       "That's all, thanks",
+       "That's it, thank you",
+       "That's it, thanks",
+       "That's enough, thank you",
+       "That's enough, thanks",
+       "That will be all, thank you",
+       "That'll be all, thanks",
+       "That's everything, thank you"
+      ]
+     },
+     {
+      "id": "mercato-02-half",
+      "en": "Can you cut it in half?",
+      "it": "Me lo può tagliare a metà?",
+      "accept": [
+       "Can you cut it in half?",
+       "Could you cut it in half?",
+       "Can you cut it in half for me?",
+       "Could you cut it in half for me?",
+       "Can you cut it in two?",
+       "Could you cut it in two?",
+       "Will you cut it in half?",
+       "Would you cut it in half?",
+       "Can you cut this in half?",
+       "Can you cut it in half, please?",
+       "Could you cut it in half, please?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mercato-03",
+    "title": "Prezzo e piccolo sconto",
+    "teoria": {
+     "it": "Per il prezzo a peso chiedi \"How much is it per kilo?\". Per il conto di tutto chiedi \"How much is it altogether?\". Per contrattare con gentilezza puoi dire \"It's a little expensive for me\" e poi proporre un prezzo con \"How about\": \"How about eight dollars?\". Quando siete d'accordo basta dire \"Deal!\". Se vuoi pensarci, \"I'll think about it\".",
+     "en": "\"Per kilo\" means for each kilo. \"Altogether\" means everything. To bargain politely, say \"It's a little expensive for me\". Then offer a price with \"How about\". \"Deal!\" means you agree. \"I'll think about it\" means not yet."
+    },
+    "items": [
+     {
+      "id": "mercato-03-per-kilo",
+      "en": "How much is it per kilo?",
+      "it": "Quanto costa al chilo?",
+      "accept": [
+       "How much is it per kilo?",
+       "How much per kilo?",
+       "How much is it a kilo?",
+       "How much is a kilo?",
+       "How much does it cost per kilo?",
+       "How much does it cost a kilo?",
+       "What's the price per kilo?",
+       "What is the price per kilo?",
+       "How much is it per kilogram?",
+       "How much are they per kilo?",
+       "How much are they a kilo?"
+      ]
+     },
+     {
+      "id": "mercato-03-total",
+      "en": "How much is it altogether?",
+      "it": "Quant'è in tutto?",
+      "accept": [
+       "How much is it altogether?",
+       "How much is it all together?",
+       "How much is that altogether?",
+       "How much is that all together?",
+       "How much altogether?",
+       "What's the total?",
+       "What is the total?",
+       "How much is the total?",
+       "How much is it in total?",
+       "How much is everything?",
+       "What does it all come to?",
+       "How much does it all come to?",
+       "How much is it all?",
+       "How much for everything?"
+      ]
+     },
+     {
+      "id": "mercato-03-bit-expensive",
+      "en": "It's a little expensive for me",
+      "it": "Per me è un po' caro",
+      "accept": [
+       "It's a little expensive for me",
+       "It is a little expensive for me",
+       "It's a bit expensive for me",
+       "It is a bit expensive for me",
+       "That's a little expensive for me",
+       "That's a bit expensive for me",
+       "It's a little bit expensive for me",
+       "It's a bit pricey for me",
+       "That's a bit pricey for me",
+       "For me it's a little expensive",
+       "For me it's a bit expensive",
+       "It's kind of expensive for me"
+      ]
+     },
+     {
+      "id": "mercato-03-discount",
+      "en": "Can you give me a small discount?",
+      "it": "Mi fa un piccolo sconto?",
+      "accept": [
+       "Can you give me a small discount?",
+       "Could you give me a small discount?",
+       "Can you give me a little discount?",
+       "Could you give me a little discount?",
+       "Will you give me a small discount?",
+       "Would you give me a small discount?",
+       "Can I get a small discount?",
+       "Could I get a small discount?",
+       "Can I have a small discount?",
+       "Could I have a small discount?",
+       "Can you give me a bit of a discount?"
+      ]
+     },
+     {
+      "id": "mercato-03-how-about",
+      "en": "How about eight dollars?",
+      "it": "(trattando sul prezzo) Facciamo otto dollari?",
+      "accept": [
+       "How about eight dollars?",
+       "How about 8 dollars?",
+       "How about $8?",
+       "What about eight dollars?",
+       "What about 8 dollars?",
+       "Shall we say eight dollars?",
+       "Can we say eight dollars?",
+       "Let's say eight dollars?",
+       "Could you do eight dollars?",
+       "Can you do eight dollars?",
+       "Can we do eight dollars?",
+       "How about eight bucks?",
+       "Let's do eight dollars?",
+       "Can you make it eight dollars?",
+       "Could you make it eight dollars?"
+      ]
+     },
+     {
+      "id": "mercato-03-better-price",
+      "en": "I'll take two if you give me a better price",
+      "it": "Ne prendo due se mi fa un prezzo migliore",
+      "accept": [
+       "I'll take two if you give me a better price",
+       "I will take two if you give me a better price",
+       "I'll buy two if you give me a better price",
+       "I will buy two if you give me a better price",
+       "I'll get two if you give me a better price",
+       "If you give me a better price, I'll take two",
+       "If you give me a better price, I'll buy two",
+       "I'll take two if you give me a better deal",
+       "I'll take two if you can give me a better price"
+      ]
+     },
+     {
+      "id": "mercato-03-think",
+      "en": "I have to think about it",
+      "it": "Ci devo pensare",
+      "accept": [
+       "I have to think about it",
+       "I need to think about it",
+       "I'll have to think about it",
+       "I'll need to think about it",
+       "I've got to think about it",
+       "I must think about it",
+       "Let me think about it",
+       "I'll think about it",
+       "I will think about it",
+       "I have to think it over",
+       "I need to think it over"
+      ]
+     },
+     {
+      "id": "mercato-03-deal",
+      "en": "Deal!",
+      "it": "Affare fatto!",
+      "accept": [
+       "Deal!",
+       "It's a deal",
+       "It is a deal",
+       "You've got a deal",
+       "You have a deal",
+       "We have a deal",
+       "We've got a deal",
+       "Done deal"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vicini",
+  "title": "I vicini di casa",
+  "gruppo": "casa",
+  "lessons": [
+   {
+    "id": "vicini-01",
+    "title": "Alla porta accanto",
+    "teoria": {
+     "it": "\"Next door\" vuol dire «qui accanto», nella casa o nell'appartamento vicino: \"I live next door\". Per chiedere di tenere d'occhio qualcosa si dice \"keep an eye on\": \"Can you keep an eye on my apartment?\". \"Away\" vuol dire «via», fuori città: \"I'll be away for a few days\". \"A spare key\" è la chiave di riserva.",
+     "en": "\"Next door\" means in the home beside yours: \"I live next door\". \"Keep an eye on\" means watch and take care of: \"Can you keep an eye on my apartment?\". \"I'll be away\" means I will not be at home. A \"spare key\" is a second key."
+    },
+    "items": [
+     {
+      "id": "vicini-01-next-door",
+      "en": "I live next door",
+      "it": "Abito alla porta accanto",
+      "accept": [
+       "I live next door",
+       "I live right next door",
+       "I live next-door",
+       "I live just next door"
+      ]
+     },
+     {
+      "id": "vicini-01-package",
+      "en": "There's a package for you",
+      "it": "C'è un pacco per te",
+      "accept": [
+       "There's a package for you",
+       "There is a package for you",
+       "There's a parcel for you",
+       "There is a parcel for you",
+       "You have a package",
+       "You've got a package",
+       "You have got a package",
+       "I have a package for you"
+      ]
+     },
+     {
+      "id": "vicini-01-keep-an-eye",
+      "en": "Can you keep an eye on my apartment?",
+      "it": "Puoi tenere d'occhio il mio appartamento?",
+      "accept": [
+       "Can you keep an eye on my apartment?",
+       "Could you keep an eye on my apartment",
+       "Will you keep an eye on my apartment",
+       "Would you keep an eye on my apartment",
+       "Can you keep an eye on my place",
+       "Could you keep an eye on my place",
+       "Can you watch my apartment",
+       "Could you watch my apartment",
+       "Can you look after my apartment",
+       "Could you look after my apartment"
+      ]
+     },
+     {
+      "id": "vicini-01-away",
+      "en": "I'll be away for a few days",
+      "it": "Starò via qualche giorno",
+      "accept": [
+       "I'll be away for a few days",
+       "I will be away for a few days",
+       "I'll be away a few days",
+       "I'm going to be away for a few days",
+       "I'm going away for a few days",
+       "I am going away for a few days",
+       "I'll be gone for a few days",
+       "I will be gone for a few days",
+       "I'm going to be gone for a few days",
+       "I'll be gone a few days",
+       "I'm going to be away a few days",
+       "I'll be away for a couple of days",
+       "I'll be out of town for a few days"
+      ]
+     },
+     {
+      "id": "vicini-01-water-plants",
+      "en": "Can you water my plants",
+      "it": "Puoi innaffiare le mie piante?",
+      "accept": [
+       "Can you water my plants",
+       "Could you water my plants",
+       "Will you water my plants",
+       "Would you water my plants",
+       "Can you water my plants for me",
+       "Could you water my plants for me"
+      ]
+     },
+     {
+      "id": "vicini-01-spare-key",
+      "en": "I'll leave you my spare key",
+      "it": "Ti lascio la mia chiave di riserva",
+      "accept": [
+       "I'll leave you my spare key",
+       "I will leave you my spare key",
+       "I'll leave my spare key with you",
+       "I will leave my spare key with you",
+       "I'm leaving you my spare key",
+       "I am leaving you my spare key",
+       "I'm going to leave you my spare key",
+       "I'll leave my extra key with you",
+       "I'm leaving you my extra key",
+       "I'll give you my spare key",
+       "I'm giving you my spare key"
+      ]
+     },
+     {
+      "id": "vicini-01-knock",
+      "en": "Just knock on my door",
+      "it": "Basta che bussi alla mia porta",
+      "accept": [
+       "Just knock on my door",
+       "Just knock at my door",
+       "You just need to knock on my door",
+       "You only need to knock on my door",
+       "You just have to knock on my door",
+       "You only have to knock on my door",
+       "All you have to do is knock on my door",
+       "All you need to do is knock on my door"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vicini-02",
+    "title": "Un prestito tra vicini",
+    "teoria": {
+     "it": "\"Borrow\" e \"lend\" guardano la stessa cosa da due lati. \"Borrow\" è «prendere in prestito»: \"Can I borrow some salt?\". \"Lend\" è «prestare»: \"Can you lend me some salt?\". \"Bring back\" vuol dire «riportare»: \"I'll bring it back tomorrow\". Quando una cosa è finita e in casa non ce n'è più, si dice \"We've run out of coffee\".",
+     "en": "\"Borrow\" means take something for a short time: \"Can I borrow some salt?\". \"Lend\" means give something for a short time: \"Can you lend me some salt?\". \"Bring it back\" means return it. \"We've run out of coffee\" means there is no more coffee."
+    },
+    "items": [
+     {
+      "id": "vicini-02-salt",
+      "en": "Can I borrow some salt",
+      "it": "Mi puoi prestare un po' di sale?",
+      "accept": [
+       "Can I borrow some salt",
+       "Can I borrow a little salt",
+       "Can I borrow a bit of salt",
+       "Can you lend me some salt",
+       "Can you lend me a little salt",
+       "Can you lend me a bit of salt",
+       "Could I borrow some salt",
+       "Could I borrow a little salt",
+       "Could I borrow a bit of salt",
+       "Could you lend me some salt",
+       "Could you lend me a little salt",
+       "Could you lend me a bit of salt",
+       "May I borrow some salt"
+      ]
+     },
+     {
+      "id": "vicini-02-ladder",
+      "en": "Do you have a ladder?",
+      "it": "Hai una scala a pioli?",
+      "accept": [
+       "Do you have a ladder?",
+       "Have you got a ladder?",
+       "Do you have a stepladder?",
+       "Have you got a stepladder?",
+       "Do you own a ladder?",
+       "Do you have a step ladder?"
+      ]
+     },
+     {
+      "id": "vicini-02-bring-back",
+      "en": "I'll bring it back tomorrow",
+      "it": "Te lo riporto domani",
+      "accept": [
+       "I'll bring it back tomorrow",
+       "I will bring it back tomorrow",
+       "I'll bring it back to you tomorrow",
+       "I'll return it tomorrow",
+       "I will return it tomorrow",
+       "I'll return it to you tomorrow",
+       "I'll give it back tomorrow",
+       "I will give it back tomorrow",
+       "I'll give it back to you tomorrow",
+       "I'm going to bring it back tomorrow",
+       "I'm going to return it tomorrow",
+       "I'm bringing it back tomorrow",
+       "I'm going to give it back to you tomorrow"
+      ]
+     },
+     {
+      "id": "vicini-02-lending",
+      "en": "Thank you for lending it to me",
+      "it": "Grazie per avermelo prestato",
+      "accept": [
+       "Thank you for lending it to me",
+       "Thank you for letting me borrow it",
+       "Thank you for lending it",
+       "Thanks for lending it to me",
+       "Thanks for letting me borrow it",
+       "Thanks for lending it"
+      ]
+     },
+     {
+      "id": "vicini-02-keep-it",
+      "en": "Keep it as long as you need",
+      "it": "Tienilo pure finché ti serve",
+      "accept": [
+       "Keep it as long as you need",
+       "Keep it as long as you need it",
+       "Keep it for as long as you need",
+       "Keep it for as long as you need it",
+       "You can keep it as long as you need",
+       "You can keep it as long as you need it",
+       "You can keep it for as long as you need",
+       "You can keep it for as long as you need it",
+       "Keep it as long as you need to",
+       "Keep it until you don't need it anymore"
+      ]
+     },
+     {
+      "id": "vicini-02-run-out",
+      "en": "We've run out of coffee",
+      "it": "Abbiamo finito il caffè",
+      "accept": [
+       "We've run out of coffee",
+       "We have run out of coffee",
+       "We ran out of coffee",
+       "We're out of coffee",
+       "We are out of coffee",
+       "We've finished the coffee",
+       "We have finished the coffee",
+       "We finished the coffee",
+       "We have no coffee left",
+       "We don't have any coffee left",
+       "We're all out of coffee",
+       "There's no coffee left"
+      ]
+     },
+     {
+      "id": "vicini-02-drill",
+      "en": "Here's your drill",
+      "it": "Ecco il tuo trapano",
+      "accept": [
+       "Here's your drill",
+       "Here is your drill",
+       "Here's your drill back",
+       "Here is your drill back"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vicini-03",
+    "title": "Andare d'accordo",
+    "teoria": {
+     "it": "Per chiedere una cosa con gentilezza comincia con «Could you»: \"Could you turn the music down?\". \"Turn down\" vuol dire «abbassare» il volume. Per scusarti di un disturbo usa «Sorry for» o «Sorry about»: \"Sorry for the noise\". Un complimento che fa piacere: \"It's nice to have neighbors like you\".",
+     "en": "Start with \"Could you\" to ask in a kind way: \"Could you turn the music down?\". \"Turn down\" means make the sound lower. Say \"Sorry for\" or \"Sorry about\" and then the problem: \"Sorry for the noise\". A kind thing to say: \"It's nice to have neighbors like you\"."
+    },
+    "items": [
+     {
+      "id": "vicini-03-music",
+      "en": "Could you turn the music down?",
+      "it": "Potresti abbassare la musica?",
+      "accept": [
+       "Could you turn the music down?",
+       "Can you turn the music down",
+       "Will you turn the music down",
+       "Would you turn the music down",
+       "Can you turn down the music",
+       "Could you turn down the music",
+       "Will you turn down the music",
+       "Would you turn down the music",
+       "Can you lower the music",
+       "Could you lower the music",
+       "Would you lower the music",
+       "Could you turn your music down",
+       "Can you turn your music down",
+       "Could you please turn the music down"
+      ]
+     },
+     {
+      "id": "vicini-03-noise",
+      "en": "Sorry for the noise",
+      "it": "Scusa per il rumore",
+      "accept": [
+       "Sorry for the noise",
+       "Sorry about the noise",
+       "I'm sorry for the noise",
+       "I'm sorry about the noise",
+       "I am sorry for the noise",
+       "I am sorry about the noise",
+       "Apologies for the noise"
+      ]
+     },
+     {
+      "id": "vicini-03-walls",
+      "en": "The walls are very thin",
+      "it": "I muri sono molto sottili",
+      "accept": [
+       "The walls are very thin",
+       "The walls are really thin",
+       "These walls are very thin"
+      ]
+     },
+     {
+      "id": "vicini-03-barking",
+      "en": "Your dog barked all night",
+      "it": "Il tuo cane ha abbaiato tutta la notte",
+      "accept": [
+       "Your dog barked all night",
+       "Your dog was barking all night",
+       "Your dog has been barking all night",
+       "Your dog barked all night long",
+       "Your dog was barking all night long",
+       "Your dog has been barking all night long",
+       "Your dog barked the whole night",
+       "Your dog was barking the whole night",
+       "Your dog's been barking all night"
+      ]
+     },
+     {
+      "id": "vicini-03-garage",
+      "en": "Your car is in front of my garage",
+      "it": "La tua macchina è davanti al mio box auto",
+      "accept": [
+       "Your car is in front of my garage",
+       "Your car's in front of my garage",
+       "Your car is parked in front of my garage",
+       "Your car's parked in front of my garage",
+       "You're parked in front of my garage",
+       "You are parked in front of my garage",
+       "You've parked in front of my garage",
+       "You parked in front of my garage",
+       "Your car is outside my garage",
+       "Your car is blocking my garage"
+      ]
+     },
+     {
+      "id": "vicini-03-move-it",
+      "en": "Could you move your car, please?",
+      "it": "Potresti spostare la macchina, per favore?",
+      "accept": [
+       "Could you move your car, please?",
+       "Can you move your car, please",
+       "Will you move your car, please",
+       "Would you move your car, please",
+       "Could you please move your car",
+       "Can you please move your car",
+       "Please could you move your car",
+       "Please can you move your car",
+       "Could you move the car, please",
+       "Can you move the car, please",
+       "Will you move the car, please",
+       "Would you move the car, please",
+       "Could you please move the car",
+       "Can you please move the car",
+       "Please could you move the car",
+       "Please can you move the car"
+      ]
+     },
+     {
+      "id": "vicini-03-like-you",
+      "en": "It's nice to have neighbors like you",
+      "it": "È bello avere vicini come te",
+      "accept": [
+       "It's nice to have neighbors like you",
+       "It's good to have neighbors like you",
+       "It's great to have neighbors like you",
+       "It's lovely to have neighbors like you",
+       "It is nice to have neighbors like you",
+       "It is good to have neighbors like you",
+       "It is great to have neighbors like you",
+       "It's nice to have neighbours like you",
+       "It's good to have neighbours like you",
+       "It's great to have neighbours like you",
+       "It's nice having neighbors like you",
+       "It's great having neighbors like you"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "invito-cena",
+  "title": "Un invito a cena",
+  "gruppo": "cibo",
+  "lessons": [
+   {
+    "id": "invito-cena-01",
+    "title": "Vieni da noi",
+    "teoria": {
+     "it": "\"Come over\" vuol dire «vieni a casa mia»: \"Come over for dinner on Friday\". Un modo caloroso per invitare è \"We'd love to have you over\". Chi cucina può chiedere \"Is there anything you don't eat?\". Per dire che non serve portare niente: \"You don't need to bring anything\". E per confermare che vai: \"I'll be there\".",
+     "en": "\"Come over\" means come to my home: \"Come over for dinner on Friday\". \"We'd love to have you over\" is a warm way to invite. Ask \"Is there anything you don't eat?\" before you cook. Say \"I'll be there\" to say yes."
+    },
+    "items": [
+     {
+      "id": "invito-cena-01-come-over",
+      "en": "Come over for dinner on Friday",
+      "it": "Vieni a cena da me venerdì",
+      "accept": [
+       "Come over for dinner on Friday",
+       "Come over for dinner Friday",
+       "Come for dinner on Friday",
+       "Come to dinner on Friday",
+       "Come to my place for dinner on Friday",
+       "Come to my house for dinner on Friday",
+       "Come to dinner at my place on Friday",
+       "Come to dinner at my house on Friday",
+       "Come have dinner at my place on Friday",
+       "Come over Friday for dinner",
+       "Come to dinner at my place Friday",
+       "Come to my place for dinner Friday",
+       "Come over to my place for dinner on Friday"
+      ]
+     },
+     {
+      "id": "invito-cena-01-have-you-over",
+      "en": "We'd love to have you over",
+      "it": "Ci farebbe molto piacere averti da noi",
+      "accept": [
+       "We'd love to have you over",
+       "We would love to have you over",
+       "We'd really love to have you over",
+       "We'd love to have you",
+       "We would love to have you",
+       "We'd love to have you at our place",
+       "We'd love to have you at our house",
+       "We'd love for you to come over",
+       "We'd love it if you came over",
+       "It would be lovely to have you over",
+       "It would be great to have you over",
+       "We'd really like to have you over",
+       "We would really like to have you over"
+      ]
+     },
+     {
+      "id": "invito-cena-01-seven",
+      "en": "Is seven okay",
+      "it": "Alle sette va bene?",
+      "accept": [
+       "Is seven okay",
+       "Is seven OK",
+       "Is seven all right",
+       "Is seven o'clock okay",
+       "Is seven o'clock OK",
+       "Is 7 okay",
+       "Is 7 OK",
+       "Is seven good",
+       "Is seven fine",
+       "Is seven o'clock fine",
+       "Does seven work for you",
+       "Does seven o'clock work for you",
+       "How about seven",
+       "Does seven work",
+       "Is seven good for you"
+      ]
+     },
+     {
+      "id": "invito-cena-01-dont-eat",
+      "en": "Is there anything you don't eat?",
+      "it": "C'è qualcosa che non mangi?",
+      "accept": [
+       "Is there anything you don't eat?",
+       "Is there anything you do not eat?",
+       "Is there something you don't eat?",
+       "Is there any food you don't eat?",
+       "Are there any foods you don't eat?",
+       "Are there things you don't eat?",
+       "Is there anything that you don't eat?"
+      ]
+     },
+     {
+      "id": "invito-cena-01-bring-nothing",
+      "en": "You don't need to bring anything",
+      "it": "Non serve che porti niente",
+      "accept": [
+       "You don't need to bring anything",
+       "You do not need to bring anything",
+       "You don't have to bring anything",
+       "You do not have to bring anything",
+       "There's no need to bring anything",
+       "There is no need to bring anything",
+       "No need to bring anything",
+       "You needn't bring anything",
+       "You don't need to bring a thing"
+      ]
+     },
+     {
+      "id": "invito-cena-01-address",
+      "en": "I'll send you the address",
+      "it": "Ti mando l'indirizzo",
+      "accept": [
+       "I'll send you the address",
+       "I will send you the address",
+       "I'll send you my address",
+       "I will send you my address",
+       "I'm sending you the address",
+       "I'm going to send you the address",
+       "I'll send the address to you",
+       "I'll text you the address",
+       "I will text you the address",
+       "I'll text you my address"
+      ]
+     },
+     {
+      "id": "invito-cena-01-be-there",
+      "en": "I'll be there",
+      "it": "Ci sarò",
+      "accept": [
+       "I'll be there",
+       "I will be there"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "invito-cena-02",
+    "title": "Alla porta",
+    "teoria": {
+     "it": "Per far entrare qualcuno si dice \"Come in\" o \"Come on in\". \"Make yourself at home\" vuol dire «fai come a casa tua». Quando porti qualcosa usa «brought», il passato di \"bring\": \"I brought you some flowers\". Chi riceve un regalo può rispondere \"You shouldn't have!\", che vuol dire «ma non dovevi!».",
+     "en": "Say \"Come in\" or \"Come on in\" to a guest. \"Make yourself at home\" means be comfortable here. \"Brought\" is the past of \"bring\": \"I brought you some flowers\". When you get a gift you can say \"You shouldn't have!\"."
+    },
+    "items": [
+     {
+      "id": "invito-cena-02-come-in",
+      "en": "Come in",
+      "it": "Entra pure",
+      "accept": [
+       "Come in",
+       "Come on in",
+       "Please come in",
+       "Do come in",
+       "Come in, please"
+      ]
+     },
+     {
+      "id": "invito-cena-02-coat",
+      "en": "Can I take your coat?",
+      "it": "Posso prenderti il cappotto?",
+      "accept": [
+       "Can I take your coat?",
+       "May I take your coat?",
+       "Could I take your coat?",
+       "Let me take your coat",
+       "Can I get your coat?",
+       "Can I take your coat for you",
+       "Would you like me to take your coat"
+      ]
+     },
+     {
+      "id": "invito-cena-02-flowers",
+      "en": "I brought you some flowers",
+      "it": "Ti ho portato dei fiori",
+      "accept": [
+       "I brought you some flowers",
+       "I brought you flowers",
+       "I brought some flowers for you",
+       "I brought flowers for you",
+       "I've brought you some flowers",
+       "I've brought you flowers",
+       "I've brought some flowers for you",
+       "I've brought flowers for you",
+       "I have brought you some flowers",
+       "I have brought you flowers",
+       "I got you some flowers",
+       "I got you flowers"
+      ]
+     },
+     {
+      "id": "invito-cena-02-shouldnt-have",
+      "en": "You shouldn't have!",
+      "it": "Ma non dovevi!",
+      "accept": [
+       "You shouldn't have!",
+       "Oh, you shouldn't have",
+       "You really shouldn't have",
+       "You should not have",
+       "You didn't have to",
+       "You didn't need to",
+       "Oh, you didn't have to"
+      ]
+     },
+     {
+      "id": "invito-cena-02-smells-good",
+      "en": "Something smells good",
+      "it": "Che buon profumino!",
+      "accept": [
+       "Something smells good",
+       "Something smells great",
+       "Something smells delicious",
+       "Something smells nice",
+       "Something smells wonderful",
+       "That smells good",
+       "That smells great",
+       "That smells delicious",
+       "It smells good",
+       "It smells great",
+       "It smells delicious",
+       "What a good smell",
+       "What a lovely smell",
+       "Something smells so good",
+       "It smells so good",
+       "What a great smell"
+      ]
+     },
+     {
+      "id": "invito-cena-02-at-home",
+      "en": "Make yourself at home",
+      "it": "Fai come se fossi a casa tua",
+      "accept": [
+       "Make yourself at home",
+       "Feel at home",
+       "Please make yourself at home"
+      ]
+     },
+     {
+      "id": "invito-cena-02-to-drink",
+      "en": "What would you like to drink?",
+      "it": "Che cosa ti va di bere?",
+      "accept": [
+       "What would you like to drink?",
+       "What do you want to drink?",
+       "What can I get you to drink?",
+       "What can I offer you to drink?",
+       "What do you feel like drinking?",
+       "What would you like to have to drink?",
+       "What would you like for a drink?"
+      ]
+     },
+     {
+      "id": "invito-cena-02-bit-late",
+      "en": "Sorry, we're a bit late",
+      "it": "Scusa, siamo un po' in ritardo",
+      "accept": [
+       "Sorry, we're a bit late",
+       "Sorry, we're a little late",
+       "Sorry, we are a bit late",
+       "Sorry, we are a little late",
+       "I'm sorry, we're a bit late",
+       "I'm sorry, we're a little late",
+       "I'm sorry, we are a bit late",
+       "I'm sorry, we are a little late",
+       "I am sorry, we're a bit late",
+       "I am sorry, we're a little late",
+       "Sorry, we're running a bit late",
+       "Sorry, we're running a little late",
+       "Sorry for being a bit late"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "invito-cena-03",
+    "title": "A tavola e ai saluti",
+    "teoria": {
+     "it": "\"Help yourself\" vuol dire «serviti pure». Per chiedere di passare qualcosa usa «pass me»: \"Can you pass me the bread?\". In inglese \"a cook\" è la persona che cucina: \"You're a great cook\" vuol dire «cucini benissimo». La ricetta di un piatto è \"recipe\". Alla fine si ringrazia con \"Thank you for\": \"Thank you for a lovely evening\".",
+     "en": "\"Help yourself\" means take what you want. Use \"pass me\" to ask for a thing on the table: \"Can you pass me the bread?\". \"A cook\" is a person who cooks. A \"recipe\" tells you how to make a dish. At the end say \"Thank you for a lovely evening\"."
+    },
+    "items": [
+     {
+      "id": "invito-cena-03-sit",
+      "en": "Sit wherever you like",
+      "it": "Siediti dove vuoi",
+      "accept": [
+       "Sit wherever you like",
+       "Sit wherever you want",
+       "Sit anywhere you like",
+       "Sit anywhere you want",
+       "Sit down wherever you like",
+       "Sit down wherever you want",
+       "Take a seat wherever you like",
+       "Take a seat wherever you want",
+       "Take a seat anywhere you like",
+       "Take a seat anywhere you want",
+       "Sit where you like",
+       "Sit where you want"
+      ]
+     },
+     {
+      "id": "invito-cena-03-help-yourself",
+      "en": "Help yourself",
+      "it": "Serviti pure",
+      "accept": [
+       "Help yourself",
+       "Please help yourself",
+       "Help yourself, please",
+       "Go ahead, help yourself",
+       "Serve yourself",
+       "Go ahead and help yourself"
+      ]
+     },
+     {
+      "id": "invito-cena-03-pass-bread",
+      "en": "Can you pass me the bread",
+      "it": "Mi passi il pane?",
+      "accept": [
+       "Can you pass me the bread",
+       "Could you pass me the bread",
+       "Will you pass me the bread",
+       "Would you pass me the bread",
+       "Can you pass the bread",
+       "Could you pass the bread",
+       "Would you pass the bread",
+       "Can you pass me the bread, please",
+       "Could you pass me the bread, please",
+       "Pass me the bread, please",
+       "Can you pass the bread, please"
+      ]
+     },
+     {
+      "id": "invito-cena-03-great-cook",
+      "en": "You're a great cook",
+      "it": "Cucini benissimo",
+      "accept": [
+       "You're a great cook",
+       "You are a great cook",
+       "You're a very good cook",
+       "You are a very good cook",
+       "You're an excellent cook",
+       "You're a wonderful cook",
+       "You're a fantastic cook",
+       "You cook very well",
+       "You cook really well",
+       "You cook so well",
+       "You cook beautifully",
+       "You cook wonderfully",
+       "You're a really good cook"
+      ]
+     },
+     {
+      "id": "invito-cena-03-recipe",
+      "en": "Can I have the recipe",
+      "it": "Mi dai la ricetta?",
+      "accept": [
+       "Can I have the recipe",
+       "Could I have the recipe",
+       "May I have the recipe",
+       "Can you give me the recipe",
+       "Could you give me the recipe",
+       "Will you give me the recipe",
+       "Would you give me the recipe",
+       "Can I get the recipe",
+       "Can I have the recipe, please",
+       "Can I have your recipe",
+       "Can you give me your recipe",
+       "Could I get the recipe",
+       "Can you share the recipe"
+      ]
+     },
+     {
+      "id": "invito-cena-03-clear-table",
+      "en": "Let me help you clear the table",
+      "it": "Ti aiuto a sparecchiare",
+      "accept": [
+       "Let me help you clear the table",
+       "I'll help you clear the table",
+       "I will help you clear the table",
+       "Let me help you clear up",
+       "I'll help you clear up",
+       "I'll help clear the table",
+       "Let me help clear the table",
+       "I can help you clear the table"
+      ]
+     },
+     {
+      "id": "invito-cena-03-next-time",
+      "en": "Next time, come to our place",
+      "it": "La prossima volta venite voi da noi",
+      "accept": [
+       "Next time, come to our place",
+       "Next time, come to our house",
+       "Next time, come over to our place",
+       "Come to our place next time",
+       "Come to our house next time",
+       "Next time you come to our place",
+       "Next time you come to our house",
+       "Next time you must come to our place",
+       "Next time you should come to our place",
+       "Next time you have to come to our place",
+       "Next time you guys come to our place",
+       "Next time it's your turn to come to our place",
+       "Next time you're coming to our place"
+      ]
+     },
+     {
+      "id": "invito-cena-03-lovely-evening",
+      "en": "Thank you for a lovely evening",
+      "it": "Grazie per la bella serata",
+      "accept": [
+       "Thank you for a lovely evening",
+       "Thank you for a nice evening",
+       "Thank you for a wonderful evening",
+       "Thank you for a great evening",
+       "Thank you for the lovely evening",
+       "Thank you for the nice evening",
+       "Thank you for the wonderful evening",
+       "Thanks for a lovely evening",
+       "Thanks for a nice evening",
+       "Thanks for a wonderful evening",
+       "Thanks for a great evening",
+       "Thanks for the lovely evening",
+       "Thanks for the nice evening",
+       "Thanks for the wonderful evening",
+       "Thanks for a great night",
+       "Thank you for a lovely night"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dormire",
+  "title": "Dormire e riposare",
+  "gruppo": "salute",
+  "lessons": [
+   {
+    "id": "dormire-01",
+    "title": "Prima di dormire",
+    "teoria": {
+     "it": "\"Go to bed\" vuol dire «andare a letto». La sveglia è \"alarm\" e si mette con «set»: \"I set my alarm for seven\". \"Wake up\" vuol dire «svegliarsi», ma anche «svegliare» qualcuno: \"Can you wake me up at six?\". \"Stay up\" è restare in piedi fino a tardi: al passato diventa \"I stayed up late\".",
+     "en": "\"Go to bed\" means go to sleep in your bed. You \"set\" an alarm: \"I set my alarm for seven\". \"Wake up\" means stop sleeping, and also make someone stop sleeping: \"Can you wake me up at six?\". \"Stay up\" means not go to bed: \"I stayed up late\"."
+    },
+    "items": [
+     {
+      "id": "dormire-01-going-to-bed",
+      "en": "I'm going to bed now",
+      "it": "Adesso vado a letto",
+      "accept": [
+       "I'm going to bed now",
+       "I am going to bed now",
+       "Now I'm going to bed",
+       "I'm off to bed now",
+       "I'm heading to bed now",
+       "I'm going to go to bed now",
+       "I'll go to bed now",
+       "I'm going to sleep now",
+       "I'm going to bed",
+       "I'm off to bed"
+      ]
+     },
+     {
+      "id": "dormire-01-eyes",
+      "en": "I can't keep my eyes open",
+      "it": "Mi si chiudono gli occhi",
+      "accept": [
+       "I can't keep my eyes open",
+       "I cannot keep my eyes open",
+       "I can barely keep my eyes open",
+       "I can hardly keep my eyes open",
+       "My eyes are closing",
+       "My eyes keep closing"
+      ]
+     },
+     {
+      "id": "dormire-01-alarm",
+      "en": "I set my alarm for seven",
+      "it": "Ho messo la sveglia alle sette",
+      "accept": [
+       "I set my alarm for seven",
+       "I set the alarm for seven",
+       "I set my alarm clock for seven",
+       "I set the alarm clock for seven",
+       "I've set my alarm for seven",
+       "I've set the alarm for seven",
+       "I've set my alarm clock for seven",
+       "I've set the alarm clock for seven",
+       "I have set my alarm for seven",
+       "I have set the alarm for seven",
+       "I have set my alarm clock for seven",
+       "I have set the alarm clock for seven",
+       "I set my alarm for 7",
+       "I set the alarm for 7",
+       "I set my alarm for seven o'clock",
+       "I've set my alarm for seven o'clock",
+       "I set the alarm for seven o'clock"
+      ]
+     },
+     {
+      "id": "dormire-01-wake-me",
+      "en": "Can you wake me up at six",
+      "it": "Mi svegli alle sei?",
+      "accept": [
+       "Can you wake me up at six",
+       "Can you wake me up at 6",
+       "Can you wake me at six",
+       "Can you wake me at 6",
+       "Could you wake me up at six",
+       "Could you wake me up at 6",
+       "Could you wake me at six",
+       "Could you wake me at 6",
+       "Will you wake me up at six",
+       "Will you wake me up at 6",
+       "Will you wake me at six",
+       "Will you wake me at 6",
+       "Would you wake me up at six",
+       "Would you wake me up at 6",
+       "Would you wake me at six",
+       "Would you wake me at 6"
+      ]
+     },
+     {
+      "id": "dormire-01-curtains",
+      "en": "Can you close the curtains",
+      "it": "Puoi chiudere le tende?",
+      "accept": [
+       "Can you close the curtains",
+       "Can you shut the curtains",
+       "Can you draw the curtains",
+       "Could you close the curtains",
+       "Could you shut the curtains",
+       "Could you draw the curtains",
+       "Will you close the curtains",
+       "Will you shut the curtains",
+       "Would you close the curtains",
+       "Would you shut the curtains",
+       "Can you close the drapes",
+       "Could you close the drapes"
+      ]
+     },
+     {
+      "id": "dormire-01-pillow",
+      "en": "Do you need another pillow?",
+      "it": "Ti serve un altro cuscino?",
+      "accept": [
+       "Do you need another pillow?",
+       "Do you need one more pillow?",
+       "Do you need an extra pillow?"
+      ]
+     },
+     {
+      "id": "dormire-01-stayed-up",
+      "en": "I stayed up late",
+      "it_m": "Sono rimasto sveglio fino a tardi",
+      "it": "Sono rimasta sveglia fino a tardi",
+      "accept": [
+       "I stayed up late",
+       "I've stayed up late",
+       "I stayed up until late",
+       "I stayed up till late",
+       "I stayed awake until late",
+       "I stayed awake till late",
+       "I was up late",
+       "I was up until late",
+       "I was awake until late",
+       "I was awake till late"
+      ]
+     },
+     {
+      "id": "dormire-01-sleep-well",
+      "en": "Sleep well",
+      "it": "Dormi bene",
+      "accept": [
+       "Sleep well",
+       "Sleep tight",
+       "Have a good sleep",
+       "Have a good night's sleep"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dormire-02",
+    "title": "Com'è andata la notte",
+    "teoria": {
+     "it": "Per raccontare la notte usa il passato: \"slept\" da \"sleep\" e \"woke\" da \"wake\". \"I slept like a log\" vuol dire «ho dormito come un sasso». \"I didn't sleep a wink\" vuol dire «non ho chiuso occhio». \"Kept\" seguito da un'azione con «-ing» indica una cosa che si ripete: \"I kept waking up\".",
+     "en": "Use the past to talk about last night: \"slept\" and \"woke\". \"I slept like a log\" means I slept very well. \"I didn't sleep a wink\" means I did not sleep at all. \"I kept waking up\" means I woke up again and again."
+    },
+    "items": [
+     {
+      "id": "dormire-02-like-a-log",
+      "en": "I slept like a log",
+      "it": "Ho dormito come un sasso",
+      "accept": [
+       "I slept like a log",
+       "I slept like a rock",
+       "I slept like a stone",
+       "I've slept like a log",
+       "I've slept like a rock",
+       "I've slept like a stone",
+       "I have slept like a log",
+       "I have slept like a rock",
+       "I have slept like a stone"
+      ]
+     },
+     {
+      "id": "dormire-02-wink",
+      "en": "I didn't sleep a wink",
+      "it": "Non ho chiuso occhio",
+      "accept": [
+       "I didn't sleep a wink",
+       "I did not sleep a wink",
+       "I haven't slept a wink",
+       "I have not slept a wink",
+       "I didn't sleep at all",
+       "I haven't slept at all",
+       "I didn't get a wink of sleep",
+       "I haven't had a wink of sleep",
+       "I didn't get any sleep",
+       "I haven't had any sleep",
+       "I couldn't sleep a wink",
+       "I never slept a wink",
+       "I couldn't sleep at all"
+      ]
+     },
+     {
+      "id": "dormire-02-kept-waking",
+      "en": "I kept waking up",
+      "it": "Continuavo a svegliarmi",
+      "accept": [
+       "I kept waking up",
+       "I kept on waking up",
+       "I was always waking up",
+       "I was constantly waking up",
+       "I was waking up all the time",
+       "I was waking up constantly"
+      ]
+     },
+     {
+      "id": "dormire-02-bad-dream",
+      "en": "I had a bad dream",
+      "it": "Ho fatto un brutto sogno",
+      "accept": [
+       "I had a bad dream",
+       "I had a nightmare",
+       "I've had a bad dream",
+       "I've had a nightmare",
+       "I have had a bad dream",
+       "I have had a nightmare"
+      ]
+     },
+     {
+      "id": "dormire-02-noise-woke",
+      "en": "The noise woke me up",
+      "it_m": "Mi ha svegliato il rumore",
+      "it": "Mi ha svegliata il rumore",
+      "accept": [
+       "The noise woke me up",
+       "The noise woke me",
+       "The noise has woken me up",
+       "The noise has woken me",
+       "I was woken up by the noise",
+       "I was woken by the noise",
+       "I got woken up by the noise"
+      ]
+     },
+     {
+      "id": "dormire-02-snores",
+      "en": "My husband snores",
+      "it": "Mio marito russa",
+      "accept": [
+       "My husband snores",
+       "My husband is snoring",
+       "My husband's snoring"
+      ]
+     },
+     {
+      "id": "dormire-02-hear-alarm",
+      "en": "I didn't hear my alarm",
+      "it": "Non ho sentito la sveglia",
+      "accept": [
+       "I didn't hear my alarm",
+       "I didn't hear the alarm",
+       "I didn't hear my alarm clock",
+       "I didn't hear the alarm clock",
+       "I haven't heard my alarm",
+       "I haven't heard the alarm",
+       "I did not hear my alarm",
+       "I did not hear the alarm",
+       "I slept through my alarm",
+       "I slept through the alarm",
+       "I didn't hear my alarm go off",
+       "I didn't hear the alarm go off"
+      ]
+     },
+     {
+      "id": "dormire-02-woke-early",
+      "en": "I woke up early",
+      "it_m": "Mi sono svegliato presto",
+      "it": "Mi sono svegliata presto",
+      "accept": [
+       "I woke up early",
+       "I woke early",
+       "I've woken up early",
+       "I have woken up early",
+       "I've woken early",
+       "I was awake early"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dormire-03",
+    "title": "Riposarsi un po'",
+    "teoria": {
+     "it": "\"A nap\" è il pisolino: si dice \"take a nap\". Per parlare di riposo si usano \"break\" (una pausa) e \"rest\" (riposare): \"I need a break\". \"Lie down\" vuol dire «sdraiarsi». \"Asleep\" vuol dire «addormentato»: \"The baby is asleep\". \"Enough\" vuol dire «abbastanza»: \"Did you get enough sleep?\".",
+     "en": "\"A nap\" is a short sleep in the day: \"take a nap\". A \"break\" is a short stop: \"I need a break\". \"Lie down\" means put your body flat. \"Asleep\" means sleeping: \"The baby is asleep\". \"Did you get enough sleep?\" asks if you slept as much as you need."
+    },
+    "items": [
+     {
+      "id": "dormire-03-nap",
+      "en": "I'm going to take a nap",
+      "it": "Vado a fare un pisolino",
+      "accept": [
+       "I'm going to take a nap",
+       "I am going to take a nap",
+       "I'm going to have a nap",
+       "I am going to have a nap",
+       "I'm going for a nap",
+       "I'm going to nap",
+       "I'll take a nap",
+       "I will take a nap",
+       "I'll have a nap",
+       "I'm off to take a nap",
+       "I'm going to go take a nap",
+       "I'm gonna take a nap"
+      ]
+     },
+     {
+      "id": "dormire-03-break",
+      "en": "I need a break",
+      "it": "Ho bisogno di una pausa",
+      "accept": [
+       "I need a break",
+       "I need to take a break",
+       "I need to have a break",
+       "I could use a break"
+      ]
+     },
+     {
+      "id": "dormire-03-lie-down",
+      "en": "Lie down for a while",
+      "it": "Sdraiati un po'",
+      "accept": [
+       "Lie down for a while",
+       "Lie down a while",
+       "Lie down for a bit",
+       "Lie down a bit",
+       "Lie down a little",
+       "Lie down for a little while",
+       "Lie down for a little bit",
+       "Go lie down for a bit"
+      ]
+     },
+     {
+      "id": "dormire-03-relax",
+      "en": "Try to relax",
+      "it": "Cerca di rilassarti",
+      "accept": [
+       "Try to relax",
+       "Try and relax",
+       "Try to unwind"
+      ]
+     },
+     {
+      "id": "dormire-03-baby",
+      "en": "The baby is asleep",
+      "it": "Il bebè sta dormendo",
+      "accept": [
+       "The baby is asleep",
+       "The baby's asleep",
+       "The baby is sleeping",
+       "The baby's sleeping"
+      ]
+     },
+     {
+      "id": "dormire-03-resting-eyes",
+      "en": "I'm just resting my eyes",
+      "it": "Sto solo riposando gli occhi",
+      "accept": [
+       "I'm just resting my eyes",
+       "I'm only resting my eyes",
+       "I am just resting my eyes",
+       "I am only resting my eyes"
+      ]
+     },
+     {
+      "id": "dormire-03-enough-sleep",
+      "en": "Did you get enough sleep?",
+      "it": "Hai dormito abbastanza?",
+      "accept": [
+       "Did you get enough sleep?",
+       "Did you sleep enough?",
+       "Have you slept enough?",
+       "Have you had enough sleep?",
+       "Have you gotten enough sleep?",
+       "Did you have enough sleep?",
+       "Did you sleep long enough?",
+       "Have you slept long enough?"
+      ]
+     },
+     {
+      "id": "dormire-03-rested",
+      "en": "I feel much more rested",
+      "it_m": "Mi sento molto più riposato",
+      "it": "Mi sento molto più riposata",
+      "accept": [
+       "I feel much more rested",
+       "I feel much more refreshed",
+       "I feel a lot more rested",
+       "I feel a lot more refreshed",
+       "I'm feeling much more rested",
+       "I'm feeling much more refreshed",
+       "I'm feeling a lot more rested",
+       "I'm feeling a lot more refreshed",
+       "I am feeling much more rested",
+       "I am feeling a lot more rested",
+       "I feel way more rested"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "progetti",
+  "title": "Progetti e sogni",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "progetti-01",
+    "title": "Che cosa ho in mente",
+    "teoria": {
+     "it": "Per parlare di un desiderio usa «I want to» o «I hope to» e poi l'azione: \"I want to learn to drive\", \"I hope to buy a house someday\". Dopo «thinking about» l'azione finisce in «-ing»: \"I'm thinking about changing jobs\". \"I plan to\" vuol dire «ho intenzione di». \"Someday\" vuol dire «un giorno», in futuro.",
+     "en": "Use \"I want to\" or \"I hope to\" and then the action: \"I want to learn to drive\". After \"thinking about\" the action ends in \"-ing\": \"I'm thinking about changing jobs\". \"I plan to\" means I have decided to do it later. \"Someday\" means one day in the future."
+    },
+    "items": [
+     {
+      "id": "progetti-01-drive",
+      "en": "I want to learn to drive",
+      "it": "Voglio imparare a guidare",
+      "accept": [
+       "I want to learn to drive",
+       "I want to learn how to drive",
+       "I wanna learn to drive",
+       "I wanna learn how to drive"
+      ]
+     },
+     {
+      "id": "progetti-01-changing-jobs",
+      "en": "I'm thinking about changing jobs",
+      "it": "Sto pensando di cambiare lavoro",
+      "accept": [
+       "I'm thinking about changing jobs",
+       "I'm thinking about changing my job",
+       "I'm thinking of changing jobs",
+       "I'm thinking of changing my job",
+       "I am thinking about changing jobs",
+       "I am thinking about changing my job",
+       "I am thinking of changing jobs",
+       "I am thinking of changing my job",
+       "I've been thinking about changing jobs",
+       "I've been thinking of changing jobs",
+       "I'm thinking about switching jobs",
+       "I'm thinking of switching jobs"
+      ]
+     },
+     {
+      "id": "progetti-01-bakery",
+      "en": "My dream is to open a bakery",
+      "it": "Il mio sogno è aprire una panetteria",
+      "accept": [
+       "My dream is to open a bakery",
+       "My dream is opening a bakery",
+       "It's my dream to open a bakery",
+       "It is my dream to open a bakery",
+       "Opening a bakery is my dream"
+      ]
+     },
+     {
+      "id": "progetti-01-house",
+      "en": "I hope to buy a house someday",
+      "it": "Spero di comprare casa un giorno",
+      "accept": [
+       "I hope to buy a house someday",
+       "I hope to buy a house one day",
+       "I hope to buy a house some day",
+       "I hope to buy a home someday",
+       "I hope to buy a home one day",
+       "I hope to buy a home some day",
+       "I hope I can buy a house someday",
+       "I hope I can buy a house one day",
+       "One day I hope to buy a house",
+       "Someday I hope to buy a house"
+      ]
+     },
+     {
+      "id": "progetti-01-class",
+      "en": "I plan to take a cooking class",
+      "it": "Ho intenzione di fare un corso di cucina",
+      "accept": [
+       "I plan to take a cooking class",
+       "I plan to take a cooking course",
+       "I'm planning to take a cooking class",
+       "I'm planning to take a cooking course",
+       "I intend to take a cooking class",
+       "I intend to take a cooking course",
+       "I'm going to take a cooking class",
+       "I'm going to take a cooking course",
+       "I plan to do a cooking course",
+       "I'm planning to do a cooking course",
+       "I'm going to do a cooking course",
+       "I plan on taking a cooking class",
+       "I'm planning on taking a cooking class"
+      ]
+     },
+     {
+      "id": "progetti-01-next-year",
+      "en": "What are your plans for next year?",
+      "it": "Che progetti hai per l'anno prossimo?",
+      "accept": [
+       "What are your plans for next year?",
+       "What plans do you have for next year?",
+       "What plans have you got for next year?",
+       "Do you have any plans for next year?",
+       "Do you have plans for next year?",
+       "What are you planning for next year?",
+       "What are you planning to do next year?",
+       "What are you planning on doing next year"
+      ]
+     },
+     {
+      "id": "progetti-01-not-decided",
+      "en": "I haven't decided yet",
+      "it": "Non ho ancora deciso",
+      "accept": [
+       "I haven't decided yet",
+       "I have not decided yet",
+       "I haven't made up my mind yet",
+       "I have not made up my mind yet",
+       "I still haven't decided",
+       "I still haven't made up my mind",
+       "I didn't decide yet",
+       "I haven't yet decided"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "progetti-02",
+    "title": "Desideri e speranze",
+    "teoria": {
+     "it": "\"I hope\" vuol dire «spero»: \"I hope everything goes well\". \"I wish you\" si usa per fare un augurio: \"I wish you the best of luck\". \"I can't wait to\" vuol dire «non vedo l'ora di»: \"I can't wait to start\". \"I've always wanted to\" racconta un desiderio che hai da tanto tempo. Per incrociare le dita basta dire \"Fingers crossed!\".",
+     "en": "\"I hope\" is for good things you want: \"I hope everything goes well\". \"I wish you\" is for good wishes: \"I wish you the best of luck\". \"I can't wait to\" means you are very happy about something that will happen soon. \"Fingers crossed!\" means I hope it goes well."
+    },
+    "items": [
+     {
+      "id": "progetti-02-luck",
+      "en": "I wish you the best of luck",
+      "it": "Ti auguro tanta fortuna",
+      "accept": [
+       "I wish you the best of luck",
+       "I wish you lots of luck",
+       "I wish you a lot of luck",
+       "I wish you good luck",
+       "I wish you all the luck",
+       "I wish you plenty of luck",
+       "I wish you much luck",
+       "Wishing you lots of luck"
+      ]
+     },
+     {
+      "id": "progetti-02-goes-well",
+      "en": "I hope everything goes well",
+      "it": "Spero che vada tutto bene",
+      "accept": [
+       "I hope everything goes well",
+       "I hope everything will go well",
+       "I hope all goes well",
+       "I hope it all goes well",
+       "I hope everything goes fine",
+       "I hope everything goes okay",
+       "I hope everything will be fine",
+       "I hope everything will be okay",
+       "I hope everything will be all right",
+       "I hope everything works out",
+       "I hope it all works out",
+       "I hope everything turns out well"
+      ]
+     },
+     {
+      "id": "progetti-02-cant-wait",
+      "en": "I can't wait to start",
+      "it": "Non vedo l'ora di cominciare",
+      "accept": [
+       "I can't wait to start",
+       "I cannot wait to start",
+       "I can't wait to begin",
+       "I cannot wait to begin",
+       "I can't wait to get started",
+       "I'm looking forward to starting",
+       "I am looking forward to starting",
+       "I'm looking forward to getting started",
+       "I'm looking forward to beginning"
+      ]
+     },
+     {
+      "id": "progetti-02-sounds-fun",
+      "en": "That sounds like fun",
+      "it": "Sembra proprio divertente!",
+      "accept": [
+       "That sounds like fun",
+       "That sounds like a lot of fun",
+       "That sounds fun",
+       "That sounds really fun",
+       "That sounds so fun",
+       "It sounds like fun",
+       "It sounds like a lot of fun",
+       "It sounds really fun",
+       "That seems really fun",
+       "That looks like fun",
+       "That looks really fun",
+       "It looks really fun",
+       "That seems like a lot of fun",
+       "That sounds like so much fun"
+      ]
+     },
+     {
+      "id": "progetti-02-always-wanted",
+      "en": "I've always wanted to learn to dance",
+      "it": "Ho sempre voluto imparare a ballare",
+      "accept": [
+       "I've always wanted to learn to dance",
+       "I've always wanted to learn how to dance",
+       "I have always wanted to learn to dance",
+       "I have always wanted to learn how to dance",
+       "I always wanted to learn to dance",
+       "I always wanted to learn how to dance"
+      ]
+     },
+     {
+      "id": "progetti-02-fingers",
+      "en": "Fingers crossed!",
+      "it": "Incrociamo le dita!",
+      "accept": [
+       "Fingers crossed!",
+       "Let's cross our fingers",
+       "Let's keep our fingers crossed"
+      ]
+     },
+     {
+      "id": "progetti-02-by-the-sea",
+      "en": "I'd love to live by the sea",
+      "it": "Mi piacerebbe tanto vivere al mare",
+      "accept": [
+       "I'd love to live by the sea",
+       "I would love to live by the sea",
+       "I'd love to live near the sea",
+       "I would love to live near the sea",
+       "I'd love to live by the ocean",
+       "I'd love to live near the ocean",
+       "I'd love to live at the beach",
+       "I'd love to live by the beach",
+       "I'd really like to live by the sea",
+       "I would really like to live by the sea",
+       "I'd really love to live by the sea",
+       "I'd love to live on the coast",
+       "I'd love to live near the beach",
+       "I'd really like to live by the ocean"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "progetti-03",
+    "title": "Un passo alla volta",
+    "teoria": {
+     "it": "Per incoraggiare qualcuno bastano poche parole: \"You can do it!\" vuol dire «ce la puoi fare!» e \"Don't give up\" vuol dire «non mollare». Dopo \"keep\" l'azione finisce in «-ing» e vuol dire continuare: \"Keep trying\". \"One step at a time\" è «un passo alla volta». \"Progress\" non ha il plurale: \"You've made a lot of progress\".",
+     "en": "Short words can help a friend: \"You can do it!\" and \"Don't give up\". \"Give up\" means stop trying. \"Keep trying\" means try again and again. \"One step at a time\" means do one small thing, then the next. Say \"a lot of progress\", with no \"s\" at the end."
+    },
+    "items": [
+     {
+      "id": "progetti-03-one-step",
+      "en": "One step at a time",
+      "it": "Un passo alla volta",
+      "accept": [
+       "One step at a time",
+       "Step by step",
+       "Take it one step at a time",
+       "One step after another",
+       "Take things one step at a time"
+      ]
+     },
+     {
+      "id": "progetti-03-give-up",
+      "en": "Don't give up",
+      "it": "Non mollare",
+      "accept": [
+       "Don't give up",
+       "Do not give up",
+       "Don't quit"
+      ]
+     },
+     {
+      "id": "progetti-03-you-can",
+      "en": "You can do it!",
+      "it": "Ce la puoi fare!",
+      "accept": [
+       "You can do it!",
+       "You can make it",
+       "You can do this",
+       "You've got this"
+      ]
+     },
+     {
+      "id": "progetti-03-too-late",
+      "en": "It's never too late",
+      "it": "Non è mai troppo tardi",
+      "accept": [
+       "It's never too late",
+       "It is never too late",
+       "It's not ever too late"
+      ]
+     },
+     {
+      "id": "progetti-03-keep-trying",
+      "en": "Keep trying",
+      "it": "Continua a provare",
+      "accept": [
+       "Keep trying",
+       "Keep on trying",
+       "Continue trying",
+       "Continue to try"
+      ]
+     },
+     {
+      "id": "progetti-03-progress",
+      "en": "You've made a lot of progress",
+      "it": "Hai fatto tanti progressi",
+      "accept": [
+       "You've made a lot of progress",
+       "You've made lots of progress",
+       "You've made so much progress",
+       "You've made great progress",
+       "You have made a lot of progress",
+       "You have made lots of progress",
+       "You have made so much progress",
+       "You have made great progress",
+       "You made a lot of progress",
+       "You made lots of progress",
+       "You made so much progress",
+       "You made great progress"
+      ]
+     },
+     {
+      "id": "progetti-03-small",
+      "en": "Let's start with something small",
+      "it": "Cominciamo da qualcosa di piccolo",
+      "accept": [
+       "Let's start with something small",
+       "Let's begin with something small",
+       "Let's start small",
+       "Let's begin small",
+       "Let's start off with something small",
+       "Let's start off small"
+      ]
+     },
+     {
+      "id": "progetti-03-believe",
+      "en": "I believe in you",
+      "it": "Credo in te",
+      "accept": [
+       "I believe in you",
+       "I have faith in you"
       ]
      }
     ]

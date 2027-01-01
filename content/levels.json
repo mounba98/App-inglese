@@ -2168,7 +2168,8 @@
     "title": "Io ero…",
     "teoria": {
      "it": "Per parlare di ieri, di una settimana fa o di tanto tempo fa, «sono» diventa «was» quando parli di te. «I am» diventa «I was»: \"I was tired\" è «Ero stanca». Per dire quando, aggiungi «yesterday», che vuol dire «ieri»: \"I was tired yesterday\". Si usa anche per dire dove eri: \"I was at home\" è «Ero a casa». Nuove: «late» (in ritardo) e «sure» (sicura, sicuro).",
-     "en": "Use \"was\" to talk about the past. \"I am\" becomes \"I was\". \"I was tired\" means you were tired in the past. Add \"yesterday\" to say when: \"I was tired yesterday\". You can also say where you were: \"I was at home\"."
+     "en": "Use \"was\" to talk about the past. \"I am\" becomes \"I was\". \"I was tired\" means you were tired in the past. Add \"yesterday\" to say when: \"I was tired yesterday\". You can also say where you were: \"I was at home\".",
+     "it_m": "Per parlare di ieri, di una settimana fa o di tanto tempo fa, «sono» diventa «was» quando parli di te. «I am» diventa «I was»: \"I was tired\" è «Ero stanco». Per dire quando, aggiungi «yesterday», che vuol dire «ieri»: \"I was tired yesterday\". Si usa anche per dire dove eri: \"I was at home\" è «Ero a casa». Nuove: «late» (in ritardo) e «sure» (sicura, sicuro)."
     },
     "items": [
      {
@@ -2394,7 +2395,8 @@
     "title": "Non ero, non era…",
     "teoria": {
      "it": "Per dire di no, aggiungi «not»: «was not» e «were not». Di solito si accorcia: «wasn't» e «weren't». \"I wasn't tired\" è «Non ero stanca». \"They weren't happy\" è «Non erano contenti». Come al solito: «wasn't» con I, he, she, it e con una sola persona o cosa; «weren't» con you, we, they e con più persone o cose. Una parola nuova: «ready» vuol dire «pronta» o «pronto».",
-     "en": "To say no, add \"not\": \"was not\" and \"were not\". We often say \"wasn't\" and \"weren't\". \"I wasn't tired.\" \"They weren't happy.\" Use \"wasn't\" with I, he, she, it and one person or thing. Use \"weren't\" with you, we, they and many people or things."
+     "en": "To say no, add \"not\": \"was not\" and \"were not\". We often say \"wasn't\" and \"weren't\". \"I wasn't tired.\" \"They weren't happy.\" Use \"wasn't\" with I, he, she, it and one person or thing. Use \"weren't\" with you, we, they and many people or things.",
+     "it_m": "Per dire di no, aggiungi «not»: «was not» e «were not». Di solito si accorcia: «wasn't» e «weren't». \"I wasn't tired\" è «Non ero stanco». \"They weren't happy\" è «Non erano contenti». Come al solito: «wasn't» con I, he, she, it e con una sola persona o cosa; «weren't» con you, we, they e con più persone o cose. Una parola nuova: «ready» vuol dire «pronta» o «pronto»."
     },
     "items": [
      {
@@ -2575,13 +2577,22 @@
       "it": "Ho chiamato il dottore",
       "accept": [
        "I called the doctor",
-       "I phoned the doctor"
+       "I phoned the doctor",
+       "I've called the doctor",
+       "I have called the doctor",
+       "I've phoned the doctor",
+       "I have phoned the doctor"
       ]
      },
      {
       "id": "l8-01-i-helped-a-patient",
       "en": "I helped a patient",
-      "it": "Ho aiutato un paziente"
+      "it": "Ho aiutato un paziente",
+      "accept": [
+       "I helped a patient",
+       "I've helped a patient",
+       "I have helped a patient"
+      ]
      },
      {
       "id": "l8-01-i-cleaned-the-kitchen",
@@ -2589,7 +2600,11 @@
       "it": "Ho pulito la cucina",
       "accept": [
        "I cleaned the kitchen",
-       "I cleaned up the kitchen"
+       "I cleaned up the kitchen",
+       "I've cleaned the kitchen",
+       "I have cleaned the kitchen",
+       "I've cleaned up the kitchen",
+       "I have cleaned up the kitchen"
       ]
      },
      {
@@ -2598,7 +2613,11 @@
       "it": "Ho cucinato la cena",
       "accept": [
        "I cooked dinner",
-       "I made dinner"
+       "I made dinner",
+       "I've cooked dinner",
+       "I have cooked dinner",
+       "I've made dinner",
+       "I have made dinner"
       ]
      },
      {
@@ -2614,7 +2633,12 @@
      {
       "id": "l8-01-i-walked-in-the-park",
       "en": "I walked in the park",
-      "it": "Ho camminato nel parco"
+      "it": "Ho camminato nel parco",
+      "accept": [
+       "I walked in the park",
+       "I've walked in the park",
+       "I have walked in the park"
+      ]
      },
      {
       "id": "l8-01-i-watched-tv",
@@ -2622,7 +2646,11 @@
       "it": "Ho guardato la tv",
       "accept": [
        "I watched TV",
-       "I watched television"
+       "I watched television",
+       "I've watched TV",
+       "I have watched TV",
+       "I've watched television",
+       "I have watched television"
       ]
      }
     ]
@@ -2641,19 +2669,33 @@
       "it": "Lei ha chiamato sua sorella",
       "accept": [
        "She called her sister",
-       "She phoned her sister"
+       "She phoned her sister",
+       "She's called her sister",
+       "She has called her sister",
+       "She's phoned her sister",
+       "She has phoned her sister"
       ]
      },
      {
       "id": "l8-02-he-helped-me",
       "en": "He helped me",
       "it_m": "Lui mi ha aiutato",
-      "it": "Lui mi ha aiutata"
+      "it": "Lui mi ha aiutata",
+      "accept": [
+       "He helped me",
+       "He's helped me",
+       "He has helped me"
+      ]
      },
      {
       "id": "l8-02-we-worked-together",
       "en": "We worked together",
-      "it": "Abbiamo lavorato insieme"
+      "it": "Abbiamo lavorato insieme",
+      "accept": [
+       "We worked together",
+       "We've worked together",
+       "We have worked together"
+      ]
      },
      {
       "id": "l8-02-they-arrived-late",
@@ -2661,7 +2703,13 @@
       "it": "Sono arrivati tardi",
       "accept": [
        "They arrived late",
-       "They got here late"
+       "They got here late",
+       "They've arrived late",
+       "They have arrived late",
+       "They've gotten here late",
+       "They have gotten here late",
+       "They've got here late",
+       "They have got here late"
       ]
      },
      {
@@ -2679,12 +2727,21 @@
      {
       "id": "l8-02-she-studied-english",
       "en": "She studied English",
-      "it": "Lei ha studiato inglese"
+      "it": "Lei ha studiato inglese",
+      "accept": [
+       "She studied English",
+       "She's studied English",
+       "She has studied English"
+      ]
      },
      {
       "id": "l8-02-the-bus-stopped-here",
       "en": "The bus stopped here",
-      "it": "L'autobus si è fermato qui"
+      "it": "L'autobus si è fermato qui",
+      "accept": [
+       "The bus stopped here",
+       "The bus has stopped here"
+      ]
      },
      {
       "id": "l8-02-he-visited-his-mother",
@@ -2694,7 +2751,19 @@
        "He visited his mother",
        "He visited his mom",
        "He went to see his mother",
-       "He went to see his mom"
+       "He went to see his mom",
+       "He's visited his mother",
+       "He has visited his mother",
+       "He's visited his mom",
+       "He has visited his mom",
+       "He's been to see his mother",
+       "He has been to see his mother",
+       "He's been to see his mom",
+       "He has been to see his mom",
+       "He's gone to see his mother",
+       "He has gone to see his mother",
+       "He's gone to see his mom",
+       "He has gone to see his mom"
       ]
      }
     ]
@@ -2823,7 +2892,11 @@
        "She didn't call me",
        "She did not call me",
        "She didn't phone me",
-       "She did not phone me"
+       "She did not phone me",
+       "She hasn't called me",
+       "She has not called me",
+       "She hasn't phoned me",
+       "She has not phoned me"
       ]
      },
      {
@@ -2854,7 +2927,11 @@
       "it": "Non ho pulito la cucina",
       "accept": [
        "I didn't clean the kitchen",
-       "I did not clean the kitchen"
+       "I did not clean the kitchen",
+       "I haven't cleaned the kitchen",
+       "I have not cleaned the kitchen",
+       "I haven't cleaned up the kitchen",
+       "I have not cleaned up the kitchen"
       ]
      },
      {
@@ -2864,7 +2941,9 @@
       "it": "Lui non mi ha aiutata",
       "accept": [
        "He didn't help me",
-       "He did not help me"
+       "He did not help me",
+       "He hasn't helped me",
+       "He has not helped me"
       ]
      },
      {
@@ -2875,7 +2954,11 @@
        "I didn't cook dinner",
        "I did not cook dinner",
        "I didn't make dinner",
-       "I did not make dinner"
+       "I did not make dinner",
+       "I haven't cooked dinner",
+       "I have not cooked dinner",
+       "I haven't made dinner",
+       "I have not made dinner"
       ]
      },
      {
@@ -2904,7 +2987,8 @@
       "accept": [
        "Did you call the doctor?",
        "Did you phone the doctor?",
-       "Have you called the doctor?"
+       "Have you called the doctor?",
+       "Have you phoned the doctor?"
       ]
      },
      {
@@ -2929,13 +3013,20 @@
       "it": "Lei è arrivata in orario?",
       "accept": [
        "Did she arrive on time?",
-       "Did she get here on time?"
+       "Did she get here on time?",
+       "Has she arrived on time?",
+       "Has she gotten here on time?",
+       "Has she got here on time?"
       ]
      },
      {
       "id": "l8-05-where-did-you-work",
       "en": "Where did you work?",
-      "it": "Dove hai lavorato?"
+      "it": "Dove hai lavorato?",
+      "accept": [
+       "Where did you work?",
+       "Where have you worked?"
+      ]
      },
      {
       "id": "l8-05-what-did-you-cook",
@@ -2943,7 +3034,9 @@
       "it": "Che cosa hai cucinato?",
       "accept": [
        "What did you cook?",
-       "What did you make?"
+       "What did you make?",
+       "What have you cooked?",
+       "What have you made?"
       ]
      },
      {
@@ -2979,19 +3072,32 @@
     "title": "Andare, avere, fare",
     "teoria": {
      "it": "Alcuni verbi non prendono «-ed»: cambiano in un modo tutto loro e vanno imparati uno per uno, a piccoli gruppi. In questa lezione: «go» diventa «went» (andare), «come» diventa «came» (venire), «have» diventa «had» (avere) e «make» diventa «made» (fare, preparare). Sono uguali per tutti: «I went», «she went», «we went». Esempi: \"I went to the park\" è «Sono andata al parco», \"I had a good day\" è «Ho avuto una bella giornata».",
-     "en": "Some verbs do not take \"-ed\". They change in their own way, so learn them one by one, in small groups. Here: \"go\" becomes \"went\", \"come\" becomes \"came\", \"have\" becomes \"had\", \"make\" becomes \"made\". They are the same for I, you, he, she, we and they: \"I went\", \"she went\". Example: \"I went to the park\"."
+     "en": "Some verbs do not take \"-ed\". They change in their own way, so learn them one by one, in small groups. Here: \"go\" becomes \"went\", \"come\" becomes \"came\", \"have\" becomes \"had\", \"make\" becomes \"made\". They are the same for I, you, he, she, we and they: \"I went\", \"she went\". Example: \"I went to the park\".",
+     "it_m": "Alcuni verbi non prendono «-ed»: cambiano in un modo tutto loro e vanno imparati uno per uno, a piccoli gruppi. In questa lezione: «go» diventa «went» (andare), «come» diventa «came» (venire), «have» diventa «had» (avere) e «make» diventa «made» (fare, preparare). Sono uguali per tutti: «I went», «she went», «we went». Esempi: \"I went to the park\" è «Sono andato al parco», \"I had a good day\" è «Ho avuto una bella giornata»."
     },
     "items": [
      {
       "id": "l9-01-i-went-to-the-park",
       "en": "I went to the park",
       "it_m": "Sono andato al parco",
-      "it": "Sono andata al parco"
+      "it": "Sono andata al parco",
+      "accept": [
+       "I went to the park",
+       "I've been to the park",
+       "I have been to the park"
+      ]
      },
      {
       "id": "l9-01-we-went-to-the-hospital",
       "en": "We went to the hospital",
-      "it": "Siamo andati in ospedale"
+      "it": "Siamo andati in ospedale",
+      "accept": [
+       "We went to the hospital",
+       "We've been to the hospital",
+       "We have been to the hospital",
+       "We've gone to the hospital",
+       "We have gone to the hospital"
+      ]
      },
      {
       "id": "l9-01-she-came-to-my-house",
@@ -3000,7 +3106,13 @@
       "accept": [
        "She came to my house",
        "She came to my home",
-       "She came over to my house"
+       "She came over to my house",
+       "She's come to my house",
+       "She has come to my house",
+       "She's come to my home",
+       "She has come to my home",
+       "She's come over to my house",
+       "She has come over to my house"
       ]
      },
      {
@@ -3019,7 +3131,13 @@
       "accept": [
        "I had a good day",
        "I had a great day",
-       "I had a nice day"
+       "I had a nice day",
+       "I've had a good day",
+       "I have had a good day",
+       "I've had a great day",
+       "I have had a great day",
+       "I've had a nice day",
+       "I have had a nice day"
       ]
      },
      {
@@ -3033,7 +3151,11 @@
       "it": "Ho fatto una torta",
       "accept": [
        "I made a cake",
-       "I baked a cake"
+       "I baked a cake",
+       "I've made a cake",
+       "I have made a cake",
+       "I've baked a cake",
+       "I have baked a cake"
       ]
      },
      {
@@ -3045,7 +3167,17 @@
        "She made me tea",
        "She made some tea for me",
        "She made me some tea",
-       "She prepared tea for me"
+       "She prepared tea for me",
+       "She's made tea for me",
+       "She has made tea for me",
+       "She's made me tea",
+       "She has made me tea",
+       "She's made some tea for me",
+       "She has made some tea for me",
+       "She's made me some tea",
+       "She has made me some tea",
+       "She's prepared tea for me",
+       "She has prepared tea for me"
       ]
      }
     ]
@@ -3065,7 +3197,13 @@
       "accept": [
        "I saw a friend today",
        "Today I saw a friend",
-       "I saw a friend of mine today"
+       "I saw a friend of mine today",
+       "I've seen a friend today",
+       "I have seen a friend today",
+       "Today I've seen a friend",
+       "Today I have seen a friend",
+       "I've seen a friend of mine today",
+       "I have seen a friend of mine today"
       ]
      },
      {
@@ -3089,7 +3227,11 @@
       "it": "Ho preso l'autobus",
       "accept": [
        "I took the bus",
-       "I took a bus"
+       "I took a bus",
+       "I've taken the bus",
+       "I have taken the bus",
+       "I've taken a bus",
+       "I have taken a bus"
       ]
      },
      {
@@ -3098,7 +3240,11 @@
       "it": "Lei ha preso la sua medicina",
       "accept": [
        "She took her medicine",
-       "She took her medication"
+       "She took her medication",
+       "She's taken her medicine",
+       "She has taken her medicine",
+       "She's taken her medication",
+       "She has taken her medication"
       ]
      },
      {
@@ -3108,7 +3254,13 @@
       "accept": [
        "He gave me water",
        "He gave me some water",
-       "He gave water to me"
+       "He gave water to me",
+       "He's given me water",
+       "He has given me water",
+       "He's given me some water",
+       "He has given me some water",
+       "He's given water to me",
+       "He has given water to me"
       ]
      },
      {
@@ -3121,7 +3273,19 @@
        "We had soup",
        "We had some soup",
        "We ate the soup",
-       "We had the soup"
+       "We had the soup",
+       "We've eaten soup",
+       "We have eaten soup",
+       "We've eaten some soup",
+       "We have eaten some soup",
+       "We've had soup",
+       "We have had soup",
+       "We've had some soup",
+       "We have had some soup",
+       "We've eaten the soup",
+       "We have eaten the soup",
+       "We've had the soup",
+       "We have had the soup"
       ]
      },
      {
@@ -3130,7 +3294,11 @@
       "it": "Ho fatto colazione",
       "accept": [
        "I ate breakfast",
-       "I had breakfast"
+       "I had breakfast",
+       "I've eaten breakfast",
+       "I have eaten breakfast",
+       "I've had breakfast",
+       "I have had breakfast"
       ]
      },
      {
@@ -3141,7 +3309,23 @@
        "I got a message",
        "I received a message",
        "I got a text",
-       "I got a text message"
+       "I got a text message",
+       "I've got a message",
+       "I have got a message",
+       "I've gotten a message",
+       "I have gotten a message",
+       "I've received a message",
+       "I have received a message",
+       "I've got a text",
+       "I have got a text",
+       "I've gotten a text",
+       "I have gotten a text",
+       "I've got a text message",
+       "I have got a text message",
+       "I've gotten a text message",
+       "I have gotten a text message",
+       "I've received a text",
+       "I have received a text"
       ]
      }
     ]
@@ -3151,7 +3335,8 @@
     "title": "Ho dormito, mi sono sentita, ho detto",
     "teoria": {
      "it": "Ancora cinque verbi da imparare: «sleep» diventa «slept» (dormire), «feel» diventa «felt» (sentirsi), «say» diventa «said» (dire) e «tell» diventa «told» (dire a qualcuno), «know» diventa «knew» (sapere, conoscere). Trucco: dopo «told» va subito la persona, dopo «said» no: \"I told him\", \"he said yes\". Esempi: \"I slept well\" è «Ho dormito bene», \"I felt better\" è «Mi sono sentita meglio».",
-     "en": "Here are more verbs to learn: \"sleep\" becomes \"slept\", \"feel\" becomes \"felt\", \"say\" becomes \"said\", \"tell\" becomes \"told\", \"know\" becomes \"knew\". Tip: after \"told\" say the person. After \"said\", do not: \"he said yes\", \"I told him\". Example: \"I slept well\"."
+     "en": "Here are more verbs to learn: \"sleep\" becomes \"slept\", \"feel\" becomes \"felt\", \"say\" becomes \"said\", \"tell\" becomes \"told\", \"know\" becomes \"knew\". Tip: after \"told\" say the person. After \"said\", do not: \"he said yes\", \"I told him\". Example: \"I slept well\".",
+     "it_m": "Ancora cinque verbi da imparare: «sleep» diventa «slept» (dormire), «feel» diventa «felt» (sentirsi), «say» diventa «said» (dire) e «tell» diventa «told» (dire a qualcuno), «know» diventa «knew» (sapere, conoscere). Trucco: dopo «told» va subito la persona, dopo «said» no: \"I told him\", \"he said yes\". Esempi: \"I slept well\" è «Ho dormito bene», \"I felt better\" è «Mi sono sentito meglio»."
     },
     "items": [
      {
@@ -3197,12 +3382,22 @@
      {
       "id": "l9-03-he-said-yes",
       "en": "He said yes",
-      "it": "Lui ha detto di sì"
+      "it": "Lui ha detto di sì",
+      "accept": [
+       "He said yes",
+       "He's said yes",
+       "He has said yes"
+      ]
      },
      {
       "id": "l9-03-i-told-him-my-name",
       "en": "I told him my name",
-      "it": "Gli ho detto il mio nome"
+      "it": "Gli ho detto il mio nome",
+      "accept": [
+       "I told him my name",
+       "I've told him my name",
+       "I have told him my name"
+      ]
      },
      {
       "id": "l9-03-i-knew-your-mother",
@@ -3231,7 +3426,11 @@
       "it": "Ho pensato a te",
       "accept": [
        "I thought about you",
-       "I thought of you"
+       "I thought of you",
+       "I've thought about you",
+       "I have thought about you",
+       "I've thought of you",
+       "I have thought of you"
       ]
      },
      {
@@ -3250,7 +3449,13 @@
       "accept": [
        "I bought bread",
        "I bought some bread",
-       "I bought the bread"
+       "I bought the bread",
+       "I've bought bread",
+       "I have bought bread",
+       "I've bought some bread",
+       "I have bought some bread",
+       "I've bought the bread",
+       "I have bought the bread"
       ]
      },
      {
@@ -3259,13 +3464,22 @@
       "it": "Lei ha comprato del latte",
       "accept": [
        "She bought some milk",
-       "She bought milk"
+       "She bought milk",
+       "She's bought some milk",
+       "She has bought some milk",
+       "She's bought milk",
+       "She has bought milk"
       ]
      },
      {
       "id": "l9-04-i-found-my-keys",
       "en": "I found my keys",
-      "it": "Ho trovato le mie chiavi"
+      "it": "Ho trovato le mie chiavi",
+      "accept": [
+       "I found my keys",
+       "I've found my keys",
+       "I have found my keys"
+      ]
      },
      {
       "id": "l9-04-he-found-a-job",
@@ -3274,7 +3488,13 @@
       "accept": [
        "He found a job",
        "He found work",
-       "He got a job"
+       "He got a job",
+       "He's found a job",
+       "He has found a job",
+       "He's found work",
+       "He has found work",
+       "He's gotten a job",
+       "He has gotten a job"
       ]
      },
      {
@@ -3283,7 +3503,11 @@
       "it": "Lei ha trovato il suo telefono",
       "accept": [
        "She found her phone",
-       "She found her cell phone"
+       "She found her cell phone",
+       "She's found her phone",
+       "She has found her phone",
+       "She's found her cell phone",
+       "She has found her cell phone"
       ]
      }
     ]
@@ -3303,7 +3527,11 @@
       "it": "Non sono andata al lavoro",
       "accept": [
        "I didn't go to work",
-       "I did not go to work"
+       "I did not go to work",
+       "I haven't gone to work",
+       "I have not gone to work",
+       "I haven't been to work",
+       "I have not been to work"
       ]
      },
      {
@@ -3314,7 +3542,11 @@
        "She didn't eat lunch",
        "She did not eat lunch",
        "She didn't have lunch",
-       "She did not have lunch"
+       "She did not have lunch",
+       "She hasn't eaten lunch",
+       "She has not eaten lunch",
+       "She hasn't had lunch",
+       "She has not had lunch"
       ]
      },
      {
@@ -3324,7 +3556,9 @@
       "it": "Lui non mi ha vista",
       "accept": [
        "He didn't see me",
-       "He did not see me"
+       "He did not see me",
+       "He hasn't seen me",
+       "He has not seen me"
       ]
      },
      {
@@ -3353,7 +3587,9 @@
       "it": "Che cosa hai mangiato?",
       "accept": [
        "What did you eat?",
-       "What did you have?"
+       "What did you have?",
+       "What have you eaten?",
+       "What have you had?"
       ]
      },
      {
@@ -7352,7 +7588,10 @@
        "I will let him know you phoned",
        "I'll tell him you've called",
        "I'll tell him that you have called",
-       "I'll tell him you have called"
+       "I'll tell him you have called",
+       "I'll tell him you've phoned",
+       "I'll tell him that you have phoned",
+       "I'll let him know you've called"
       ]
      },
      {
@@ -7477,7 +7716,8 @@
        "I think you have dialed the wrong number",
        "I think you have called the wrong number",
        "I think you've reached the wrong number",
-       "I think you reached the wrong number"
+       "I think you reached the wrong number",
+       "I think that you've called the wrong number"
       ]
      },
      {
@@ -7506,7 +7746,15 @@
        "Sorry, I've dialed the wrong number",
        "Excuse me, I've dialed the wrong number",
        "Sorry, I have dialed the wrong number",
-       "Sorry, I reached the wrong number"
+       "Sorry, I reached the wrong number",
+       "Sorry, I've called the wrong number",
+       "Sorry, I have called the wrong number",
+       "I'm sorry, I've dialed the wrong number",
+       "I'm sorry, I have dialed the wrong number",
+       "I'm sorry, I've called the wrong number",
+       "I'm sorry, I have called the wrong number",
+       "Excuse me, I've called the wrong number",
+       "Excuse me, I have called the wrong number"
       ]
      },
      {
@@ -7604,7 +7852,13 @@
        "We got disconnected",
        "The call got disconnected",
        "The call was disconnected",
-       "We were disconnected"
+       "We were disconnected",
+       "We've been cut off",
+       "We have been cut off",
+       "We've been disconnected",
+       "We have been disconnected",
+       "The call has been cut off",
+       "The line has gone dead"
       ]
      },
      {
@@ -8277,7 +8531,8 @@
       "accept": [
        "What did you do this morning?",
        "This morning, what did you do",
-       "What have you done this morning"
+       "What have you done this morning",
+       "This morning, what have you done"
       ]
      },
      {
@@ -8421,7 +8676,11 @@
        "All day I did not stop",
        "I never stopped all day",
        "I didn't take a break all day",
-       "I haven't taken a break all day"
+       "I haven't taken a break all day",
+       "I haven't stopped all day long",
+       "I have not stopped all day long",
+       "I haven't stopped the whole day",
+       "I have not stopped the whole day"
       ]
      }
     ]
@@ -12089,7 +12348,8 @@
        "The cake you baked is delicious",
        "The cake you made is really delicious",
        "The cake you made is so good",
-       "The cake you made is great"
+       "The cake you made is great",
+       "The cake you've baked is delicious"
       ]
      },
      {
@@ -12180,7 +12440,12 @@
        "The shoes I bought are narrow",
        "The shoes I have bought are tight",
        "The shoes I have bought are too tight",
-       "The shoes I have bought are narrow"
+       "The shoes I have bought are narrow",
+       "The shoes I've bought are tight",
+       "The shoes that I've bought are tight",
+       "The shoes I've bought are too tight",
+       "The shoes that I've bought are too tight",
+       "The shoes I've bought are narrow"
       ]
      }
     ]

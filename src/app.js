@@ -3,7 +3,7 @@ import { loadContent, CORSO_DEFAULT, gruppiDiArgomenti } from './content.js';
 import { createProgress, TOPICS_AFTER_LEVELS } from './progress.js';
 import { PARTENZE, livelloEsistente } from './partenza.js';
 import { createLessonFlow, clearFeedback } from './lesson.js';
-import { dueCards, todayLocal } from './srs.js';
+import { dueCards, todayLocal, giorniFermi } from './srs.js';
 import { numberItems } from './numbers.js';
 import { pickPractice, nextMode } from './practice.js';
 import { hasSpeech, whenVoicesReady, speak } from './speech.js';
@@ -11,16 +11,20 @@ import { loadAudioIndex, createPlayer } from './audio.js';
 import { CACHE_AUDIO, chiaveAudio, testoPeso, idLivello, valoriDi, statoScaricati, scaricaAudio, cancellaScaricati } from './scarica.js';
 import { normalizzaCodice, unisciProgressi, createSync } from './sync.js';
 import { createOnline } from './online.js';
+import { tipoErrore, messaggioErrore, confronto, vocabolario } from './errore.js';
+import { forma, senzaApostrofo } from './lingua.js';
+import { rango } from './partenza.js';
 import { createCronologia } from './cronologia.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
-import { lessonStatus, STATUS_LABEL, paragraphs, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
+import { lessonStatus, STATUS_LABEL, paragrafiTeoria, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
 import { icona, iconaArgomento, marchio, festa } from './icone.js';
-import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra } from './testi.js';
+import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra, bentornato, quante } from './testi.js';
 import {
   leggiProfilo, salvaProfilo, haProgressi, leggiTema, salvaTema, leggiTesto, salvaTesto, applicaTema, applicaTesto, TEMI,
 } from './profilo.js';
 
 const REVIEW_MAX = 8;
+const GIORNI_PAUSA = 3; // dopo tanti giorni fermi, con molte parole in attesa, si ricomincia dal ripasso
 // Blocco dei pulsanti dopo ogni cambio schermata: è questa la guardia anti doppio tocco
 // che conta nell'app (quella in lesson.js è solo una difesa in più). Non portarlo a 0.
 const LOCK_MS = 300;
@@ -45,6 +49,7 @@ const player = createPlayer({
 });
 let lastSlot = true; // alterna: prima una sessione scritta, poi una a dettato (vedi nextMode)
 let session = null; // { lesson, flow, feedback, recorded }
+let paroleCorso = new Set(); // tutte le parole inglesi del corso (per spiegare gli errori)
 let profilo = null; // { nome, genere } — resta solo sul telefono, non entra mai nel salvataggio online
 // Testo italiano di un elemento, al maschile o al femminile secondo il profilo (letto a ogni disegno: il cambio vale subito).
 const itT = (item) => testoItaliano(item, profilo?.genere);
@@ -140,11 +145,19 @@ function renderHome() {
   const today = progress.lezioneDiOggi(levels);
   const review = reviewItems();
   const done = progress.get().completed;
-  const nodes = [testata(), h('h1', { class: 'saluto' }, saluto(profilo.nome))];
+  const fermi = giorniFermi(progress.get().cards, todayLocal());
+  const rientro = fermi !== null && fermi >= GIORNI_PAUSA && review.length >= REVIEW_MAX;
+  const ripassa = () => startLesson({ id: 'ripasso', title: 'Ripasso', isReview: true, items: review.slice(0, REVIEW_MAX) });
+  const nodes = [testata(), h('h1', { class: 'saluto' }, rientro ? bentornato(profilo.genere, profilo.nome) : saluto(profilo.nome))];
   const total = levels.length;
-  if (online?.mostraCardCodice()) nodes.push(codiceCard());
 
-  if (today) {
+  if (rientro) {
+    nodes.push(h('section', { class: 'hero', 'aria-label': 'Ripasso' },
+      h('p', { class: 'etichetta' }, 'Con calma'),
+      h('h2', {}, `Ricominciamo con ${REVIEW_MAX} parole`),
+      h('button', { onclick: ripassa }, 'Inizia il ripasso'),
+    ));
+  } else if (today) {
     const levelNo = levels.indexOf(today.lv) + 1;
     nodes.push(h('section', { class: 'hero', 'aria-label': 'Lezione di oggi' },
       h('p', { class: 'etichetta' }, 'Lezione di oggi'),
@@ -159,14 +172,19 @@ function renderHome() {
       h('p', {}, `Presto arriveranno cose nuove. Intanto puoi ripassare quando vuoi: ${pronto(profilo.genere) === 'pronta' ? 'sei pronta' : 'sei pronto'} per un allenamento?`),
     ));
   }
+  // Il codice si mostra dopo la prima lezione finita, sotto la lezione del giorno.
+  if (done.length > 0 && online?.mostraCardCodice()) nodes.push(codiceCard());
 
   const azioni = [];
-  if (review.length > 0) {
+  if (rientro && today) {
+    azioni.push(azione({ ico: 'lezione', titolo: 'Lezione di oggi', testo: today.lesson.title, onclick: () => startLesson(today.lesson) }));
+  }
+  if (!rientro && review.length > 0) {
     const n = review.length;
     azioni.push(azione({
-      ico: 'ripasso', titolo: 'Ripasso', evidenza: true, contatore: n,
-      testo: n === 1 ? 'C\'è 1 parola da ripassare.' : `Ci sono ${n} parole da ripassare.`,
-      onclick: () => startLesson({ id: 'ripasso', title: 'Ripasso', isReview: true, items: review.slice(0, REVIEW_MAX) }),
+      ico: 'ripasso', titolo: 'Ripasso', evidenza: true, contatore: quante(n),
+      testo: n === 1 ? 'C\'è 1 parola da ripassare.' : `Ci sono ${n > 20 ? 'più di 20' : n} parole da ripassare.`,
+      onclick: ripassa,
     }));
   }
   if (pickPractice(progress.get(), { levels, topics }, Math.random, 1).length > 0) { // ci sono parole studiate (l'alfabeto da ascoltare non conta)
@@ -387,6 +405,11 @@ function renderConfermaPartenza(lv) {
   );
 }
 
+// «Indietro» anche in cima, per le pagine lunghe.
+function indietroInAlto(onclick) {
+  return h('button', { class: 'exit secondary', onclick }, icona('indietro', { size: 22 }), 'Indietro');
+}
+
 function renderImpostazioni(messaggio = null, errore = false) {
   if (typeof messaggio !== 'string') messaggio = null;
   session = null;
@@ -411,6 +434,7 @@ function renderImpostazioni(messaggio = null, errore = false) {
     { valore: 'auto', etichetta: 'Auto', aria: 'Automatico' }, { valore: 'chiaro', etichetta: 'Chiaro' }, { valore: 'scuro', etichetta: 'Scuro' },
   ], leggiTema(st), (v) => { salvaTema(st, v); applicaTema(document, v); coloreBarra(v); }, { compatto: true });
   show(
+    indietroInAlto(renderHome),
     h('h1', {}, 'Impostazioni'),
     messaggio ? h('div', { class: 'card' }, h('p', { class: errore ? 'feedback retry' : 'feedback ok', role: 'status' }, messaggio)) : null,
     h('div', { class: 'card' }, h('label', { class: 'campo', for: 'nome' }, 'Il tuo nome', nome)),
@@ -690,25 +714,21 @@ function renderInfo(indietro = null, livello = 2) {
   schermata(livello, indietro);
   const nLez = levels.reduce((n, l) => n + l.lessons.length, 0);
   show(
+    indietroInAlto(indietro),
     h('h1', {}, 'Informazioni'),
     h('div', { class: 'card testo-lungo' },
       h('h2', {}, `Che cos'è`),
-      h('p', {}, `${corso.titolo} è un'app per studiare ${corso.nome} un po' alla volta, con lezioni brevi: ascolti, ripeti e scrivi. Oggi ci sono ${levels.length} livelli e ${nLez} lezioni, più gli argomenti e il ripasso.`),
+      h('p', {}, `Lezioni brevi di ${corso.nome}: ascolti, ripeti e scrivi. Ci sono ${levels.length} livelli e ${nLez} lezioni, più gli argomenti e il ripasso.`),
       h('h2', {}, 'I tuoi dati'),
-      h('p', {}, 'I progressi si salvano sul tuo telefono. Il tuo nome resta solo qui, sul telefono, e non viene mai mandato da nessuna parte.'),
-      sync ? h('p', {}, 'Il salvataggio online è facoltativo: chi comincia adesso sceglie se accenderlo. Quando è acceso si mandano a un server di Supabase, in Europa (Francoforte): il codice personale, le lezioni fatte, le parole da ripassare con la data del prossimo ripasso, se gli argomenti sono aperti e il punto di partenza. Il server registra anche la data dell\'ultimo salvataggio. Il nome non viene mandato e l\'app non chiede l\'email.') : null,
-      h('p', {}, 'Come per ogni sito, i fornitori che ospitano l\'app e la copia online ricevono dati tecnici, come l\'indirizzo IP.'),
-      sync ? h('p', {}, 'In Impostazioni puoi spegnere il salvataggio online e cancellare la copia che è già online. Il server può non rispondere: i progressi sul telefono restano al sicuro e in Impostazioni vedi la data dell\'ultimo salvataggio online.') : null,
-      h('p', {}, 'In Impostazioni puoi anche salvare una copia dei progressi in un file, senza internet e senza codice.'),
+      h('p', {}, 'I progressi stanno sul tuo telefono. Il tuo nome resta solo qui e non viene mai mandato.'),
+      sync ? h('p', {}, 'Il salvataggio online è facoltativo. Se è acceso, il codice personale e i progressi vanno a un server di Supabase, in Europa. In Impostazioni lo spegni e cancelli la copia.') : null,
       h('a', { class: 'link-privacy', href: './privacy.html' }, 'Informativa sulla privacy completa'),
       h('h2', {}, 'Senza internet'),
-      h('p', {}, 'Dopo la prima apertura l\'app funziona anche senza internet. Gli audio che hai ascoltato restano sul telefono, anche dopo gli aggiornamenti; se una frase cambia, il suo audio va preso di nuovo.'),
-      h('p', {}, 'Per avere pronti anche quelli mai ascoltati, scaricali da Impostazioni → «Usare l\'app senza internet». Dove l\'audio manca, l\'app usa la voce del telefono, se c\'è.'),
+      h('p', {}, 'L\'app funziona anche senza internet. Per avere tutti gli audio, scaricali da Impostazioni.'),
       h('h2', {}, 'La voce'),
-      h('p', {}, 'Le parole in inglese sono lette con Piper, un programma di sintesi vocale libero, con la voce «LJSpeech», di pubblico dominio. Dove l\'audio non c\'è, l\'app usa la voce del telefono.'),
+      h('p', {}, 'Le parole in inglese sono lette con Piper, un programma libero, con la voce «LJSpeech», di pubblico dominio. Dove l\'audio manca si usa la voce del telefono.'),
       h('h2', {}, 'Può sbagliare'),
-      h('p', {}, 'I contenuti sono preparati e controllati in modo automatico, quindi qualche errore è possibile. Se ne trovi uno, ci aiuti a migliorare.'),
-      h('p', { class: 'muted' }, 'Contatti: in arrivo'),
+      h('p', {}, 'I contenuti sono preparati e controllati in modo automatico: qualche errore è possibile.'),
     ),
     h('button', { onclick: indietro }, 'Indietro'),
   );
@@ -1008,14 +1028,35 @@ function teoriaListen(lang) {
     return h('button', { class: 'secondary', onclick: () => { player.play(item).catch(() => {}); } }, icona('ascolto', { size: 26 }), 'Ascolta');
   }
   if (!hasItalianVoice()) return null;
-  return h('button', { class: 'secondary', onclick: () => { stopAudio(); speak(t.it, window, 'it-IT').catch(() => {}); } }, icona('ascolto', { size: 26 }), 'Ascolta');
+  return h('button', { class: 'secondary', onclick: () => { stopAudio(); speak(itT(t), window, 'it-IT').catch(() => {}); } }, icona('ascolto', { size: 26 }), 'Ascolta');
+}
+
+// «So già scriverle»: per chi parte da «Me la cavo», e in tutte le lezioni dal livello 7.
+function puoSaltareAScrivere(lesson) {
+  if (lesson.isReview || lesson.isPractice || lesson.isTraining || isAscolto(lesson)) return false;
+  const daCavo = rango(PARTENZE.cavo);
+  return rango(progress.get().partenza) >= daCavo || rango(levels.find((lv) => lv.lessons.includes(lesson))?.id) >= daCavo;
+}
+
+// La conferma dell'ultima risposta giusta, legata alla parola: sta sotto, mai sopra la domanda nuova.
+function esitoPrima() {
+  const u = session.ultima;
+  session.ultima = null;
+  if (!u) return null;
+  const en = h('span', { lang: langCode() }, u.en);
+  const testo = u.aiuto ? ['«', en, '»: giusto, con l\'aiuto: la ripassiamo', u.apostrofo ? '. Si scrive con l\'apostrofo.' : null]
+    : u.apostrofo ? ['Giusto! Si scrive: ', en] : ['«', en, '»: giusto!'];
+  return h('p', { class: 'esito-prima', role: 'status' }, h('span', { 'aria-hidden': 'true' }, '✓ '), testo);
 }
 
 function renderTeoria(c) {
   const { flow, lesson } = session;
   const lang = session.teoriaLang;
   const t = c.teoria;
-  const text = lang === 'en' ? t.en : t.it;
+  const text = lang === 'en' ? t.en : itT(t); // «it_m» per chi ha scelto il maschile, come per le parole
+  // La teoria in inglese serve a chi ha già un po' di basi: dal livello 4 in poi (e negli argomenti).
+  const livello = rango(levels.find((lv) => lv.lessons.includes(lesson))?.id);
+  const inInglese = livello === 0 || livello >= 4;
   const slot = h('div', { class: 'stack' });
   const fill = () => {
     const btn = teoriaListen(session.teoriaLang);
@@ -1026,14 +1067,16 @@ function renderTeoria(c) {
     exitButton(),
     h('div', { class: 'card teoria' },
       h('h1', {}, lesson.title),
-      h('div', { class: 'teoria-text', lang: lang === 'en' ? langCode() : null }, paragraphs(text).map((p) => h('p', {}, p))),
-      h('button', {
+      h('div', { class: 'teoria-text', lang: lang === 'en' ? langCode() : null }, paragrafiTeoria(text).map((p) => h('p', {}, p))),
+      inInglese && h('button', {
         class: 'secondary',
         onclick: () => { stopAudio(); session.teoriaLang = lang === 'en' ? 'it' : 'en'; renderLesson(); },
       }, lang === 'en' ? 'Leggi in italiano' : `Leggi in ${corso.nome}`),
       slot,
     ),
     h('button', { onclick: () => { stopAudio(); flow.advance(); renderLesson(); } }, 'Inizia'),
+    puoSaltareAScrivere(lesson)
+      ? h('button', { class: 'secondary', onclick: () => { stopAudio(); flow.soloScrittura(); renderLesson(); } }, 'So già scriverle') : null,
   );
   // Voci caricate dopo: il pulsante in italiano compare da solo.
   try {
@@ -1065,6 +1108,33 @@ function renderAscolto() {
   );
 }
 
+// Una riga del confronto: le parole diverse sono sottolineate, e chi usa il lettore di schermo le sente dette.
+function rigaConfronto(etichetta, parole, classe) {
+  return h('div', { class: `riga-confronto ${classe}` },
+    h('p', { class: 'riga-etichetta' }, etichetta),
+    h('p', { class: 'riga-testo', lang: langCode() }, parole.flatMap((w) => [
+      w.diversa ? h('mark', { class: 'diversa' }, w.testo, h('span', { class: 'solo-lettori', lang: 'it' }, ' (diversa)')) : w.testo,
+      w.dopo,
+    ])));
+}
+
+// La soluzione: la risposta giusta e, se si era scritto qualcosa, dove sta la differenza.
+function soluzione(c) {
+  const scritta = session.lastAnswer;
+  const x = scritta ? confronto(scritta, c.item.accept ?? [c.item.en]) : null;
+  const corretta = x?.corretta ?? c.item.en;
+  const diverse = x && [...x.tue, ...x.giuste].some((w) => w.diversa);
+  return [
+    x ? h('div', { class: 'confronto' },
+      rigaConfronto('Hai scritto:', x.tue, 'tua'),
+      rigaConfronto('La risposta è:', x.giuste, 'giusta'),
+      diverse ? h('p', { class: 'muted nota-confronto' }, 'Le parole sottolineate sono diverse.') : null)
+      : h('p', { class: 'solution', lang: langCode() }, `La risposta è: ${corretta}`),
+    forma(corretta) !== forma(c.item.en) && player.canPlay(c.item)
+      ? h('p', { class: 'muted' }, 'Nell\'audio senti: ', h('span', { lang: langCode() }, c.item.en)) : null,
+  ];
+}
+
 function renderLesson() {
   const { flow, lesson } = session;
   const c = flow.current();
@@ -1078,18 +1148,17 @@ function renderLesson() {
   if (c.step === 'teoria') return renderTeoria(c);
 
   if (c.step === 'learn') {
-    const ok = session.feedback === 'ok';
     session.feedback = null;
     return show(
       exitButton(c),
       h('div', { class: 'card' },
-        ok && h('p', { class: 'feedback ok' }, 'Giusto!'),
         h('p', { class: 'prompt' }, 'Ascolta e ripeti ad alta voce'),
         h('p', { class: 'en', lang: langCode() }, c.item.en),
         h('p', { class: 'it' }, itT(c.item)),
         listenBlock(c.item),
       ),
       h('button', { onclick: () => { session.toccata = true; clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti'),
+      esitoPrima(),
     );
   }
 
@@ -1135,9 +1204,9 @@ function renderLesson() {
       h('div', { class: 'card' },
         c.dictation ? null : h('p', { class: 'it' }, itT(c.item)),
         h('p', { class: 'feedback retry' }, 'Non ancora.'),
-        h('p', { class: 'solution', lang: langCode() }, `La risposta è: ${c.item.en}`),
+        soluzione(c),
         c.dictation ? h('p', { class: 'it' }, `Significa: ${itT(c.item)}`) : null,
-        c.dictation ? listenBlock(c.item) : null,
+        listenBlock(c.item),
       ),
       h('button', { onclick: () => { session.toccata = true; clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti'),
     );
@@ -1152,32 +1221,52 @@ function renderLesson() {
     onsubmit: (e) => {
       e.preventDefault();
       const value = input.value;
-      if (value.trim() === '') return;
+      // Casi senza errore: si avvisa senza ridisegnare, così la tastiera resta aperta.
+      if (value.trim() === '') {
+        avviso.textContent = `Scrivi la risposta, oppure tocca «${aiuto}»`;
+        return input.focus();
+      }
+      if (flow.daScrivereAParole(value)) {
+        avviso.textContent = `Il numero è giusto. Ora scrivilo a parole, in ${corso.nome}.`;
+        return input.focus();
+      }
       session.lastAnswer = value;
       session.toccata = true;
+      const accettate = c.item.accept ?? [c.item.en];
+      const apostrofo = senzaApostrofo(value, accettate);
       const ok = flow.submit(value);
-      session.feedback = ok ? 'ok' : 'retry';
+      session.feedback = ok ? null : 'retry';
+      if (ok) {
+        session.ultima = { en: apostrofo ?? confronto(value, accettate).corretta, apostrofo: !!apostrofo, aiuto: !!c.hint };
+        session.lastAnswer = ''; // la risposta non deve comparire sulla parola dopo
+      }
       renderLesson();
     },
   },
     input,
     h('button', { type: 'submit' }, 'Controlla'),
   );
-  const giusto = session.feedback === 'ok';
-  if (giusto) session.feedback = null;
-  const fb = session.feedback === 'retry' ? h('p', { class: 'feedback retry' }, 'Non ancora, riprova') : null;
+  const sceltaGiusta = session.feedback === 'ok'; // appena scelta la risposta giusta di questa parola
+  if (sceltaGiusta) session.feedback = null;
+  const aiuto = c.hint ? 'Mostra la risposta' : 'Un aiuto';
+  const avviso = h('p', { class: 'feedback-piccolo retry', role: 'alert' });
+  const fb = session.feedback === 'retry'
+    ? h('p', { class: 'feedback retry', role: 'status' }, messaggioErrore(tipoErrore(session.lastAnswer, c.item.accept ?? [c.item.en], paroleCorso)))
+    : null;
   show(
     exitButton(c),
     h('div', { class: 'card' },
-      giusto ? h('p', { class: 'feedback ok' }, 'Giusto!') : null,
-      h('p', { class: 'prompt' }, c.dictation ? 'Ascolta e scrivi' : `Scrivi in ${corso.nome}`),
+      h('p', { class: 'prompt' }, c.dictation ? 'Ascolta e scrivi'
+        : sceltaGiusta ? `Scelta giusta! Ora scrivila in ${corso.nome}` : `Scrivi in ${corso.nome}`),
       c.dictation ? null : h('p', { class: 'it' }, itT(c.item)),
       (lesson.isReview || c.dictation) ? listenBlock(c.item) : null,
       c.hint ? h('p', { class: 'hint-text', lang: langCode() }, `Aiuto: ${c.hint}`) : null,
       fb,
+      avviso,
     ),
     form,
-    h('button', { type: 'button', class: 'secondary', onclick: () => { session.toccata = true; flow.hint(); renderLesson(); } }, 'Non lo so'),
+    esitoPrima(),
+    h('button', { type: 'button', class: 'secondary', onclick: () => { session.toccata = true; flow.hint(); renderLesson(); } }, aiuto),
   );
   if (session.feedback === 'retry' && session.lastAnswer) {
     input.value = session.lastAnswer;
@@ -1200,7 +1289,6 @@ function renderDone() {
   }
   const byId = new Map(lesson.items.map((it) => [it.id, it]));
   const weak = Object.entries(flow.results()).filter(([, ok]) => ok === false).map(([id]) => byId.get(id)).filter(Boolean);
-  const lastOk = session.feedback === 'ok';
   session.feedback = null;
   stopAudio();
   schermata(1, renderHome); // lezione finita: «indietro» porta a casa
@@ -1208,10 +1296,10 @@ function renderDone() {
   show(
     h('div', { class: 'card fine' },
       festa(),
-      lastOk && h('p', { class: 'feedback ok' }, 'Giusto!'),
       h('p', { class: 'prompt' }, `${FRASE_FINE[tipo]} ${bravo(profilo?.genere)}`),
       h('p', { class: 'muted' }, 'Puoi fermarti qui o continuare.'),
     ),
+    esitoPrima(),
     weak.length > 0 ? h('div', { class: 'card' },
       h('h2', {}, 'Queste le ripassiamo ancora:'),
       h('ul', { class: 'weak' }, weak.map((it) => h('li', {}, h('span', { lang: langCode() }, it.en), itT(it)))),
@@ -1241,6 +1329,7 @@ async function main() {
     show(h('p', { class: 'error' }, 'Non riesco a caricare le lezioni. Controlla la connessione e riapri la pagina.'));
     return;
   }
+  paroleCorso = vocabolario([...levels, ...topics]);
   progress = createProgress(safeStorage(), corso.chiave_progressi, { onChange: () => online?.programma() });
   try {
     sync = corso.salvataggio ? createSync({ url: corso.salvataggio.url, chiave: corso.salvataggio.chiave }) : null;
