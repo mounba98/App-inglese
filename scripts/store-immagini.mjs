@@ -2,7 +2,7 @@
 // Uso: node scripts/store-immagini.mjs   (serve Playwright con Chromium e python3)
 // Il server vero del salvataggio non viene mai contattato: le richieste sono simulate qui.
 import { spawn, execSync } from 'node:child_process';
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -86,8 +86,21 @@ fatte.filter((l) => l.tipo !== 'ascolto').flatMap((l) => l.items).forEach((it, i
   cards[it.id] = { box: 2 + (i % 3), due: i % 14 === 0 ? '2020-01-01' : '2099-01-01' };
 });
 const progressi = { completed: fatte.map((l) => l.id), cards, topicsOpen: false };
+// L'audio vero si genera solo alla pubblicazione. Qui l'indice è finto, con il peso medio di un file
+// pubblicato (1/1/2027: 53 MB in 2159 file), così «Scarica gli audio» mostra dimensioni realistiche.
+const BYTE_MEDI = 24561;
 const audio = Object.fromEntries([...levels, ...topics].flatMap((g) => g.lessons)
-  .flatMap((l) => [...l.items.map((i) => i.id), ...(l.teoria ? [`${l.id}-teoria`] : [])]).map((id) => [id, `${id}.mp3`]));
+  .flatMap((l) => [...l.items.map((i) => i.id), ...(l.teoria ? [`${l.id}-teoria`] : [])])
+  .map((id) => [id, `${id}.mp3?v=0000000000000000&b=${BYTE_MEDI}`]));
+
+// Un decimo di secondo di silenzio (WAV): così nessun ascolto fallisce e non compaiono avvisi.
+const silenzio = (() => {
+  const n = 800, b = Buffer.alloc(44 + n, 128);
+  b.write('RIFF', 0); b.writeUInt32LE(36 + n, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16);
+  b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(8000, 24); b.writeUInt32LE(8000, 28);
+  b.writeUInt16LE(1, 32); b.writeUInt16LE(8, 34); b.write('data', 36); b.writeUInt32LE(n, 40);
+  return b;
+})();
 
 const porta = 8600 + Math.floor(Math.random() * 300);
 const server = spawn('python3', ['-m', 'http.server', String(porta), '--bind', '127.0.0.1'], { cwd: root, stdio: 'ignore' });
@@ -98,9 +111,16 @@ for (let i = 0; ; i++) {
 const { chromium } = await playwright();
 const browser = await chromium.launch();
 
-const LARGHEZZA = 360, ALTEZZA = 590, DIDASCALIA = 50, DPR = 3; // 1080x1770 + 150 = 1080x1920
+// Ogni immagine è 1080x1920: 150 px di didascalia e 1080x1770 di schermata. Il telefono simulato ha le
+// proporzioni 360:590 e si sceglie alto quanto serve perché il bordo non tagli testi, pulsanti o riquadri.
+const LARGHEZZA = 360, ALTEZZA = 590, DIDASCALIA = 50, DPR = 3;
+const larghezzaPer = (h) => Math.round((h * LARGHEZZA) / ALTEZZA);
+const ALTEZZE = [590, ...Array.from({ length: 125 }, (_, i) => 560 + i * 2)];
+const BASSE = ALTEZZE.slice(1); // schermate corte: si parte dalla più bassa, così resta meno vuoto sotto
+const ARIA = 6; // distanza minima di un elemento intero dal bordo basso
 
-async function apri(scuro = false) {
+// nuovo = true: nessun dato salvato, come chi apre l'app per la prima volta.
+async function apri({ scuro = false, nuovo = false } = {}) {
   const context = await browser.newContext({
     viewport: { width: LARGHEZZA, height: ALTEZZA }, deviceScaleFactor: DPR, locale: 'it-IT',
     colorScheme: scuro ? 'dark' : 'light', reducedMotion: 'reduce', serviceWorkers: 'block', hasTouch: true, isMobile: true,
@@ -113,31 +133,59 @@ async function apri(scuro = false) {
     if (route.request().url().endsWith('carica_progressi')) return route.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: 'null' });
     return route.fulfill({ status: 204, headers: cors });
   });
-  // L'audio si genera solo alla pubblicazione: qui basta l'indice, così compaiono i pulsanti «Ascolta».
-  await context.route(`${base}audio/**`, (route) => (route.request().url().endsWith('index.json')
+  await context.route(`${base}audio/**`, (route) => (route.request().url().includes('index.json')
     ? route.fulfill({ contentType: 'application/json', body: JSON.stringify(audio) })
-    : route.fulfill({ status: 404, body: '' })));
-  await context.addInitScript((p) => {
+    : route.fulfill({ contentType: 'audio/wav', body: silenzio })));
+  await context.addInitScript(({ p, vuoto }) => {
     Object.defineProperty(window.navigator, 'standalone', { get: () => true }); // come l'app installata
     let s = 7; Math.random = () => (s = (s * 16807) % 2147483647) / 2147483647; // schermate ripetibili
+    if (vuoto) return;
     localStorage.setItem('inglese-v1', JSON.stringify(p));
     localStorage.setItem('inglese-profilo', JSON.stringify({ nome: 'Anna', genere: 'f' }));
     localStorage.setItem('inglese-v1-codice', 'ABCD-EFGH-JKLM');
     localStorage.setItem('inglese-v1-codice-ok', '1');
     localStorage.setItem('inglese-v1-ultimo', String(Date.now()));
-  }, progressi);
+  }, { p: progressi, vuoto: nuovo });
   const page = await context.newPage();
   page.on('pageerror', (e) => { throw e; });
   await page.goto(base);
-  await page.locator('.hero').waitFor();
+  await page.locator(nuovo ? '.benvenuto' : '.hero').waitFor();
   return { context, page };
 }
 
-// La schermata vera dell'app con sopra una breve didascalia.
-async function scatta(page, nome, testo, scuro = false) {
+// Vero se i bordi alto e basso della schermata non attraversano niente di ciò che si vede.
+const bordiPuliti = (aria) => {
+  const alto = window.innerHeight;
+  const rettangoli = [...document.querySelectorAll('#app button, #app .card, #app .hero, #app input, #app .barra')]
+    .map((el) => el.getBoundingClientRect());
+  const testi = document.createTreeWalker(document.getElementById('app'), NodeFilter.SHOW_TEXT);
+  for (let n = testi.nextNode(); n; n = testi.nextNode()) {
+    if (!n.textContent.trim() || n.parentElement.closest('.solo-lettori')) continue;
+    const r = document.createRange(); r.selectNodeContents(n);
+    rettangoli.push(...r.getClientRects());
+  }
+  return rettangoli.every((r) => r.width < 2
+    || ((r.top >= -1 || r.bottom <= 1) && (r.bottom <= alto - aria || r.top >= alto - 1)));
+};
+
+// La schermata vera dell'app con sopra una breve didascalia. «inCima»: elemento da portare in alto.
+async function scatta(page, nome, testo, { scuro = false, inCima = null, altezze = ALTEZZE } = {}) {
   await page.waitForTimeout(600); // fine del blocco anti doppio tocco
-  await page.evaluate(() => document.activeElement?.blur());
-  await page.mouse.move(0, 0); // niente bordo da «passaggio del mouse» sulla riga sotto il puntatore
+  await page.mouse.move(0, 0); // niente bordo da «passaggio del mouse»
+  let pulita = false;
+  for (const h of altezze) {
+    await page.setViewportSize({ width: larghezzaPer(h), height: h });
+    await page.evaluate((sel) => {
+      document.activeElement?.blur();
+      const el = sel && document.querySelector(sel);
+      window.scrollTo(0, el ? el.getBoundingClientRect().top + window.scrollY - 12 : 0);
+    }, inCima);
+    await page.waitForTimeout(50);
+    if ((pulita = await page.evaluate(bordiPuliti, ARIA))) break;
+  }
+  if (!pulita) throw new Error(`${nome}: nessuna altezza senza tagli`);
+  const avvisi = await page.locator('.senza-audio, .note', { hasText: /audio/i }).count();
+  if (avvisi) throw new Error(`${nome}: compare un avviso sull'audio`);
   const schermo = (await page.screenshot()).toString('base64');
   const c = await browser.newPage({ viewport: { width: LARGHEZZA, height: ALTEZZA + DIDASCALIA }, deviceScaleFactor: DPR });
   await c.setContent(`<body style="margin:0;width:${LARGHEZZA}px;background:${scuro ? '#1f6a5b' : '#11493f'}">
@@ -147,34 +195,69 @@ async function scatta(page, nome, testo, scuro = false) {
   await c.close();
 }
 
-try {
-  let { context, page } = await apri();
-  await scatta(page, '1-home.png', 'Una lezione breve alla volta');
-
+// Dalla home alla scrittura della prima parola della lezione di oggi; restituisce la risposta giusta.
+async function finoAScrivere(page, dopoTeoria = async () => {}, dopoScelta = async () => {}) {
   await page.getByRole('button', { name: 'Inizia la lezione' }).click();
   await page.locator('.teoria').waitFor();
-  await scatta(page, '2-teoria.png', 'Prima una spiegazione semplice');
-
+  await dopoTeoria();
   await page.getByRole('button', { name: 'Inizia', exact: true }).click();
   const risposta = (await page.locator('.card .en').innerText()).trim();
   await page.getByRole('button', { name: 'Avanti' }).click();
   await page.locator('button.option').first().waitFor();
-  await scatta(page, '3-scegli.png', 'Poi scegli la risposta');
-
+  await dopoScelta();
   await page.getByRole('button', { name: risposta, exact: true }).click();
-  await page.getByRole('button', { name: 'Un aiuto' }).click();
-  await page.locator('.hint-text').waitFor();
-  await scatta(page, '4-scrivi-aiuto.png', 'Scrivi, con un aiuto se serve');
+  await page.locator('#risposta').waitFor();
+  return risposta;
+}
+
+try {
+  for (const f of readdirSync(out)) if (f.endsWith('.png')) rmSync(path.join(out, f));
+
+  let { context, page } = await apri();
+  await scatta(page, '1-home.png', 'Una lezione breve alla volta');
+  await context.close();
+
+  ({ context, page } = await apri({ nuovo: true }));
+  await page.getByRole('radio', { name: 'Al femminile' }).click();
+  await page.getByRole('button', { name: 'Iniziamo' }).click();
+  await page.getByRole('heading', { name: 'Da dove vuoi cominciare?' }).waitFor();
+  await scatta(page, '2-punto-di-partenza.png', 'Scegli da dove cominciare', { altezze: BASSE });
+  await context.close();
+
+  ({ context, page } = await apri());
+  const giusta = await finoAScrivere(page,
+    () => scatta(page, '3-teoria.png', 'Una spiegazione breve'),
+    () => scatta(page, '4-scegli.png', 'Scegli la risposta', { altezze: BASSE }));
+  // Due tentativi sbagliati (una parola diversa): compare la soluzione spiegata.
+  const sbagliata = giusta.replace(/^Are\b/, 'Is');
+  if (sbagliata === giusta) throw new Error('La risposta sbagliata di esempio non è più adatta alla lezione');
+  for (let i = 0; i < 2; i++) {
+    await page.waitForTimeout(400);
+    await page.locator('#risposta').fill(sbagliata);
+    await page.getByRole('button', { name: 'Controlla' }).click();
+  }
+  await page.locator('.confronto').waitFor();
+  await scatta(page, '5-errore-spiegato.png', 'Se sbagli, vedi dove');
   await context.close();
 
   ({ context, page } = await apri());
   await page.getByRole('button', { name: /^Argomenti/ }).click();
   await page.locator('.gruppo-argomenti').first().waitFor();
-  await scatta(page, '5-argomenti.png', 'Argomenti di ogni giorno');
+  await scatta(page, '6-argomenti.png', 'Argomenti di ogni giorno');
   await context.close();
 
-  ({ context, page } = await apri(true));
-  await scatta(page, '6-home-scura.png', 'Anche con il tema scuro', true);
+  ({ context, page } = await apri());
+  await page.getByRole('button', { name: 'Impostazioni' }).click();
+  await page.getByRole('button', { name: 'Scarica tutti gli audio' }).waitFor();
+  await scatta(page, '7-audio-senza-internet.png', 'Audio anche senza internet', { inCima: '#sez-offline' });
+  await context.close();
+
+  ({ context, page } = await apri({ scuro: true }));
+  await finoAScrivere(page);
+  await page.waitForTimeout(400);
+  await page.getByRole('button', { name: 'Un aiuto' }).click();
+  await page.locator('.hint-text').waitFor();
+  await scatta(page, '8-tema-scuro.png', 'Anche con il tema scuro', { scuro: true });
   await context.close();
 
   // Immagine in evidenza 1024x500 e icona quadrata (gli angoli li arrotonda lo store).
