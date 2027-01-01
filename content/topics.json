@@ -3056,5 +3056,996 @@
     ]
    }
   ]
+ },
+ {
+  "id": "animali",
+  "title": "Gli animali",
+  "lessons": [
+   {
+    "id": "animali-01",
+    "title": "Gli animali di casa",
+    "teoria": {
+     "it": "Un animale che vive in casa si chiama \"pet\". Per chiedere se qualcuno ne ha uno: \"Do you have a pet?\". In inglese di un animale di famiglia si dice spesso \"he\" o \"she\", come per una persona: \"His name is Leo\". Per un animale che non conosci va bene \"it\". Quando sono più di uno, di solito si aggiunge una \"s\": \"two rabbits\".",
+     "en": "An animal that lives at home is a \"pet\". To ask about it, say \"Do you have a pet?\". People often say \"he\" or \"she\" for a pet, like for a person: \"His name is Leo\". For an animal you do not know, \"it\" is fine. For more than one, we usually add \"s\": \"two rabbits\"."
+    },
+    "items": [
+     {
+      "id": "animali-01-pet",
+      "en": "Do you have a pet?",
+      "it": "Hai un animale domestico?",
+      "accept": [
+       "Do you have a pet?",
+       "Do you have any pets?",
+       "Have you got a pet?",
+       "Do you have pets?"
+      ]
+     },
+     {
+      "id": "animali-01-cat",
+      "en": "This is my cat",
+      "it": "Questo è il mio gatto",
+      "accept": [
+       "This is my cat",
+       "This is my kitty"
+      ]
+     },
+     {
+      "id": "animali-01-name",
+      "en": "His name is Leo",
+      "it": "Lui si chiama Leo",
+      "accept": [
+       "His name is Leo",
+       "He's called Leo",
+       "He is called Leo",
+       "His name's Leo"
+      ]
+     },
+     {
+      "id": "animali-01-rabbits",
+      "en": "We have two rabbits",
+      "it": "Abbiamo due conigli",
+      "accept": [
+       "We have two rabbits",
+       "We've got two rabbits",
+       "We have two bunnies"
+      ]
+     },
+     {
+      "id": "animali-01-goldfish",
+      "en": "I have a goldfish",
+      "it": "Ho un pesce rosso",
+      "accept": [
+       "I have a goldfish",
+       "I've got a goldfish",
+       "I have got a goldfish"
+      ]
+     },
+     {
+      "id": "animali-01-cage",
+      "en": "The bird is in the cage",
+      "it": "L'uccellino è nella gabbia",
+      "accept": [
+       "The bird is in the cage",
+       "The little bird is in the cage",
+       "The bird's in the cage",
+       "The birdie is in the cage",
+       "The bird is in its cage",
+       "The little bird is in its cage"
+      ]
+     },
+     {
+      "id": "animali-01-puppy",
+      "en": "What a cute puppy!",
+      "it": "Che cucciolo di cane carino!",
+      "accept": [
+       "What a cute puppy!",
+       "What a sweet puppy!",
+       "What a cute little puppy!",
+       "What a lovely puppy!"
+      ]
+     },
+     {
+      "id": "animali-01-dog",
+      "en": "My dog is very friendly",
+      "it": "Il mio cane è molto socievole",
+      "accept": [
+       "My dog is very friendly",
+       "My dog is really friendly",
+       "My dog's very friendly",
+       "My dog's really friendly",
+       "My dog is very sociable",
+       "My dog is very social"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "animali-02",
+    "title": "Prendersi cura di loro",
+    "teoria": {
+     "it": "Per dire che cosa devi fare usa \"I need to\": \"I need to feed the cat\". \"Feed\" vuol dire dare da mangiare. Portare il cane a passeggio è \"take the dog for a walk\". Prima di toccare un animale che non conosci, chiedi: \"Can I pet your dog?\". Qui \"pet\" vuol dire accarezzare.",
+     "en": "To say what is necessary, use \"I need to\": \"I need to feed the cat\". \"Feed\" means give food. We say \"take the dog for a walk\". Before you touch a dog you do not know, ask: \"Can I pet your dog?\". Here \"pet\" means touch gently with your hand."
+    },
+    "items": [
+     {
+      "id": "animali-02-feed",
+      "en": "I need to feed the cat",
+      "it": "Devo dare da mangiare al gatto",
+      "accept": [
+       "I need to feed the cat",
+       "I have to feed the cat",
+       "I've got to feed the cat",
+       "I must feed the cat",
+       "I need to give the cat food",
+       "I need to give food to the cat",
+       "I have to give the cat food",
+       "I have to give food to the cat"
+      ]
+     },
+     {
+      "id": "animali-02-walk",
+      "en": "I take the dog for a walk",
+      "it": "Porto il cane a passeggio",
+      "accept": [
+       "I take the dog for a walk",
+       "I walk the dog",
+       "I take the dog out for a walk",
+       "I take the dog on a walk",
+       "I take my dog for a walk",
+       "I'm taking the dog for a walk",
+       "I am taking the dog for a walk",
+       "I'm walking the dog",
+       "I am walking the dog"
+      ]
+     },
+     {
+      "id": "animali-02-stroke",
+      "en": "Can I pet your dog?",
+      "it": "Posso accarezzare il tuo cane?",
+      "accept": [
+       "Can I pet your dog?",
+       "May I pet your dog?",
+       "Can I stroke your dog?",
+       "May I stroke your dog?",
+       "Could I pet your dog?",
+       "Could I stroke your dog?"
+      ]
+     },
+     {
+      "id": "animali-02-bite",
+      "en": "Does your dog bite?",
+      "it": "Il tuo cane morde?",
+      "accept": [
+       "Does your dog bite?",
+       "Does your dog ever bite?"
+      ]
+     },
+     {
+      "id": "animali-02-afraid",
+      "en": "Don't be afraid, he's a good dog",
+      "it": "Non avere paura, è un cane buono",
+      "accept": [
+       "Don't be afraid, he's a good dog",
+       "Don't be afraid, he is a good dog",
+       "Don't be afraid, it's a good dog",
+       "Don't be afraid, it is a good dog",
+       "Do not be afraid, he's a good dog",
+       "Do not be afraid, he is a good dog",
+       "Do not be afraid, it's a good dog",
+       "Do not be afraid, it is a good dog",
+       "Don't be scared, he's a good dog",
+       "Don't be scared, he is a good dog",
+       "Don't be scared, it's a good dog",
+       "Don't be scared, it is a good dog",
+       "Do not be scared, he's a good dog",
+       "Do not be scared, he is a good dog",
+       "Do not be scared, it's a good dog",
+       "Do not be scared, it is a good dog",
+       "Don't be afraid, he's a nice dog",
+       "Don't be afraid, he's a friendly dog"
+      ]
+     },
+     {
+      "id": "animali-02-sleeps",
+      "en": "My cat sleeps all day",
+      "it": "Il mio gatto dorme tutto il giorno",
+      "accept": [
+       "My cat sleeps all day",
+       "My cat sleeps all day long",
+       "My cat sleeps the whole day"
+      ]
+     },
+     {
+      "id": "animali-02-hungry",
+      "en": "The dog is hungry",
+      "it": "Il cane ha fame",
+      "accept": [
+       "The dog is hungry",
+       "The dog's hungry"
+      ]
+     },
+     {
+      "id": "animali-02-allergic",
+      "en": "I'm allergic to cats",
+      "it_m": "Sono allergico ai gatti",
+      "it": "Sono allergica ai gatti",
+      "accept": [
+       "I'm allergic to cats",
+       "I am allergic to cats"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "animali-03",
+    "title": "In campagna e allo zoo",
+    "teoria": {
+     "it": "Per far guardare qualcosa di' \"Look at\": \"Look at that horse!\". Alcuni nomi di animali non prendono la \"s\" quando sono più di uno: \"one sheep, two sheep\", \"one fish, two fish\". Per dire che ci sono più cose usa \"There are\"; per una sola, \"There's\": \"There's a bee\". Per avvisare qualcuno: \"Be careful\".",
+     "en": "To show something, say \"Look at\": \"Look at that horse!\". Some animals do not take \"s\" when there are many: \"one sheep, two sheep\", \"one fish, two fish\". Use \"There are\" for many and \"There's\" for one: \"There's a bee\". To warn someone, say \"Be careful\"."
+    },
+    "items": [
+     {
+      "id": "animali-03-horse",
+      "en": "Look at that horse!",
+      "it": "Guarda quel cavallo!",
+      "accept": [
+       "Look at that horse!",
+       "Look at that horse over there!"
+      ]
+     },
+     {
+      "id": "animali-03-cows",
+      "en": "The cows are in the field",
+      "it": "Le mucche sono nel campo",
+      "accept": [
+       "The cows are in the field",
+       "The cows are in the meadow",
+       "The cows are in the pasture"
+      ]
+     },
+     {
+      "id": "animali-03-sheep",
+      "en": "There are some sheep on the hill",
+      "it": "Ci sono delle pecore sulla collina",
+      "accept": [
+       "There are some sheep on the hill",
+       "There are sheep on the hill",
+       "There are a few sheep on the hill"
+      ]
+     },
+     {
+      "id": "animali-03-eggs",
+      "en": "Our chickens lay eggs",
+      "it": "Le nostre galline fanno le uova",
+      "accept": [
+       "Our chickens lay eggs",
+       "Our hens lay eggs"
+      ]
+     },
+     {
+      "id": "animali-03-favorite",
+      "en": "My favorite animal is the elephant",
+      "it": "L'elefante è il mio animale preferito",
+      "accept": [
+       "My favorite animal is the elephant",
+       "The elephant is my favorite animal",
+       "My favorite animal's the elephant",
+       "My favourite animal is the elephant",
+       "The elephant is my favourite animal",
+       "My favorite animal is an elephant"
+      ]
+     },
+     {
+      "id": "animali-03-lion",
+      "en": "We saw a lion at the zoo",
+      "it": "Allo zoo abbiamo visto un leone",
+      "accept": [
+       "We saw a lion at the zoo",
+       "At the zoo we saw a lion",
+       "We saw a lion in the zoo"
+      ]
+     },
+     {
+      "id": "animali-03-monkeys",
+      "en": "Monkeys are very funny",
+      "it": "Le scimmie sono molto buffe",
+      "accept": [
+       "Monkeys are very funny",
+       "Monkeys are really funny",
+       "The monkeys are very funny",
+       "The monkeys are really funny"
+      ]
+     },
+     {
+      "id": "animali-03-bee",
+      "en": "Be careful, there's a bee",
+      "it": "Attenzione, c'è un'ape",
+      "accept": [
+       "Be careful, there's a bee",
+       "Be careful, there is a bee",
+       "Careful, there's a bee",
+       "Careful, there is a bee",
+       "Watch out, there's a bee",
+       "Watch out, there is a bee",
+       "Look out, there's a bee",
+       "Look out, there is a bee"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "orari",
+  "title": "Orari e appuntamenti",
+  "lessons": [
+   {
+    "id": "orari-01",
+    "title": "Che ora è?",
+    "teoria": {
+     "it": "Per chiedere l'ora: \"What time is it?\". L'ora precisa è \"It's three o'clock\". Nelle ore, \"past\" vuol dire «dopo»: \"half past four\" sono le quattro e mezza, \"a quarter past two\" le due e un quarto. \"To\" indica quanto manca: \"a quarter to six\" è un quarto alle sei. Si possono anche dire solo i numeri: \"four thirty\". Mezzogiorno è \"noon\".",
+     "en": "To ask the time, say \"What time is it?\". For the exact hour, say \"It's three o'clock\". When we tell the time, \"past\" means after: \"half past four\" is four thirty. \"To\" means before: \"a quarter to six\" is five forty-five. You can also just say the numbers: \"four thirty\". Twelve in the day is \"noon\"."
+    },
+    "items": [
+     {
+      "id": "orari-01-what",
+      "en": "What time is it?",
+      "it": "Che ora è?",
+      "accept": [
+       "What time is it?",
+       "What time is it now?",
+       "What's the time?",
+       "What is the time?"
+      ]
+     },
+     {
+      "id": "orari-01-three",
+      "en": "It's three o'clock",
+      "it": "Sono le tre in punto",
+      "accept": [
+       "It's three o'clock",
+       "It is three o'clock",
+       "It's three",
+       "It's 3 o'clock",
+       "It is 3 o'clock",
+       "It's exactly three o'clock",
+       "It's exactly three",
+       "It's three o'clock sharp"
+      ]
+     },
+     {
+      "id": "orari-01-half",
+      "en": "It's half past four",
+      "it": "Sono le quattro e mezza",
+      "accept": [
+       "It's half past four",
+       "It is half past four",
+       "It's four thirty",
+       "It is four thirty",
+       "It's 4:30",
+       "It is 4:30"
+      ]
+     },
+     {
+      "id": "orari-01-quarter-past",
+      "en": "It's a quarter past two",
+      "it": "Sono le due e un quarto",
+      "accept": [
+       "It's a quarter past two",
+       "It is a quarter past two",
+       "It's quarter past two",
+       "It's a quarter after two",
+       "It's two fifteen",
+       "It is two fifteen",
+       "It is quarter past two",
+       "It's quarter after two",
+       "It is a quarter after two",
+       "It's 2:15",
+       "It is 2:15"
+      ]
+     },
+     {
+      "id": "orari-01-quarter-to",
+      "en": "It's a quarter to six",
+      "it": "Sono le sei meno un quarto",
+      "accept": [
+       "It's a quarter to six",
+       "It is a quarter to six",
+       "It's quarter to six",
+       "It's a quarter of six",
+       "It's five forty-five",
+       "It is five forty-five",
+       "It is quarter to six",
+       "It's five forty five",
+       "It is five forty five",
+       "It's 5:45",
+       "It is 5:45"
+      ]
+     },
+     {
+      "id": "orari-01-ten-past",
+      "en": "It's ten past eight",
+      "it": "Sono le otto e dieci",
+      "accept": [
+       "It's ten past eight",
+       "It is ten past eight",
+       "It's ten after eight",
+       "It's eight ten",
+       "It is eight ten",
+       "It is ten after eight",
+       "It's 8:10",
+       "It is 8:10"
+      ]
+     },
+     {
+      "id": "orari-01-twenty-to",
+      "en": "It's twenty to nine",
+      "it": "Sono le nove meno venti",
+      "accept": [
+       "It's twenty to nine",
+       "It is twenty to nine",
+       "It's twenty minutes to nine",
+       "It's eight forty",
+       "It is eight forty",
+       "It's twenty of nine",
+       "It's 8:40",
+       "It is 8:40"
+      ]
+     },
+     {
+      "id": "orari-01-noon",
+      "en": "It's noon",
+      "it": "È mezzogiorno",
+      "accept": [
+       "It's noon",
+       "It is noon",
+       "It's twelve noon",
+       "It's midday",
+       "It is midday"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "orari-02",
+    "title": "Quando: at, on, in",
+    "teoria": {
+     "it": "Con un'ora precisa si usa \"at\": \"at seven\", \"at noon\". Con un giorno si usa \"on\": \"on Monday\", \"on Friday afternoon\". Con un mese o una parte del giorno si usa \"in\": \"in April\", \"in the morning\". Fa eccezione la notte: \"at night\". Per non confondere mattina e sera: \"a.m.\" va da mezzanotte a mezzogiorno, \"p.m.\" da mezzogiorno a mezzanotte. \"Eight p.m.\" sono le otto di sera.",
+     "en": "Use \"at\" with a time: \"at seven\", \"at noon\". Use \"on\" with a day: \"on Monday\", \"on Friday afternoon\". Use \"in\" with a month or a part of the day: \"in April\", \"in the morning\". But we say \"at night\". \"a.m.\" is from midnight to noon. \"p.m.\" is from noon to midnight. \"Eight p.m.\" is eight in the evening."
+    },
+    "items": [
+     {
+      "id": "orari-02-seven",
+      "en": "See you at seven",
+      "it": "Ci vediamo alle sette",
+      "accept": [
+       "See you at seven",
+       "I'll see you at seven",
+       "I will see you at seven",
+       "See you at seven o'clock",
+       "See you at 7",
+       "I'll see you at 7",
+       "See you at 7 o'clock"
+      ]
+     },
+     {
+      "id": "orari-02-monday",
+      "en": "The class is on Monday",
+      "it": "La lezione è lunedì",
+      "accept": [
+       "The class is on Monday",
+       "The lesson is on Monday",
+       "The class is Monday",
+       "The lesson is Monday"
+      ]
+     },
+     {
+      "id": "orari-02-april",
+      "en": "The museum opens in April",
+      "it": "Il museo apre ad aprile",
+      "accept": [
+       "The museum opens in April",
+       "The museum will open in April",
+       "The museum is opening in April"
+      ]
+     },
+     {
+      "id": "orari-02-am",
+      "en": "I wake up at six a.m.",
+      "it": "Mi sveglio alle sei di mattina",
+      "accept": [
+       "I wake up at six a.m.",
+       "I wake up at six am",
+       "I wake up at six in the morning",
+       "I wake up at six o'clock in the morning",
+       "I wake up at 6 a.m.",
+       "I wake up at 6 am",
+       "I wake up at 6am",
+       "I wake up at 6 in the morning"
+      ]
+     },
+     {
+      "id": "orari-02-pm",
+      "en": "The store closes at eight p.m.",
+      "it": "Il negozio chiude alle otto di sera",
+      "accept": [
+       "The store closes at eight p.m.",
+       "The store closes at eight pm",
+       "The store closes at eight in the evening",
+       "The shop closes at eight p.m.",
+       "The shop closes at eight pm",
+       "The shop closes at eight in the evening",
+       "The store closes at eight at night",
+       "The shop closes at eight at night",
+       "The store closes at 8 p.m.",
+       "The store closes at 8 pm",
+       "The store closes at 8pm",
+       "The shop closes at 8 pm"
+      ]
+     },
+     {
+      "id": "orari-02-friday",
+      "en": "I'm free on Friday afternoon",
+      "it_m": "Venerdì pomeriggio sono libero",
+      "it": "Venerdì pomeriggio sono libera",
+      "accept": [
+       "I'm free on Friday afternoon",
+       "I am free on Friday afternoon",
+       "On Friday afternoon I'm free",
+       "I'm free Friday afternoon",
+       "I am free Friday afternoon",
+       "Friday afternoon I'm free",
+       "I'm available on Friday afternoon",
+       "I am available on Friday afternoon"
+      ]
+     },
+     {
+      "id": "orari-02-morning",
+      "en": "I work in the morning",
+      "it": "Lavoro la mattina",
+      "accept": [
+       "I work in the morning",
+       "I work mornings",
+       "I work in the mornings"
+      ]
+     },
+     {
+      "id": "orari-02-train",
+      "en": "The train leaves at half past nine",
+      "it": "Il treno parte alle nove e mezza",
+      "accept": [
+       "The train leaves at half past nine",
+       "The train leaves at nine thirty",
+       "The train leaves at 9:30",
+       "The train departs at half past nine",
+       "The train departs at nine thirty"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "orari-03",
+    "title": "Prendere e spostare un appuntamento",
+    "teoria": {
+     "it": "Per chiedere un appuntamento di' \"I'd like to make an appointment\". Per proporre un orario: \"Does ten o'clock work for you?\", cioè «alle dieci ti va bene?». Per spostare: \"Can we move it to Tuesday?\". Per annullare: \"I need to cancel\". Se sei in ritardo: \"I'm running ten minutes late\".",
+     "en": "To ask for an appointment, say \"I'd like to make an appointment\". To suggest a time, ask \"Does ten o'clock work for you?\". To change the day, ask \"Can we move it to Tuesday?\". To stop it, say \"I need to cancel\". When you are late and on the way, say \"I'm running ten minutes late\"."
+    },
+    "items": [
+     {
+      "id": "orari-03-make",
+      "en": "I'd like to make an appointment",
+      "it": "Vorrei prendere un appuntamento",
+      "accept": [
+       "I'd like to make an appointment",
+       "I would like to make an appointment",
+       "I'd like to book an appointment",
+       "I would like to book an appointment",
+       "I'd like to schedule an appointment",
+       "I would like to schedule an appointment",
+       "I'd like to set up an appointment",
+       "I would like to set up an appointment"
+      ]
+     },
+     {
+      "id": "orari-03-thursday",
+      "en": "Are you available on Thursday?",
+      "it": "Sei disponibile giovedì?",
+      "accept": [
+       "Are you available on Thursday?",
+       "Are you free on Thursday?",
+       "Are you available Thursday?",
+       "Are you free Thursday?"
+      ]
+     },
+     {
+      "id": "orari-03-work",
+      "en": "Does ten o'clock work for you?",
+      "it": "Alle dieci ti va bene?",
+      "accept": [
+       "Does ten o'clock work for you?",
+       "Is ten o'clock OK for you?",
+       "Is ten o'clock okay for you?",
+       "Does ten work for you?",
+       "Is ten o'clock good for you?",
+       "Is ten o'clock OK with you?",
+       "Is ten OK for you?",
+       "Is ten okay for you?",
+       "Is ten good for you?",
+       "Does 10 o'clock work for you?",
+       "Does 10 work for you?"
+      ]
+     },
+     {
+      "id": "orari-03-move",
+      "en": "Can we move it to Tuesday?",
+      "it": "Possiamo spostarlo a martedì?",
+      "accept": [
+       "Can we move it to Tuesday?",
+       "Could we move it to Tuesday?",
+       "Can we reschedule for Tuesday?",
+       "Could we reschedule for Tuesday?",
+       "Can we reschedule it for Tuesday?",
+       "Could we reschedule it for Tuesday?",
+       "Can we reschedule it to Tuesday?",
+       "Can we change it to Tuesday?"
+      ]
+     },
+     {
+      "id": "orari-03-cancel",
+      "en": "I need to cancel my appointment",
+      "it": "Devo annullare il mio appuntamento",
+      "accept": [
+       "I need to cancel my appointment",
+       "I have to cancel my appointment",
+       "I must cancel my appointment",
+       "I've got to cancel my appointment"
+      ]
+     },
+     {
+      "id": "orari-03-late",
+      "en": "I'm running ten minutes late",
+      "it": "Arrivo con dieci minuti di ritardo",
+      "accept": [
+       "I'm running ten minutes late",
+       "I am running ten minutes late",
+       "I'll be ten minutes late",
+       "I will be ten minutes late",
+       "I'm going to be ten minutes late",
+       "I am going to be ten minutes late",
+       "I'm arriving ten minutes late",
+       "I am arriving ten minutes late",
+       "I'll arrive ten minutes late",
+       "I'm running 10 minutes late",
+       "I'll be 10 minutes late"
+      ]
+     },
+     {
+      "id": "orari-03-start",
+      "en": "What time does it start?",
+      "it": "A che ora comincia?",
+      "accept": [
+       "What time does it start?",
+       "When does it start?",
+       "What time does it begin?",
+       "When does it begin?",
+       "At what time does it start?"
+      ]
+     },
+     {
+      "id": "orari-03-wednesday",
+      "en": "See you next Wednesday",
+      "it": "Ci vediamo mercoledì prossimo",
+      "accept": [
+       "See you next Wednesday",
+       "I'll see you next Wednesday",
+       "I will see you next Wednesday"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "feste",
+  "title": "Le feste",
+  "lessons": [
+   {
+    "id": "feste-01",
+    "title": "Buon compleanno!",
+    "teoria": {
+     "it": "Per fare gli auguri di compleanno: \"Happy birthday!\". Per chiedere l'età si usa \"How old\": \"How old are you today?\". Il regalo è \"present\" oppure \"gift\". Per ringraziare di qualcosa si usa \"for\": \"Thank you for the present\". Davanti alle candeline si dice \"Make a wish\", cioè «esprimi un desiderio».",
+     "en": "On a birthday, say \"Happy birthday!\". To ask the age, use \"How old\": \"How old are you today?\". A \"present\" and a \"gift\" are the same thing. Use \"for\" after thank you: \"Thank you for the present\". With the candles, we say \"Make a wish\"."
+    },
+    "items": [
+     {
+      "id": "feste-01-happy",
+      "en": "Happy birthday!",
+      "it": "Buon compleanno!",
+      "accept": [
+       "Happy birthday!"
+      ]
+     },
+     {
+      "id": "feste-01-age",
+      "en": "How old are you today?",
+      "it": "Quanti anni compi oggi?",
+      "accept": [
+       "How old are you today?",
+       "How old are you turning today?",
+       "How old do you turn today?",
+       "How old will you be today?"
+      ]
+     },
+     {
+      "id": "feste-01-may",
+      "en": "My birthday is in May",
+      "it": "Il mio compleanno è a maggio",
+      "accept": [
+       "My birthday is in May",
+       "My birthday's in May"
+      ]
+     },
+     {
+      "id": "feste-01-present",
+      "en": "This present is for you",
+      "it": "Questo regalo è per te",
+      "accept": [
+       "This present is for you",
+       "This gift is for you"
+      ]
+     },
+     {
+      "id": "feste-01-candles",
+      "en": "Blow out the candles",
+      "it": "Spegni le candeline",
+      "accept": [
+       "Blow out the candles",
+       "Blow out your candles",
+       "Put out the candles"
+      ]
+     },
+     {
+      "id": "feste-01-wish",
+      "en": "Make a wish",
+      "it": "Esprimi un desiderio",
+      "accept": [
+       "Make a wish"
+      ]
+     },
+     {
+      "id": "feste-01-cake",
+      "en": "The cake is delicious",
+      "it": "La torta è buonissima",
+      "accept": [
+       "The cake is delicious",
+       "The cake's delicious",
+       "This cake is delicious",
+       "The cake is very good",
+       "The cake is really good",
+       "The cake is so good"
+      ]
+     },
+     {
+      "id": "feste-01-thanks",
+      "en": "Thank you for the present",
+      "it": "Grazie del regalo",
+      "accept": [
+       "Thank you for the present",
+       "Thanks for the present",
+       "Thank you for the gift",
+       "Thanks for the gift"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "feste-02",
+    "title": "Natale, Capodanno e altre feste",
+    "teoria": {
+     "it": "A Natale si dice \"Merry Christmas!\", a Capodanno \"Happy New Year!\". Nel periodo di Natale, se non sai quali feste festeggia una persona, va bene \"Happy holidays!\". Puoi anche chiedere con curiosità: \"What holidays do you celebrate?\". Per chiedere i programmi per Capodanno: \"What are you doing for New Year's?\".",
+     "en": "At Christmas, say \"Merry Christmas!\". For the new year, say \"Happy New Year!\". Around Christmas, when you do not know what a person celebrates, \"Happy holidays!\" is good. You can also ask: \"What holidays do you celebrate?\". To ask about plans, say \"What are you doing for New Year's?\"."
+    },
+    "items": [
+     {
+      "id": "feste-02-christmas",
+      "en": "Merry Christmas!",
+      "it": "Buon Natale!",
+      "accept": [
+       "Merry Christmas!",
+       "Happy Christmas!"
+      ]
+     },
+     {
+      "id": "feste-02-newyear",
+      "en": "Happy New Year!",
+      "it": "Felice anno nuovo!",
+      "accept": [
+       "Happy New Year!"
+      ]
+     },
+     {
+      "id": "feste-02-holidays",
+      "en": "Happy holidays!",
+      "it": "Buone feste!",
+      "accept": [
+       "Happy holidays!"
+      ]
+     },
+     {
+      "id": "feste-02-celebrate",
+      "en": "What holidays do you celebrate?",
+      "it": "Quali feste festeggi?",
+      "accept": [
+       "What holidays do you celebrate?",
+       "Which holidays do you celebrate?",
+       "What festivals do you celebrate?",
+       "Which festivals do you celebrate?"
+      ]
+     },
+     {
+      "id": "feste-02-plans",
+      "en": "What are you doing for New Year's?",
+      "it": "Che cosa fai a Capodanno?",
+      "accept": [
+       "What are you doing for New Year's?",
+       "What are you doing for New Year?",
+       "What are you doing for New Year's Eve?",
+       "What will you do for New Year?",
+       "What are you going to do for New Year?",
+       "What are you doing on New Year's Eve?",
+       "What are you doing on New Year's?",
+       "What are you doing for New Year's Day?",
+       "What are you doing on New Year's Day?",
+       "What do you do for New Year's?"
+      ]
+     },
+     {
+      "id": "feste-02-tree",
+      "en": "We're decorating the tree",
+      "it": "Stiamo addobbando l'albero",
+      "accept": [
+       "We're decorating the tree",
+       "We are decorating the tree",
+       "We're decorating the Christmas tree",
+       "We are decorating the Christmas tree",
+       "We're trimming the tree"
+      ]
+     },
+     {
+      "id": "feste-02-dinner",
+      "en": "We have a big family dinner",
+      "it": "Facciamo un grande cenone in famiglia",
+      "accept": [
+       "We have a big family dinner",
+       "We have a big dinner with the family",
+       "We have a big dinner with our family",
+       "We're having a big family dinner",
+       "We are having a big family dinner"
+      ]
+     },
+     {
+      "id": "feste-02-fireworks",
+      "en": "We watch the fireworks at midnight",
+      "it": "A mezzanotte guardiamo i fuochi d'artificio",
+      "accept": [
+       "We watch the fireworks at midnight",
+       "We watch fireworks at midnight",
+       "At midnight we watch the fireworks",
+       "At midnight we watch fireworks"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "feste-03",
+    "title": "Inviti e auguri",
+    "teoria": {
+     "it": "Per invitare: \"Would you like to come to my party?\". Per accettare con gioia: \"I'd love to\". Per dire di no con gentilezza: \"I'm sorry, I can't make it\", cioè «non riesco a venire». Dopo una bella notizia si dice \"Congratulations!\". Quando vai via, ringrazia: \"Thanks for inviting me\".",
+     "en": "To invite someone, ask \"Would you like to come to my party?\". To say yes, say \"I'd love to\". To say no in a kind way, say \"I'm sorry, I can't make it\". After good news, say \"Congratulations!\". When you leave, say \"Thanks for inviting me\"."
+    },
+    "items": [
+     {
+      "id": "feste-03-invite",
+      "en": "Would you like to come to my party?",
+      "it": "Ti va di venire alla mia festa?",
+      "accept": [
+       "Would you like to come to my party?",
+       "Do you want to come to my party?",
+       "Do you feel like coming to my party?"
+      ]
+     },
+     {
+      "id": "feste-03-love",
+      "en": "I'd love to",
+      "it": "Molto volentieri!",
+      "accept": [
+       "I'd love to",
+       "I would love to",
+       "With pleasure!",
+       "I'd love to come",
+       "I would love to come",
+       "Gladly!"
+      ]
+     },
+     {
+      "id": "feste-03-sorry",
+      "en": "I'm sorry, I can't make it",
+      "it": "Mi dispiace, non riesco a venire",
+      "accept": [
+       "I'm sorry, I can't make it",
+       "I am sorry, I cannot make it",
+       "I'm sorry, I can't come",
+       "I am sorry, I cannot come",
+       "Sorry, I can't make it",
+       "Sorry, I can't come",
+       "I am sorry, I can't make it",
+       "I'm sorry, I won't be able to come",
+       "I'm sorry, I won't be able to make it"
+      ]
+     },
+     {
+      "id": "feste-03-bring",
+      "en": "What can I bring?",
+      "it": "Che cosa posso portare?",
+      "accept": [
+       "What can I bring?",
+       "What should I bring?"
+      ]
+     },
+     {
+      "id": "feste-03-congrats",
+      "en": "Congratulations!",
+      "it": "Complimenti!",
+      "accept": [
+       "Congratulations!",
+       "Congrats!",
+       "Well done!",
+       "Good job!",
+       "Great job!"
+      ]
+     },
+     {
+      "id": "feste-03-wishes",
+      "en": "Best wishes!",
+      "it": "I migliori auguri!",
+      "accept": [
+       "Best wishes!",
+       "All the best!"
+      ]
+     },
+     {
+      "id": "feste-03-inviting",
+      "en": "Thanks for inviting me",
+      "it": "Grazie per l'invito",
+      "accept": [
+       "Thanks for inviting me",
+       "Thank you for inviting me",
+       "Thanks for the invitation",
+       "Thank you for the invitation",
+       "Thanks for the invite",
+       "Thanks for your invitation",
+       "Thank you for your invitation"
+      ]
+     },
+     {
+      "id": "feste-03-greattime",
+      "en": "I had a great time",
+      "it_m": "Mi sono divertito tantissimo",
+      "it": "Mi sono divertita tantissimo",
+      "accept": [
+       "I had a great time",
+       "I had a really good time",
+       "I had a lot of fun",
+       "I had so much fun",
+       "I had a wonderful time",
+       "I had a really great time",
+       "I had lots of fun",
+       "I enjoyed myself so much",
+       "I really enjoyed myself"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

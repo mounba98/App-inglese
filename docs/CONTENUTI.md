@@ -184,9 +184,9 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [ ] Argomento: Il corpo
 - [ ] Argomento: Dal medico (facile)
 - [ ] Argomento: Croce Rossa, aiuto di base
-- [ ] Argomento: Gli animali
-- [ ] Argomento: Orari e appuntamenti
-- [ ] Argomento: Le feste
+- [x] Argomento: Gli animali (fatto 2027-01-01)
+- [x] Argomento: Orari e appuntamenti (fatto 2027-01-01)
+- [x] Argomento: Le feste (fatto 2027-01-01)
 
 ## Procedura per la sessione automatica
 
