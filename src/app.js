@@ -692,6 +692,13 @@ function sezioneOffline() {
   return scheda;
 }
 
+const MSG_VERSIONE_NUOVA = 'I progressi online vengono da una versione più nuova dell\'app: chiudila e riaprila per aggiornarla.';
+// Riga in Impostazioni quando l'ultimo tentativo non è andato a buon fine.
+function testoNonSalvato(ultimo) {
+  if (online.problema() === 'nuovo') return MSG_VERSIONE_NUOVA;
+  return ultimo ? 'L\'ultimo salvataggio online non è riuscito: l\'app riprova da sola.' : 'Il salvataggio online non è ancora riuscito: l\'app riprova da sola.';
+}
+
 // Salvataggio online: acceso/spento, codice e data dell'ultimo salvataggio, cancellazione della copia.
 function sezioneOnline() {
   if (!online) return null;
@@ -708,8 +715,9 @@ function sezioneOnline() {
           h('p', { class: 'muted' }, ultimo ? 'Con questo codice ritrovi i progressi su un altro telefono.' : 'Tienilo da parte: serve per ritrovare i progressi su un altro telefono.'),
           h('p', { class: 'muted', id: 'ultimo-salvataggio' }, `Ultimo salvataggio online: ${ultimo ? dataOra(ultimo) : 'non ancora verificato'}`),
         );
+        if (online.problema()) nodi.push(h('p', { class: 'muted', id: 'non-salvato' }, testoNonSalvato(ultimo)));
       } else {
-        nodi.push(h('p', { class: 'muted', id: 'ultimo-salvataggio' }, 'Il salvataggio online non è ancora riuscito: l\'app riprova da sola.'));
+        nodi.push(h('p', { class: 'muted', id: 'ultimo-salvataggio' }, testoNonSalvato(ultimo)));
       }
       nodi.push(h('button', { class: 'secondary', onclick: () => renderRecupero() }, 'Ho già un codice'));
     }
@@ -907,6 +915,8 @@ function renderRecupero(messaggio = null, errore = false, valore = '', da = { li
       const esito = await online.recupera(nuovo);
       if (!form.isConnected) return; // nel frattempo si è tornati indietro
       if (esito === 'rete') return renderRecupero('Serve internet per recuperare i progressi.', true, input.value, da);
+      if (esito === 'nuovo') return renderRecupero(MSG_VERSIONE_NUOVA, true, input.value, da);
+      if (esito === 'illeggibile') return renderRecupero('Non riesco a leggere i progressi salvati con questo codice. Non ho cambiato niente.', true, input.value, da);
       if (esito === 'sconosciuto') return renderRecupero('Non trovo questo codice. Controlla di averlo scritto bene.', true, input.value, da);
       // Dal benvenuto la schermata dopo dice già che i progressi sono tornati.
       if (da.benvenuto && haProgressi(progress.get())) return renderHome();

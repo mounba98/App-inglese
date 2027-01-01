@@ -27,6 +27,7 @@ export function createOnline({
   let eliminando = false;
   let ultimoTentativo = 0;
   let ultimoEsito = null; // null = nessun tentativo, true/false = esito dell'ultimo
+  let motivo = 'rete'; // perché l'ultimo è fallito: 'rete' | 'nuovo' | 'illeggibile'
 
   // La scelta si tiene anche in memoria: se il telefono non lascia scrivere, un «no» resta un «no».
   let scelta = null;
@@ -52,13 +53,13 @@ export function createOnline({
     set('ultimo', String(ora()));
     if (primo) avvisa(); // la scheda del codice può comparire solo adesso
   }
-  function tentativo(ok) { ultimoTentativo = ora(); ultimoEsito = ok; return ok; }
+  function tentativo(ok, perche = 'rete') { ultimoTentativo = ora(); ultimoEsito = ok; motivo = perche; return ok; }
 
   // Legge lo stato online e lo unisce a quello locale. Vero se la lettura è riuscita.
   async function riconcilia() {
     const c = codice;
     const r = await sync.carica(c);
-    if (!r.ok) return tentativo(false);
+    if (!r.ok) return tentativo(false, r.motivo);
     if (!attivo() || codice !== c) return false;
     sincronizzato = true;
     if (r.dati) {
@@ -103,6 +104,8 @@ export function createOnline({
     },
     codice: () => codice,
     ultimo,
+    // null se non c'è nulla da segnalare, altrimenti perché l'ultimo tentativo è fallito.
+    problema: () => (ultimoEsito === false ? motivo : null),
     confermato: () => get('codice-ok') === '1',
     setConfermato() { set('codice-ok', '1'); },
     inAttesa: () => timer !== null,
@@ -157,11 +160,11 @@ export function createOnline({
       return false;
     },
 
-    // «Ho già un codice»: 'ok' | 'rete' | 'sconosciuto'.
+    // «Ho già un codice»: 'ok' | 'rete' | 'sconosciuto' | 'nuovo' | 'illeggibile'.
     recupera(nuovo) {
       return inCoda(async () => {
         const r = await sync.carica(nuovo);
-        if (!r.ok) return 'rete';
+        if (!r.ok) return r.motivo ?? 'rete';
         if (r.dati === null) return 'sconosciuto';
         applica(unisciProgressi(leggi(), r.dati));
         codice = nuovo;

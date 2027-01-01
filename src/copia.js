@@ -6,8 +6,9 @@ import { campoRipasso } from './srs.js';
 
 export const FORMATO_COPIA = 'inglese-progressi';
 export const VERSIONE_COPIA = 1;
-export const MAX_BYTE_COPIA = 200_000;
-const MAX_ELEMENTI = 5000;
+// Larghi: con tutto studiato oggi il file pesa circa 120 KB (2.236 carte), e il corso cresce.
+export const MAX_BYTE_COPIA = 1_000_000;
+export const MAX_ELEMENTI = 20_000;
 const MAX_ID = 100;
 const YMD = /^\d{4}-\d{2}-\d{2}$/;
 
