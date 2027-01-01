@@ -18,7 +18,7 @@ import { createCronologia } from './cronologia.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
 import { lessonStatus, STATUS_LABEL, paragrafiTeoria, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
 import { icona, iconaArgomento, marchio, festa } from './icone.js';
-import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra, bentornato, quante } from './testi.js';
+import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra, bentornato, quante, suggerimentoParlato } from './testi.js';
 import {
   leggiProfilo, salvaProfilo, haProgressi, leggiTema, salvaTema, leggiTesto, salvaTesto, applicaTema, applicaTesto, TEMI,
 } from './profilo.js';
@@ -90,7 +90,42 @@ function h(tag, props = {}, ...kids) {
   return el;
 }
 
+// Un solo punto che parla al lettore di schermo: dice solo l'esito, non tutta la schermata.
+// Si scrive con un attimo di ritardo, dopo l'annuncio del titolo o del campo che ha preso il fuoco.
+let timerAnnuncio = null;
+function annuncia(...parti) {
+  const zona = document.getElementById('annuncio');
+  if (!zona) return;
+  clearTimeout(timerAnnuncio);
+  zona.replaceChildren();
+  timerAnnuncio = setTimeout(() => {
+    zona.replaceChildren(...parti.filter(Boolean));
+    timerAnnuncio = setTimeout(() => zona.replaceChildren(), 8000); // non resta in giro una frase vecchia
+  }, LOCK_MS + 50);
+}
+const inglese = (testo) => h('span', { lang: langCode() }, testo);
+
+// Ridisegno della stessa schermata: il fuoco resta sul pulsante dov'era, non salta al titolo.
+let stessaSchermata = false;
+const chiaveFuoco = (el) => (el && root.contains(el) && el.tagName === 'BUTTON' ? el.dataset.chiave ?? el.textContent : null);
+function ridisegna(disegna) {
+  stessaSchermata = true;
+  try { disegna(); } finally { stessaSchermata = false; }
+}
+
+// Schermata nuova: il fuoco va al titolo (senza scorrere). Dove c'è un campo da scrivere se lo prende il campo.
+function mettiFuoco() {
+  if (root.querySelector('#risposta, #codice')) return;
+  const meta = root.querySelector('[data-fuoco]') ?? root.querySelector('h1');
+  if (!meta) return;
+  meta.tabIndex = -1;
+  meta.focus({ preventScroll: true });
+}
+
 function show(...nodes) {
+  const prima = stessaSchermata ? chiaveFuoco(document.activeElement) : null;
+  const ridisegno = stessaSchermata;
+  const avvio = !document.body.hasAttribute('data-pronta');
   inHome = false;
   document.body.setAttribute('data-pronta', ''); // dice a index.html che l'app è partita
   chiudiConferma();
@@ -99,8 +134,15 @@ function show(...nodes) {
   const buttons = [...root.querySelectorAll('button')].filter((b) => !b.disabled); // quelli già spenti (es. lezione bloccata) restano spenti
   // data-blocco: il blocco è solo tecnico, lo stile «spento» (sbiadito) non si applica; i pulsanti davvero spenti restano sbiaditi.
   buttons.forEach((b) => { b.disabled = true; b.setAttribute('data-blocco', ''); });
-  setTimeout(() => buttons.forEach((b) => { b.removeAttribute('data-blocco'); if (b.isConnected) b.disabled = false; }), LOCK_MS);
+  setTimeout(() => {
+    buttons.forEach((b) => { b.removeAttribute('data-blocco'); if (b.isConnected) b.disabled = false; });
+    if (prima && document.activeElement === document.body) buttons.find((b) => b.isConnected && chiaveFuoco(b) === prima)?.focus({ preventScroll: true });
+  }, LOCK_MS);
   window.scrollTo(0, 0);
+  const titolo = root.querySelector('h1');
+  document.title = titolo && !titolo.classList.contains('saluto') && titolo.textContent !== corso.titolo
+    ? `${titolo.textContent} — ${corso.titolo}` : corso.titolo;
+  if (!avvio && !ridisegno) mettiFuoco();
 }
 
 function reviewItems() {
@@ -269,7 +311,7 @@ function renderBenvenuto(errore = false, stato = {}) {
     placeholder: 'Il tuo nome',
   });
   nome.value = stato.nome ?? '';
-  const msg = h('p', { class: 'errore', role: 'alert' }, errore ? 'Scegli come preferisci che l\'app ti parli.' : '');
+  const msg = h('p', { class: 'errore', 'data-fuoco': errore }, errore ? 'Scegli come preferisci che l\'app ti parli.' : '');
   const g = gruppoScelta('Come preferisci che l\'app ti parli?', SCELTE_GENERE, genere, (v) => { genere = v; msg.textContent = ''; }, { compatto: true });
   show(
     h('div', { class: 'stack benvenuto' },
@@ -436,7 +478,7 @@ function renderImpostazioni(messaggio = null, errore = false) {
   show(
     indietroInAlto(renderHome),
     h('h1', {}, 'Impostazioni'),
-    messaggio ? h('div', { class: 'card' }, h('p', { class: errore ? 'feedback retry' : 'feedback ok', role: 'status' }, messaggio)) : null,
+    messaggio ? h('div', { class: 'card' }, h('p', { class: errore ? 'feedback retry' : 'feedback ok', 'data-fuoco': true }, messaggio)) : null,
     h('div', { class: 'card' }, h('label', { class: 'campo', for: 'nome' }, 'Il tuo nome', nome)),
     sezionePartenza(),
     h('div', { class: 'card' }, h('p', { class: 'gruppo-titolo' }, 'Come preferisci che l\'app ti parli?'), gen.box),
@@ -483,6 +525,7 @@ async function avviaScarico(valori) {
   } catch { /* memoria non disponibile: «spazio» */ }
   scaricamento = null;
   esitoScarico = ESITI_SCARICO[esito];
+  if (document.getElementById('sez-offline')) annuncia(esito === 'ok' ? 'Scaricamento degli audio finito.' : 'Scaricamento degli audio non completato.');
   document.getElementById('sez-offline')?.disegna();
 }
 
@@ -495,7 +538,7 @@ function sezioneOffline() {
     corpo);
 
   const messaggio = () => (esitoScarico
-    ? h('p', { class: esitoScarico.errore ? 'feedback-piccolo retry' : 'feedback-piccolo ok', role: 'status' }, esitoScarico.testo) : null);
+    ? h('p', { class: esitoScarico.errore ? 'feedback-piccolo retry' : 'feedback-piccolo ok' }, esitoScarico.testo) : null);
 
   function disegnaAvanzamento(stato) {
     const pieno = h('span', {});
@@ -551,6 +594,7 @@ function sezioneOffline() {
         onclick: async () => {
           await cancellaScaricati(cache).catch(() => {});
           esitoScarico = { testo: 'Fatto: ho tolto gli audio dal telefono. I progressi restano.' };
+          annuncia('Audio cancellati.');
           scheda.disegna();
         },
       }, 'Cancella gli audio scaricati'));
@@ -698,7 +742,7 @@ function renderConfermaCopia(dati) {
         progress.sostituisci(unisciProgressi(progress.get(), dati));
         schermata(2, renderHome);
         show(
-          h('div', { class: 'card' }, h('p', { class: 'feedback ok', role: 'status' }, 'Fatto: ho ripreso i progressi dalla copia.')),
+          h('div', { class: 'card' }, h('h1', { class: 'feedback ok' }, 'Fatto: ho ripreso i progressi dalla copia.')),
           h('button', { onclick: renderHome }, 'Vai alla home'),
         );
       },
@@ -751,7 +795,7 @@ function renderRecupero(messaggio = null, errore = false, valore = '', da = { li
   schermata(da.livello, da.indietro);
   const input = h('input', {
     type: 'text', id: 'codice', class: 'codice-input', autocapitalize: 'characters', autocorrect: 'off',
-    spellcheck: 'false', autocomplete: 'off', 'aria-label': 'Il tuo codice',
+    spellcheck: 'false', autocomplete: 'off', enterkeyhint: 'go', 'aria-label': 'Il tuo codice',
   });
   input.value = typeof valore === 'string' ? valore : '';
   const btn = h('button', { type: 'submit' }, 'Recupera i progressi');
@@ -768,7 +812,7 @@ function renderRecupero(messaggio = null, errore = false, valore = '', da = { li
       if (esito === 'sconosciuto') return renderRecupero('Non trovo questo codice. Controlla di averlo scritto bene.', true, input.value, da);
       schermata(da.livello, renderHome);
       show(
-        h('div', { class: 'card' }, h('p', { class: 'feedback ok' }, 'Fatto! Ho ritrovato i tuoi progressi.')),
+        h('div', { class: 'card' }, h('h1', { class: 'feedback ok' }, 'Fatto! Ho ritrovato i tuoi progressi.')),
         h('button', { onclick: renderHome }, 'Vai alla home'),
       );
     },
@@ -851,6 +895,7 @@ function renderTopics(giu = 0) {
       icona('avanti', { size: 22, classe: 'vai' }));
   };
   show(
+    indietroInAlto(renderHome),
     h('h1', {}, 'Argomenti'),
     gruppiDiArgomenti(topics).map((g) => h('section', { class: 'gruppo-argomenti', 'aria-labelledby': `gruppo-${g.id}` },
       h('h2', { id: `gruppo-${g.id}` }, g.title),
@@ -878,7 +923,7 @@ function renderAll(giu = 0) {
   stopAudio();
   schermata(1, renderHome);
   const state = progress.get();
-  const nodes = [h('h1', {}, 'Tutte le lezioni')];
+  const nodes = [indietroInAlto(renderHome), h('h1', {}, 'Tutte le lezioni')];
   levels.forEach((lv, i) => {
     nodes.push(h('section', { class: 'livello' },
       h('div', { class: 'livello-testa' },
@@ -988,7 +1033,8 @@ async function avvisaAudioMancante(item, valore) {
   const perche = navigator.onLine === false
     ? 'Sei senza internet e questo audio non è ancora sul telefono.'
     : 'Questo audio non arriva: forse la connessione è debole.';
-  const nota = h('p', { class: 'note senza-audio', role: 'status' },
+  annuncia('Questo audio adesso non si sente.');
+  const nota = h('p', { class: 'note senza-audio' },
     `${perche} Quando hai internet puoi scaricare gli audio da Impostazioni → «Usare l'app senza internet».`);
   const pulsante = [...scheda.querySelectorAll('button')].find((b) => b._item?.id === item.id);
   if (pulsante) (pulsante.closest('.ascolto-riga') ?? pulsante).after(nota);
@@ -996,20 +1042,24 @@ async function avvisaAudioMancante(item, valore) {
   nota.scrollIntoView?.({ block: 'nearest' });
 }
 
-function listenBlock(item, label = 'Ascolta') {
+// «nome»: la parola, detta solo al lettore di schermo, quando i pulsanti uguali sono tanti.
+function listenBlock(item, label = 'Ascolta', nome = null) {
   if (!player.canPlay(item)) {
     const note = h('p', { class: 'note' }, 'L\'audio non è disponibile su questo telefono');
     note._item = item;
+    note._nome = nome;
     return note;
   }
+  // aria-disabled e non disabled: mentre l'audio suona il pulsante tiene il fuoco.
   const btn = h('button', {
     class: 'secondary',
     onclick: async () => {
-      btn.disabled = true;
+      if (btn.getAttribute('aria-disabled') === 'true') return;
+      btn.setAttribute('aria-disabled', 'true');
       await player.play(item);
-      if (btn.isConnected) btn.disabled = false;
+      btn.removeAttribute('aria-disabled');
     },
-  }, icona('ascolto', { size: 26 }), label);
+  }, icona('ascolto', { size: 26 }), label, nome ? h('span', { class: 'solo-lettori', lang: langCode() }, ` ${nome}`) : null);
   btn._item = item;
   return btn;
 }
@@ -1046,7 +1096,9 @@ function esitoPrima() {
   const en = h('span', { lang: langCode() }, u.en);
   const testo = u.aiuto ? ['«', en, '»: giusto, con l\'aiuto: la ripassiamo', u.apostrofo ? '. Si scrive con l\'apostrofo.' : null]
     : u.apostrofo ? ['Giusto! Si scrive: ', en] : ['«', en, '»: giusto!'];
-  return h('p', { class: 'esito-prima', role: 'status' }, h('span', { 'aria-hidden': 'true' }, '✓ '), testo);
+  const riga = h('p', { class: 'esito-prima' }, h('span', { 'aria-hidden': 'true' }, '✓ '), testo);
+  annuncia(...[...riga.childNodes].slice(1).map((n) => n.cloneNode(true)));
+  return riga;
 }
 
 function renderTeoria(c) {
@@ -1070,7 +1122,8 @@ function renderTeoria(c) {
       h('div', { class: 'teoria-text', lang: lang === 'en' ? langCode() : null }, paragrafiTeoria(text).map((p) => h('p', {}, p))),
       inInglese && h('button', {
         class: 'secondary',
-        onclick: () => { stopAudio(); session.teoriaLang = lang === 'en' ? 'it' : 'en'; renderLesson(); },
+        'data-chiave': 'lingua',
+        onclick: () => { stopAudio(); session.teoriaLang = lang === 'en' ? 'it' : 'en'; ridisegna(renderLesson); },
       }, lang === 'en' ? 'Leggi in italiano' : `Leggi in ${corso.nome}`),
       slot,
     ),
@@ -1103,7 +1156,7 @@ function renderAscolto() {
         h('div', { class: 'ascolto-testo' },
           h('p', { class: 'en', lang: langCode() }, it.en),
           h('p', { class: 'it' }, itT(it))),
-        listenBlock(it)))),
+        listenBlock(it, 'Ascolta', it.en)))),
     h('button', { onclick: () => { stopAudio(); session.finito = true; renderLesson(); } }, 'Ho finito'),
   );
 }
@@ -1123,13 +1176,14 @@ function soluzione(c) {
   const scritta = session.lastAnswer;
   const x = scritta ? confronto(scritta, c.item.accept ?? [c.item.en]) : null;
   const corretta = x?.corretta ?? c.item.en;
+  annuncia('Non ancora. Risposta giusta: ', inglese(corretta));
   const diverse = x && [...x.tue, ...x.giuste].some((w) => w.diversa);
   return [
     x ? h('div', { class: 'confronto' },
       rigaConfronto('Hai scritto:', x.tue, 'tua'),
       rigaConfronto('La risposta è:', x.giuste, 'giusta'),
       diverse ? h('p', { class: 'muted nota-confronto' }, 'Le parole sottolineate sono diverse.') : null)
-      : h('p', { class: 'solution', lang: langCode() }, `La risposta è: ${corretta}`),
+      : h('p', { class: 'solution' }, 'La risposta è: ', inglese(corretta)),
     forma(corretta) !== forma(c.item.en) && player.canPlay(c.item)
       ? h('p', { class: 'muted' }, 'Nell\'audio senti: ', h('span', { lang: langCode() }, c.item.en)) : null,
   ];
@@ -1152,7 +1206,7 @@ function renderLesson() {
     return show(
       exitButton(c),
       h('div', { class: 'card' },
-        h('p', { class: 'prompt' }, 'Ascolta e ripeti ad alta voce'),
+        h('h1', { class: 'prompt' }, 'Ascolta e ripeti ad alta voce'),
         h('p', { class: 'en', lang: langCode() }, c.item.en),
         h('p', { class: 'it' }, itT(c.item)),
         listenBlock(c.item),
@@ -1166,10 +1220,11 @@ function renderLesson() {
     const answered = c.picked !== undefined;
     session.feedback = null;
     const ascolto = choiceMode(lesson, player.canPlay(c.item)) === 'ascolto';
+    if (answered) annuncia('Non ancora. Risposta giusta: ', inglese(c.item.en));
     show(
       exitButton(c),
       h('div', { class: 'card' },
-        h('p', { class: 'prompt' }, ascolto ? 'Ascolta e scegli' : 'Scegli la risposta giusta'),
+        h('h1', { class: 'prompt' }, ascolto ? 'Ascolta e scegli' : 'Scegli la risposta giusta'),
         ascolto && !answered ? listenBlock(c.item, 'Ascolta di nuovo') : null,
         !ascolto || answered ? h('p', { class: 'it' }, itT(c.item)) : null,
         h('div', { class: 'stack options' },
@@ -1186,9 +1241,10 @@ function renderLesson() {
                 if (ok) session.feedback = 'ok';
                 renderLesson();
               },
-            }, right ? h('span', { class: 'mark', 'aria-hidden': 'true' }, '✓ ') : wrong ? h('span', { class: 'mark', 'aria-hidden': 'true' }, '✗ ') : null, opt);
+            }, right ? h('span', { class: 'mark', 'aria-hidden': 'true' }, '✓ ') : wrong ? h('span', { class: 'mark', 'aria-hidden': 'true' }, '✗ ') : null, opt,
+            right || wrong ? h('span', { class: 'solo-lettori', lang: 'it' }, right ? ' (risposta giusta)' : ' (la tua risposta, sbagliata)') : null);
           })),
-        answered ? h('p', { class: 'solution', lang: langCode() }, `La risposta giusta è: ${c.item.en}`) : null,
+        answered ? h('p', { class: 'solution' }, 'La risposta giusta è: ', inglese(c.item.en)) : null,
       ),
       answered ? h('button', { onclick: () => { session.toccata = true; clearFeedback(session); flow.advance(); renderLesson(); } }, 'Avanti') : null,
     );
@@ -1203,7 +1259,7 @@ function renderLesson() {
       exitButton(c),
       h('div', { class: 'card' },
         c.dictation ? null : h('p', { class: 'it' }, itT(c.item)),
-        h('p', { class: 'feedback retry' }, 'Non ancora.'),
+        h('h1', { class: 'feedback retry' }, 'Non ancora.'),
         soluzione(c),
         c.dictation ? h('p', { class: 'it' }, `Significa: ${itT(c.item)}`) : null,
         listenBlock(c.item),
@@ -1214,7 +1270,9 @@ function renderLesson() {
 
   const input = h('input', {
     type: 'text', id: 'risposta', lang: langCode(), autocapitalize: 'none', autocorrect: 'off',
-    spellcheck: 'false', autocomplete: 'off', 'aria-label': `Scrivi in ${corso.nome}`,
+    spellcheck: 'false', autocomplete: 'off', enterkeyhint: 'done',
+    // Il nome del campo viene dalle righe in italiano qui sopra (consegna e frase), non da un testo segnato come inglese.
+    'aria-labelledby': c.dictation ? 'consegna' : 'consegna domanda',
   });
   const form = h('form', {
     class: 'stack',
@@ -1224,11 +1282,11 @@ function renderLesson() {
       // Casi senza errore: si avvisa senza ridisegnare, così la tastiera resta aperta.
       if (value.trim() === '') {
         avviso.textContent = `Scrivi la risposta, oppure tocca «${aiuto}»`;
-        return input.focus();
+        return inVista();
       }
       if (flow.daScrivereAParole(value)) {
         avviso.textContent = `Il numero è giusto. Ora scrivilo a parole, in ${corso.nome}.`;
-        return input.focus();
+        return inVista();
       }
       session.lastAnswer = value;
       session.toccata = true;
@@ -1246,21 +1304,27 @@ function renderLesson() {
     input,
     h('button', { type: 'submit' }, 'Controlla'),
   );
+  // Campo e «Controlla» sempre in vista, anche con lo schermo basso (tastiera aperta).
+  const inVista = () => { input.focus({ preventScroll: true }); form.scrollIntoView({ block: 'nearest' }); };
   const sceltaGiusta = session.feedback === 'ok'; // appena scelta la risposta giusta di questa parola
   if (sceltaGiusta) session.feedback = null;
   const aiuto = c.hint ? 'Mostra la risposta' : 'Un aiuto';
   const avviso = h('p', { class: 'feedback-piccolo retry', role: 'alert' });
-  const fb = session.feedback === 'retry'
-    ? h('p', { class: 'feedback retry', role: 'status' }, messaggioErrore(tipoErrore(session.lastAnswer, c.item.accept ?? [c.item.en], paroleCorso)))
+  const errore = session.feedback === 'retry'
+    ? messaggioErrore(tipoErrore(session.lastAnswer, c.item.accept ?? [c.item.en], paroleCorso))
     : null;
+  const fb = errore ? h('p', { class: 'feedback retry' }, errore) : null;
   show(
     exitButton(c),
     h('div', { class: 'card' },
-      h('p', { class: 'prompt' }, c.dictation ? 'Ascolta e scrivi'
+      h('h1', { class: 'prompt', id: 'consegna' }, c.dictation ? 'Ascolta e scrivi'
         : sceltaGiusta ? `Scelta giusta! Ora scrivila in ${corso.nome}` : `Scrivi in ${corso.nome}`),
-      c.dictation ? null : h('p', { class: 'it' }, itT(c.item)),
+      c.dictation ? null : h('p', { class: 'it', id: 'domanda' }, itT(c.item)),
       (lesson.isReview || c.dictation) ? listenBlock(c.item) : null,
-      c.hint ? h('p', { class: 'hint-text', lang: langCode() }, `Aiuto: ${c.hint}`) : null,
+      // La maschera («g_ t_») si vede; a voce si dice quante lettere mancano.
+      c.hint ? h('p', { class: 'hint-text' },
+        h('span', { 'aria-hidden': 'true' }, 'Aiuto: ', inglese(c.hint)),
+        h('span', { class: 'solo-lettori' }, suggerimentoParlato(c.hint))) : null,
       fb,
       avviso,
     ),
@@ -1268,11 +1332,11 @@ function renderLesson() {
     esitoPrima(),
     h('button', { type: 'button', class: 'secondary', onclick: () => { session.toccata = true; flow.hint(); renderLesson(); } }, aiuto),
   );
-  if (session.feedback === 'retry' && session.lastAnswer) {
-    input.value = session.lastAnswer;
-    input.select();
-  }
-  input.focus();
+  if (errore) annuncia(errore);
+  const riprova = session.feedback === 'retry' && session.lastAnswer;
+  if (riprova) input.value = session.lastAnswer;
+  inVista(); // prima il fuoco, poi la selezione: «select()» da sola dà il fuoco senza scorrere
+  if (riprova) input.select();
   // Dettato: la frase parte da sola una volta; sui tentativi successivi c'è il pulsante.
   if (c.dictation && session.feedback !== 'retry' && !c.hint) Promise.resolve(player.play(c.item)).catch(() => {});
 }
@@ -1296,7 +1360,7 @@ function renderDone() {
   show(
     h('div', { class: 'card fine' },
       festa(),
-      h('p', { class: 'prompt' }, `${FRASE_FINE[tipo]} ${bravo(profilo?.genere)}`),
+      h('h1', { class: 'prompt' }, `${FRASE_FINE[tipo]} ${bravo(profilo?.genere)}`),
       h('p', { class: 'muted' }, 'Puoi fermarti qui o continuare.'),
     ),
     esitoPrima(),
@@ -1314,7 +1378,7 @@ function renderDone() {
 
 function refreshListenBlocks() {
   for (const el of root.querySelectorAll('.note')) {
-    if (el._item && player.canPlay(el._item)) el.replaceWith(listenBlock(el._item));
+    if (el._item && player.canPlay(el._item)) el.replaceWith(listenBlock(el._item, 'Ascolta', el._nome));
   }
 }
 
@@ -1330,6 +1394,11 @@ async function main() {
     return;
   }
   paroleCorso = vocabolario([...levels, ...topics]);
+  // Quando la tastiera del telefono si apre, campo e «Controlla» tornano in vista.
+  window.visualViewport?.addEventListener('resize', () => {
+    const campo = document.activeElement;
+    if (campo?.id === 'risposta') campo.form.scrollIntoView({ block: 'nearest' });
+  });
   progress = createProgress(safeStorage(), corso.chiave_progressi, { onChange: () => online?.programma() });
   try {
     sync = corso.salvataggio ? createSync({ url: corso.salvataggio.url, chiave: corso.salvataggio.chiave }) : null;
@@ -1338,7 +1407,7 @@ async function main() {
       leggi: () => progress.get(),
       applica: (x) => progress.sostituisci(x),
       random: (n) => crypto.getRandomValues(new Uint8Array(n)),
-      onCambio: () => { if (inHome) renderHome(); },
+      onCambio: () => { if (inHome) ridisegna(renderHome); },
     }) : null;
   } catch { sync = null; online = null; }
   if (online) {

@@ -21,7 +21,7 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] Audio che restano sul telefono dopo gli aggiornamenti, e «Scarica gli audio». (1/1)
 - [x] Il tasto Indietro del telefono risale di una schermata, con conferma dentro le lezioni. (1/1)
 - [x] Correzioni dalla prova di tre utenti nuovi: errori spiegati, apostrofi, ritorno dopo una pausa, codice dopo la prima lezione, teoria al maschile. (1/1)
-- [ ] Correzioni dal controllo di accessibilità.
+- [x] Correzioni dal controllo di accessibilità, 17 punti. (1/1) Da provare con TalkBack su un telefono vero.
 - [x] Passato prossimo: accettato anche «I've called the doctor» dove l'italiano lo permette, 333 risposte su 72 frasi. (1/1)
 
 ## Argomenti
@@ -29,7 +29,7 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] In coda: animali, orari, feste, corpo, medico, «Chiedere e dare aiuto» (al posto di «Croce Rossa»: in un'app pubblica il nome farebbe pensare a un legame). (1/1)
 - [x] Ristorante, aeroporto, albergo, banca e posta, colloquio, affitto. (1/1)
 - [x] Scuola, sport, cucinare, computer, natura, amicizia, auto, bambini, musica film e libri: con un disegno ciascuno. (1/1)
-- [x] Livelli 13–24. (1/1)
+- [x] Livelli 13–30. (1/1)
 - [x] Aspetto e carattere, colori, mezzi pubblici, soldi, trasloco, parrucchiere, giardino, notizie. (1/1)
 - [x] Farmacia, dentista, riparazioni, mercato, vicini, invito a cena, dormire, progetti. (1/1)
 

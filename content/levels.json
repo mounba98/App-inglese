@@ -12580,5 +12580,2864 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l25",
+  "title": "Stavo facendo",
+  "lessons": [
+   {
+    "id": "l25-01",
+    "title": "Che cosa stavo facendo",
+    "teoria": {
+     "it": "Per raccontare che cosa stavi facendo in un certo momento del passato usa «was» o «were» e poi il verbo con «-ing».\n\"I was reading a book\" è «Stavo leggendo un libro».\n«Was» va con «I», «he», «she», «it».\n«Were» va con «you», «we», «they»: \"We were having dinner\".",
+     "en": "To say what was happening at a moment in the past, use \"was\" or \"were\" and the verb with \"-ing\".\n\"I was reading a book\".\nUse \"was\" with \"I\", \"he\", \"she\" and \"it\".\nUse \"were\" with \"you\", \"we\" and \"they\": \"We were having dinner\"."
+    },
+    "items": [
+     {
+      "id": "l25-01-reading",
+      "en": "I was reading a book",
+      "it": "Stavo leggendo un libro",
+      "accept": [
+       "I was reading a book"
+      ]
+     },
+     {
+      "id": "l25-01-bus",
+      "en": "I was waiting for the bus",
+      "it": "Stavo aspettando l'autobus",
+      "accept": [
+       "I was waiting for the bus",
+       "I was waiting for my bus"
+      ]
+     },
+     {
+      "id": "l25-01-phone",
+      "en": "She was talking on the phone",
+      "it": "Lei stava parlando al telefono",
+      "accept": [
+       "She was talking on the phone",
+       "She was talking on her phone",
+       "She was talking on the telephone",
+       "She was speaking on the phone",
+       "She was speaking on her phone",
+       "She was speaking on the telephone",
+       "She was on the phone"
+      ]
+     },
+     {
+      "id": "l25-01-dinner",
+      "en": "We were having dinner",
+      "it": "Stavamo cenando",
+      "accept": [
+       "We were having dinner",
+       "We were having supper",
+       "We were having our dinner",
+       "We were eating dinner",
+       "We were eating supper",
+       "We were eating our dinner",
+       "We were dining"
+      ]
+     },
+     {
+      "id": "l25-01-garden",
+      "en": "They were playing in the yard",
+      "it": "Loro stavano giocando in giardino",
+      "accept": [
+       "They were playing in the yard",
+       "They were playing in the garden",
+       "They were playing in the backyard",
+       "They were playing in the back yard"
+      ]
+     },
+     {
+      "id": "l25-01-driving",
+      "en": "He was driving home",
+      "it": "Lui stava guidando verso casa",
+      "accept": [
+       "He was driving home",
+       "He was driving back home",
+       "He was driving towards home",
+       "He was driving toward home",
+       "He was driving to his house",
+       "He was driving to his home",
+       "He was driving toward his house",
+       "He was driving towards his house"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l25-02",
+    "title": "Non stavo facendo",
+    "teoria": {
+     "it": "Per dire che una cosa non stava succedendo aggiungi «not» dopo «was» o «were».\nDi solito si attaccano: \"wasn't\" e \"weren't\".\n\"I wasn't listening\" è «Non stavo ascoltando».\n\"We weren't watching TV\" è «Non stavamo guardando la tv».",
+     "en": "To say something was not happening, put \"not\" after \"was\" or \"were\".\nWe usually say \"wasn't\" and \"weren't\".\n\"I wasn't listening\".\n\"We weren't watching TV\"."
+    },
+    "items": [
+     {
+      "id": "l25-02-not-sleeping",
+      "en": "I wasn't sleeping",
+      "it": "Non stavo dormendo",
+      "accept": [
+       "I wasn't sleeping",
+       "I wasn't asleep",
+       "I was not sleeping",
+       "I was not asleep"
+      ]
+     },
+     {
+      "id": "l25-02-not-listening",
+      "en": "I wasn't listening",
+      "it": "Non stavo ascoltando",
+      "accept": [
+       "I wasn't listening",
+       "I was not listening"
+      ]
+     },
+     {
+      "id": "l25-02-not-working",
+      "en": "She wasn't working yesterday",
+      "it": "Ieri lei non stava lavorando",
+      "accept": [
+       "She wasn't working yesterday",
+       "She was not working yesterday",
+       "Yesterday she wasn't working",
+       "Yesterday she was not working"
+      ]
+     },
+     {
+      "id": "l25-02-not-tv",
+      "en": "We weren't watching TV",
+      "it": "Non stavamo guardando la tv",
+      "accept": [
+       "We weren't watching TV",
+       "We weren't watching the TV",
+       "We weren't watching television",
+       "We weren't watching the television",
+       "We were not watching TV",
+       "We were not watching the TV",
+       "We were not watching television",
+       "We were not watching the television"
+      ]
+     },
+     {
+      "id": "l25-02-not-looking",
+      "en": "He wasn't looking",
+      "it": "Lui non stava guardando",
+      "accept": [
+       "He wasn't looking",
+       "He wasn't watching",
+       "He was not looking",
+       "He was not watching"
+      ]
+     },
+     {
+      "id": "l25-02-not-raining",
+      "en": "It wasn't raining this morning",
+      "it": "Stamattina non stava piovendo",
+      "accept": [
+       "It wasn't raining this morning",
+       "It was not raining this morning",
+       "This morning it wasn't raining",
+       "This morning it was not raining"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l25-03",
+    "title": "Che cosa stavi facendo?",
+    "teoria": {
+     "it": "Per fare una domanda metti «was» o «were» prima della persona.\n\"Were you sleeping?\" è «Stavi dormendo?».\n\"Was she crying?\" è «Lei stava piangendo?».\nLe parole per chiedere vanno all'inizio: \"What were you doing?\".",
+     "en": "To ask a question, put \"was\" or \"were\" before the person.\n\"Were you sleeping?\".\n\"Was she crying?\".\nQuestion words go first: \"What were you doing?\"."
+    },
+    "items": [
+     {
+      "id": "l25-03-what-doing",
+      "en": "What were you doing?",
+      "it": "Che cosa stavi facendo?",
+      "accept": [
+       "What were you doing?",
+       "What were you up to?"
+      ]
+     },
+     {
+      "id": "l25-03-were-sleeping",
+      "en": "Were you sleeping?",
+      "it": "Stavi dormendo?",
+      "accept": [
+       "Were you sleeping?",
+       "Were you asleep?"
+      ]
+     },
+     {
+      "id": "l25-03-where-going",
+      "en": "Where were you going?",
+      "it": "Dove stavi andando?",
+      "accept": [
+       "Where were you going?",
+       "Where were you headed?",
+       "Where were you heading?",
+       "Where were you off to?",
+       "Where were you going to?"
+      ]
+     },
+     {
+      "id": "l25-03-crying",
+      "en": "Was she crying?",
+      "it": "Lei stava piangendo?",
+      "accept": [
+       "Was she crying?"
+      ]
+     },
+     {
+      "id": "l25-03-who-talking",
+      "en": "Who were you talking to?",
+      "it": "Con chi stavi parlando?",
+      "accept": [
+       "Who were you talking to?",
+       "Who were you talking with?",
+       "Who were you speaking to?",
+       "Who were you speaking with?",
+       "Whom were you talking to?",
+       "Whom were you talking with?",
+       "Whom were you speaking to?",
+       "Whom were you speaking with?",
+       "To whom were you talking?",
+       "To whom were you speaking?",
+       "With whom were you talking?",
+       "With whom were you speaking?"
+      ]
+     },
+     {
+      "id": "l25-03-waiting-me",
+      "en": "Were you waiting for me?",
+      "it": "Mi stavi aspettando?",
+      "accept": [
+       "Were you waiting for me?",
+       "Were you expecting me?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l25-04",
+    "title": "Stavo facendo, quando…",
+    "teoria": {
+     "it": "Spesso una cosa è in corso e ne succede un'altra.\nLa cosa in corso prende «was» o «were» con «-ing». La cosa che succede va al passato semplice.\n\"I was sleeping when you called me\".\nPer due cose in corso insieme usa «while», che vuol dire «mentre»: \"While I was cooking, he was setting the table\".",
+     "en": "Often one thing is going on and another thing happens.\nThe long action uses \"was\" or \"were\" with \"-ing\". The short one uses the simple past.\n\"I was sleeping when you called me\".\nFor two long actions together, use \"while\": \"While I was cooking, he was setting the table\"."
+    },
+    "items": [
+     {
+      "id": "l25-04-sleeping-called",
+      "en": "I was sleeping when you called me",
+      "it_m": "Quando mi hai chiamato, stavo dormendo",
+      "it": "Quando mi hai chiamata, stavo dormendo",
+      "accept": [
+       "I was sleeping when you called me",
+       "I was sleeping when you phoned me",
+       "I was asleep when you called me",
+       "I was asleep when you phoned me",
+       "When you called me, I was sleeping",
+       "When you called me, I was asleep",
+       "When you phoned me, I was sleeping",
+       "When you phoned me, I was asleep",
+       "I was sleeping when you called",
+       "I was asleep when you called",
+       "When you called, I was sleeping",
+       "When you called, I was asleep",
+       "You called me while I was sleeping",
+       "You called me when I was sleeping",
+       "You called while I was sleeping"
+      ]
+     },
+     {
+      "id": "l25-04-lights-out",
+      "en": "I was cooking when the power went out",
+      "it": "Stavo cucinando quando è andata via la luce",
+      "accept": [
+       "I was cooking when the power went out",
+       "I was cooking when the lights went out",
+       "I was cooking when the lights went off",
+       "I was cooking when the power went off",
+       "I was cooking when the electricity went out",
+       "I was cooking when there was a power cut",
+       "I was cooking when there was a power outage",
+       "When the lights went out, I was cooking",
+       "When the lights went off, I was cooking",
+       "When the power went out, I was cooking",
+       "When the power went off, I was cooking",
+       "When the electricity went out, I was cooking",
+       "When there was a power cut, I was cooking",
+       "When there was a power outage, I was cooking",
+       "The power went out while I was cooking",
+       "The power went out when I was cooking",
+       "The lights went out while I was cooking",
+       "The lights went out when I was cooking",
+       "I was cooking when we lost power"
+      ]
+     },
+     {
+      "id": "l25-04-crossing",
+      "en": "She was crossing the street when I saw her",
+      "it": "Quando l'ho vista, lei stava attraversando la strada",
+      "accept": [
+       "She was crossing the street when I saw her",
+       "She was crossing the road when I saw her",
+       "When I saw her, she was crossing the street",
+       "When I saw her, she was crossing the road",
+       "I saw her while she was crossing the street",
+       "I saw her when she was crossing the street",
+       "I saw her while she was crossing the road",
+       "I saw her when she was crossing the road"
+      ]
+     },
+     {
+      "id": "l25-04-walking-rain",
+      "en": "We were walking when it started to rain",
+      "it": "Stavamo camminando quando ha iniziato a piovere",
+      "accept": [
+       "We were walking when it started to rain",
+       "We were walking when it started raining",
+       "We were walking when it began to rain",
+       "We were walking when it began raining",
+       "When it started to rain, we were walking",
+       "When it started raining, we were walking",
+       "When it began to rain, we were walking",
+       "When it began raining, we were walking",
+       "It started to rain while we were walking",
+       "It started raining while we were walking",
+       "It began to rain while we were walking",
+       "It began raining while we were walking",
+       "While we were walking, it started to rain",
+       "While we were walking, it started raining",
+       "While we were walking, it began to rain",
+       "While we were walking, it began raining",
+       "When we were walking, it started to rain",
+       "When we were walking, it started raining",
+       "It started to rain when we were walking",
+       "It started raining when we were walking"
+      ]
+     },
+     {
+      "id": "l25-04-while-table",
+      "en": "While I was cooking, he was setting the table",
+      "it": "Mentre stavo cucinando, lui stava apparecchiando",
+      "accept": [
+       "While I was cooking, he was setting the table",
+       "While I was cooking, he was laying the table",
+       "When I was cooking, he was setting the table",
+       "When I was cooking, he was laying the table",
+       "As I was cooking, he was setting the table",
+       "As I was cooking, he was laying the table",
+       "He was setting the table while I was cooking",
+       "He was setting the table when I was cooking",
+       "He was setting the table as I was cooking",
+       "He was laying the table while I was cooking",
+       "He was laying the table when I was cooking",
+       "He was laying the table as I was cooking"
+      ]
+     },
+     {
+      "id": "l25-04-when-arrived",
+      "en": "What were you doing when I arrived?",
+      "it_m": "Che cosa stavi facendo quando sono arrivato?",
+      "it": "Che cosa stavi facendo quando sono arrivata?",
+      "accept": [
+       "What were you doing when I arrived?",
+       "What were you doing when I got there?",
+       "What were you doing when I got here?",
+       "What were you doing when I came?",
+       "What were you doing when I got in?",
+       "When I arrived, what were you doing?",
+       "When I got there, what were you doing?",
+       "When I got here, what were you doing?",
+       "When I came, what were you doing?",
+       "When I got in, what were you doing?",
+       "What were you doing when I showed up?",
+       "When I showed up, what were you doing?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l26",
+  "title": "Forse, può darsi",
+  "lessons": [
+   {
+    "id": "l26-01",
+    "title": "Può darsi",
+    "teoria": {
+     "it": "Per dire che una cosa è possibile, ma non è sicura, usa «might» e poi il verbo.\n\"It might rain tomorrow\" è «Può darsi che domani piova».\n«May» vuol dire quasi la stessa cosa: \"It may rain\".\n«Might» è uguale per tutti, e dopo non si mette «to».",
+     "en": "To say something is possible but not sure, use \"might\" and the verb.\n\"It might rain tomorrow\".\n\"May\" means almost the same: \"It may rain\".\n\"Might\" is the same for everyone, with no \"to\" after it."
+    },
+    "items": [
+     {
+      "id": "l26-01-rain",
+      "en": "It might rain tomorrow",
+      "it": "Può darsi che domani piova",
+      "accept": [
+       "It might rain tomorrow",
+       "It may rain tomorrow",
+       "It could rain tomorrow",
+       "Tomorrow it might rain",
+       "Tomorrow it may rain",
+       "Tomorrow it could rain",
+       "Maybe it will rain tomorrow",
+       "Maybe it'll rain tomorrow",
+       "Maybe it is going to rain tomorrow",
+       "Maybe it's going to rain tomorrow",
+       "Perhaps it will rain tomorrow",
+       "Perhaps it'll rain tomorrow",
+       "Perhaps it is going to rain tomorrow",
+       "Perhaps it's going to rain tomorrow",
+       "Maybe tomorrow it will rain",
+       "Maybe tomorrow it'll rain",
+       "Perhaps tomorrow it will rain",
+       "Perhaps tomorrow it'll rain",
+       "There might be rain tomorrow",
+       "There may be rain tomorrow",
+       "There could be rain tomorrow",
+       "Tomorrow there might be rain"
+      ]
+     },
+     {
+      "id": "l26-01-late",
+      "en": "I might be late",
+      "it": "Può darsi che io arrivi tardi",
+      "accept": [
+       "I might be late",
+       "I might arrive late",
+       "I might get there late",
+       "I might get here late",
+       "I may be late",
+       "I may arrive late",
+       "I may get there late",
+       "I could be late",
+       "I could arrive late",
+       "Maybe I'll be late",
+       "Maybe I'll arrive late",
+       "Maybe I will be late",
+       "Maybe I will arrive late",
+       "Perhaps I'll be late",
+       "Perhaps I'll arrive late",
+       "I might come late",
+       "I may come late",
+       "I might be running late",
+       "I may be running late",
+       "Maybe I'll come late",
+       "Maybe I'll be running late"
+      ]
+     },
+     {
+      "id": "l26-01-stay-home",
+      "en": "I might stay home",
+      "it": "Forse resto a casa",
+      "accept": [
+       "I might stay home",
+       "I might stay at home",
+       "I might stay in",
+       "I may stay home",
+       "I may stay at home",
+       "I may stay in",
+       "I could stay home",
+       "I could stay at home",
+       "I could stay in",
+       "Maybe I'll stay home",
+       "Maybe I'll stay at home",
+       "Maybe I will stay home",
+       "Maybe I will stay at home",
+       "Perhaps I'll stay home",
+       "Perhaps I'll stay at home",
+       "Perhaps I will stay home",
+       "Perhaps I will stay at home",
+       "Maybe I'll stay in"
+      ]
+     },
+     {
+      "id": "l26-01-call-later",
+      "en": "She might call later",
+      "it": "Può darsi che lei chiami più tardi",
+      "accept": [
+       "She might call later",
+       "She might phone later",
+       "She might ring later",
+       "She may call later",
+       "She may phone later",
+       "She may ring later",
+       "She could call later",
+       "She could phone later",
+       "She could ring later",
+       "Maybe she'll call later",
+       "Maybe she'll phone later",
+       "Maybe she will call later",
+       "Maybe she will phone later",
+       "Perhaps she'll call later",
+       "Perhaps she'll phone later",
+       "Perhaps she will call later",
+       "Perhaps she will phone later"
+      ]
+     },
+     {
+      "id": "l26-01-come-with-you",
+      "en": "We might come with you",
+      "it": "Forse veniamo con voi",
+      "accept": [
+       "We might come with you",
+       "We may come with you",
+       "We could come with you",
+       "Maybe we'll come with you",
+       "Maybe we will come with you",
+       "Perhaps we'll come with you",
+       "Perhaps we will come with you",
+       "We might go with you",
+       "We may go with you",
+       "Maybe we'll go with you",
+       "We might come with you guys",
+       "Maybe we'll come with you guys"
+      ]
+     },
+     {
+      "id": "l26-01-he-knows",
+      "en": "He might know",
+      "it": "Può darsi che lui lo sappia",
+      "accept": [
+       "He might know",
+       "He might know it",
+       "He may know",
+       "He may know it",
+       "He could know",
+       "He could know it",
+       "Maybe he knows",
+       "Maybe he knows it",
+       "Perhaps he knows",
+       "Perhaps he knows it",
+       "He might know that",
+       "He may know that",
+       "Maybe he knows that",
+       "Perhaps he knows that"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l26-02",
+    "title": "Può darsi di no",
+    "teoria": {
+     "it": "Per dire che forse una cosa non succede, metti «not» dopo «might».\n\"I might not come\" è «Può darsi che io non venga».\nVa bene anche \"I may not come\".\nDi solito «might not» si scrive in due parole.",
+     "en": "To say that maybe something will not happen, put \"not\" after \"might\".\n\"I might not come\".\n\"I may not come\" is fine too.\nWe usually write \"might not\" as two words."
+    },
+    "items": [
+     {
+      "id": "l26-02-not-come",
+      "en": "I might not come",
+      "it": "Può darsi che io non venga",
+      "accept": [
+       "I might not come",
+       "I may not come",
+       "I may not be coming",
+       "I might not be coming",
+       "Maybe I won't come",
+       "Maybe I will not come",
+       "Perhaps I won't come",
+       "Perhaps I will not come",
+       "Maybe I'm not coming",
+       "Maybe I am not coming"
+      ]
+     },
+     {
+      "id": "l26-02-not-true",
+      "en": "It might not be true",
+      "it": "Forse non è vero",
+      "accept": [
+       "It might not be true",
+       "It may not be true",
+       "That might not be true",
+       "That may not be true",
+       "Maybe it isn't true",
+       "Maybe it's not true",
+       "Maybe it is not true",
+       "Maybe that isn't true",
+       "Maybe that's not true",
+       "Maybe that is not true",
+       "Perhaps it isn't true",
+       "Perhaps it's not true",
+       "Perhaps it is not true",
+       "Perhaps that isn't true",
+       "Perhaps that's not true",
+       "Perhaps that is not true"
+      ]
+     },
+     {
+      "id": "l26-02-not-know",
+      "en": "She might not know",
+      "it": "Forse lei non lo sa",
+      "accept": [
+       "She might not know",
+       "She might not know it",
+       "She may not know",
+       "She may not know it",
+       "Maybe she doesn't know",
+       "Maybe she doesn't know it",
+       "Maybe she does not know",
+       "Maybe she does not know it",
+       "Perhaps she doesn't know",
+       "Perhaps she doesn't know it",
+       "Perhaps she does not know",
+       "Perhaps she does not know it",
+       "She might not know that",
+       "She may not know that",
+       "Maybe she doesn't know that"
+      ]
+     },
+     {
+      "id": "l26-02-shop-not-open",
+      "en": "The store might not be open",
+      "it": "Può darsi che il negozio non sia aperto",
+      "accept": [
+       "The store might not be open",
+       "The store may not be open",
+       "The shop might not be open",
+       "The shop may not be open",
+       "Maybe the store isn't open",
+       "Maybe the store is not open",
+       "Maybe the shop isn't open",
+       "Maybe the shop is not open",
+       "Perhaps the store isn't open",
+       "Perhaps the store is not open",
+       "Perhaps the shop isn't open",
+       "Perhaps the shop is not open",
+       "The store might be closed",
+       "The store may be closed",
+       "The shop might be closed",
+       "The shop may be closed",
+       "Maybe the store is closed",
+       "Maybe the shop is closed",
+       "Perhaps the store is closed",
+       "Perhaps the shop is closed",
+       "The store could be closed",
+       "The shop could be closed"
+      ]
+     },
+     {
+      "id": "l26-02-not-rain",
+      "en": "It might not rain",
+      "it": "Può darsi che non piova",
+      "accept": [
+       "It might not rain",
+       "It may not rain",
+       "Maybe it won't rain",
+       "Maybe it will not rain",
+       "Maybe it's not going to rain",
+       "Maybe it isn't going to rain",
+       "Perhaps it won't rain",
+       "Perhaps it will not rain",
+       "Perhaps it's not going to rain",
+       "Perhaps it isn't going to rain"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l26-03",
+    "title": "Maybe: forse",
+    "teoria": {
+     "it": "«Maybe» vuol dire «forse» e di solito va all'inizio della frase.\n\"Maybe he's at home\" è «Forse lui è a casa».\nPuoi dire la stessa cosa con «might be»: \"He might be at home\".\nAttenzione: «maybe» si scrive attaccato, «may be» staccato vuol dire «può essere».",
+     "en": "\"Maybe\" usually goes at the start of the sentence.\n\"Maybe he's at home\".\nYou can say the same with \"might be\": \"He might be at home\".\nNote: \"maybe\" is one word. \"May be\" is two words and is used like \"might be\"."
+    },
+    "items": [
+     {
+      "id": "l26-03-he-home",
+      "en": "Maybe he's at home",
+      "it": "Forse lui è a casa",
+      "accept": [
+       "Maybe he's at home",
+       "Maybe he's home",
+       "Maybe he is at home",
+       "Maybe he is home",
+       "Perhaps he's at home",
+       "Perhaps he's home",
+       "Perhaps he is at home",
+       "Perhaps he is home",
+       "He might be at home",
+       "He might be home",
+       "He may be at home",
+       "He may be home",
+       "He could be at home",
+       "He could be home"
+      ]
+     },
+     {
+      "id": "l26-03-she-tired",
+      "en": "Maybe she's tired",
+      "it": "Forse lei è stanca",
+      "accept": [
+       "Maybe she's tired",
+       "Maybe she is tired",
+       "Perhaps she's tired",
+       "Perhaps she is tired",
+       "She might be tired",
+       "She may be tired",
+       "She could be tired"
+      ]
+     },
+     {
+      "id": "l26-03-you-right",
+      "en": "You might be right",
+      "it": "Può darsi che tu abbia ragione",
+      "accept": [
+       "You might be right",
+       "You may be right",
+       "You could be right",
+       "Maybe you're right",
+       "Maybe you are right",
+       "Perhaps you're right",
+       "Perhaps you are right"
+      ]
+     },
+     {
+      "id": "l26-03-office-closed",
+      "en": "Maybe the office is closed",
+      "it": "Forse l'ufficio è chiuso",
+      "accept": [
+       "Maybe the office is closed",
+       "Maybe the office's closed",
+       "Perhaps the office is closed",
+       "Perhaps the office's closed",
+       "The office might be closed",
+       "The office might be shut",
+       "The office may be closed",
+       "The office may be shut",
+       "The office could be closed",
+       "The office could be shut",
+       "Maybe the office is shut",
+       "Perhaps the office is shut"
+      ]
+     },
+     {
+      "id": "l26-03-next-time",
+      "en": "Maybe next time",
+      "it": "Forse la prossima volta",
+      "accept": [
+       "Maybe next time",
+       "Perhaps next time",
+       "Maybe the next time",
+       "Perhaps the next time"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l26-04",
+    "title": "Forse faccio così",
+    "teoria": {
+     "it": "Con «will» dici che una cosa succederà. Con «might» dici che non hai ancora deciso o che non è sicuro.\n\"I will change jobs\" è «Cambierò lavoro».\n\"I might change jobs\" è «Forse cambio lavoro».\nCon «maybe» puoi tenere «will»: \"Maybe I'll change jobs\".",
+     "en": "\"Will\" says something is going to happen. \"Might\" says it is not decided or not sure.\n\"I will change jobs\".\n\"I might change jobs\".\nWith \"maybe\" you can keep \"will\": \"Maybe I'll change jobs\"."
+    },
+    "items": [
+     {
+      "id": "l26-04-change-job",
+      "en": "I might change jobs",
+      "it": "Forse cambio lavoro",
+      "accept": [
+       "I might change jobs",
+       "I might change my job",
+       "I might switch jobs",
+       "I may change jobs",
+       "I may change my job",
+       "I may switch jobs",
+       "I could change jobs",
+       "I could change my job",
+       "I could switch jobs",
+       "Maybe I'll change jobs",
+       "Maybe I'll change my job",
+       "Maybe I will change jobs",
+       "Maybe I will change my job",
+       "Perhaps I'll change jobs",
+       "Perhaps I'll change my job",
+       "Perhaps I will change jobs",
+       "Perhaps I will change my job",
+       "Maybe I'll switch jobs"
+      ]
+     },
+     {
+      "id": "l26-04-museum",
+      "en": "We might go to the museum",
+      "it": "Forse andiamo al museo",
+      "accept": [
+       "We might go to the museum",
+       "We might go to a museum",
+       "We might visit the museum",
+       "We might visit a museum",
+       "We may go to the museum",
+       "We may go to a museum",
+       "We may visit the museum",
+       "We may visit a museum",
+       "We could go to the museum",
+       "We could go to a museum",
+       "We could visit the museum",
+       "We could visit a museum",
+       "Maybe we'll go to the museum",
+       "Maybe we will go to the museum",
+       "Perhaps we'll go to the museum",
+       "Perhaps we will go to the museum"
+      ]
+     },
+     {
+      "id": "l26-04-new-bike",
+      "en": "I might buy a new bike",
+      "it": "Può darsi che io compri una bici nuova",
+      "accept": [
+       "I might buy a new bike",
+       "I might buy a new bicycle",
+       "I might get a new bike",
+       "I might get a new bicycle",
+       "I may buy a new bike",
+       "I may buy a new bicycle",
+       "I may get a new bike",
+       "I may get a new bicycle",
+       "I could buy a new bike",
+       "I could buy a new bicycle",
+       "I could get a new bike",
+       "I could get a new bicycle",
+       "Maybe I'll buy a new bike",
+       "Maybe I'll buy a new bicycle",
+       "Maybe I will buy a new bike",
+       "Maybe I will buy a new bicycle",
+       "Perhaps I'll buy a new bike",
+       "Perhaps I'll buy a new bicycle",
+       "Perhaps I will buy a new bike",
+       "Perhaps I will buy a new bicycle"
+      ]
+     },
+     {
+      "id": "l26-04-he-not-work",
+      "en": "He might not work tomorrow",
+      "it": "Può darsi che domani lui non lavori",
+      "accept": [
+       "He might not work tomorrow",
+       "He might not be working tomorrow",
+       "He may not work tomorrow",
+       "He may not be working tomorrow",
+       "Tomorrow he might not work",
+       "Tomorrow he may not work",
+       "Maybe he won't work tomorrow",
+       "Maybe he will not work tomorrow",
+       "Perhaps he won't work tomorrow",
+       "Perhaps he will not work tomorrow",
+       "Maybe he isn't working tomorrow",
+       "Maybe he's not working tomorrow",
+       "Perhaps he isn't working tomorrow",
+       "Perhaps he's not working tomorrow",
+       "Maybe he doesn't work tomorrow",
+       "Maybe he does not work tomorrow",
+       "Perhaps he doesn't work tomorrow"
+      ]
+     },
+     {
+      "id": "l26-04-not-sure-come",
+      "en": "I'm not sure, I might come",
+      "it_m": "Non ne sono sicuro, forse vengo",
+      "it": "Non ne sono sicura, forse vengo",
+      "accept": [
+       "I'm not sure, I might come",
+       "I'm not sure, I may come",
+       "I'm not sure, I could come",
+       "I am not sure, I might come",
+       "I am not sure, I may come",
+       "I am not sure, I could come",
+       "I'm not sure, maybe I'll come",
+       "I'm not sure, maybe I will come",
+       "I'm not sure, perhaps I'll come",
+       "I'm not sure, perhaps I will come",
+       "I am not sure, maybe I'll come",
+       "I am not sure, maybe I will come",
+       "I am not sure, perhaps I'll come",
+       "I am not sure, perhaps I will come",
+       "I'm not sure, but I might come",
+       "I'm not sure, but I may come",
+       "I am not sure, but I might come",
+       "I'm not sure, but maybe I'll come"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l27",
+  "title": "Troppo e abbastanza",
+  "lessons": [
+   {
+    "id": "l27-01",
+    "title": "Troppo caldo, troppo tardi",
+    "teoria": {
+     "it": "«Too» vuol dire «troppo» e si mette prima della parola che dice com'è una cosa.\n\"This coffee is too hot\" è «Questo caffè è troppo caldo».\nSe aggiungi che cosa non riesci a fare, usa «to»: \"I'm too tired to cook\".\n«Too» non è «very»: «very» vuol dire «molto», «too» dice che è un problema.",
+     "en": "\"Too\" goes before the word that says how something is.\n\"This coffee is too hot\".\nTo say what you cannot do, add \"to\": \"I'm too tired to cook\".\n\"Too\" is not \"very\": \"too\" means there is a problem."
+    },
+    "items": [
+     {
+      "id": "l27-01-coffee-hot",
+      "en": "This coffee is too hot",
+      "it": "Questo caffè è troppo caldo",
+      "accept": [
+       "This coffee is too hot",
+       "This coffee's too hot"
+      ]
+     },
+     {
+      "id": "l27-01-too-late",
+      "en": "It's too late",
+      "it": "È troppo tardi",
+      "accept": [
+       "It's too late",
+       "It is too late"
+      ]
+     },
+     {
+      "id": "l27-01-bag-heavy",
+      "en": "This bag is too heavy",
+      "it": "Questa borsa è troppo pesante",
+      "accept": [
+       "This bag is too heavy",
+       "This handbag is too heavy",
+       "This purse is too heavy",
+       "This bag's too heavy"
+      ]
+     },
+     {
+      "id": "l27-01-music-loud",
+      "en": "The music is too loud",
+      "it": "La musica è troppo alta",
+      "accept": [
+       "The music is too loud",
+       "The music's too loud"
+      ]
+     },
+     {
+      "id": "l27-01-tired-cook",
+      "en": "I'm too tired to cook",
+      "it_m": "Sono troppo stanco per cucinare",
+      "it": "Sono troppo stanca per cucinare",
+      "accept": [
+       "I'm too tired to cook",
+       "I am too tired to cook",
+       "I'm too tired for cooking"
+      ]
+     },
+     {
+      "id": "l27-01-shoes-big",
+      "en": "These shoes are too big",
+      "it": "Queste scarpe sono troppo grandi",
+      "accept": [
+       "These shoes are too big",
+       "These shoes are too large"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l27-02",
+    "title": "Troppo o troppi",
+    "teoria": {
+     "it": "Davanti alle cose si usa «too much» o «too many».\n«Too much» va con quello che non si conta uno per uno: \"too much salt\".\n«Too many» va con quello che si conta: \"too many things\".\nDopo un verbo si usa «too much»: \"You work too much\".",
+     "en": "Before things, use \"too much\" or \"too many\".\nUse \"too much\" for things you do not count one by one: \"too much salt\".\nUse \"too many\" for things you can count: \"too many things\".\nAfter a verb, use \"too much\": \"You work too much\"."
+    },
+    "items": [
+     {
+      "id": "l27-02-salt",
+      "en": "There's too much salt",
+      "it": "C'è troppo sale",
+      "accept": [
+       "There's too much salt",
+       "There is too much salt"
+      ]
+     },
+     {
+      "id": "l27-02-people",
+      "en": "There are too many people",
+      "it": "C'è troppa gente",
+      "accept": [
+       "There are too many people",
+       "There's too many people"
+      ]
+     },
+     {
+      "id": "l27-02-drank-coffee",
+      "en": "I drank too much coffee",
+      "it": "Ho bevuto troppo caffè",
+      "accept": [
+       "I drank too much coffee",
+       "I've drunk too much coffee",
+       "I have drunk too much coffee",
+       "I had too much coffee",
+       "I've had too much coffee",
+       "I have had too much coffee"
+      ]
+     },
+     {
+      "id": "l27-02-things",
+      "en": "We have too many things",
+      "it": "Abbiamo troppe cose",
+      "accept": [
+       "We have too many things",
+       "We have too much stuff",
+       "We've got too many things",
+       "We've got too much stuff",
+       "We have got too many things",
+       "We have got too much stuff"
+      ]
+     },
+     {
+      "id": "l27-02-work-much",
+      "en": "You work too much",
+      "it": "Lavori troppo",
+      "accept": [
+       "You work too much",
+       "You work too hard",
+       "You're working too much",
+       "You're working too hard",
+       "You are working too much",
+       "You are working too hard"
+      ]
+     },
+     {
+      "id": "l27-02-costs-much",
+      "en": "It costs too much",
+      "it": "Costa troppo",
+      "accept": [
+       "It costs too much",
+       "That costs too much",
+       "It's too expensive",
+       "It is too expensive",
+       "That's too expensive",
+       "That is too expensive"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l27-03",
+    "title": "Grande abbastanza",
+    "teoria": {
+     "it": "«Enough» vuol dire «abbastanza».\nCon le parole che dicono com'è una cosa va dopo: \"big enough\" è «grande abbastanza».\n\"It's big enough for us\".\nSe si parla di età, al posto di «big» si usa «old»: \"She's old enough to vote\".\nPer dire che non basta usa «not»: \"The water isn't hot enough\".",
+     "en": "With words that say how something is, \"enough\" goes after them: \"big enough\".\n\"It's big enough for us\".\nFor age, use \"old\", not \"big\": \"She's old enough to vote\".\nTo say it is less than you need, use \"not\": \"The water isn't hot enough\"."
+    },
+    "items": [
+     {
+      "id": "l27-03-big-for-us",
+      "en": "It's big enough for us",
+      "it": "È grande abbastanza per noi",
+      "accept": [
+       "It's big enough for us",
+       "It's large enough for us",
+       "It is big enough for us",
+       "It is large enough for us",
+       "That's big enough for us",
+       "That's large enough for us",
+       "This is big enough for us"
+      ]
+     },
+     {
+      "id": "l27-03-old-drive",
+      "en": "He's old enough to drive",
+      "it": "Lui è grande abbastanza per guidare",
+      "accept": [
+       "He's old enough to drive",
+       "He is old enough to drive"
+      ]
+     },
+     {
+      "id": "l27-03-water-not-hot",
+      "en": "The water isn't hot enough",
+      "it": "L'acqua non è calda abbastanza",
+      "accept": [
+       "The water isn't hot enough",
+       "The water isn't warm enough",
+       "The water is not hot enough",
+       "The water is not warm enough",
+       "The water's not hot enough",
+       "The water's not warm enough"
+      ]
+     },
+     {
+      "id": "l27-03-room-not-big",
+      "en": "This room isn't big enough",
+      "it": "Questa stanza non è grande abbastanza",
+      "accept": [
+       "This room isn't big enough",
+       "This room isn't large enough",
+       "This room is not big enough",
+       "This room is not large enough",
+       "This room's not big enough",
+       "This room's not large enough"
+      ]
+     },
+     {
+      "id": "l27-03-not-tall",
+      "en": "I'm not tall enough",
+      "it_m": "Non sono alto abbastanza",
+      "it": "Non sono alta abbastanza",
+      "accept": [
+       "I'm not tall enough",
+       "I am not tall enough"
+      ]
+     },
+     {
+      "id": "l27-03-room-warm",
+      "en": "Is the room warm enough?",
+      "it": "La stanza è calda abbastanza?",
+      "accept": [
+       "Is the room warm enough?",
+       "Is the room hot enough?",
+       "Is it warm enough in the room?",
+       "Is it hot enough in the room?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l27-04",
+    "title": "Abbastanza tempo",
+    "teoria": {
+     "it": "Con le cose, «enough» va prima: \"enough time\" è «abbastanza tempo».\n\"We have enough time\".\n\"I don't have enough money\".\nDopo un verbo va alla fine: \"I didn't sleep enough\".",
+     "en": "With things, \"enough\" goes before them: \"enough time\".\n\"We have enough time\".\n\"I don't have enough money\".\nWith a verb, it goes after: \"I didn't sleep enough\"."
+    },
+    "items": [
+     {
+      "id": "l27-04-time",
+      "en": "We have enough time",
+      "it": "Abbiamo abbastanza tempo",
+      "accept": [
+       "We have enough time",
+       "We've got enough time",
+       "We have got enough time"
+      ]
+     },
+     {
+      "id": "l27-04-money",
+      "en": "I don't have enough money",
+      "it": "Non ho abbastanza soldi",
+      "accept": [
+       "I don't have enough money",
+       "I do not have enough money",
+       "I haven't got enough money",
+       "I have not got enough money",
+       "I haven't enough money"
+      ]
+     },
+     {
+      "id": "l27-04-chairs",
+      "en": "Are there enough chairs?",
+      "it": "Ci sono abbastanza sedie?",
+      "accept": [
+       "Are there enough chairs?",
+       "Do we have enough chairs?",
+       "Have we got enough chairs?"
+      ]
+     },
+     {
+      "id": "l27-04-milk",
+      "en": "There's enough milk for everyone",
+      "it": "C'è abbastanza latte per tutti",
+      "accept": [
+       "There's enough milk for everyone",
+       "There's enough milk for everybody",
+       "There's enough milk for all",
+       "There's enough milk for all of us",
+       "There is enough milk for everyone",
+       "There is enough milk for everybody",
+       "There is enough milk for all",
+       "There is enough milk for all of us"
+      ]
+     },
+     {
+      "id": "l27-04-not-slept",
+      "en": "I didn't sleep enough",
+      "it": "Non ho dormito abbastanza",
+      "accept": [
+       "I didn't sleep enough",
+       "I didn't get enough sleep",
+       "I did not sleep enough",
+       "I did not get enough sleep",
+       "I haven't slept enough",
+       "I haven't had enough sleep",
+       "I haven't got enough sleep",
+       "I haven't gotten enough sleep",
+       "I have not slept enough",
+       "I have not had enough sleep",
+       "I have not got enough sleep",
+       "I have not gotten enough sleep"
+      ]
+     },
+     {
+      "id": "l27-04-eaten",
+      "en": "Did you eat enough?",
+      "it": "Hai mangiato abbastanza?",
+      "accept": [
+       "Did you eat enough?",
+       "Have you eaten enough?",
+       "Did you get enough to eat?",
+       "Have you had enough to eat?",
+       "Did you have enough to eat?",
+       "Have you had enough?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l28",
+  "title": "Da solo, da sola",
+  "lessons": [
+   {
+    "id": "l28-01",
+    "title": "Fare le cose senza compagnia",
+    "teoria": {
+     "it": "Per dire «da sola» o «da solo» ci sono «by myself» e «on my own»: \"I live by myself\", \"I live on my own\". Quando vuol dire senza compagnia va bene anche \"I live alone\". La parola «myself» cambia con la persona: «myself» per me, «yourself» per te. \"Did you make it yourself?\" chiede se l'hai fatto proprio tu.",
+     "en": "To say that nobody is with you or helps you, use \"by myself\" or \"on my own\". \"Alone\" means with no other people: \"I live alone\". Use \"myself\" for I and \"yourself\" for you."
+    },
+    "items": [
+     {
+      "id": "l28-01-live-by-myself",
+      "en": "I live by myself",
+      "it_m": "Vivo da solo",
+      "it": "Vivo da sola",
+      "accept": [
+       "I live by myself",
+       "I live on my own",
+       "I live alone",
+       "I live all by myself",
+       "I live all alone",
+       "I live all on my own",
+       "I'm living by myself",
+       "I'm living on my own",
+       "I'm living alone",
+       "I am living by myself",
+       "I am living on my own",
+       "I am living alone"
+      ]
+     },
+     {
+      "id": "l28-01-did-it-by-myself",
+      "en": "I did it by myself",
+      "it_m": "L'ho fatto da solo",
+      "it": "L'ho fatto da sola",
+      "accept": [
+       "I did it by myself",
+       "I did it myself",
+       "I did it on my own",
+       "I did it alone",
+       "I did it all by myself",
+       "I did it all on my own",
+       "I did it all myself",
+       "I've done it by myself",
+       "I've done it myself",
+       "I've done it on my own",
+       "I've done it alone",
+       "I have done it by myself",
+       "I have done it myself",
+       "I have done it on my own",
+       "I have done it alone",
+       "I made it myself",
+       "I made it by myself",
+       "I made it on my own",
+       "I've made it myself",
+       "I have made it myself",
+       "I did it all alone"
+      ]
+     },
+     {
+      "id": "l28-01-can-do-it-myself",
+      "en": "I can do it myself",
+      "it_m": "Posso farlo da solo",
+      "it": "Posso farlo da sola",
+      "accept": [
+       "I can do it myself",
+       "I can do it by myself",
+       "I can do it on my own",
+       "I can do it alone",
+       "I can do it all by myself",
+       "I can make it myself",
+       "I can make it by myself",
+       "I can make it on my own",
+       "I can make it alone",
+       "I can make it all by myself",
+       "I can do it all on my own",
+       "I can do it all myself",
+       "I'm able to do it myself",
+       "I am able to do it myself"
+      ]
+     },
+     {
+      "id": "l28-01-often-eat-alone",
+      "en": "I often eat alone",
+      "it_m": "Mangio spesso da solo",
+      "it": "Mangio spesso da sola",
+      "accept": [
+       "I often eat alone",
+       "I often eat by myself",
+       "I often eat on my own",
+       "I eat alone often",
+       "I eat alone a lot",
+       "I eat by myself often",
+       "I eat by myself a lot",
+       "I eat on my own often",
+       "I eat on my own a lot",
+       "Often I eat alone",
+       "Often I eat by myself",
+       "Often I eat on my own",
+       "I often have meals alone"
+      ]
+     },
+     {
+      "id": "l28-01-make-it-yourself",
+      "en": "Did you make it yourself?",
+      "it": "L'hai fatto con le tue mani?",
+      "accept": [
+       "Did you make it yourself?",
+       "Did you make it by yourself?",
+       "Did you make it on your own?",
+       "Did you make this yourself?",
+       "Did you make this by yourself?",
+       "Did you make this on your own?",
+       "Did you do it yourself?",
+       "Did you do it by yourself?",
+       "Did you do it on your own?",
+       "Did you do this yourself?",
+       "Did you do this by yourself?",
+       "Did you do this on your own?",
+       "Have you made it yourself?",
+       "Have you made this yourself?",
+       "Did you make that yourself?",
+       "Did you make it with your own hands?",
+       "Did you make this with your own hands?",
+       "Did you make it with your hands?",
+       "Did you make it by hand?",
+       "Have you done it yourself?",
+       "Did you do it with your own hands?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l28-02",
+    "title": "Lui, lei, noi: da soli",
+    "teoria": {
+     "it": "La parola cambia con la persona. «himself» è per un uomo, «herself» per una donna, «ourselves» per noi. Per una cosa si usa «itself»: \"The oven turns itself off\". Anche in «on... own» c'è una parola che cambia: \"I travel on my own\", \"She travels on her own\".",
+     "en": "The word changes with the person: \"himself\", \"herself\", \"ourselves\", and \"itself\" for a thing. You can also say \"on her own\" or \"on our own\"."
+    },
+    "items": [
+     {
+      "id": "l28-02-travels-by-herself",
+      "en": "She travels by herself",
+      "it": "Lei viaggia da sola",
+      "accept": [
+       "She travels by herself",
+       "She travels on her own",
+       "She travels alone",
+       "She travels all by herself",
+       "She travels all alone",
+       "She travels solo",
+       "She's travelling by herself",
+       "She's travelling on her own",
+       "She's travelling alone",
+       "She's traveling by herself",
+       "She's traveling on her own",
+       "She's traveling alone",
+       "She is traveling by herself",
+       "She is traveling on her own",
+       "She is traveling alone",
+       "She is travelling by herself",
+       "She is travelling on her own",
+       "She is travelling alone",
+       "She's traveling solo"
+      ]
+     },
+     {
+      "id": "l28-02-cooks-by-himself",
+      "en": "He cooks by himself",
+      "it": "Lui cucina da solo",
+      "accept": [
+       "He cooks by himself",
+       "He cooks on his own",
+       "He cooks alone",
+       "He cooks all by himself",
+       "He cooks all on his own",
+       "He's cooking by himself",
+       "He's cooking on his own",
+       "He's cooking alone",
+       "He is cooking by himself",
+       "He is cooking on his own",
+       "He is cooking alone",
+       "He does the cooking himself"
+      ]
+     },
+     {
+      "id": "l28-02-dresses-herself",
+      "en": "My daughter gets dressed by herself",
+      "it": "Mia figlia si veste da sola",
+      "accept": [
+       "My daughter gets dressed by herself",
+       "My daughter gets dressed on her own",
+       "My daughter gets dressed herself",
+       "My daughter gets dressed all by herself",
+       "My daughter gets dressed alone",
+       "My daughter dresses herself",
+       "My daughter dresses by herself",
+       "My daughter dresses on her own",
+       "My daughter dresses alone",
+       "My daughter's getting dressed by herself",
+       "My daughter's getting dressed on her own",
+       "My daughter is getting dressed by herself",
+       "My daughter is getting dressed on her own",
+       "My daughter gets herself dressed",
+       "My daughter puts her clothes on by herself"
+      ]
+     },
+     {
+      "id": "l28-02-painted-ourselves",
+      "en": "We painted the kitchen ourselves",
+      "it_m": "Abbiamo dipinto la cucina da soli",
+      "it": "Abbiamo dipinto la cucina da sole",
+      "accept": [
+       "We painted the kitchen ourselves",
+       "We painted the kitchen by ourselves",
+       "We painted the kitchen on our own",
+       "We painted the kitchen alone",
+       "We've painted the kitchen ourselves",
+       "We've painted the kitchen by ourselves",
+       "We've painted the kitchen on our own",
+       "We have painted the kitchen ourselves",
+       "We have painted the kitchen by ourselves",
+       "We have painted the kitchen on our own",
+       "We painted the kitchen all by ourselves",
+       "We painted the kitchen all on our own",
+       "We painted the kitchen all ourselves",
+       "We ourselves painted the kitchen",
+       "We painted the kitchen all alone"
+      ]
+     },
+     {
+      "id": "l28-02-oven-turns-itself-off",
+      "en": "The oven turns itself off",
+      "it": "Il forno si spegne da solo",
+      "accept": [
+       "The oven turns itself off",
+       "The oven switches itself off",
+       "The oven shuts itself off",
+       "The oven turns off by itself",
+       "The oven turns off on its own",
+       "The oven turns off automatically",
+       "The oven switches off by itself",
+       "The oven switches off on its own",
+       "The oven switches off automatically",
+       "The oven shuts off by itself",
+       "The oven shuts off on its own",
+       "The oven shuts off automatically",
+       "The oven goes off by itself",
+       "The oven goes off on its own",
+       "The oven goes off automatically",
+       "The oven automatically turns off",
+       "The oven automatically switches off",
+       "The oven automatically shuts off",
+       "The oven turns itself off automatically"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l28-03",
+    "title": "Farsi male",
+    "teoria": {
+     "it": "«to hurt yourself» vuol dire farsi male. Al passato «hurt» non cambia: \"I hurt myself\". Si sente spesso anche \"I got hurt\". Per un taglio si usa «cut»: \"I cut myself\". Per dire di fare attenzione: \"Don't hurt yourself\".",
+     "en": "\"To hurt yourself\" means to get an injury. The past is also \"hurt\": \"I hurt myself\". For a cut, say \"I cut myself\"."
+    },
+    "items": [
+     {
+      "id": "l28-03-i-hurt-myself",
+      "en": "I hurt myself",
+      "it_m": "Mi sono fatto male",
+      "it": "Mi sono fatta male",
+      "accept": [
+       "I hurt myself",
+       "I've hurt myself",
+       "I have hurt myself",
+       "I got hurt",
+       "I got injured",
+       "I've got hurt",
+       "I've gotten hurt",
+       "I have got hurt",
+       "I have gotten hurt",
+       "I injured myself",
+       "I've injured myself",
+       "I have injured myself",
+       "I'm hurt",
+       "I am hurt"
+      ]
+     },
+     {
+      "id": "l28-03-did-you-hurt-yourself",
+      "en": "Did you hurt yourself?",
+      "it": "Ti sei fatta male? (a una donna)",
+      "accept": [
+       "Did you hurt yourself?",
+       "Did you injure yourself?",
+       "Have you hurt yourself?",
+       "Have you injured yourself?",
+       "Did you get hurt?",
+       "Did you get injured?",
+       "Have you got hurt?",
+       "Have you gotten hurt?",
+       "Are you hurt?",
+       "Are you injured?"
+      ]
+     },
+     {
+      "id": "l28-03-dont-hurt-yourself",
+      "en": "Don't hurt yourself",
+      "it": "Non farti male",
+      "accept": [
+       "Don't hurt yourself",
+       "Don't injure yourself",
+       "Do not hurt yourself",
+       "Do not injure yourself",
+       "Don't get hurt",
+       "Don't get injured",
+       "Do not get hurt",
+       "Do not get injured"
+      ]
+     },
+     {
+      "id": "l28-03-cut-myself",
+      "en": "I cut myself with a knife",
+      "it_m": "Mi sono tagliato con un coltello",
+      "it": "Mi sono tagliata con un coltello",
+      "accept": [
+       "I cut myself with a knife",
+       "I cut myself on a knife",
+       "I've cut myself with a knife",
+       "I've cut myself on a knife",
+       "I have cut myself with a knife",
+       "I have cut myself on a knife"
+      ]
+     },
+     {
+      "id": "l28-03-son-hurt-himself",
+      "en": "My son hurt himself playing",
+      "it": "Mio figlio si è fatto male giocando",
+      "accept": [
+       "My son hurt himself playing",
+       "My son hurt himself while playing",
+       "My son hurt himself while he was playing",
+       "My son hurt himself when he was playing",
+       "My son got hurt playing",
+       "My son got hurt while playing",
+       "My son got hurt while he was playing",
+       "My son got hurt when he was playing",
+       "My son has hurt himself playing",
+       "My son has hurt himself while playing",
+       "My son injured himself playing",
+       "My son injured himself while playing"
+      ]
+     },
+     {
+      "id": "l28-03-nobody-got-hurt",
+      "en": "Nobody got hurt",
+      "it": "Non si è fatto male nessuno",
+      "accept": [
+       "Nobody got hurt",
+       "Nobody got injured",
+       "Nobody was hurt",
+       "Nobody was injured",
+       "No one got hurt",
+       "No one got injured",
+       "No one was hurt",
+       "No one was injured",
+       "Nobody is hurt",
+       "Nobody has been hurt",
+       "No one is hurt",
+       "No one has been hurt",
+       "Nobody has got hurt",
+       "No one has got hurt",
+       "Nobody hurt themselves",
+       "Nobody hurt himself",
+       "No one hurt themselves",
+       "No one hurt himself",
+       "Nobody's hurt",
+       "No one's hurt",
+       "Nobody has gotten hurt",
+       "No one has gotten hurt"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l28-04",
+    "title": "Serviti e divertiti",
+    "teoria": {
+     "it": "Alcune frasi gentili usano «yourself». A tavola \"Help yourself\" vuol dire «serviti pure». A chi esce si dice \"Enjoy yourself\", cioè «divertiti». Al passato: \"We really enjoyed ourselves\". Con più persone «yourself» diventa «yourselves».",
+     "en": "\"Help yourself\" means take what you like. \"Enjoy yourself\" means have a good time. For more than one person, say \"yourselves\"."
+    },
+    "items": [
+     {
+      "id": "l28-04-help-yourself-to-cake",
+      "en": "Help yourself to some cake",
+      "it": "Serviti pure la torta",
+      "accept": [
+       "Help yourself to some cake",
+       "Help yourself to the cake",
+       "Help yourself to cake",
+       "Please help yourself to some cake",
+       "Please help yourself to the cake",
+       "Please help yourself to cake",
+       "Help yourself to some cake, please",
+       "Help yourself to the cake, please",
+       "Feel free to help yourself to some cake",
+       "Feel free to help yourself to the cake",
+       "Feel free to help yourself to cake",
+       "Have some cake",
+       "Please have some cake",
+       "Take some cake",
+       "Serve yourself some cake",
+       "Help yourself to a piece of cake",
+       "Help yourself to a slice of cake"
+      ]
+     },
+     {
+      "id": "l28-04-enjoy-yourself",
+      "en": "Enjoy yourself!",
+      "it": "Divertiti!",
+      "accept": [
+       "Enjoy yourself!",
+       "Have fun!",
+       "Have a good time!",
+       "Have a great time!",
+       "Have a nice time!",
+       "Have a lovely time!",
+       "Enjoy!"
+      ]
+     },
+     {
+      "id": "l28-04-enjoyed-ourselves",
+      "en": "We really enjoyed ourselves",
+      "it_m": "Ci siamo divertiti molto",
+      "it": "Ci siamo divertite molto",
+      "accept": [
+       "We really enjoyed ourselves",
+       "We really enjoyed ourselves very much",
+       "We enjoyed ourselves a lot",
+       "We enjoyed ourselves very much",
+       "We had a lot of fun",
+       "We had lots of fun",
+       "We had so much fun",
+       "We had great fun",
+       "We had really good fun",
+       "We had a great time",
+       "We had a really good time",
+       "We had a very good time",
+       "We had a lovely time",
+       "We had a wonderful time",
+       "We've had a lot of fun",
+       "We have had a lot of fun",
+       "We really had fun",
+       "We had a really great time"
+      ]
+     },
+     {
+      "id": "l28-04-enjoyed-myself-party",
+      "en": "I enjoyed myself at the party",
+      "it_m": "Alla festa mi sono divertito",
+      "it": "Alla festa mi sono divertita",
+      "accept": [
+       "I enjoyed myself at the party",
+       "At the party I enjoyed myself",
+       "I had fun at the party",
+       "I had a lot of fun at the party",
+       "I had a good time at the party",
+       "I had a great time at the party",
+       "I had a nice time at the party",
+       "I had a lovely time at the party",
+       "At the party I had fun",
+       "At the party I had a good time",
+       "At the party I had a great time",
+       "I've enjoyed myself at the party",
+       "I have enjoyed myself at the party",
+       "I had a really good time at the party",
+       "I enjoyed the party",
+       "I really enjoyed the party"
+      ]
+     },
+     {
+      "id": "l28-04-take-care-of-yourself",
+      "en": "Take care of yourself",
+      "it": "Abbi cura di te",
+      "accept": [
+       "Take care of yourself",
+       "Take good care of yourself",
+       "Take care",
+       "Look after yourself"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l28-05",
+    "title": "A me stessa, a te stesso",
+    "teoria": {
+     "it_m": "«myself» e «yourself» si usano anche quando chi fa l'azione e chi la riceve sono la stessa persona. \"I talk to myself\" vuol dire «parlo da solo». \"I bought myself a present\" vuol dire «mi sono fatto un regalo». Per dare coraggio: \"Believe in yourself\".",
+     "it": "«myself» e «yourself» si usano anche quando chi fa l'azione e chi la riceve sono la stessa persona. \"I talk to myself\" vuol dire «parlo da sola». \"I bought myself a present\" vuol dire «mi sono fatta un regalo». Per dare coraggio: \"Believe in yourself\".",
+     "en": "Use \"myself\" or \"yourself\" when the same person does and gets the action: \"I talk to myself\", \"Believe in yourself\"."
+    },
+    "items": [
+     {
+      "id": "l28-05-talk-to-myself",
+      "en": "I sometimes talk to myself",
+      "it_m": "A volte parlo da solo",
+      "it": "A volte parlo da sola",
+      "accept": [
+       "I sometimes talk to myself",
+       "I sometimes speak to myself",
+       "Sometimes I talk to myself",
+       "Sometimes I speak to myself",
+       "I talk to myself sometimes",
+       "I talk to myself at times",
+       "I talk to myself from time to time",
+       "I talk to myself now and then",
+       "I speak to myself sometimes",
+       "I speak to myself at times",
+       "I speak to myself from time to time",
+       "I speak to myself now and then",
+       "At times I talk to myself",
+       "At times I speak to myself",
+       "From time to time I talk to myself",
+       "From time to time I speak to myself",
+       "Occasionally I talk to myself",
+       "I occasionally talk to myself"
+      ]
+     },
+     {
+      "id": "l28-05-bought-myself-a-present",
+      "en": "I bought myself a present",
+      "it_m": "Mi sono fatto un regalo",
+      "it": "Mi sono fatta un regalo",
+      "accept": [
+       "I bought myself a present",
+       "I bought myself a gift",
+       "I got myself a present",
+       "I got myself a gift",
+       "I gave myself a present",
+       "I gave myself a gift",
+       "I've bought myself a present",
+       "I've bought myself a gift",
+       "I've got myself a present",
+       "I've got myself a gift",
+       "I've given myself a present",
+       "I've given myself a gift",
+       "I have bought myself a present",
+       "I have bought myself a gift",
+       "I have got myself a present",
+       "I have got myself a gift",
+       "I have given myself a present",
+       "I have given myself a gift",
+       "I treated myself to a present",
+       "I treated myself to a gift",
+       "I treated myself",
+       "I bought a present for myself",
+       "I bought a gift for myself"
+      ]
+     },
+     {
+      "id": "l28-05-believe-in-yourself",
+      "en": "Believe in yourself",
+      "it": "Credi in te",
+      "accept": [
+       "Believe in yourself",
+       "Have faith in yourself",
+       "Have confidence in yourself",
+       "Trust in yourself",
+       "Trust yourself"
+      ]
+     },
+     {
+      "id": "l28-05-dont-blame-yourself",
+      "en": "Don't blame yourself",
+      "it": "Non darti la colpa",
+      "accept": [
+       "Don't blame yourself",
+       "Do not blame yourself",
+       "Don't put the blame on yourself"
+      ]
+     },
+     {
+      "id": "l28-05-look-at-yourself",
+      "en": "Look at yourself in the mirror",
+      "it": "Guardati allo specchio",
+      "accept": [
+       "Look at yourself in the mirror",
+       "Take a look at yourself in the mirror",
+       "Have a look at yourself in the mirror",
+       "Look in the mirror",
+       "Look at yourself in a mirror",
+       "Take a look in the mirror",
+       "Have a look in the mirror"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l29",
+  "title": "È stato aperto, è fatto di legno",
+  "lessons": [
+   {
+    "id": "l29-01",
+    "title": "Di che cosa è fatto",
+    "teoria": {
+     "it": "Per dire di che materiale è una cosa si usa «is made of»: \"This table is made of wood\". Con più cose si usa «are made of». Quando la materia si trasforma e non si riconosce più, si usa spesso «from»: \"Cheese is made from milk\". Per chiedere: \"What is it made of?\".",
+     "en": "Use \"is made of\" or \"are made of\" for the material of a thing. Use \"made from\" when the material changes a lot: \"Cheese is made from milk\"."
+    },
+    "items": [
+     {
+      "id": "l29-01-table-made-of-wood",
+      "en": "This table is made of wood",
+      "it": "Questo tavolo è fatto di legno",
+      "accept": [
+       "This table is made of wood",
+       "This table is made out of wood",
+       "This table is made from wood",
+       "This table's made of wood",
+       "This table is wooden"
+      ]
+     },
+     {
+      "id": "l29-01-bag-made-of-leather",
+      "en": "My bag is made of leather",
+      "it": "La mia borsa è fatta di pelle",
+      "accept": [
+       "My bag is made of leather",
+       "My bag is made out of leather",
+       "My bag is made from leather",
+       "My handbag is made of leather",
+       "My handbag is made out of leather",
+       "My handbag is made from leather",
+       "My purse is made of leather",
+       "My purse is made out of leather",
+       "My purse is made from leather",
+       "My bag is leather",
+       "My handbag is leather",
+       "My purse is leather",
+       "My bag's made of leather",
+       "My handbag's made of leather",
+       "My purse's made of leather"
+      ]
+     },
+     {
+      "id": "l29-01-shoes-made-of-plastic",
+      "en": "These shoes are made of plastic",
+      "it": "Queste scarpe sono fatte di plastica",
+      "accept": [
+       "These shoes are made of plastic",
+       "These shoes are made out of plastic",
+       "These shoes are made from plastic",
+       "These shoes are plastic"
+      ]
+     },
+     {
+      "id": "l29-01-what-is-it-made-of",
+      "en": "What is it made of?",
+      "it": "Di che cosa è fatto?",
+      "accept": [
+       "What is it made of?",
+       "What is it made out of?",
+       "What is it made from?",
+       "What's it made of?",
+       "What's it made out of?",
+       "What's it made from?",
+       "What is this made of?",
+       "What is this made out of?",
+       "What is this made from?",
+       "What is that made of?",
+       "What is that made out of?",
+       "What is that made from?",
+       "What's this made of?",
+       "What's that made of?",
+       "What's this made out of?",
+       "What's this made from?",
+       "What's that made out of?",
+       "What's that made from?"
+      ]
+     },
+     {
+      "id": "l29-01-house-made-of-stone",
+      "en": "The house is made of stone",
+      "it": "La casa è fatta di pietra",
+      "accept": [
+       "The house is made of stone",
+       "The house is made out of stone",
+       "The house is made from stone",
+       "The house is built of stone",
+       "The house is built out of stone",
+       "The house is built from stone",
+       "The house's made of stone",
+       "The house is stone"
+      ]
+     },
+     {
+      "id": "l29-01-cheese-made-from-milk",
+      "en": "Cheese is made from milk",
+      "it": "Il formaggio si fa con il latte",
+      "accept": [
+       "Cheese is made from milk",
+       "Cheese is made with milk",
+       "Cheese is made out of milk",
+       "You make cheese from milk",
+       "You make cheese with milk",
+       "You make cheese out of milk",
+       "People make cheese from milk",
+       "People make cheese with milk",
+       "People make cheese out of milk",
+       "They make cheese from milk",
+       "They make cheese with milk",
+       "They make cheese out of milk",
+       "We make cheese from milk",
+       "We make cheese with milk",
+       "We make cheese out of milk"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l29-02",
+    "title": "Costruito, fatto, dipinto",
+    "teoria": {
+     "it": "Per dire quando o da chi è stata fatta una cosa si usa «was» o «were» e poi parole come «built», «made», «painted», «taken». \"My house was built in 1990\". Per dire chi l'ha fatta si aggiunge «by»: \"It was painted by my grandmother\". Per chiedere: \"When was it built?\".",
+     "en": "Use \"was\" or \"were\" with \"built\", \"made\", \"painted\" or \"taken\". Add \"by\" to say who did it: \"It was painted by my grandmother\"."
+    },
+    "items": [
+     {
+      "id": "l29-02-house-built-long-ago",
+      "en": "My house was built a long time ago",
+      "it": "La mia casa è stata costruita molto tempo fa",
+      "accept": [
+       "My house was built a long time ago",
+       "My house was built long ago",
+       "My house was built a long while ago",
+       "My house was built ages ago",
+       "My house was built a very long time ago",
+       "My house was constructed a long time ago",
+       "My house was constructed long ago",
+       "My house was constructed a long while ago",
+       "My house was constructed ages ago",
+       "My house was constructed a very long time ago",
+       "My home was built a long time ago",
+       "My home was built long ago",
+       "My home was built a long while ago",
+       "My home was built ages ago",
+       "My home was built a very long time ago",
+       "My home was constructed a long time ago",
+       "My home was constructed long ago",
+       "My home was constructed a long while ago",
+       "My home was constructed ages ago",
+       "My home was constructed a very long time ago",
+       "They built my house a long time ago"
+      ]
+     },
+     {
+      "id": "l29-02-when-was-bridge-built",
+      "en": "When was this bridge built?",
+      "it": "Quando è stato costruito questo ponte?",
+      "accept": [
+       "When was this bridge built?",
+       "When was this bridge constructed?",
+       "When was this bridge made?",
+       "When did they build this bridge?"
+      ]
+     },
+     {
+      "id": "l29-02-photo-taken-in-summer",
+      "en": "This photo was taken in the summer",
+      "it": "Questa foto è stata fatta in estate",
+      "accept": [
+       "This photo was taken in the summer",
+       "This photo was taken in summer",
+       "This photo was taken during the summer",
+       "This picture was taken in the summer",
+       "This picture was taken in summer",
+       "This picture was taken during the summer",
+       "This photograph was taken in the summer",
+       "This photograph was taken in summer",
+       "This photograph was taken during the summer",
+       "This photo was taken in the summertime",
+       "This picture was taken in the summertime",
+       "This photograph was taken in the summertime"
+      ]
+     },
+     {
+      "id": "l29-02-painting-by-grandmother",
+      "en": "The picture was painted by my grandmother",
+      "it": "Il quadro è stato dipinto da mia nonna",
+      "accept": [
+       "The picture was painted by my grandmother",
+       "The picture was painted by my grandma",
+       "The picture was painted by my granny",
+       "The picture was painted by my nan",
+       "The painting was painted by my grandmother",
+       "The painting was painted by my grandma",
+       "The painting was painted by my granny",
+       "The painting was painted by my nan",
+       "The picture was done by my grandmother",
+       "The picture was done by my grandma",
+       "The painting was done by my grandmother",
+       "The painting was done by my grandma",
+       "My grandmother painted the picture",
+       "My grandma painted the picture",
+       "My grandmother painted the painting",
+       "My grandma painted the painting"
+      ]
+     },
+     {
+      "id": "l29-02-bread-made-this-morning",
+      "en": "The bread was made this morning",
+      "it": "Il pane è stato fatto stamattina",
+      "accept": [
+       "The bread was made this morning",
+       "The bread was baked this morning",
+       "This morning the bread was made",
+       "This morning the bread was baked",
+       "The bread has been made this morning",
+       "The bread has been baked this morning",
+       "They made the bread this morning",
+       "They baked the bread this morning"
+      ]
+     },
+     {
+      "id": "l29-02-where-shoes-made",
+      "en": "Where were these shoes made?",
+      "it": "Dove sono state fatte queste scarpe?",
+      "accept": [
+       "Where were these shoes made?",
+       "Where were these shoes manufactured?",
+       "Where were these shoes produced?",
+       "Where did they make these shoes?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l29-03",
+    "title": "Aperto, chiuso, trovato",
+    "teoria": {
+     "it": "Per raccontare che cosa è successo a una cosa o a una persona si usa di solito «was» (con «I», «he», «she», «it») o «were» (con «you», «we», «they»): \"The road was closed\", \"We were invited\". Non serve dire chi l'ha fatto. Il «non» si mette dopo «was» o «were»: \"It wasn't opened\". Per dire quando, si aggiunge il momento: \"The park was opened yesterday\".",
+     "en": "Use \"was\" (I, he, she, it) or \"were\" (you, we, they) to say what happened to a thing or a person. Who did it is not important: \"The road was closed\"."
+    },
+    "items": [
+     {
+      "id": "l29-03-park-opened-yesterday",
+      "en": "The new park was opened yesterday",
+      "it": "Il nuovo parco è stato aperto ieri",
+      "accept": [
+       "The new park was opened yesterday",
+       "The new park opened yesterday",
+       "The new park was inaugurated yesterday",
+       "Yesterday the new park was opened",
+       "Yesterday the new park opened",
+       "They opened the new park yesterday"
+      ]
+     },
+     {
+      "id": "l29-03-museum-closed-last-year",
+      "en": "The museum was closed last year",
+      "it": "Il museo è stato chiuso l'anno scorso",
+      "accept": [
+       "The museum was closed last year",
+       "The museum closed last year",
+       "The museum was shut last year",
+       "The museum shut last year",
+       "The museum got closed last year",
+       "The museum was closed down last year",
+       "The museum closed down last year",
+       "The museum was shut down last year",
+       "Last year the museum was closed",
+       "Last year the museum closed",
+       "Last year the museum was closed down",
+       "Last year the museum closed down",
+       "They closed the museum last year"
+      ]
+     },
+     {
+      "id": "l29-03-road-was-closed",
+      "en": "The road was closed",
+      "it": "La strada è stata chiusa",
+      "accept": [
+       "The road was closed",
+       "The road was shut",
+       "The road has been closed",
+       "The road has been shut",
+       "The road got closed",
+       "The road got shut",
+       "The street was closed",
+       "The street was shut",
+       "The street has been closed",
+       "The street has been shut",
+       "The street got closed",
+       "The street got shut",
+       "The road was closed off",
+       "The road has been closed off",
+       "The street was closed off",
+       "The street has been closed off",
+       "They closed the road"
+      ]
+     },
+     {
+      "id": "l29-03-game-was-canceled",
+      "en": "The game was canceled",
+      "it": "La partita è stata annullata",
+      "accept": [
+       "The game was canceled",
+       "The game was cancelled",
+       "The game has been canceled",
+       "The game has been cancelled",
+       "The game got canceled",
+       "The game got cancelled",
+       "The match was canceled",
+       "The match was cancelled",
+       "The match has been canceled",
+       "The match has been cancelled",
+       "The match got canceled",
+       "The match got cancelled",
+       "The game was called off",
+       "The game has been called off",
+       "The match was called off",
+       "The match has been called off",
+       "They canceled the game",
+       "They cancelled the game"
+      ]
+     },
+     {
+      "id": "l29-03-wallet-was-found",
+      "en": "My wallet was found",
+      "it": "Il mio portafoglio è stato trovato",
+      "accept": [
+       "My wallet was found",
+       "My wallet has been found",
+       "My wallet got found",
+       "My wallet's been found",
+       "They found my wallet"
+      ]
+     },
+     {
+      "id": "l29-03-we-were-invited",
+      "en": "We were invited",
+      "it_m": "Siamo stati invitati",
+      "it": "Siamo state invitate",
+      "accept": [
+       "We were invited",
+       "We have been invited",
+       "We got invited",
+       "We've been invited",
+       "They invited us"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l29-04",
+    "title": "Compreso, servito, venduto",
+    "teoria": {
+     "it": "Per le regole e le abitudini di un posto si usa «is» o «are» e poi parole come «included», «sold», «served». \"Breakfast is included\" vuol dire che la colazione è compresa. \"Tickets are sold here\" vuol dire che qui si vendono i biglietti. Il «non» si mette dopo «is» o «are»: \"Water isn't included\". Si legge spesso sui cartelli e nei menu.",
+     "en": "Use \"is\" or \"are\" with \"included\", \"sold\", \"served\" or \"cleaned\" for what usually happens in a place: \"Breakfast is included\"."
+    },
+    "items": [
+     {
+      "id": "l29-04-breakfast-is-included",
+      "en": "Breakfast is included",
+      "it": "La colazione è compresa",
+      "accept": [
+       "Breakfast is included",
+       "The breakfast is included",
+       "Breakfast's included",
+       "The breakfast's included",
+       "Breakfast is included in the price"
+      ]
+     },
+     {
+      "id": "l29-04-water-isnt-included",
+      "en": "Water isn't included",
+      "it": "L'acqua non è compresa",
+      "accept": [
+       "Water isn't included",
+       "Water is not included",
+       "The water isn't included",
+       "The water is not included",
+       "Water's not included",
+       "The water's not included",
+       "Water is not included in the price"
+      ]
+     },
+     {
+      "id": "l29-04-tickets-are-sold-here",
+      "en": "Tickets are sold here",
+      "it": "I biglietti si vendono qui",
+      "accept": [
+       "Tickets are sold here",
+       "The tickets are sold here",
+       "They sell tickets here",
+       "They sell the tickets here",
+       "We sell tickets here",
+       "We sell the tickets here",
+       "Tickets are on sale here",
+       "The tickets are on sale here",
+       "Here tickets are sold",
+       "Here the tickets are sold"
+      ]
+     },
+     {
+      "id": "l29-04-english-is-spoken",
+      "en": "English is spoken here",
+      "it": "Qui si parla inglese",
+      "accept": [
+       "English is spoken here",
+       "Here English is spoken",
+       "They speak English here",
+       "People speak English here",
+       "We speak English here",
+       "Here they speak English",
+       "Here people speak English",
+       "Here we speak English",
+       "English spoken here"
+      ]
+     },
+     {
+      "id": "l29-04-rooms-cleaned-every-day",
+      "en": "The rooms are cleaned every day",
+      "it": "Le camere vengono pulite ogni giorno",
+      "accept": [
+       "The rooms are cleaned every day",
+       "The rooms are cleaned daily",
+       "The rooms are cleaned each day",
+       "The rooms get cleaned every day",
+       "The rooms get cleaned daily",
+       "The rooms get cleaned each day",
+       "They clean the rooms every day",
+       "They clean the rooms daily",
+       "They clean the rooms each day",
+       "We clean the rooms every day",
+       "We clean the rooms daily",
+       "We clean the rooms each day",
+       "Every day the rooms are cleaned"
+      ]
+     },
+     {
+      "id": "l29-04-dinner-served-at-eight",
+      "en": "Dinner is served at eight",
+      "it": "La cena viene servita alle otto",
+      "accept": [
+       "Dinner is served at eight",
+       "Dinner is served at 8",
+       "Dinner is served at 8:00",
+       "Dinner is served at eight o'clock",
+       "The dinner is served at eight",
+       "The dinner is served at 8",
+       "The dinner is served at 8:00",
+       "The dinner is served at eight o'clock",
+       "They serve dinner at eight",
+       "They serve dinner at 8",
+       "They serve the dinner at eight",
+       "They serve the dinner at 8",
+       "We serve dinner at eight",
+       "We serve dinner at 8",
+       "We serve the dinner at eight",
+       "We serve the dinner at 8"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l30",
+  "title": "Ha detto che…",
+  "lessons": [
+   {
+    "id": "l30-01",
+    "title": "Ha detto che…",
+    "teoria": {
+     "it": "Per raccontare le parole di un'altra persona si usa «said»: \"He said he was tired\". La parola «that» vuol dire «che», e si può anche togliere. Spesso il verbo va un passo indietro: «is» diventa «was», «will» diventa «would». Se la cosa è ancora vera, va bene anche il presente: \"He said he is tired\".",
+     "en": "Use \"said\" to tell what a person said. \"That\" is not necessary. The verb often goes back: \"is\" becomes \"was\", \"will\" becomes \"would\"."
+    },
+    "items": [
+     {
+      "id": "l30-01-said-he-was-tired",
+      "en": "He said he was tired",
+      "it": "Lui ha detto che è stanco",
+      "accept": [
+       "He said he was tired",
+       "He said that he was tired",
+       "He said that he is tired",
+       "He said he is tired",
+       "He has said that he is tired",
+       "He has said he is tired",
+       "He said that he's tired",
+       "He said he's tired",
+       "He has said that he's tired",
+       "He has said he's tired"
+      ]
+     },
+     {
+      "id": "l30-01-said-she-was-hungry",
+      "en": "She said she was hungry",
+      "it": "Lei ha detto che ha fame",
+      "accept": [
+       "She said she was hungry",
+       "She said that she was hungry",
+       "She said that she is hungry",
+       "She said she is hungry",
+       "She has said that she is hungry",
+       "She has said she is hungry",
+       "She said that she's hungry",
+       "She said she's hungry",
+       "She has said that she's hungry",
+       "She has said she's hungry"
+      ]
+     },
+     {
+      "id": "l30-01-said-he-would-come",
+      "en": "He said he would come tomorrow",
+      "it": "Lui ha detto che verrà domani",
+      "accept": [
+       "He said he would come tomorrow",
+       "He said that he would come tomorrow",
+       "He said that he'd come tomorrow",
+       "He said that he will come tomorrow",
+       "He said that he'll come tomorrow",
+       "He said he'd come tomorrow",
+       "He said he will come tomorrow",
+       "He said he'll come tomorrow",
+       "He said that he is coming tomorrow",
+       "He said that he's coming tomorrow",
+       "He said that he was coming tomorrow",
+       "He said he is coming tomorrow",
+       "He said he's coming tomorrow",
+       "He said he was coming tomorrow",
+       "He said that he is going to come tomorrow",
+       "He said that he's going to come tomorrow",
+       "He said that he was going to come tomorrow",
+       "He said he is going to come tomorrow",
+       "He said he's going to come tomorrow",
+       "He said he was going to come tomorrow"
+      ]
+     },
+     {
+      "id": "l30-01-said-they-couldnt-come",
+      "en": "They said they couldn't come",
+      "it": "Loro hanno detto che non possono venire",
+      "accept": [
+       "They said they couldn't come",
+       "They said that they couldn't come",
+       "They said that they could not come",
+       "They said that they can't come",
+       "They said that they cannot come",
+       "They said that they can not come",
+       "They said they could not come",
+       "They said they can't come",
+       "They said they cannot come",
+       "They said they can not come",
+       "They have said that they can't come",
+       "They have said that they cannot come",
+       "They have said they can't come",
+       "They have said they cannot come",
+       "They said that they weren't able to come",
+       "They said that they were not able to come",
+       "They said that they aren't able to come",
+       "They said that they are not able to come",
+       "They said they weren't able to come",
+       "They said they were not able to come",
+       "They said they aren't able to come",
+       "They said they are not able to come"
+      ]
+     },
+     {
+      "id": "l30-01-said-it-was-raining",
+      "en": "He said it was raining",
+      "it": "Lui ha detto che sta piovendo",
+      "accept": [
+       "He said it was raining",
+       "He said that it was raining",
+       "He said that it is raining",
+       "He said it is raining",
+       "He has said that it is raining",
+       "He has said it is raining",
+       "He said that it's raining",
+       "He said it's raining",
+       "He has said that it's raining",
+       "He has said it's raining"
+      ]
+     },
+     {
+      "id": "l30-01-said-she-liked-music",
+      "en": "She said she liked music",
+      "it": "Lei ha detto che le piace la musica",
+      "accept": [
+       "She said she liked music",
+       "She said that she liked music",
+       "She said that she likes music",
+       "She said she likes music",
+       "She has said that she likes music",
+       "She has said she likes music",
+       "She said that she enjoyed music",
+       "She said she enjoyed music",
+       "She said that she enjoys music",
+       "She said she enjoys music",
+       "She has said that she enjoys music",
+       "She has said she enjoys music"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l30-02",
+    "title": "Mi ha detto che…",
+    "teoria": {
+     "it": "Per raccontare parole con «told», bisogna dire a chi erano rivolte: \"She told me she was married\". Dopo «told» viene subito la persona: «me», «you», «him», «her». Con «said» invece la persona di solito non c'è: \"She said she was married\". Anche qui «that» si può togliere.",
+     "en": "Here \"told\" needs a person after it: \"She told me\", \"I told him\". \"Said\" usually has no person: \"She said she was married\"."
+    },
+    "items": [
+     {
+      "id": "l30-02-told-me-she-was-married",
+      "en": "She told me she was married",
+      "it": "Lei mi ha detto che è sposata",
+      "accept": [
+       "She told me she was married",
+       "She told me that she was married",
+       "She said to me that she was married",
+       "She said to me she was married",
+       "She told me that she is married",
+       "She told me she is married",
+       "She said to me that she is married",
+       "She said to me she is married",
+       "She told me that she's married",
+       "She told me she's married",
+       "She said to me that she's married",
+       "She said to me she's married",
+       "She has told me she is married",
+       "She has told me that she is married",
+       "She has told me she's married",
+       "She has told me that she's married"
+      ]
+     },
+     {
+      "id": "l30-02-told-me-he-worked-here",
+      "en": "He told me he worked here",
+      "it": "Lui mi ha detto che lavora qui",
+      "accept": [
+       "He told me he worked here",
+       "He told me that he worked here",
+       "He said to me that he worked here",
+       "He said to me he worked here",
+       "He told me that he works here",
+       "He told me he works here",
+       "He said to me that he works here",
+       "He said to me he works here",
+       "He told me that he was working here",
+       "He told me he was working here",
+       "He said to me that he was working here",
+       "He said to me he was working here",
+       "He told me that he is working here",
+       "He told me he is working here",
+       "He said to me that he is working here",
+       "He said to me he is working here",
+       "He told me that he's working here",
+       "He told me he's working here",
+       "He said to me that he's working here",
+       "He said to me he's working here",
+       "He has told me he works here",
+       "He has told me that he works here",
+       "He has told me he's working here",
+       "He has told me that he's working here"
+      ]
+     },
+     {
+      "id": "l30-02-told-me-she-had-a-dog",
+      "en": "She told me she had a dog",
+      "it": "Lei mi ha detto che ha un cane",
+      "accept": [
+       "She told me she had a dog",
+       "She told me that she had a dog",
+       "She said to me that she had a dog",
+       "She said to me she had a dog",
+       "She told me that she has a dog",
+       "She told me she has a dog",
+       "She said to me that she has a dog",
+       "She said to me she has a dog",
+       "She told me that she has got a dog",
+       "She told me she has got a dog",
+       "She said to me that she has got a dog",
+       "She said to me she has got a dog",
+       "She told me that she's got a dog",
+       "She told me she's got a dog",
+       "She said to me that she's got a dog",
+       "She said to me she's got a dog",
+       "She has told me she has a dog",
+       "She has told me that she has a dog",
+       "She has told me she's got a dog",
+       "She has told me that she's got a dog"
+      ]
+     },
+     {
+      "id": "l30-02-told-me-she-didnt-know",
+      "en": "She told me she didn't know",
+      "it": "Lei mi ha detto che non lo sa",
+      "accept": [
+       "She told me she didn't know",
+       "She told me that she didn't know",
+       "She told me that she did not know",
+       "She told me that she doesn't know",
+       "She told me that she does not know",
+       "She told me she did not know",
+       "She told me she doesn't know",
+       "She told me she does not know",
+       "She told me that she didn't know it",
+       "She told me that she does not know it",
+       "She told me that she did not know it",
+       "She told me that she doesn't know it",
+       "She told me she didn't know it",
+       "She told me she does not know it",
+       "She told me she did not know it",
+       "She told me she doesn't know it",
+       "She said to me that she didn't know",
+       "She said to me that she doesn't know",
+       "She said to me she didn't know",
+       "She said to me she doesn't know",
+       "She has told me she does not know",
+       "She has told me she doesn't know",
+       "She has told me that she doesn't know",
+       "She has told me that she does not know"
+      ]
+     },
+     {
+      "id": "l30-02-told-him-i-was-ready",
+      "en": "I told him I was ready",
+      "it_m": "Gli ho detto che sono pronto",
+      "it": "Gli ho detto che sono pronta",
+      "accept": [
+       "I told him I was ready",
+       "I told him that I was ready",
+       "I told him that I am ready",
+       "I told him that I'm ready",
+       "I told him I am ready",
+       "I told him I'm ready",
+       "I said to him that I was ready",
+       "I said to him that I am ready",
+       "I said to him that I'm ready",
+       "I said to him I was ready",
+       "I said to him I am ready",
+       "I said to him I'm ready",
+       "I've told him that I am ready",
+       "I've told him that I'm ready",
+       "I've told him I am ready",
+       "I've told him I'm ready",
+       "I have told him that I am ready",
+       "I have told him that I'm ready",
+       "I have told him I am ready",
+       "I have told him I'm ready",
+       "I told them I was ready",
+       "I told them that I was ready",
+       "I told them I'm ready",
+       "I told them I am ready"
+      ]
+     },
+     {
+      "id": "l30-02-who-told-you",
+      "en": "Who told you that?",
+      "it": "Chi te l'ha detto?",
+      "accept": [
+       "Who told you that?",
+       "Who told you this?",
+       "Who told you it?",
+       "Who told you so?",
+       "Who told you?",
+       "Who has told you that?",
+       "Who has told you this?",
+       "Who has told you it?",
+       "Who has told you so?",
+       "Who has told you?",
+       "Who was it that told you?",
+       "Who said that to you?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l30-03",
+    "title": "Mi ha chiesto se…",
+    "teoria": {
+     "it": "Per raccontare una domanda si usa «asked». Se la domanda vuole un sì o un no, dopo si mette «if», cioè «se»: \"He asked me if I was tired\". L'ordine è quello di una frase normale, senza «do»: \"She asked me where I lived\". Anche qui il verbo spesso va un passo indietro.",
+     "en": "Use \"asked\" to tell a question. Use \"if\" for a yes or no question. The words go in the same order as a normal sentence: \"She asked me where I lived\"."
+    },
+    "items": [
+     {
+      "id": "l30-03-asked-if-i-was-tired",
+      "en": "He asked me if I was tired",
+      "it_m": "Lui mi ha chiesto se sono stanco",
+      "it": "Lui mi ha chiesto se sono stanca",
+      "accept": [
+       "He asked me if I was tired",
+       "He asked me whether I was tired",
+       "He asked me if I am tired",
+       "He asked me whether I am tired",
+       "He asked me if I'm tired",
+       "He asked me whether I'm tired",
+       "He has asked me if I am tired",
+       "He has asked me if I'm tired",
+       "He asked if I was tired",
+       "He asked whether I was tired",
+       "He asked if I am tired",
+       "He asked whether I am tired",
+       "He asked if I'm tired",
+       "He asked whether I'm tired"
+      ]
+     },
+     {
+      "id": "l30-03-asked-if-i-spoke-english",
+      "en": "They asked me if I spoke English",
+      "it": "Mi hanno chiesto se parlo inglese",
+      "accept": [
+       "They asked me if I spoke English",
+       "They asked me whether I spoke English",
+       "They asked me if I speak English",
+       "They asked me whether I speak English",
+       "They asked me if I could speak English",
+       "They asked me whether I could speak English",
+       "They asked me if I can speak English",
+       "They asked me whether I can speak English",
+       "They asked if I spoke English",
+       "They asked whether I spoke English",
+       "They asked if I speak English",
+       "They asked whether I speak English",
+       "They asked if I could speak English",
+       "They asked whether I could speak English",
+       "They asked if I can speak English",
+       "They asked whether I can speak English",
+       "I was asked if I spoke English",
+       "I was asked whether I spoke English",
+       "I was asked if I speak English",
+       "I was asked if I could speak English"
+      ]
+     },
+     {
+      "id": "l30-03-asked-if-he-could-come-in",
+      "en": "He asked me if he could come in",
+      "it": "Lui mi ha chiesto se può entrare",
+      "accept": [
+       "He asked me if he could come in",
+       "He asked me whether he could come in",
+       "He asked me if he can come in",
+       "He asked me whether he can come in",
+       "He asked me if he could enter",
+       "He asked me whether he could enter",
+       "He asked me if he can enter",
+       "He asked me whether he can enter",
+       "He asked if he could come in",
+       "He asked whether he could come in",
+       "He asked if he can come in",
+       "He asked whether he can come in",
+       "He asked if he could enter",
+       "He asked whether he could enter",
+       "He asked if he can enter",
+       "He asked whether he can enter"
+      ]
+     },
+     {
+      "id": "l30-03-asked-where-i-lived",
+      "en": "She asked me where I lived",
+      "it": "Lei mi ha chiesto dove abito",
+      "accept": [
+       "She asked me where I lived",
+       "She asked me where I live",
+       "She asked me where I was living",
+       "She asked me where I am living",
+       "She asked me where I'm living",
+       "She asked where I lived",
+       "She asked where I live",
+       "She asked where I was living",
+       "She asked where I am living",
+       "She asked where I'm living"
+      ]
+     },
+     {
+      "id": "l30-03-asked-how-i-was",
+      "en": "He asked me how I was",
+      "it": "Lui mi ha chiesto come sto",
+      "accept": [
+       "He asked me how I was",
+       "He asked me how I am",
+       "He asked me how I was doing",
+       "He asked me how I am doing",
+       "He asked me how I'm doing",
+       "He asked how I was",
+       "He asked how I am",
+       "He asked how I was doing",
+       "He asked how I am doing",
+       "He asked how I'm doing"
+      ]
+     },
+     {
+      "id": "l30-03-asked-her-if-coming",
+      "en": "I asked her if she was coming",
+      "it": "(Parlando di una donna) Le ho chiesto se viene",
+      "accept": [
+       "I asked her if she was coming",
+       "I asked her whether she was coming",
+       "I asked her if she is coming",
+       "I asked her whether she is coming",
+       "I asked her if she's coming",
+       "I asked her whether she's coming",
+       "I asked her if she would come",
+       "I asked her whether she would come",
+       "I asked her if she will come",
+       "I asked her whether she will come",
+       "I asked her if she'll come",
+       "I asked her whether she'll come"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l30-04",
+    "title": "Mi ha detto di…",
+    "teoria": {
+     "it": "Per raccontare che una persona ha detto di fare qualcosa, si usa «told», poi la persona, poi «to» e il verbo: \"He told me to wait\". Per dire di non farlo si mette «not» prima di «to»: \"She told me not to worry\". Per una richiesta gentile si usa «asked»: \"He asked me to help him\".",
+     "en": "To tell an instruction, use \"told\" + person + \"to\": \"He told me to wait\". For \"don't\", say \"not to\". For a kind request, use \"asked\"."
+    },
+    "items": [
+     {
+      "id": "l30-04-told-me-to-wait",
+      "en": "He told me to wait",
+      "it": "Lui mi ha detto di aspettare",
+      "accept": [
+       "He told me to wait",
+       "He has told me to wait",
+       "He said to wait",
+       "He said that I should wait",
+       "He said that I had to wait",
+       "He said I should wait",
+       "He said I had to wait",
+       "He told me that I should wait",
+       "He told me that I had to wait",
+       "He told me I should wait",
+       "He told me I had to wait"
+      ]
+     },
+     {
+      "id": "l30-04-told-me-not-to-worry",
+      "en": "She told me not to worry",
+      "it": "Lei mi ha detto di non preoccuparmi",
+      "accept": [
+       "She told me not to worry",
+       "She told me not to be worried",
+       "She has told me not to worry",
+       "She has told me not to be worried",
+       "She said not to worry",
+       "She said not to be worried",
+       "She said that I shouldn't worry",
+       "She said that I should not worry",
+       "She said I shouldn't worry",
+       "She said I should not worry",
+       "She told me that I shouldn't worry",
+       "She told me that I should not worry",
+       "She told me I shouldn't worry",
+       "She told me I should not worry"
+      ]
+     },
+     {
+      "id": "l30-04-doctor-told-me-to-rest",
+      "en": "The doctor told me to rest",
+      "it": "Il medico mi ha detto di riposare",
+      "accept": [
+       "The doctor told me to rest",
+       "The doctor told me to get some rest",
+       "The doctor has told me to rest",
+       "The doctor has told me to get some rest",
+       "The doctor said to rest",
+       "The doctor said to get some rest",
+       "The doctor said that I should rest",
+       "The doctor said that I had to rest",
+       "The doctor said I should rest",
+       "The doctor said I had to rest",
+       "The doctor told me that I should rest",
+       "The doctor told me that I had to rest",
+       "The doctor told me I should rest",
+       "The doctor told me I had to rest",
+       "The doctor told me to take a rest"
+      ]
+     },
+     {
+      "id": "l30-04-told-him-to-call-me",
+      "en": "I told him to call me",
+      "it": "Gli ho detto di chiamarmi",
+      "accept": [
+       "I told him to call me",
+       "I told him to phone me",
+       "I told him to ring me",
+       "I've told him to call me",
+       "I've told him to phone me",
+       "I've told him to ring me",
+       "I have told him to call me",
+       "I have told him to phone me",
+       "I have told him to ring me",
+       "I told him to give me a call",
+       "I told him to give me a ring",
+       "I told them to call me"
+      ]
+     },
+     {
+      "id": "l30-04-told-us-not-to-go-in",
+      "en": "They told us not to go in",
+      "it": "Ci hanno detto di non entrare",
+      "accept": [
+       "They told us not to go in",
+       "They told us not to come in",
+       "They told us not to enter",
+       "They have told us not to go in",
+       "They have told us not to come in",
+       "They have told us not to enter",
+       "They said not to go in",
+       "They said not to come in",
+       "They said not to enter",
+       "They told us that we shouldn't go in",
+       "They told us that we shouldn't come in",
+       "They told us that we shouldn't enter",
+       "They told us we shouldn't go in",
+       "They told us we shouldn't come in",
+       "They told us we shouldn't enter",
+       "They said we shouldn't go in",
+       "We were told not to go in",
+       "We were told not to come in",
+       "We were told not to enter"
+      ]
+     },
+     {
+      "id": "l30-04-asked-me-to-help",
+      "en": "He asked me to help him",
+      "it": "Lui mi ha chiesto di aiutarlo",
+      "accept": [
+       "He asked me to help him",
+       "He has asked me to help him",
+       "He asked me to help him out",
+       "He asked me to give him a hand",
+       "He asked me for help",
+       "He asked for my help",
+       "He asked me to help",
+       "He asked me if I could help him"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

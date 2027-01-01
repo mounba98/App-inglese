@@ -66,7 +66,7 @@
 }
 
 * { box-sizing: border-box; }
-html { font-size: calc(16px * var(--scala)); -webkit-text-size-adjust: 100%; }
+html { font-size: calc(100% * var(--scala)); -webkit-text-size-adjust: 100%; } /* 100%: vale la grandezza scelta nel browser */
 body {
   margin: 0;
   background: var(--bg);
@@ -436,3 +436,34 @@ mark.diversa { background: none; color: inherit; font-weight: 900; text-decorati
 /* Il codice personale sta sempre su una riga: si rimpicciolisce invece di andare a capo. */
 .codice, .codice-piccolo { white-space: nowrap; overflow-wrap: normal; font-size: min(1.75rem, 6vw); letter-spacing: 0.02em; }
 .codice-piccolo { font-size: min(1.5rem, 6vw); }
+
+/* Accessibilità */
+[tabindex="-1"]:focus { outline: none; } /* titoli che ricevono il fuoco al cambio di schermata: non si toccano */
+h1, h2, h3 { overflow-wrap: break-word; }
+h1.prompt { margin: 0; letter-spacing: normal; }
+form.stack { scroll-margin-block: 0.75rem; }
+button[aria-disabled="true"] { opacity: 0.55; cursor: default; }
+.hero button:focus-visible { outline-color: #ffffff; }
+.punto { background: transparent; border: 2px solid var(--bordo-ui); }
+.punto.fatto { background: var(--primary); border-color: var(--primary); }
+.punto.attuale { background: var(--sun); border-color: var(--ink); }
+.barra { box-shadow: inset 0 0 0 1px var(--bordo-ui); }
+.hero .barra { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.75); }
+
+/* Poco spazio (testo grande, anche quello scelto nel browser): le righe vanno a capo invece di stringersi */
+.testata { flex-wrap: wrap; }
+.marchio { flex: 1 1 8rem; min-width: 0; }
+.lesson-btn { flex-wrap: wrap; }
+.lesson-btn > span:first-child { flex: 1 1 6rem; min-width: 0; overflow-wrap: break-word; }
+@media (max-width: 22rem) {
+  :root[data-testo="enorme"] .azione .ico, :root[data-testo="enorme"] .azione .vai,
+  :root[data-testo="grande"] .azione .ico, :root[data-testo="grande"] .azione .vai { display: none; }
+}
+@media (max-width: 14em) { /* «em» nelle query = carattere del browser */
+  #app { padding-inline: 0.5rem; }
+  .card, .hero { padding-inline: 0.625rem; }
+  h1, h2 { hyphens: auto; }
+  button, .btn { padding-inline: 0.5rem; }
+  .azione .ico, .azione .vai { display: none; }
+  .segmenti.compatto, .segmenti.compatto.due { grid-template-columns: minmax(0, 1fr); }
+}
