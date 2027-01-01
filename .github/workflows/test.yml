@@ -20,7 +20,7 @@ jobs:
   # solo qui: l'app non ha dipendenze.
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12 # installare il browser a volte prende più di 3 minuti
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
