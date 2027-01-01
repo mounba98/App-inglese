@@ -21472,5 +21472,1587 @@
     ]
    }
   ]
+ },
+ {
+  "id": "bar",
+  "title": "Al bar e in pasticceria",
+  "gruppo": "cibo",
+  "lessons": [
+   {
+    "id": "bar-01",
+    "title": "Al banco",
+    "teoria": {
+     "it": "Per ordinare qualcosa da portare via si aggiunge \"to go\": \"Can I get a coffee to go?\". Chi lavora al banco può chiedere \"For here or to go?\", cioè se consumi lì o porti via. Per chiedere un favore si comincia con \"Can you\": \"Can you warm it up?\". Per dire che qualcosa non lo vuoi basta mettere \"no\" davanti: \"No sugar, thanks\".",
+     "en": "To order something to take with you, add \"to go\": \"Can I get a coffee to go?\". The person at the counter may ask \"For here or to go?\". To ask for help, start with \"Can you\": \"Can you warm it up?\". To say you do not want something, put \"no\" before it: \"No sugar, thanks\"."
+    },
+    "items": [
+     {
+      "id": "bar-01-coffee-to-go",
+      "en": "Can I get a coffee to go?",
+      "it": "Posso avere un caffè da portare via?",
+      "accept": [
+       "Can I get a coffee to go?",
+       "Can I have a coffee to go?",
+       "Could I get a coffee to go?",
+       "Could I have a coffee to go?",
+       "May I have a coffee to go?",
+       "Can I get a coffee to take away?",
+       "Can I have a coffee to take away?",
+       "Could I have a coffee to take away?",
+       "Can I get a takeout coffee?",
+       "Can I have a takeout coffee?",
+       "Can I get a takeaway coffee?",
+       "Can I have a takeaway coffee?",
+       "Can I get a to-go coffee?",
+       "Can I get a coffee to take out?"
+      ]
+     },
+     {
+      "id": "bar-01-here-or-to-go",
+      "en": "For here or to go?",
+      "it": "Da consumare qui o da portare via?",
+      "accept": [
+       "For here or to go?",
+       "Is that for here or to go?",
+       "Is it for here or to go?",
+       "Will that be for here or to go?",
+       "Here or to go?",
+       "To have here or to go?",
+       "To eat here or to go?",
+       "For here or takeout?",
+       "For here or to take out?",
+       "For here or to take away?",
+       "To eat in or take away?",
+       "Eat in or take away?",
+       "Eat in or take out?",
+       "Is this for here or to go?"
+      ]
+     },
+     {
+      "id": "bar-01-oat-milk",
+      "en": "Do you have oat milk?",
+      "it": "Avete il latte d'avena?",
+      "accept": [
+       "Do you have oat milk?",
+       "Do you have any oat milk?",
+       "Have you got oat milk?",
+       "Have you got any oat milk?"
+      ]
+     },
+     {
+      "id": "bar-01-add-milk",
+      "en": "Can you add a little milk?",
+      "it": "Mi aggiunge un po' di latte?",
+      "accept": [
+       "Can you add a little milk?",
+       "Could you add a little milk?",
+       "Can you add a bit of milk?",
+       "Could you add a bit of milk?",
+       "Can you add some milk?",
+       "Could you add some milk?",
+       "Will you add a little milk?",
+       "Would you add a little milk?",
+       "Can you add a little milk for me?",
+       "Can you add a splash of milk?",
+       "Could you add a splash of milk?",
+       "Can you put a little milk in it?",
+       "Could you put a little milk in it?",
+       "Can you put some milk in it?"
+      ]
+     },
+     {
+      "id": "bar-01-no-sugar",
+      "en": "No sugar, thanks",
+      "it": "Senza zucchero, grazie",
+      "accept": [
+       "No sugar, thanks",
+       "No sugar, thank you",
+       "Without sugar, thanks",
+       "Without sugar, thank you",
+       "No sugar for me, thanks",
+       "No sugar for me, thank you"
+      ]
+     },
+     {
+      "id": "bar-01-warm-up",
+      "en": "Can you warm it up?",
+      "it": "Me lo può scaldare? (il panino)",
+      "accept": [
+       "Can you warm it up?",
+       "Could you warm it up?",
+       "Can you heat it up?",
+       "Could you heat it up?",
+       "Can you warm it up for me?",
+       "Could you warm it up for me?",
+       "Can you heat it up for me?",
+       "Can you warm it?",
+       "Could you warm it?",
+       "Can you heat it?",
+       "Could you heat it?",
+       "Will you warm it up?",
+       "Would you warm it up?",
+       "Can you warm this up?",
+       "Can you heat this up?",
+       "Can you warm it for me?",
+       "Can you warm up the sandwich?",
+       "Could you warm up the sandwich?",
+       "Can you heat up the sandwich?",
+       "Can you warm this up for me?"
+      ]
+     },
+     {
+      "id": "bar-01-where-pay",
+      "en": "Where do I pay?",
+      "it": "Dove si paga?",
+      "accept": [
+       "Where do I pay?",
+       "Where can I pay?",
+       "Where do we pay?",
+       "Where can we pay?",
+       "Where do you pay?",
+       "Where should I pay?",
+       "Where do I have to pay?",
+       "Where do I need to pay?"
+      ]
+     },
+     {
+      "id": "bar-01-pay-first",
+      "en": "Do I have to pay first?",
+      "it": "Devo pagare prima?",
+      "accept": [
+       "Do I have to pay first?",
+       "Do I need to pay first?",
+       "Should I pay first?",
+       "Do I pay first?",
+       "Do I have to pay in advance?",
+       "Do I need to pay in advance?",
+       "Do I have to pay beforehand?",
+       "Do I need to pay upfront?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bar-02",
+    "title": "In pasticceria",
+    "teoria": {
+     "it": "Per ordinare in modo gentile si usa \"I'd like\": \"I'd like to order a birthday cake\". Per indicare quello che vedi basta \"these\" (questi) o \"this one\" (questo qui): \"Can I have two of these?\". Per dire per quante persone è un dolce si usa \"for\": \"a cake for eight people\". \"Pick up\" vuol dire passare a ritirare.",
+     "en": "Use \"I'd like\" to order in a polite way: \"I'd like to order a birthday cake\". Point and say \"these\" or \"this one\": \"Can I have two of these?\". Use \"for\" to say how many people: \"a cake for eight people\". \"Pick up\" means come and get something."
+    },
+    "items": [
+     {
+      "id": "bar-02-look-good",
+      "en": "These pastries look delicious",
+      "it": "Questi dolcetti hanno un'aria deliziosa",
+      "accept": [
+       "These pastries look delicious",
+       "These pastries look so good",
+       "These pastries look really good",
+       "These pastries look very good",
+       "These pastries look great",
+       "These pastries look amazing",
+       "These pastries look yummy",
+       "These sweets look delicious",
+       "These treats look delicious",
+       "These little cakes look delicious",
+       "These sweets look great",
+       "These treats look amazing"
+      ]
+     },
+     {
+      "id": "bar-02-whats-inside",
+      "en": "What's inside this one?",
+      "it": "Che cosa c'è dentro questo?",
+      "accept": [
+       "What's inside this one?",
+       "What's in this one?",
+       "What's inside this?",
+       "What's in this?",
+       "What's this one filled with?",
+       "What is this filled with?",
+       "What's the filling in this one?"
+      ]
+     },
+     {
+      "id": "bar-02-two-of-these",
+      "en": "Can I have two of these?",
+      "it": "Me ne dà due di questi?",
+      "accept": [
+       "Can I have two of these?",
+       "Could I have two of these?",
+       "Can I get two of these?",
+       "Could I get two of these?",
+       "May I have two of these?",
+       "Can you give me two of these?",
+       "Could you give me two of these?",
+       "Will you give me two of these?",
+       "Would you give me two of these?",
+       "I'll have two of these",
+       "I'd like two of these"
+      ]
+     },
+     {
+      "id": "bar-02-wrap",
+      "en": "Can you wrap them up?",
+      "it": "Me li incarta? (i dolcetti)",
+      "accept": [
+       "Can you wrap them up?",
+       "Can you wrap them?",
+       "Could you wrap them?",
+       "Could you wrap them up?",
+       "Can you wrap them up for me?",
+       "Can you wrap them for me?",
+       "Could you wrap them up for me?",
+       "Will you wrap them up?",
+       "Will you wrap them?",
+       "Would you wrap them up?",
+       "Would you wrap them?",
+       "Could you wrap these up?",
+       "Can you wrap up the pastries?",
+       "Can you wrap the pastries?",
+       "Could you wrap up the pastries?"
+      ]
+     },
+     {
+      "id": "bar-02-gift",
+      "en": "It's a gift",
+      "it": "È un regalo",
+      "accept": [
+       "It's a gift",
+       "It's a present",
+       "This is a gift",
+       "This is a present"
+      ]
+     },
+     {
+      "id": "bar-02-order-cake",
+      "en": "I'd like to order a birthday cake",
+      "it": "Vorrei ordinare una torta di compleanno",
+      "accept": [
+       "I'd like to order a birthday cake",
+       "I want to order a birthday cake",
+       "Can I order a birthday cake?",
+       "Could I order a birthday cake?",
+       "I wanted to order a birthday cake"
+      ]
+     },
+     {
+      "id": "bar-02-cake-for-eight",
+      "en": "I need a cake for eight people",
+      "it": "Mi serve una torta per otto persone",
+      "accept": [
+       "I need a cake for eight people",
+       "I need a cake for eight",
+       "I need a cake that serves eight",
+       "I need a cake that serves eight people",
+       "I need a cake to serve eight people"
+      ]
+     },
+     {
+      "id": "bar-02-pick-up",
+      "en": "When can I pick it up?",
+      "it": "Quando posso passare a ritirarla? (la torta)",
+      "accept": [
+       "When can I pick it up?",
+       "When can I collect it?",
+       "When can I come and pick it up?",
+       "When can I come to pick it up?",
+       "When can I stop by to pick it up?",
+       "When can I come by to pick it up?",
+       "When can I come pick it up?",
+       "When could I pick it up?",
+       "When may I pick it up?",
+       "When can I stop by and pick it up?",
+       "When can I come and collect it?",
+       "When can I come and get it?",
+       "When can I pick up the cake?",
+       "When can I pick the cake up?",
+       "When can I come pick up the cake?",
+       "When can I collect the cake?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bar-03",
+    "title": "Seduti al tavolino",
+    "teoria": {
+     "it": "Per proporre qualcosa agli amici si usa \"Let's\": \"Let's sit outside\". Per chiedere a qualcuno che cosa prende si dice \"What are you having?\". Se vuoi la stessa cosa basta \"Same for me\". Se qualcosa non va, dillo con calma: \"This isn't what I ordered\".",
+     "en": "Use \"Let's\" to suggest something: \"Let's sit outside\". To ask what someone wants, say \"What are you having?\". If you want the same thing, say \"Same for me\". If something is wrong, say it calmly: \"This isn't what I ordered\"."
+    },
+    "items": [
+     {
+      "id": "bar-03-sit-outside",
+      "en": "Let's sit outside",
+      "it": "Sediamoci fuori",
+      "accept": [
+       "Let's sit outside",
+       "Let us sit outside",
+       "Let's sit outdoors",
+       "Let's sit down outside",
+       "Let's get a table outside"
+      ]
+     },
+     {
+      "id": "bar-03-what-having",
+      "en": "What are you having?",
+      "it": "Tu che cosa prendi?",
+      "accept": [
+       "What are you having?",
+       "What will you have?",
+       "What'll you have?",
+       "What are you going to have?",
+       "What are you getting?",
+       "What are you going to get?",
+       "What are you ordering?",
+       "What are you going to order?",
+       "What would you like?",
+       "What do you want?",
+       "What do you want to have?",
+       "And what are you having?"
+      ]
+     },
+     {
+      "id": "bar-03-same",
+      "en": "Same for me",
+      "it": "Per me lo stesso",
+      "accept": [
+       "Same for me",
+       "The same for me",
+       "I'll have the same",
+       "I'll have the same thing",
+       "Same here",
+       "I'll take the same",
+       "I'll get the same"
+      ]
+     },
+     {
+      "id": "bar-03-got-cold",
+      "en": "My coffee got cold",
+      "it": "Mi si è raffreddato il caffè",
+      "accept": [
+       "My coffee got cold",
+       "My coffee has gotten cold",
+       "My coffee has got cold",
+       "My coffee went cold",
+       "My coffee has gone cold",
+       "My coffee's gone cold",
+       "My coffee cooled down",
+       "My coffee has cooled down",
+       "My coffee is cold now",
+       "My coffee's cold now"
+      ]
+     },
+     {
+      "id": "bar-03-not-ordered",
+      "en": "This isn't what I ordered",
+      "it": "Non è quello che ho ordinato",
+      "accept": [
+       "This isn't what I ordered",
+       "That isn't what I ordered",
+       "It isn't what I ordered",
+       "This is not what I ordered",
+       "That's not what I ordered",
+       "It's not what I ordered",
+       "This isn't what I asked for",
+       "That's not what I asked for",
+       "It's not what I asked for"
+      ]
+     },
+     {
+      "id": "bar-03-spoon",
+      "en": "I dropped my spoon",
+      "it": "Mi è caduto il cucchiaino",
+      "accept": [
+       "I dropped my spoon",
+       "I've dropped my spoon",
+       "I dropped my teaspoon",
+       "I've dropped my teaspoon",
+       "I dropped the spoon",
+       "I've dropped the spoon",
+       "I dropped the teaspoon",
+       "My spoon fell",
+       "My teaspoon fell",
+       "My spoon fell down",
+       "My teaspoon fell down"
+      ]
+     },
+     {
+      "id": "bar-03-napkins",
+      "en": "Can you bring us some napkins?",
+      "it": "Ci porta dei tovaglioli?",
+      "accept": [
+       "Can you bring us some napkins?",
+       "Could you bring us some napkins?",
+       "Can you bring us napkins?",
+       "Could you bring us napkins?",
+       "Can we have some napkins?",
+       "Could we have some napkins?",
+       "Can we get some napkins?",
+       "Will you bring us some napkins?",
+       "Would you bring us some napkins?",
+       "Can you bring us a few napkins?",
+       "Could we get some napkins?",
+       "May we have some napkins?",
+       "Will you bring us napkins?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oggetti-smarriti",
+  "title": "Gli oggetti smarriti",
+  "gruppo": "servizi",
+  "lessons": [
+   {
+    "id": "oggetti-smarriti-01",
+    "title": "Che cosa ho perso",
+    "teoria": {
+     "it": "Per dire che qualcosa non si trova più si usa \"I can't find\": \"I can't find my glasses\". \"Leave\" vuol dire anche lasciare in un posto, e al passato diventa \"left\": \"I left my bag on the bus\". Per dire quanto tempo fa si mette \"ago\" dopo il tempo: \"an hour ago\". Per l'ultima volta che hai visto qualcosa: \"I last saw it at the station\".",
+     "en": "Say \"I can't find\" when something is missing: \"I can't find my glasses\". \"Leave\" can mean forget something in a place. The past of \"leave\" is \"left\": \"I left my bag on the bus\". Put \"ago\" after the time: \"an hour ago\". For the last time you saw something, say \"I last saw it at the station\"."
+    },
+    "items": [
+     {
+      "id": "oggetti-smarriti-01-glasses",
+      "en": "I can't find my glasses",
+      "it": "Non trovo i miei occhiali",
+      "accept": [
+       "I can't find my glasses",
+       "I cannot find my glasses",
+       "I can't find my eyeglasses",
+       "I can't seem to find my glasses"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-01-left-bag",
+      "en": "I left my bag on the bus",
+      "it": "Ho lasciato la borsa sull'autobus",
+      "accept": [
+       "I left my bag on the bus",
+       "I've left my bag on the bus",
+       "I forgot my bag on the bus",
+       "I've forgotten my bag on the bus",
+       "I left my purse on the bus",
+       "I've left my purse on the bus",
+       "I forgot my purse on the bus",
+       "I left my handbag on the bus",
+       "I've left my handbag on the bus",
+       "I forgot my handbag on the bus",
+       "I left the bag on the bus",
+       "I've left the bag on the bus"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-01-lost-this-morning",
+      "en": "I think I lost it this morning",
+      "it": "Credo di averlo perso stamattina (un oggetto)",
+      "accept": [
+       "I think I lost it this morning",
+       "I think I've lost it this morning",
+       "I believe I lost it this morning",
+       "I believe I've lost it this morning",
+       "I think that I lost it this morning",
+       "I guess I lost it this morning",
+       "This morning I think I lost it",
+       "This morning I think I've lost it",
+       "This morning I believe I lost it"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-01-hour-ago",
+      "en": "I had it an hour ago",
+      "it": "Un'ora fa ce l'avevo (un oggetto)",
+      "accept": [
+       "I had it an hour ago",
+       "I had it one hour ago",
+       "An hour ago I had it",
+       "One hour ago I had it"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-01-last-saw",
+      "en": "I last saw it at the station",
+      "it": "L'ho visto l'ultima volta in stazione (un oggetto)",
+      "accept": [
+       "I last saw it at the station",
+       "The last time I saw it was at the station",
+       "The last time I saw it was in the station",
+       "I saw it last at the station",
+       "I last saw it in the station",
+       "I last saw it at the train station",
+       "The last time I saw it I was at the station",
+       "I saw it for the last time at the station",
+       "I saw it for the last time in the station",
+       "The last time I saw it was at the train station"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-01-somewhere",
+      "en": "It must be here somewhere",
+      "it": "Deve essere qui da qualche parte (un oggetto)",
+      "accept": [
+       "It must be here somewhere",
+       "It has to be here somewhere",
+       "It must be somewhere here",
+       "It has to be somewhere here",
+       "It's got to be here somewhere",
+       "It must be around here somewhere",
+       "It has to be around here somewhere",
+       "It should be here somewhere",
+       "It must be somewhere around here",
+       "It has to be somewhere around here"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-01-umbrella",
+      "en": "Did I leave my umbrella here?",
+      "it": "Ho lasciato qui il mio ombrello?",
+      "accept": [
+       "Did I leave my umbrella here?",
+       "Have I left my umbrella here?",
+       "Did I forget my umbrella here?",
+       "Have I forgotten my umbrella here?",
+       "Did I leave my umbrella in here?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "oggetti-smarriti-02",
+    "title": "Com'è fatto",
+    "teoria": {
+     "it": "Per descrivere un oggetto, di solito le parole vanno in quest'ordine: grandezza, colore, materiale, cosa. Per esempio \"a small brown leather wallet\". Per dire che cosa ha si usa \"It has\": \"It has my initials on it\". \"There was\" vuol dire \"c'era\": \"There was some money inside\".",
+     "en": "To describe a thing, the words usually go in this order: size, color, material, thing. For example \"a small brown leather wallet\". Use \"It has\" for a detail: \"It has my initials on it\". Use \"There was\" for what was inside: \"There was some money inside\"."
+    },
+    "items": [
+     {
+      "id": "oggetti-smarriti-02-wallet",
+      "en": "It's a small brown leather wallet",
+      "it": "È un piccolo portafoglio di pelle marrone",
+      "accept": [
+       "It's a small brown leather wallet",
+       "It's a little brown leather wallet",
+       "It's a small wallet made of brown leather",
+       "It's a small brown wallet made of leather",
+       "It's a little wallet made of brown leather",
+       "It's a small brown leather billfold"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-02-initials",
+      "en": "It has my initials on it",
+      "it": "Sopra ci sono le mie iniziali",
+      "accept": [
+       "It has my initials on it",
+       "It's got my initials on it",
+       "It has my initials",
+       "My initials are on it",
+       "There are my initials on it"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-02-key-ring",
+      "en": "The keys are on a blue key ring",
+      "it": "Le chiavi sono attaccate a un portachiavi blu",
+      "accept": [
+       "The keys are on a blue key ring",
+       "The keys are on a blue keychain",
+       "The keys are on a blue key chain",
+       "The keys are attached to a blue key ring",
+       "The keys are attached to a blue keychain",
+       "The keys are attached to a blue key chain",
+       "The keys are hanging from a blue key ring",
+       "The keys are hanging from a blue keychain",
+       "The keys are on a blue keyring"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-02-zipper",
+      "en": "The zipper is broken",
+      "it": "La cerniera è rotta",
+      "accept": [
+       "The zipper is broken",
+       "The zip is broken",
+       "The zipper's broken",
+       "The zip's broken"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-02-money",
+      "en": "There was some money inside",
+      "it": "Dentro c'erano dei soldi",
+      "accept": [
+       "There was some money inside",
+       "There was money inside",
+       "There was some money in it",
+       "There was money in it",
+       "Inside there was some money",
+       "Inside there was money",
+       "There was some cash inside",
+       "There was cash inside",
+       "There was some cash in it",
+       "There was some money inside it",
+       "It had some money in it",
+       "It had money in it"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-02-this-big",
+      "en": "It's about this big",
+      "it": "È grande più o meno così",
+      "accept": [
+       "It's about this big",
+       "It's around this big",
+       "It's more or less this big",
+       "It's roughly this big",
+       "It's about this size",
+       "It's more or less this size",
+       "It's about as big as this",
+       "It's this big, more or less"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-02-name-tag",
+      "en": "It has a tag with my name on it",
+      "it": "Ha un'etichetta con il mio nome",
+      "accept": [
+       "It has a tag with my name on it",
+       "It has a tag with my name",
+       "It's got a tag with my name on it",
+       "It has a label with my name on it",
+       "It has a label with my name",
+       "There's a tag with my name on it",
+       "There's a label with my name on it",
+       "It has a name tag with my name on it",
+       "It has a name tag with my name"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "oggetti-smarriti-03",
+    "title": "L'hanno trovato?",
+    "teoria": {
+     "it": "L'ufficio degli oggetti smarriti si chiama spesso \"lost and found\". Per chiedere se qualcuno ha trovato una cosa si usa \"Has anyone found...?\". \"Turn in\" qui vuol dire consegnare un oggetto trovato: \"Has anyone turned it in?\". Per dire che una cosa non è ancora successa si mette \"yet\" in fondo: \"We haven't found it yet\".",
+     "en": "The office for lost things is often called \"lost and found\". To ask if someone found a thing, say \"Has anyone found...?\". Here \"turn in\" means give a found thing to the staff: \"Has anyone turned it in?\". Put \"yet\" at the end for something that has not happened: \"We haven't found it yet\"."
+    },
+    "items": [
+     {
+      "id": "oggetti-smarriti-03-office",
+      "en": "Where is the lost and found?",
+      "it": "Dov'è l'ufficio oggetti smarriti?",
+      "accept": [
+       "Where is the lost and found?",
+       "Where is the lost and found office?",
+       "Where is the lost property office?",
+       "Where is the lost property?",
+       "Where is the lost and found desk?"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-03-backpack",
+      "en": "Has anyone found a black backpack?",
+      "it": "Qualcuno ha trovato uno zaino nero?",
+      "accept": [
+       "Has anyone found a black backpack?",
+       "Has anybody found a black backpack?",
+       "Has someone found a black backpack?",
+       "Has somebody found a black backpack?",
+       "Did anyone find a black backpack?",
+       "Did anybody find a black backpack?",
+       "Did someone find a black backpack?",
+       "Did somebody find a black backpack?",
+       "Has anyone found a black rucksack?"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-03-turned-in",
+      "en": "Has anyone turned it in?",
+      "it": "Qualcuno l'ha consegnato? (un oggetto)",
+      "accept": [
+       "Has anyone turned it in?",
+       "Has anybody turned it in?",
+       "Has someone turned it in?",
+       "Has somebody turned it in?",
+       "Did anyone turn it in?",
+       "Did anybody turn it in?",
+       "Did someone turn it in?",
+       "Did somebody turn it in?",
+       "Has anyone handed it in?",
+       "Did anyone hand it in?",
+       "Has someone handed it in?",
+       "Has anyone brought it in?",
+       "Did anyone bring it in?",
+       "Has anybody handed it in?",
+       "Did anybody hand it in?",
+       "Did someone hand it in?",
+       "Did somebody hand it in?"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-03-describe",
+      "en": "Can you describe it?",
+      "it": "Me lo può descrivere? (l'oggetto perso)",
+      "accept": [
+       "Can you describe it?",
+       "Could you describe it?",
+       "Can you describe it to me?",
+       "Could you describe it to me?",
+       "Can you describe it for me?",
+       "Will you describe it?",
+       "Would you describe it?",
+       "Would you describe it to me?",
+       "Could you describe it for me?",
+       "Can you describe the item?",
+       "Could you describe the item?"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-03-not-yet",
+      "en": "We haven't found it yet",
+      "it": "Non l'abbiamo ancora trovato (un oggetto)",
+      "accept": [
+       "We haven't found it yet",
+       "We still haven't found it",
+       "We haven't yet found it",
+       "We didn't find it yet"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-03-call-me",
+      "en": "Can you call me if you find it?",
+      "it": "Mi chiamate se lo trovate? (un oggetto)",
+      "accept": [
+       "Can you call me if you find it?",
+       "Could you call me if you find it?",
+       "Will you call me if you find it?",
+       "Would you call me if you find it?",
+       "Can you give me a call if you find it?",
+       "Could you give me a call if you find it?",
+       "Will you give me a call if you find it?",
+       "Can you phone me if you find it?",
+       "Will you phone me if you find it?",
+       "Can you ring me if you find it?"
+      ]
+     },
+     {
+      "id": "oggetti-smarriti-03-so-glad",
+      "en": "I'm so glad you found it!",
+      "it_m": "Sono felicissimo che l'abbiate trovato! (un oggetto)",
+      "it": "Sono felicissima che l'abbiate trovato! (un oggetto)",
+      "accept": [
+       "I'm so glad you found it!",
+       "I'm so happy you found it",
+       "I'm very glad you found it",
+       "I'm very happy you found it",
+       "I'm really glad you found it",
+       "I'm really happy you found it",
+       "I'm so glad that you found it",
+       "I'm so happy that you found it",
+       "I'm so glad you've found it",
+       "I'm so happy you've found it",
+       "I'm very happy that you found it",
+       "I'm so glad that you've found it",
+       "I'm really glad you've found it"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "raccontare",
+  "title": "Raccontare una storia",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "raccontare-01",
+    "title": "Come è cominciata",
+    "teoria": {
+     "it": "Per raccontare qualcosa di già successo si usa il passato: \"Something funny happened to me yesterday\". Per mettere in ordine i fatti si usano \"first\" (prima), \"then\" (poi) e \"so\" (così). \"At first\" vuol dire \"all'inizio\" e si usa quando poi le cose cambiano. Molti verbi hanno un passato particolare, per esempio \"leave\" diventa \"left\".",
+     "en": "Use the past to tell what happened: \"Something funny happened to me yesterday\". Put the facts in order with \"first\", \"then\" and \"so\". \"At first\" means at the start, before things change. Some past forms are special: \"leave\" becomes \"left\"."
+    },
+    "items": [
+     {
+      "id": "raccontare-01-funny",
+      "en": "Something funny happened to me yesterday",
+      "it": "Ieri mi è successa una cosa buffa",
+      "accept": [
+       "Something funny happened to me yesterday",
+       "A funny thing happened to me yesterday",
+       "Yesterday something funny happened to me",
+       "Yesterday a funny thing happened to me"
+      ]
+     },
+     {
+      "id": "raccontare-01-not-believe",
+      "en": "You won't believe what happened",
+      "it": "Non crederai mai a quello che è successo",
+      "accept": [
+       "You won't believe what happened",
+       "You'll never believe what happened",
+       "You will not believe what happened",
+       "You're never going to believe what happened",
+       "You're not going to believe what happened",
+       "You won't believe what has happened",
+       "You'll never believe what has happened"
+      ]
+     },
+     {
+      "id": "raccontare-01-at-first",
+      "en": "At first, everything was fine",
+      "it": "All'inizio andava tutto bene",
+      "accept": [
+       "At first, everything was fine",
+       "At the beginning, everything was fine",
+       "In the beginning, everything was fine",
+       "Everything was fine at first",
+       "Everything was fine at the beginning",
+       "At first, everything was going well",
+       "At first, everything was going fine",
+       "Everything was going well at first",
+       "At first, all was well",
+       "At first, it was all fine",
+       "At first, everything went well",
+       "At the beginning, everything was going well",
+       "At the beginning, everything went well"
+      ]
+     },
+     {
+      "id": "raccontare-01-alarm",
+      "en": "First, my alarm didn't go off",
+      "it": "Prima di tutto, la sveglia non è suonata",
+      "accept": [
+       "First, my alarm didn't go off",
+       "First of all, my alarm didn't go off",
+       "First, the alarm didn't go off",
+       "First of all, the alarm didn't go off",
+       "Firstly, my alarm didn't go off",
+       "Firstly, the alarm didn't go off",
+       "First, my alarm didn't ring",
+       "First of all, my alarm didn't ring",
+       "First, the alarm didn't ring",
+       "First of all, the alarm clock didn't ring",
+       "First, the alarm clock didn't go off",
+       "First of all, the alarm clock didn't go off",
+       "First, my alarm clock didn't go off",
+       "First off, my alarm didn't go off",
+       "To start with, my alarm didn't go off",
+       "To start with, the alarm didn't go off",
+       "To start with, the alarm didn't ring"
+      ]
+     },
+     {
+      "id": "raccontare-01-spilled",
+      "en": "Then I spilled my coffee",
+      "it": "Poi ho rovesciato il caffè",
+      "accept": [
+       "Then I spilled my coffee",
+       "Then I spilled the coffee",
+       "Then I spilt my coffee",
+       "Then I spilt the coffee",
+       "After that, I spilled my coffee",
+       "After that, I spilled the coffee",
+       "Next, I spilled my coffee",
+       "Then I knocked over my coffee",
+       "Then I knocked over the coffee",
+       "Then I knocked my coffee over"
+      ]
+     },
+     {
+      "id": "raccontare-01-left-late",
+      "en": "So I left the house late",
+      "it_m": "Così sono uscito di casa tardi",
+      "it": "Così sono uscita di casa tardi",
+      "accept": [
+       "So I left the house late",
+       "So I left home late",
+       "So I left my house late",
+       "So I got out of the house late",
+       "That's why I left the house late",
+       "That's why I left home late",
+       "So I was late leaving the house",
+       "So I was late leaving home"
+      ]
+     },
+     {
+      "id": "raccontare-01-rain",
+      "en": "On the way, it started to rain",
+      "it": "Per strada ha cominciato a piovere",
+      "accept": [
+       "On the way, it started to rain",
+       "On the way, it started raining",
+       "On the way, it began to rain",
+       "On the way, it began raining",
+       "It started to rain on the way",
+       "It started raining on the way",
+       "It began to rain on the way",
+       "It began raining on the way",
+       "On my way, it started to rain",
+       "On my way, it started raining",
+       "On my way, it began to rain",
+       "Along the way, it started to rain",
+       "Along the way, it started raining"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "raccontare-02",
+    "title": "All'improvviso",
+    "teoria": {
+     "it": "\"Suddenly\" vuol dire \"all'improvviso\": si usa quando succede una cosa che nessuno si aspetta. \"While I was cooking\" dice che cosa stavi facendo quando è successo altro: \"While I was cooking, someone knocked on the door\". Per dire \"per fortuna\" si usa \"luckily\".",
+     "en": "\"Suddenly\" is for something nobody expects. \"While I was cooking\" tells what you were doing when something else happened: \"While I was cooking, someone knocked on the door\". \"Luckily\" means it was good luck."
+    },
+    "items": [
+     {
+      "id": "raccontare-02-lights",
+      "en": "Suddenly, the lights went out",
+      "it": "All'improvviso è andata via la luce",
+      "accept": [
+       "Suddenly, the lights went out",
+       "All of a sudden, the lights went out",
+       "Suddenly, the power went out",
+       "All of a sudden, the power went out",
+       "Suddenly, the light went out",
+       "All of a sudden, the light went out",
+       "The lights suddenly went out",
+       "The lights went out suddenly",
+       "The power suddenly went out",
+       "The power went out suddenly",
+       "The power went out all of a sudden",
+       "The lights went out all of a sudden",
+       "Suddenly, the electricity went out",
+       "Suddenly, the power went off",
+       "Suddenly, the lights went off",
+       "Suddenly, the electricity went off"
+      ]
+     },
+     {
+      "id": "raccontare-02-phone-rang",
+      "en": "At that moment, the phone rang",
+      "it": "In quel momento ha squillato il telefono",
+      "accept": [
+       "At that moment, the phone rang",
+       "Just then, the phone rang",
+       "At that very moment, the phone rang",
+       "Right then, the phone rang",
+       "The phone rang at that moment",
+       "The phone rang just then",
+       "The phone rang at that very moment",
+       "At that moment, the telephone rang",
+       "Right at that moment, the phone rang"
+      ]
+     },
+     {
+      "id": "raccontare-02-knocked",
+      "en": "While I was cooking, someone knocked on the door",
+      "it": "Mentre cucinavo, qualcuno ha bussato alla porta",
+      "accept": [
+       "While I was cooking, someone knocked on the door",
+       "While I was cooking, somebody knocked on the door",
+       "While I was cooking, someone knocked at the door",
+       "While I was cooking, somebody knocked at the door",
+       "Someone knocked on the door while I was cooking",
+       "Somebody knocked on the door while I was cooking",
+       "Someone knocked at the door while I was cooking",
+       "As I was cooking, someone knocked on the door",
+       "When I was cooking, someone knocked on the door",
+       "While I cooked, someone knocked on the door",
+       "While I was cooking, there was a knock at the door",
+       "As I was cooking, there was a knock at the door"
+      ]
+     },
+     {
+      "id": "raccontare-02-what-to-do",
+      "en": "I didn't know what to do",
+      "it": "Non sapevo che cosa fare",
+      "accept": [
+       "I didn't know what to do",
+       "I had no idea what to do",
+       "I didn't know what I should do"
+      ]
+     },
+     {
+      "id": "raccontare-02-neighbor",
+      "en": "Luckily, a neighbor helped me",
+      "it_m": "Per fortuna una vicina di casa mi ha aiutato",
+      "it": "Per fortuna una vicina di casa mi ha aiutata",
+      "accept": [
+       "Luckily, a neighbor helped me",
+       "Fortunately, a neighbor helped me",
+       "Luckily, one of my neighbors helped me",
+       "Fortunately, one of my neighbors helped me",
+       "A neighbor luckily helped me",
+       "Luckily, a neighbor gave me a hand",
+       "Fortunately, a neighbor gave me a hand",
+       "Luckily, a neighbour helped me",
+       "Luckily, a neighbor of mine helped me",
+       "Luckily, a neighbor lent me a hand"
+      ]
+     },
+     {
+      "id": "raccontare-02-dreaming",
+      "en": "I thought I was dreaming",
+      "it": "Pensavo di sognare",
+      "accept": [
+       "I thought I was dreaming",
+       "I thought I was having a dream",
+       "I thought it was a dream",
+       "I thought that I was dreaming",
+       "I thought I was in a dream"
+      ]
+     },
+     {
+      "id": "raccontare-02-guess",
+      "en": "And guess what?",
+      "it": "E indovina un po'?",
+      "accept": [
+       "And guess what?",
+       "Guess what?",
+       "And you know what?",
+       "And do you know what?"
+      ]
+     },
+     {
+      "id": "raccontare-02-ran",
+      "en": "I ran all the way home",
+      "it": "Ho fatto di corsa tutta la strada fino a casa",
+      "accept": [
+       "I ran all the way home",
+       "I ran the whole way home",
+       "I've run all the way home",
+       "I ran all the way to my house",
+       "I ran all the way back home",
+       "I ran the whole way back home"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "raccontare-03",
+    "title": "Com'è andata a finire",
+    "teoria": {
+     "it": "Per chiudere un racconto si usa \"in the end\": \"In the end, everything worked out\". Chi ascolta può chiedere \"What happened next?\" o \"How did it end?\". Per chiedere se a qualcuno è mai capitata la stessa cosa: \"Has that ever happened to you?\".",
+     "en": "Use \"in the end\" to finish a story: \"In the end, everything worked out\". The listener can ask \"What happened next?\" or \"How did it end?\". To ask if someone had the same experience, say \"Has that ever happened to you?\"."
+    },
+    "items": [
+     {
+      "id": "raccontare-03-worked-out",
+      "en": "In the end, everything worked out",
+      "it": "Alla fine si è sistemato tutto",
+      "accept": [
+       "In the end, everything worked out",
+       "In the end, everything worked out fine",
+       "In the end, it all worked out",
+       "In the end, everything was sorted out",
+       "In the end, everything got sorted out",
+       "In the end, everything turned out fine",
+       "In the end, everything turned out well",
+       "Everything worked out in the end",
+       "It all worked out in the end",
+       "Everything turned out fine in the end",
+       "Everything got sorted out in the end",
+       "Finally, everything worked out",
+       "In the end, everything has worked out",
+       "Everything has worked out in the end"
+      ]
+     },
+     {
+      "id": "raccontare-03-laughing",
+      "en": "We couldn't stop laughing",
+      "it": "Non riuscivamo a smettere di ridere",
+      "accept": [
+       "We couldn't stop laughing",
+       "We weren't able to stop laughing",
+       "We just couldn't stop laughing"
+      ]
+     },
+     {
+      "id": "raccontare-03-never-forget",
+      "en": "I'll never forget it",
+      "it": "Non lo dimenticherò mai (quel momento)",
+      "accept": [
+       "I'll never forget it",
+       "I'm never going to forget it",
+       "I'll never forget that",
+       "I'll never forget this",
+       "I'll never forget that moment",
+       "I will never forget that moment"
+      ]
+     },
+     {
+      "id": "raccontare-03-next",
+      "en": "What happened next?",
+      "it": "E poi che cosa è successo?",
+      "accept": [
+       "What happened next?",
+       "And then what happened?",
+       "Then what happened?",
+       "What happened then?",
+       "And what happened next?",
+       "What happened after that?",
+       "And what happened then?",
+       "So what happened next?",
+       "And what happened after that?",
+       "So what happened then?"
+      ]
+     },
+     {
+      "id": "raccontare-03-how-end",
+      "en": "How did it end?",
+      "it": "Com'è andata a finire?",
+      "accept": [
+       "How did it end?",
+       "How did it end up?",
+       "How did it turn out?",
+       "How did it all end?",
+       "How did it all turn out?",
+       "What happened in the end?",
+       "How did it finish?",
+       "How has it turned out?"
+      ]
+     },
+     {
+      "id": "raccontare-03-whole-story",
+      "en": "That's the whole story",
+      "it": "Questa è tutta la storia",
+      "accept": [
+       "That's the whole story",
+       "This is the whole story",
+       "That's the entire story",
+       "This is the entire story",
+       "That's the full story",
+       "This is the full story"
+      ]
+     },
+     {
+      "id": "raccontare-03-long-story",
+      "en": "It's a long story",
+      "it": "È una lunga storia",
+      "accept": [
+       "It's a long story",
+       "That's a long story"
+      ]
+     },
+     {
+      "id": "raccontare-03-ever",
+      "en": "Has that ever happened to you?",
+      "it": "Ti è mai successo?",
+      "accept": [
+       "Has that ever happened to you?",
+       "Has this ever happened to you?",
+       "Has it ever happened to you?",
+       "Did that ever happen to you?",
+       "Did this ever happen to you?",
+       "Did it ever happen to you?",
+       "Have you ever had that happen?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "complimenti",
+  "title": "Fare un complimento",
+  "gruppo": "persone",
+  "lessons": [
+   {
+    "id": "complimenti-01",
+    "title": "Dire una cosa bella",
+    "teoria": {
+     "it": "Per dire che una cosa ti piace molto si usa \"I love\": \"I love your jacket\". Per esclamare si comincia con \"What a\": \"What a beautiful photo!\". Per lodare come una persona fa qualcosa si usa \"well\", di solito in fondo: \"You sing really well\". I complimenti su quello che una persona fa, sceglie o crea di solito fanno piacere.",
+     "en": "Use \"I love\" when you like something a lot: \"I love your jacket\". Start with \"What a\" to exclaim: \"What a beautiful photo!\". To praise how someone does something, use \"well\", usually at the end: \"You sing really well\". Kind words about what people do, choose or make are usually welcome."
+    },
+    "items": [
+     {
+      "id": "complimenti-01-sing",
+      "en": "You sing really well",
+      "it": "Canti davvero bene",
+      "accept": [
+       "You sing really well",
+       "You sing very well",
+       "You really sing well",
+       "You're a really good singer",
+       "You're a very good singer",
+       "You're a really great singer",
+       "You sing really nicely"
+      ]
+     },
+     {
+      "id": "complimenti-01-jacket",
+      "en": "I love your jacket",
+      "it": "Mi piace tantissimo la tua giacca",
+      "accept": [
+       "I love your jacket",
+       "I really like your jacket",
+       "I like your jacket a lot",
+       "I like your jacket very much",
+       "I really love your jacket",
+       "I absolutely love your jacket",
+       "I like your jacket so much",
+       "I love your jacket so much"
+      ]
+     },
+     {
+      "id": "complimenti-01-garden",
+      "en": "Your garden is beautiful",
+      "it": "Il tuo giardino è bellissimo",
+      "accept": [
+       "Your garden is beautiful",
+       "Your garden is very beautiful",
+       "Your garden is really beautiful",
+       "Your garden is so beautiful",
+       "Your garden is lovely",
+       "Your garden is gorgeous",
+       "Your garden is wonderful",
+       "Your garden is stunning",
+       "Your garden is very nice",
+       "Your garden is very pretty",
+       "Your yard is beautiful",
+       "Your yard is so beautiful",
+       "Your yard is gorgeous"
+      ]
+     },
+     {
+      "id": "complimenti-01-photo",
+      "en": "What a beautiful photo!",
+      "it": "Che bella foto!",
+      "accept": [
+       "What a beautiful photo!",
+       "What a lovely photo",
+       "What a nice photo",
+       "What a great photo",
+       "What a wonderful photo",
+       "What a gorgeous photo",
+       "What a beautiful picture",
+       "What a lovely picture",
+       "What a nice picture",
+       "What a great picture",
+       "What a wonderful picture"
+      ]
+     },
+     {
+      "id": "complimenti-01-english",
+      "en": "Your English is getting better and better",
+      "it": "Il tuo inglese migliora sempre di più",
+      "accept": [
+       "Your English is getting better and better",
+       "Your English keeps getting better",
+       "Your English is improving more and more",
+       "Your English keeps improving",
+       "Your English is always improving",
+       "Your English is always getting better",
+       "Your English gets better and better",
+       "Your English keeps getting better and better"
+      ]
+     },
+     {
+      "id": "complimenti-01-explain",
+      "en": "You explain things very clearly",
+      "it": "Spieghi le cose in modo molto chiaro",
+      "accept": [
+       "You explain things very clearly",
+       "You explain things really clearly",
+       "You explain things in a very clear way",
+       "You explain things so clearly",
+       "You explain things in a really clear way"
+      ]
+     },
+     {
+      "id": "complimenti-01-laugh",
+      "en": "You always make me laugh",
+      "it": "Mi fai sempre ridere",
+      "accept": [
+       "You always make me laugh",
+       "You make me laugh all the time",
+       "You can always make me laugh",
+       "You make me laugh every time"
+      ]
+     },
+     {
+      "id": "complimenti-01-kind-of-you",
+      "en": "That was very kind of you",
+      "it": "È stato un gesto molto gentile da parte tua",
+      "accept": [
+       "That was very kind of you",
+       "That was really kind of you",
+       "That was so kind of you",
+       "That was very nice of you",
+       "That was really nice of you",
+       "It was very kind of you",
+       "It was really kind of you",
+       "It was very nice of you",
+       "That's very kind of you",
+       "That was a very kind thing to do",
+       "That was a very kind gesture",
+       "It was a very kind gesture",
+       "That was really sweet of you",
+       "That was so nice of you"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "complimenti-02",
+    "title": "Rispondere a un complimento",
+    "teoria": {
+     "it": "Quando qualcuno ti dice una cosa bella, la risposta più semplice è \"Thank you\" o \"Thanks\": non serve dire che non è vero. Puoi aggiungere qualcosa: \"I'm so glad you like it\" o \"I made it myself\". Per ricambiare si usa \"too\" in fondo: \"I like yours too\". \"You made my day\" vuol dire che quelle parole hanno reso più bella la giornata.",
+     "en": "When someone says something nice, \"Thank you\" or \"Thanks\" is enough. You can add more: \"I'm so glad you like it\" or \"I made it myself\". To say something nice back, use \"too\": \"I like yours too\". \"You made my day\" means those words made you very happy."
+    },
+    "items": [
+     {
+      "id": "complimenti-02-thanks",
+      "en": "Thank you, that's very kind",
+      "it": "Grazie, molto gentile",
+      "accept": [
+       "Thank you, that's very kind",
+       "Thanks, that's very kind",
+       "Thank you, that's very kind of you",
+       "Thanks, that's very kind of you",
+       "Thank you, very kind of you",
+       "Thanks, very kind of you",
+       "Thank you, that's very nice of you",
+       "Thanks, that's very nice of you",
+       "Thank you, that's really kind",
+       "Thank you, that's so kind",
+       "Thanks, that's so kind",
+       "Thank you, very kind",
+       "Thanks, very kind",
+       "Thank you, that's so kind of you",
+       "Thanks, that's so kind of you",
+       "Thank you, you're very kind",
+       "Thanks, you're very kind",
+       "Thank you, you're so kind",
+       "Thanks, you're so kind"
+      ]
+     },
+     {
+      "id": "complimenti-02-glad-like",
+      "en": "I'm so glad you like it",
+      "it_m": "Sono contentissimo che ti piaccia",
+      "it": "Sono contentissima che ti piaccia",
+      "accept": [
+       "I'm so glad you like it",
+       "I'm so happy you like it",
+       "I'm very glad you like it",
+       "I'm very happy you like it",
+       "I'm really glad you like it",
+       "I'm really happy you like it",
+       "I'm so glad that you like it",
+       "I'm so happy that you like it",
+       "I'm so pleased you like it",
+       "I'm very pleased you like it",
+       "I'm really glad that you like it"
+      ]
+     },
+     {
+      "id": "complimenti-02-from-sister",
+      "en": "My sister gave it to me",
+      "it": "Me l'ha regalato mia sorella",
+      "accept": [
+       "My sister gave it to me",
+       "It was a present from my sister",
+       "It was a gift from my sister",
+       "It's a present from my sister",
+       "It's a gift from my sister",
+       "My sister gave it to me as a present",
+       "My sister gave it to me as a gift",
+       "My sister has given it to me",
+       "I got it from my sister",
+       "My sister bought it for me",
+       "My sister got it for me",
+       "My sister gave me this"
+      ]
+     },
+     {
+      "id": "complimenti-02-made-myself",
+      "en": "I made it myself",
+      "it": "L'ho preparato io",
+      "accept": [
+       "I made it myself",
+       "I made it",
+       "I've made it myself",
+       "I've made it",
+       "I prepared it myself",
+       "I prepared it",
+       "I've prepared it myself",
+       "I've prepared it",
+       "It was me who made it",
+       "I'm the one who made it",
+       "I cooked it myself"
+      ]
+     },
+     {
+      "id": "complimenti-02-think-so",
+      "en": "Do you really think so?",
+      "it": "Lo pensi davvero?",
+      "accept": [
+       "Do you really think so?",
+       "Do you really think that?",
+       "Do you truly think so?",
+       "Do you really believe that?",
+       "Do you really believe so?",
+       "You really think so?"
+      ]
+     },
+     {
+      "id": "complimenti-02-made-my-day",
+      "en": "You made my day",
+      "it": "Mi hai migliorato la giornata",
+      "accept": [
+       "You made my day",
+       "You've made my day",
+       "You made my day better",
+       "You've made my day better",
+       "You made my day brighter",
+       "You brightened my day"
+      ]
+     },
+     {
+      "id": "complimenti-02-yours-too",
+      "en": "I like yours too",
+      "it": "Anche il tuo mi piace",
+      "accept": [
+       "I like yours too",
+       "I like yours as well",
+       "I also like yours",
+       "I like yours also",
+       "I love yours too"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "complimenti-03",
+    "title": "Complimenti per il lavoro",
+    "teoria": {
+     "it": "Per dire \"brava\" o \"bravo\" si usa spesso \"Well done!\" o \"Great job!\": vanno bene per chiunque. Per dire che una persona ci sa fare si usa \"good at\": \"You're very good at this\". \"Keep up the good work\" è un modo per dire \"continua così\".",
+     "en": "\"Well done!\" and \"Great job!\" work for anyone. Use \"good at\" to say someone can do something well: \"You're very good at this\". \"Keep up the good work\" means continue like this."
+    },
+    "items": [
+     {
+      "id": "complimenti-03-well-done",
+      "en": "Well done!",
+      "it": "Ben fatto!",
+      "accept": [
+       "Well done!",
+       "Nicely done",
+       "Good job",
+       "Great job",
+       "Nice job",
+       "Good work",
+       "Great work",
+       "Nice work"
+      ]
+     },
+     {
+      "id": "complimenti-03-impressed",
+      "en": "I'm really impressed",
+      "it_m": "Sono davvero colpito",
+      "it": "Sono davvero colpita",
+      "accept": [
+       "I'm really impressed",
+       "I'm very impressed",
+       "I'm truly impressed",
+       "I'm so impressed",
+       "I really am impressed"
+      ]
+     },
+     {
+      "id": "complimenti-03-proud",
+      "en": "You should be proud of yourself",
+      "it_m": "Dovresti essere orgoglioso di te",
+      "it": "Dovresti essere orgogliosa di te",
+      "accept": [
+       "You should be proud of yourself",
+       "You ought to be proud of yourself",
+       "You should feel proud of yourself"
+      ]
+     },
+     {
+      "id": "complimenti-03-good-at",
+      "en": "You're very good at this",
+      "it": "Questa cosa ti riesce molto bene",
+      "accept": [
+       "You're very good at this",
+       "You're really good at this",
+       "You're very good at it",
+       "You're really good at it",
+       "You're great at this",
+       "You're great at it",
+       "You do this very well",
+       "You do this really well",
+       "You do it very well",
+       "You do it really well",
+       "You're so good at this"
+      ]
+     },
+     {
+      "id": "complimenti-03-pleasure",
+      "en": "It was a pleasure working with you",
+      "it": "È stato un piacere lavorare con te",
+      "accept": [
+       "It was a pleasure working with you",
+       "It was a pleasure to work with you",
+       "It's been a pleasure working with you",
+       "It's been a pleasure to work with you",
+       "Working with you was a pleasure",
+       "Working with you has been a pleasure"
+      ]
+     },
+     {
+      "id": "complimenti-03-clear-talk",
+      "en": "Your presentation was very clear",
+      "it": "La tua presentazione è stata molto chiara",
+      "accept": [
+       "Your presentation was very clear",
+       "Your presentation was really clear",
+       "Your presentation has been very clear",
+       "Your talk was very clear",
+       "Your talk was really clear"
+      ]
+     },
+     {
+      "id": "complimenti-03-handled",
+      "en": "You handled that very well",
+      "it": "Hai gestito la cosa molto bene",
+      "accept": [
+       "You handled that very well",
+       "You handled it very well",
+       "You handled that really well",
+       "You handled it really well",
+       "You've handled that very well",
+       "You've handled it very well",
+       "You managed that very well",
+       "You managed it very well",
+       "You dealt with it very well",
+       "You dealt with that very well",
+       "You handled the situation very well",
+       "You handled things very well",
+       "You've dealt with it very well"
+      ]
+     },
+     {
+      "id": "complimenti-03-keep-up",
+      "en": "Keep up the good work!",
+      "it": "Continua così!",
+      "accept": [
+       "Keep up the good work!",
+       "Keep it up",
+       "Keep going like this",
+       "Keep going like that",
+       "Carry on like this",
+       "Keep doing what you're doing",
+       "Keep going",
+       "Keep up the great work"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

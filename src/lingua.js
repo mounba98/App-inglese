@@ -292,6 +292,22 @@ function spostaTempo(frase) {
 
 const intereEContratte = (frase) => [String(frase), ...espandi(String(frase)).flatMap(contrai)];
 
+// Una richiesta resta giusta anche con «please»: «Can I have a coffee, please?», «Please open the window».
+// Solo richieste con can/could/would/may, «I'd like» e ordini con i verbi di questo elenco.
+const DOMANDA_GENTILE = /^(?:(?:can|could|may) (?:i|we)|(?:can|could|would) you) (?!please\b).+\?$/i;
+const VORREI = /^(?:i'd|i would|we'd|we would) like (?!it\b|that\b).+[^?]$/i;
+const ORDINE = /^(?:bring|call|close|give|help|open|pass|put|send|show|speak|tell|turn|wait|write) (?!yourself\b|yourselves\b).+[^?]$/i;
+function conPlease(frase) {
+  const t = frase.replace(/[’`´]/g, "'").trim();
+  if (/\bplease\b/i.test(t)) return [];
+  const fine = t.match(/[.!?]*$/)[0];
+  const corpo = t.slice(0, t.length - fine.length);
+  if (ORDINE.test(t)) return [`${corpo}, please${fine}`, `Please ${corpo[0].toLowerCase()}${corpo.slice(1)}${fine}`];
+  const out = DOMANDA_GENTILE.test(t) || VORREI.test(t) ? [`${corpo}, please${fine}`] : [];
+  if (DOMANDA_GENTILE.test(t) && /^\w+ you /i.test(t)) out.push(t.replace(/^(\w+ you) /i, '$1 please '));
+  return out;
+}
+
 const giaFatte = new Map();
 // La risposta accettata e le altre sue forme corrette (la prima è lei).
 export function forme(frase, got = false) {
@@ -300,7 +316,8 @@ export function forme(frase, got = false) {
   if (!out) {
     let base = intereEContratte(frase);
     if (got) base = [...base, ...base.flatMap(conGot).flatMap(intereEContratte)];
-    out = [...new Set([...base, ...base.flatMap(spostaTempo)])];
+    base = [...base, ...base.flatMap(spostaTempo)];
+    out = [...new Set([...base, ...base.flatMap(conPlease)])];
     giaFatte.set(chiave, out);
   }
   return out;

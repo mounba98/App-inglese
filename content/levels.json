@@ -15467,5 +15467,1563 @@
     ]
    }
   ]
+ },
+ {
+  "id": "l31",
+  "title": "Mi piace fare, voglio fare",
+  "lessons": [
+   {
+    "id": "l31-01",
+    "title": "Mi piace: il verbo con -ing",
+    "teoria": {
+     "it": "Dopo «like», «love» ed «enjoy» l'azione che piace si dice con il verbo che finisce in «-ing». \"I like singing\" vuol dire «Mi piace cantare». Con «like» e «love» va bene anche «to»: \"I like to sing\". Con «enjoy» invece si usa solo «-ing»: \"We enjoy eating outside\". Con «he» e «she» si aggiunge la «s»: \"She loves dancing\".",
+     "en": "After \"like\", \"love\" and \"enjoy\" you can use a verb with \"-ing\": \"I like singing\". With \"like\" and \"love\" you can also use \"to\": \"I like to sing\". With \"enjoy\" use only \"-ing\"."
+    },
+    "items": [
+     {
+      "id": "l31-01-singing",
+      "en": "I like singing in the shower",
+      "it": "Mi piace cantare sotto la doccia",
+      "accept": [
+       "I like singing in the shower",
+       "I like to sing in the shower",
+       "I enjoy singing in the shower"
+      ]
+     },
+     {
+      "id": "l31-01-dancing",
+      "en": "She loves dancing",
+      "it": "Lei adora ballare",
+      "accept": [
+       "She loves dancing",
+       "She loves to dance",
+       "She adores dancing",
+       "She really loves dancing",
+       "She really loves to dance"
+      ]
+     },
+     {
+      "id": "l31-01-eating-outside",
+      "en": "We enjoy eating outside",
+      "it": "Ci piace mangiare all'aperto",
+      "accept": [
+       "We enjoy eating outside",
+       "We enjoy eating outdoors",
+       "We enjoy eating in the open air",
+       "We like eating outside",
+       "We like eating outdoors",
+       "We like eating in the open air",
+       "We like to eat outside",
+       "We like to eat outdoors",
+       "We like to eat in the open air"
+      ]
+     },
+     {
+      "id": "l31-01-gardening",
+      "en": "Do you like gardening?",
+      "it": "Ti piace fare giardinaggio?",
+      "accept": [
+       "Do you like gardening?",
+       "Do you like to garden?",
+       "Do you enjoy gardening?",
+       "Do you like doing gardening?",
+       "Do you like to do gardening?",
+       "Do you enjoy doing gardening?",
+       "Do you like working in the garden?"
+      ]
+     },
+     {
+      "id": "l31-01-fixing",
+      "en": "He likes fixing old things",
+      "it": "A lui piace riparare le cose vecchie",
+      "accept": [
+       "He likes fixing old things",
+       "He likes fixing old stuff",
+       "He likes to fix old things",
+       "He likes to fix old stuff",
+       "He enjoys fixing old things",
+       "He enjoys fixing old stuff",
+       "He likes repairing old things",
+       "He likes repairing old stuff",
+       "He likes to repair old things",
+       "He likes to repair old stuff",
+       "He enjoys repairing old things",
+       "He enjoys repairing old stuff"
+      ]
+     },
+     {
+      "id": "l31-01-friends",
+      "en": "I love spending time with my friends",
+      "it": "Adoro passare il tempo con i miei amici",
+      "accept": [
+       "I love spending time with my friends",
+       "I love to spend time with my friends",
+       "I love spending my time with my friends",
+       "I love to spend my time with my friends",
+       "I adore spending time with my friends",
+       "I adore spending my time with my friends",
+       "I love hanging out with my friends",
+       "I love to hang out with my friends"
+      ]
+     },
+     {
+      "id": "l31-01-dad-cooking",
+      "en": "My dad enjoys cooking for everyone",
+      "it": "A mio padre piace cucinare per tutti",
+      "accept": [
+       "My dad enjoys cooking for everyone",
+       "My dad enjoys cooking for everybody",
+       "My dad likes cooking for everyone",
+       "My dad likes cooking for everybody",
+       "My dad likes to cook for everyone",
+       "My dad likes to cook for everybody",
+       "My father enjoys cooking for everyone",
+       "My father enjoys cooking for everybody",
+       "My father likes cooking for everyone",
+       "My father likes cooking for everybody",
+       "My father likes to cook for everyone",
+       "My father likes to cook for everybody"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l31-02",
+    "title": "Non mi piace, non mi dispiace",
+    "teoria": {
+     "it": "Anche dopo «don't like», «hate» (odiare) e «can't stand» (non sopportare) si può usare il verbo con «-ing»: \"I hate waiting in line\". «I don't mind» vuol dire «non mi dispiace», cioè «per me va bene», e vuole sempre «-ing»: \"I don't mind walking\". Per chiedere con gentilezza: \"Do you mind waiting?\". Attenzione a come si scrive: «wait» diventa «waiting», «drive» diventa «driving», «get» diventa «getting».",
+     "en": "You can use \"-ing\" after \"don't like\", \"hate\" and \"can't stand\": \"I hate waiting\". \"I don't mind\" means it is OK for you, and it takes \"-ing\": \"I don't mind walking\"."
+    },
+    "items": [
+     {
+      "id": "l31-02-getting-up",
+      "en": "I don't like getting up early",
+      "it": "Non mi piace alzarmi presto",
+      "accept": [
+       "I don't like getting up early",
+       "I don't like to get up early",
+       "I don't enjoy getting up early"
+      ]
+     },
+     {
+      "id": "l31-02-line",
+      "en": "I hate waiting in line",
+      "it": "Odio fare la fila",
+      "accept": [
+       "I hate waiting in line",
+       "I hate to wait in line",
+       "I hate standing in line",
+       "I hate to stand in line",
+       "I hate waiting in a line",
+       "I hate lining up",
+       "I hate to line up",
+       "I hate queuing",
+       "I hate queueing",
+       "I hate to queue"
+      ]
+     },
+     {
+      "id": "l31-02-dishes",
+      "en": "I don't mind washing the dishes",
+      "it": "Non mi dispiace lavare i piatti",
+      "accept": [
+       "I don't mind washing the dishes",
+       "I don't mind doing the dishes",
+       "I don't mind washing dishes",
+       "I don't mind doing dishes",
+       "I don't mind washing up",
+       "I don't dislike washing the dishes"
+      ]
+     },
+     {
+      "id": "l31-02-night",
+      "en": "He hates driving at night",
+      "it": "Lui odia guidare di notte",
+      "accept": [
+       "He hates driving at night",
+       "He hates driving at nighttime",
+       "He hates driving by night",
+       "He hates to drive at night",
+       "He hates to drive at nighttime",
+       "He hates to drive by night"
+      ]
+     },
+     {
+      "id": "l31-02-late",
+      "en": "She can't stand being late",
+      "it": "Lei non sopporta arrivare in ritardo",
+      "accept": [
+       "She can't stand being late",
+       "She can't stand to be late",
+       "She can't stand arriving late",
+       "She can't stand to arrive late",
+       "She hates being late",
+       "She hates to be late",
+       "She hates arriving late",
+       "She hates to arrive late",
+       "She can't bear being late",
+       "She can't bear to be late",
+       "She can't bear arriving late",
+       "She can't bear to arrive late"
+      ]
+     },
+     {
+      "id": "l31-02-walking",
+      "en": "We don't mind walking",
+      "it": "A noi non dispiace camminare",
+      "accept": [
+       "We don't mind walking",
+       "We don't mind going on foot",
+       "We don't dislike walking"
+      ]
+     },
+     {
+      "id": "l31-02-mind-waiting",
+      "en": "Do you mind waiting a little?",
+      "it": "Ti dispiace aspettare un po'?",
+      "accept": [
+       "Do you mind waiting a little?",
+       "Do you mind waiting a bit?",
+       "Do you mind waiting a little bit?",
+       "Do you mind waiting a while?",
+       "Do you mind waiting a little while?",
+       "Do you mind waiting for a bit?",
+       "Do you mind waiting for a while?",
+       "Would you mind waiting a little?",
+       "Would you mind waiting a bit?",
+       "Would you mind waiting a little bit?",
+       "Would you mind waiting a while?",
+       "Would you mind waiting a little while?",
+       "Would you mind waiting for a bit?",
+       "Would you mind waiting for a while?",
+       "Do you mind waiting for a little while?",
+       "Would you mind waiting for a little while?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l31-03",
+    "title": "Voglio, ho bisogno, spero: con to",
+    "teoria": {
+     "it": "Dopo «want», «need», «hope», «decide», «plan» e «promise» si mette «to» e poi il verbo: \"I want to learn to swim\". Il verbo dopo «to» non cambia mai, anche se si parla del passato: \"We decided to stay home\". Con «forget» si dice così quello che non si è fatto: \"He forgot to call me\".",
+     "en": "After \"want\", \"need\", \"hope\", \"decide\", \"plan\" and \"promise\", use \"to\" and the verb: \"I want to learn to swim\". The verb after \"to\" does not change: \"We decided to stay home\"."
+    },
+    "items": [
+     {
+      "id": "l31-03-swim",
+      "en": "I want to learn to swim",
+      "it": "Voglio imparare a nuotare",
+      "accept": [
+       "I want to learn to swim",
+       "I want to learn how to swim",
+       "I want to learn swimming"
+      ]
+     },
+     {
+      "id": "l31-03-stay",
+      "en": "We decided to stay home",
+      "it": "Abbiamo deciso di restare a casa",
+      "accept": [
+       "We decided to stay home",
+       "We decided to stay at home",
+       "We have decided to stay home",
+       "We have decided to stay at home"
+      ]
+     },
+     {
+      "id": "l31-03-sleep",
+      "en": "She needs to sleep",
+      "it": "Lei ha bisogno di dormire",
+      "accept": [
+       "She needs to sleep",
+       "She needs sleep",
+       "She needs to get some sleep",
+       "She needs some sleep"
+      ]
+     },
+     {
+      "id": "l31-03-hope-see",
+      "en": "I hope to see you soon",
+      "it": "Spero di vederti presto",
+      "accept": [
+       "I hope to see you soon",
+       "I'm hoping to see you soon",
+       "I hope I see you soon",
+       "I hope I'll see you soon",
+       "I hope that I see you soon",
+       "I hope that I'll see you soon"
+      ]
+     },
+     {
+      "id": "l31-03-forgot-call",
+      "en": "He forgot to call me",
+      "it": "Lui si è dimenticato di chiamarmi",
+      "accept": [
+       "He forgot to call me",
+       "He forgot to phone me",
+       "He forgot to give me a call",
+       "He forgot to ring me",
+       "He has forgotten to call me",
+       "He has forgotten to phone me",
+       "He has forgotten to give me a call",
+       "He has forgotten to ring me",
+       "He didn't remember to call me",
+       "He didn't remember to phone me"
+      ]
+     },
+     {
+      "id": "l31-03-grandparents",
+      "en": "We are planning to visit our grandparents",
+      "it": "Abbiamo in programma di andare a trovare i nonni",
+      "accept": [
+       "We are planning to visit our grandparents",
+       "We are planning to visit the grandparents",
+       "We are planning to go and see our grandparents",
+       "We are planning to go and see the grandparents",
+       "We are planning to go see our grandparents",
+       "We are planning to go see the grandparents",
+       "We are planning to go to see our grandparents",
+       "We are planning to go to see the grandparents",
+       "We plan to visit our grandparents",
+       "We plan to visit the grandparents",
+       "We plan to go and see our grandparents",
+       "We plan to go and see the grandparents",
+       "We plan to go see our grandparents",
+       "We plan to go see the grandparents",
+       "We plan to go to see our grandparents",
+       "We plan to go to see the grandparents",
+       "We have plans to visit our grandparents",
+       "We have plans to visit the grandparents",
+       "We are going to visit our grandparents",
+       "We are going to go and see our grandparents",
+       "We are planning on visiting our grandparents",
+       "We are planning on visiting the grandparents",
+       "We are going to visit the grandparents",
+       "We are planning to visit Grandma and Grandpa"
+      ]
+     },
+     {
+      "id": "l31-03-promise",
+      "en": "I promise to be careful",
+      "it": "Prometto di fare attenzione",
+      "accept": [
+       "I promise to be careful",
+       "I promise to pay attention",
+       "I promise I'll be careful",
+       "I promise I'll pay attention",
+       "I promise that I'll be careful",
+       "I promise that I'll pay attention"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l31-04",
+    "title": "Cominciare, smettere, continuare",
+    "teoria": {
+     "it": "Dopo «finish», «stop» e «keep» (continuare) si usa «-ing»: \"I finished cleaning\". \"She stopped smoking\" vuol dire «Lei ha smesso di fumare». Con «start» e «begin» vanno bene tutti e due i modi: \"It started raining\" oppure \"It started to rain\". «Keep walking» è un modo breve per dire «continua a camminare».",
+     "en": "After \"finish\", \"stop\" and \"keep\", use \"-ing\": \"I finished cleaning\", \"She stopped smoking\". After \"start\" you can use \"-ing\" or \"to\": \"It started raining\", \"It started to rain\"."
+    },
+    "items": [
+     {
+      "id": "l31-04-finished",
+      "en": "I finished cleaning the kitchen",
+      "it": "Ho finito di pulire la cucina",
+      "accept": [
+       "I finished cleaning the kitchen",
+       "I have finished cleaning the kitchen",
+       "I finished cleaning up the kitchen",
+       "I have finished cleaning up the kitchen",
+       "I'm done cleaning the kitchen",
+       "I'm done cleaning up the kitchen"
+      ]
+     },
+     {
+      "id": "l31-04-raining",
+      "en": "It started raining",
+      "it": "Ha cominciato a piovere",
+      "accept": [
+       "It started raining",
+       "It started to rain",
+       "It began raining",
+       "It began to rain",
+       "It has started raining",
+       "It has started to rain",
+       "It has begun raining",
+       "It has begun to rain"
+      ]
+     },
+     {
+      "id": "l31-04-smoking",
+      "en": "She stopped smoking",
+      "it": "Lei ha smesso di fumare",
+      "accept": [
+       "She stopped smoking",
+       "She has stopped smoking",
+       "She quit smoking",
+       "She has quit smoking",
+       "She gave up smoking",
+       "She has given up smoking",
+       "She's quit smoking"
+      ]
+     },
+     {
+      "id": "l31-04-keep-walking",
+      "en": "Keep walking",
+      "it": "Continua a camminare",
+      "accept": [
+       "Keep walking",
+       "Keep on walking",
+       "Continue walking",
+       "Continue to walk",
+       "Carry on walking",
+       "Go on walking"
+      ]
+     },
+     {
+      "id": "l31-04-stop-talking",
+      "en": "Can you stop talking for a minute?",
+      "it": "Puoi smettere di parlare un minuto?",
+      "accept": [
+       "Can you stop talking for a minute?",
+       "Can you stop talking for one minute?",
+       "Can you stop talking a minute?",
+       "Can you stop talking for a moment?",
+       "Can you stop speaking for a minute?",
+       "Can you stop speaking for one minute?",
+       "Can you stop speaking a minute?",
+       "Can you stop speaking for a moment?",
+       "Could you stop talking for a minute?",
+       "Could you stop talking for one minute?",
+       "Could you stop talking a minute?",
+       "Could you stop talking for a moment?",
+       "Could you stop speaking for a minute?",
+       "Could you stop speaking for one minute?",
+       "Could you stop speaking a minute?",
+       "Could you stop speaking for a moment?"
+      ]
+     },
+     {
+      "id": "l31-04-start-working",
+      "en": "When did you start working here?",
+      "it": "Quando hai cominciato a lavorare qui?",
+      "accept": [
+       "When did you start working here?",
+       "When did you start to work here?",
+       "When did you begin working here?",
+       "When did you begin to work here?"
+      ]
+     },
+     {
+      "id": "l31-04-losing-keys",
+      "en": "He keeps losing his keys",
+      "it": "Lui continua a perdere le chiavi",
+      "accept": [
+       "He keeps losing his keys",
+       "He keeps losing the keys",
+       "He keeps on losing his keys",
+       "He keeps on losing the keys",
+       "He continues to lose his keys",
+       "He continues to lose the keys",
+       "He continues losing his keys",
+       "He continues losing the keys"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l31-05",
+    "title": "Mi piace o vorrei?",
+    "teoria": {
+     "it": "«I like» parla di quello che piace in generale: \"I like going to the movies\". «I'd like» vuol dire «vorrei» e parla di una cosa che si vuole adesso o in un'occasione precisa: se dopo c'è un verbo, ci va «to», mai «-ing». \"I'd like to go to the movies tonight\". Lo stesso vale nelle domande: \"Do you like dancing?\" chiede se ti piace, \"Would you like to dance?\" è un invito.",
+     "en": "\"I like\" is about things you enjoy in general: \"I like going to the movies\". \"I'd like\" is for something you want now or later, and before a verb you need \"to\": \"I'd like to go to the movies tonight\"."
+    },
+    "items": [
+     {
+      "id": "l31-05-like-movies",
+      "en": "I like going to the movies",
+      "it": "Mi piace andare al cinema",
+      "accept": [
+       "I like going to the movies",
+       "I like going to the cinema",
+       "I like going to the movie theater",
+       "I like to go to the movies",
+       "I like to go to the cinema",
+       "I like to go to the movie theater",
+       "I enjoy going to the movies",
+       "I enjoy going to the cinema",
+       "I enjoy going to the movie theater"
+      ]
+     },
+     {
+      "id": "l31-05-id-like-movies",
+      "en": "I'd like to go to the movies tonight",
+      "it": "Stasera vorrei andare al cinema",
+      "accept": [
+       "I'd like to go to the movies tonight",
+       "I'd like to go to the cinema tonight",
+       "I'd like to go to the movie theater tonight",
+       "I'd like to go to the movies this evening",
+       "I'd like to go to the cinema this evening",
+       "I'd like to go to the movie theater this evening"
+      ]
+     },
+     {
+      "id": "l31-05-like-tea",
+      "en": "I like drinking tea in the afternoon",
+      "it": "Mi piace bere il tè il pomeriggio",
+      "accept": [
+       "I like drinking tea in the afternoon",
+       "I like drinking tea in the afternoons",
+       "I like to drink tea in the afternoon",
+       "I like to drink tea in the afternoons",
+       "I enjoy drinking tea in the afternoon",
+       "I enjoy drinking tea in the afternoons",
+       "I like having tea in the afternoon",
+       "I like having tea in the afternoons",
+       "I like to have tea in the afternoon",
+       "I like to have tea in the afternoons",
+       "I enjoy having tea in the afternoon",
+       "I enjoy having tea in the afternoons"
+      ]
+     },
+     {
+      "id": "l31-05-id-like-drink",
+      "en": "I'd like to drink something",
+      "it": "Vorrei bere qualcosa",
+      "accept": [
+       "I'd like to drink something",
+       "I'd like to have something to drink",
+       "I'd like something to drink",
+       "I'd like to have a drink",
+       "I'd like a drink"
+      ]
+     },
+     {
+      "id": "l31-05-like-dancing",
+      "en": "Do you like dancing?",
+      "it": "Ti piace ballare?",
+      "accept": [
+       "Do you like dancing?",
+       "Do you like to dance?",
+       "Do you enjoy dancing?"
+      ]
+     },
+     {
+      "id": "l31-05-would-dance",
+      "en": "Would you like to dance?",
+      "it": "Ti andrebbe di ballare?",
+      "accept": [
+       "Would you like to dance?",
+       "Do you want to dance?",
+       "Do you feel like dancing?",
+       "Would you like to have a dance?",
+       "Do you want to have a dance?",
+       "Would you want to dance?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l32",
+  "title": "Accendi, spegni, togliti",
+  "lessons": [
+   {
+    "id": "l32-01",
+    "title": "Accendi e spegni",
+    "teoria": {
+     "it": "«Turn on» vuol dire «accendere», «turn off» vuol dire «spegnere». La cosa si può mettere dopo o in mezzo: \"Turn off the light\" e \"Turn the light off\" sono uguali. Per luci e apparecchi si sente anche «switch on» e «switch off». Per dire di non farlo si mette «don't» davanti: \"Don't turn off the light\".",
+     "en": "\"Turn on\" starts a light or a machine, \"turn off\" stops it. The thing can go after or in the middle: \"Turn off the light\" or \"Turn the light off\". You can also say \"switch on\" and \"switch off\"."
+    },
+    "items": [
+     {
+      "id": "l32-01-tv",
+      "en": "Can you turn on the TV?",
+      "it": "Puoi accendere la televisione?",
+      "accept": [
+       "Can you turn on the TV?",
+       "Can you switch on the TV?",
+       "Can you put on the TV?",
+       "Can you turn the TV on?",
+       "Can you switch the TV on?",
+       "Can you put the TV on?",
+       "Can you turn on the television?",
+       "Can you switch on the television?",
+       "Can you put on the television?",
+       "Can you turn the television on?",
+       "Can you switch the television on?",
+       "Can you put the television on?",
+       "Could you turn on the TV?",
+       "Could you switch on the TV?",
+       "Could you put on the TV?",
+       "Could you turn the TV on?",
+       "Could you switch the TV on?",
+       "Could you put the TV on?",
+       "Could you turn on the television?",
+       "Could you switch on the television?",
+       "Could you put on the television?",
+       "Could you turn the television on?",
+       "Could you switch the television on?",
+       "Could you put the television on?"
+      ]
+     },
+     {
+      "id": "l32-01-music",
+      "en": "Turn off the music, please",
+      "it": "Spegni la musica, per favore",
+      "accept": [
+       "Turn off the music, please",
+       "Please turn off the music",
+       "Switch off the music, please",
+       "Please switch off the music",
+       "Shut off the music, please",
+       "Please shut off the music",
+       "Turn the music off, please",
+       "Please turn the music off",
+       "Switch the music off, please",
+       "Please switch the music off",
+       "Shut the music off, please",
+       "Please shut the music off",
+       "Stop the music, please",
+       "Please stop the music"
+      ]
+     },
+     {
+      "id": "l32-01-oven",
+      "en": "Did you turn off the oven?",
+      "it": "Hai spento il forno?",
+      "accept": [
+       "Did you turn off the oven?",
+       "Did you switch off the oven?",
+       "Did you shut off the oven?",
+       "Did you turn the oven off?",
+       "Did you switch the oven off?",
+       "Did you shut the oven off?",
+       "Have you turned off the oven?",
+       "Have you switched off the oven?",
+       "Have you shut off the oven?",
+       "Have you turned the oven off?",
+       "Have you switched the oven off?",
+       "Have you shut the oven off?"
+      ]
+     },
+     {
+      "id": "l32-01-lights-night",
+      "en": "I always turn off the lights at night",
+      "it": "Di notte spengo sempre le luci",
+      "accept": [
+       "I always turn off the lights at night",
+       "I always switch off the lights at night",
+       "I always shut off the lights at night",
+       "I always turn the lights off at night",
+       "I always switch the lights off at night",
+       "I always shut the lights off at night"
+      ]
+     },
+     {
+      "id": "l32-01-heat",
+      "en": "Can you turn on the heat?",
+      "it": "Puoi accendere il riscaldamento?",
+      "accept": [
+       "Can you turn on the heat?",
+       "Can you switch on the heat?",
+       "Can you put on the heat?",
+       "Can you turn the heat on?",
+       "Can you switch the heat on?",
+       "Can you put the heat on?",
+       "Can you turn on the heating?",
+       "Can you switch on the heating?",
+       "Can you put on the heating?",
+       "Can you turn the heating on?",
+       "Can you switch the heating on?",
+       "Can you put the heating on?",
+       "Could you turn on the heat?",
+       "Could you switch on the heat?",
+       "Could you put on the heat?",
+       "Could you turn the heat on?",
+       "Could you switch the heat on?",
+       "Could you put the heat on?",
+       "Could you turn on the heating?",
+       "Could you switch on the heating?",
+       "Could you put on the heating?",
+       "Could you turn the heating on?",
+       "Could you switch the heating on?",
+       "Could you put the heating on?",
+       "Can you turn on the heater?",
+       "Can you turn the heater on?",
+       "Could you turn on the heater?",
+       "Could you turn the heater on?"
+      ]
+     },
+     {
+      "id": "l32-01-dont",
+      "en": "Don't turn off the light",
+      "it": "Non spegnere la luce",
+      "accept": [
+       "Don't turn off the light",
+       "Don't switch off the light",
+       "Don't shut off the light",
+       "Don't turn the light off",
+       "Don't switch the light off",
+       "Don't shut the light off"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l32-02",
+    "title": "Spegnilo: it in mezzo",
+    "teoria": {
+     "it": "Con «turn on» e «turn off», quando al posto del nome c'è «it» (una cosa) o «them» (più cose), la parola piccola «on» o «off» va sempre dopo, e «it» o «them» stanno in mezzo: \"Turn it off\" vuol dire «Spegnilo». Non si dice «turn off it». Lo stesso vale per più cose: \"I turned them off\". Funziona così anche con «switch»: \"Switch it on\".",
+     "en": "With \"turn on\" and \"turn off\", \"it\" and \"them\" always go in the middle: \"Turn it off\", \"I turned them off\". Do not say \"turn off it\"."
+    },
+    "items": [
+     {
+      "id": "l32-02-turn-it-off",
+      "en": "Turn it off, please",
+      "it": "(La radio) Spegnila, per favore",
+      "accept": [
+       "Turn it off, please",
+       "Please turn it off",
+       "Switch it off, please",
+       "Please switch it off",
+       "Shut it off, please",
+       "Please shut it off"
+      ]
+     },
+     {
+      "id": "l32-02-turn-it-on",
+      "en": "Can you turn it on?",
+      "it": "(La televisione) La puoi accendere?",
+      "accept": [
+       "Can you turn it on?",
+       "Can you switch it on?",
+       "Could you turn it on?",
+       "Could you switch it on?",
+       "Can you put it on?",
+       "Could you put it on?"
+      ]
+     },
+     {
+      "id": "l32-02-them-off",
+      "en": "I turned them off",
+      "it": "(Le luci) Le ho spente",
+      "accept": [
+       "I turned them off",
+       "I switched them off",
+       "I shut them off",
+       "I have turned them off",
+       "I have switched them off",
+       "I have shut them off",
+       "I've shut them off"
+      ]
+     },
+     {
+      "id": "l32-02-dont-it",
+      "en": "Don't turn it off",
+      "it": "(Il forno) Non spegnerlo",
+      "accept": [
+       "Don't turn it off",
+       "Don't switch it off",
+       "Don't shut it off"
+      ]
+     },
+     {
+      "id": "l32-02-who",
+      "en": "Who turned it on?",
+      "it": "(Il riscaldamento) Chi l'ha acceso?",
+      "accept": [
+       "Who turned it on?",
+       "Who switched it on?",
+       "Who has turned it on?",
+       "Who has switched it on?",
+       "Who put it on?",
+       "Who has put it on?",
+       "Who's put it on?"
+      ]
+     },
+     {
+      "id": "l32-02-forgot-it",
+      "en": "I forgot to turn it off",
+      "it_m": "(La stufa) Mi sono dimenticato di spegnerla",
+      "it": "(La stufa) Mi sono dimenticata di spegnerla",
+      "accept": [
+       "I forgot to turn it off",
+       "I forgot to switch it off",
+       "I forgot to shut it off",
+       "I have forgotten to turn it off",
+       "I have forgotten to switch it off",
+       "I have forgotten to shut it off"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l32-03",
+    "title": "Mettersi e togliersi",
+    "teoria": {
+     "it": "Per i vestiti «put on» vuol dire «mettersi», «take off» vuol dire «togliersi». La cosa si può mettere dopo o in mezzo: \"Take off your shoes\" o \"Take your shoes off\". «It» e «them» vanno sempre in mezzo: \"Take it off\", \"Put them on\". In inglese di solito si dice di chi è il vestito: «your coat», «my glasses».",
+     "en": "\"Put on\" and \"take off\" are for clothes: \"Take off your shoes\" or \"Take your shoes off\". With \"it\" and \"them\" say \"Take it off\", \"Put them on\". We usually say whose it is: \"your coat\", \"my glasses\"."
+    },
+    "items": [
+     {
+      "id": "l32-03-shoes",
+      "en": "Take off your shoes, please",
+      "it": "Togliti le scarpe, per favore",
+      "accept": [
+       "Take off your shoes, please",
+       "Please take off your shoes",
+       "Take your shoes off, please",
+       "Please take your shoes off",
+       "Remove your shoes, please",
+       "Please remove your shoes"
+      ]
+     },
+     {
+      "id": "l32-03-sweater",
+      "en": "Put on your sweater",
+      "it": "Mettiti il maglione",
+      "accept": [
+       "Put on your sweater",
+       "Put your sweater on",
+       "Put on your jumper",
+       "Put your jumper on",
+       "Put on your pullover",
+       "Put your pullover on",
+       "Put on the sweater",
+       "Put the sweater on",
+       "Put on the jumper",
+       "Put the jumper on",
+       "Put on the pullover",
+       "Put the pullover on"
+      ]
+     },
+     {
+      "id": "l32-03-glasses",
+      "en": "I took off my glasses",
+      "it_m": "Mi sono tolto gli occhiali",
+      "it": "Mi sono tolta gli occhiali",
+      "accept": [
+       "I took off my glasses",
+       "I have taken off my glasses",
+       "I took my glasses off",
+       "I have taken my glasses off",
+       "I removed my glasses",
+       "I have removed my glasses"
+      ]
+     },
+     {
+      "id": "l32-03-boots",
+      "en": "She's putting on her boots",
+      "it": "Lei si sta mettendo gli stivali",
+      "accept": [
+       "She's putting on her boots",
+       "She's putting her boots on",
+       "She's putting on the boots",
+       "She's putting the boots on"
+      ]
+     },
+     {
+      "id": "l32-03-take-it-off",
+      "en": "Take it off, it's wet",
+      "it": "(Il cappello) Toglitelo, è bagnato",
+      "accept": [
+       "Take it off, it's wet",
+       "Remove it, it's wet"
+      ]
+     },
+     {
+      "id": "l32-03-put-them-on",
+      "en": "Put them on, it's cold outside",
+      "it": "(I guanti) Mettiteli, fuori fa freddo",
+      "accept": [
+       "Put them on, it's cold outside",
+       "Put them on, it's cold out",
+       "Put them on, it's cold out there"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l32-04",
+    "title": "Svegliarsi e svegliare",
+    "teoria": {
+     "it": "\"Wake up\" da solo vuol dire «svegliarsi»: \"Wake up, it's late!\". Per svegliare un'altra persona si mette il nome dopo o in mezzo: \"Don't wake up the baby\" o \"Don't wake the baby up\". Con «me», «you», «him», «her» si mette in mezzo: \"Don't wake him up\". «Wake up» è aprire gli occhi, «get up» è alzarsi dal letto.",
+     "en": "\"Wake up\" means you stop sleeping: \"Wake up!\". To wake another person, say \"Wake him up\" or \"Don't wake the baby up\". \"Get up\" means you leave your bed."
+    },
+    "items": [
+     {
+      "id": "l32-04-late",
+      "en": "Wake up, it's late!",
+      "it": "Svegliati, è tardi!",
+      "accept": [
+       "Wake up, it's late!",
+       "Wake up, it's getting late!"
+      ]
+     },
+     {
+      "id": "l32-04-baby",
+      "en": "Don't wake up the baby",
+      "it": "Non svegliare il bambino",
+      "accept": [
+       "Don't wake up the baby",
+       "Don't wake the baby up",
+       "Don't wake the baby",
+       "Don't wake up the child",
+       "Don't wake the child up",
+       "Don't wake the child",
+       "Don't wake up the kid",
+       "Don't wake the kid up",
+       "Don't wake the kid"
+      ]
+     },
+     {
+      "id": "l32-04-him",
+      "en": "Don't wake him up",
+      "it": "(Il nonno) Non svegliarlo",
+      "accept": [
+       "Don't wake him up",
+       "Don't wake him"
+      ]
+     },
+     {
+      "id": "l32-04-what-time",
+      "en": "What time do you wake up?",
+      "it": "A che ora ti svegli?",
+      "accept": [
+       "What time do you wake up?",
+       "At what time do you wake up?",
+       "When do you wake up?"
+      ]
+     },
+     {
+      "id": "l32-04-wake-you",
+      "en": "I'll wake you up at seven",
+      "it": "Ti sveglio alle sette",
+      "accept": [
+       "I'll wake you up at seven",
+       "I'll wake you up at seven o'clock",
+       "I'll wake you at seven",
+       "I'll wake you at seven o'clock",
+       "I'm going to wake you up at seven",
+       "I'm going to wake you up at seven o'clock",
+       "I'm going to wake you at seven",
+       "I'm going to wake you at seven o'clock",
+       "I'm waking you up at seven"
+      ]
+     },
+     {
+      "id": "l32-04-didnt-get-up",
+      "en": "I woke up but I didn't get up",
+      "it_m": "Mi sono svegliato, ma non mi sono alzato",
+      "it": "Mi sono svegliata, ma non mi sono alzata",
+      "accept": [
+       "I woke up but I didn't get up",
+       "I woke up but I didn't get out of bed",
+       "I woke up but I haven't gotten up",
+       "I woke up but I haven't got up",
+       "I woke but I didn't get up",
+       "I woke but I didn't get out of bed",
+       "I woke but I haven't gotten up",
+       "I woke but I haven't got up",
+       "I have woken up but I didn't get up",
+       "I have woken up but I didn't get out of bed",
+       "I have woken up but I haven't gotten up",
+       "I have woken up but I haven't got up",
+       "I woke up but didn't get up",
+       "I woke up but didn't get out of bed",
+       "I've woken up but I haven't gotten up",
+       "I've woken up but I haven't got up",
+       "I've woken up but I didn't get up",
+       "I have woken up but haven't gotten up",
+       "I've woken up but I didn't get out of bed",
+       "I've woken up but haven't gotten up"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l32-05",
+    "title": "Ridare e cercare",
+    "teoria": {
+     "it": "«Give back» vuol dire «ridare»: \"Can you give me back my pen?\". Con «it» si dice \"Give it back\". «Look for» vuol dire «cercare»: \"I'm looking for my keys\". Qui la parola «it» non va in mezzo, ma dopo «for»: \"I looked for it everywhere\".",
+     "en": "\"Give back\" means to return a thing: \"Give it back\". \"Look for\" means to try to find. Here \"it\" goes after \"for\", not in the middle: \"I looked for it\"."
+    },
+    "items": [
+     {
+      "id": "l32-05-pen",
+      "en": "Can you give me back my pen?",
+      "it": "Puoi ridarmi la mia penna?",
+      "accept": [
+       "Can you give me back my pen?",
+       "Can you give me my pen back?",
+       "Can you give my pen back to me?",
+       "Can you return my pen?",
+       "Can you return my pen to me?",
+       "Could you give me back my pen?",
+       "Could you give me my pen back?",
+       "Could you give my pen back to me?",
+       "Could you return my pen?",
+       "Could you return my pen to me?",
+       "Can you give my pen back?",
+       "Can you give back my pen?",
+       "Could you give my pen back?",
+       "Could you give back my pen?"
+      ]
+     },
+     {
+      "id": "l32-05-give-back-tomorrow",
+      "en": "I'll give it back tomorrow",
+      "it": "(Il libro) Te lo ridò domani",
+      "accept": [
+       "I'll give it back tomorrow",
+       "I'll give it back to you tomorrow",
+       "I'll return it tomorrow",
+       "I'll return it to you tomorrow",
+       "I'm going to give it back tomorrow",
+       "I'm going to give it back to you tomorrow",
+       "I'm going to return it tomorrow",
+       "I'm going to return it to you tomorrow",
+       "I'm giving it back tomorrow",
+       "I'm giving it back to you tomorrow",
+       "I'm returning it tomorrow",
+       "I'm returning it to you tomorrow",
+       "I'll bring it back tomorrow",
+       "I'll bring it back to you tomorrow"
+      ]
+     },
+     {
+      "id": "l32-05-keys",
+      "en": "I'm looking for my keys",
+      "it": "Sto cercando le mie chiavi",
+      "accept": [
+       "I'm looking for my keys",
+       "I'm searching for my keys"
+      ]
+     },
+     {
+      "id": "l32-05-what",
+      "en": "What are you looking for?",
+      "it": "Che cosa stai cercando?",
+      "accept": [
+       "What are you looking for?",
+       "What are you searching for?"
+      ]
+     },
+     {
+      "id": "l32-05-everywhere",
+      "en": "I looked for it everywhere",
+      "it": "(Il telefono) L'ho cercato dappertutto",
+      "accept": [
+       "I looked for it everywhere",
+       "I looked everywhere for it",
+       "I have looked for it everywhere",
+       "I have looked everywhere for it",
+       "I searched for it everywhere",
+       "I searched everywhere for it",
+       "I have searched for it everywhere",
+       "I have searched everywhere for it",
+       "I looked all over for it",
+       "I have looked all over for it"
+      ]
+     },
+     {
+      "id": "l32-05-ridammelo",
+      "en": "Give it back to me",
+      "it": "(Il giornale) Ridammelo",
+      "accept": [
+       "Give it back to me",
+       "Give it back",
+       "Give me it back",
+       "Return it to me"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l33",
+  "title": "Se fossi in te",
+  "lessons": [
+   {
+    "id": "l33-01",
+    "title": "Se fossi in te",
+    "teoria": {
+     "it": "Per dare un consiglio con gentilezza si dice \"If I were you\" («Se fossi in te») e poi «I'd» con il verbo: \"If I were you, I'd wait\". «I'd» è la forma corta di «I would». Per sconsigliare si usa «wouldn't»: \"I wouldn't go\". Si sente anche \"If I was you\". Le due parti si possono scambiare, e la virgola serve quando «if» è all'inizio.",
+     "en": "To give advice, say \"If I were you\" and then \"I'd\" and the verb: \"If I were you, I'd wait\". \"I'd\" is short for \"I would\". You also hear \"If I was you\". You can change the order."
+    },
+    "items": [
+     {
+      "id": "l33-01-wait",
+      "en": "If I were you, I'd wait",
+      "it": "Se fossi in te, aspetterei",
+      "accept": [
+       "If I were you, I'd wait",
+       "If I was you, I'd wait",
+       "I'd wait if I were you",
+       "I'd wait if I was you"
+      ]
+     },
+     {
+      "id": "l33-01-call",
+      "en": "If I were you, I'd call her",
+      "it": "Se fossi in te, la chiamerei",
+      "accept": [
+       "If I were you, I'd call her",
+       "If I were you, I'd phone her",
+       "If I were you, I'd give her a call",
+       "If I were you, I'd ring her",
+       "If I was you, I'd call her",
+       "If I was you, I'd phone her",
+       "If I was you, I'd give her a call",
+       "If I was you, I'd ring her",
+       "I'd call her if I were you",
+       "I'd phone her if I were you",
+       "I'd give her a call if I were you",
+       "I'd ring her if I were you",
+       "I'd call her if I was you",
+       "I'd phone her if I was you",
+       "I'd give her a call if I was you",
+       "I'd ring her if I was you"
+      ]
+     },
+     {
+      "id": "l33-01-not-go",
+      "en": "If I were you, I wouldn't go",
+      "it": "Se fossi in te, non ci andrei",
+      "accept": [
+       "If I were you, I wouldn't go",
+       "If I were you, I wouldn't go there",
+       "If I was you, I wouldn't go",
+       "If I was you, I wouldn't go there",
+       "I wouldn't go if I were you",
+       "I wouldn't go there if I were you",
+       "I wouldn't go if I was you",
+       "I wouldn't go there if I was you"
+      ]
+     },
+     {
+      "id": "l33-01-train",
+      "en": "If I were you, I'd take the train",
+      "it": "Se fossi in te, prenderei il treno",
+      "accept": [
+       "If I were you, I'd take the train",
+       "If I were you, I'd catch the train",
+       "If I were you, I'd get the train",
+       "If I was you, I'd take the train",
+       "If I was you, I'd catch the train",
+       "If I was you, I'd get the train",
+       "I'd take the train if I were you",
+       "I'd catch the train if I were you",
+       "I'd get the train if I were you",
+       "I'd take the train if I was you",
+       "I'd catch the train if I was you",
+       "I'd get the train if I was you"
+      ]
+     },
+     {
+      "id": "l33-01-talk",
+      "en": "If I were you, I'd talk to him",
+      "it": "Se fossi in te, parlerei con lui",
+      "accept": [
+       "If I were you, I'd talk to him",
+       "If I were you, I'd talk with him",
+       "If I were you, I'd speak to him",
+       "If I were you, I'd speak with him",
+       "If I was you, I'd talk to him",
+       "If I was you, I'd talk with him",
+       "If I was you, I'd speak to him",
+       "If I was you, I'd speak with him",
+       "I'd talk to him if I were you",
+       "I'd talk with him if I were you",
+       "I'd speak to him if I were you",
+       "I'd speak with him if I were you",
+       "I'd talk to him if I was you",
+       "I'd talk with him if I was you",
+       "I'd speak to him if I was you",
+       "I'd speak with him if I was you"
+      ]
+     },
+     {
+      "id": "l33-01-not-buy",
+      "en": "I wouldn't buy it if I were you",
+      "it": "Io non lo comprerei, se fossi in te",
+      "accept": [
+       "I wouldn't buy it if I were you",
+       "I wouldn't buy it if I was you",
+       "If I was you, I wouldn't buy it",
+       "If I were you, I wouldn't buy it"
+      ]
+     },
+     {
+      "id": "l33-01-if-you-were-me",
+      "en": "What would you do if you were me?",
+      "it": "Che cosa faresti se fossi in me?",
+      "accept": [
+       "What would you do if you were me?",
+       "What would you do if you were in my place?",
+       "What would you do if you were in my shoes?",
+       "If you were in my place, what would you do?",
+       "If you were in my shoes, what would you do?",
+       "If you were me, what would you do?",
+       "What would you do in my place?",
+       "What would you do if you were in my position?",
+       "What would you do in my shoes?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l33-02",
+    "title": "Se avessi…",
+    "teoria": {
+     "it": "Per immaginare una cosa che adesso non è vera, dopo «if» si usa il passato: \"If I had a yard\" vuol dire «Se avessi un giardino». Nell'altra parte si usa «would», spesso accorciato in «'d»: \"I'd get a dog\". Anche se il verbo è al passato, non si parla di ieri. Per dire «potrei» o «potremmo» si usa «could»: \"We could go to the lake\".",
+     "en": "To imagine something that is not true now, use the past after \"if\": \"If I had a yard\". In the other part use \"would\": \"I'd get a dog\". Use \"could\" for what is possible: \"We could go to the lake\"."
+    },
+    "items": [
+     {
+      "id": "l33-02-time",
+      "en": "If I had more time, I'd read more",
+      "it": "Se avessi più tempo, leggerei di più",
+      "accept": [
+       "If I had more time, I'd read more",
+       "If I had more time, I would read more",
+       "I'd read more if I had more time",
+       "I would read more if I had more time"
+      ]
+     },
+     {
+      "id": "l33-02-yard",
+      "en": "If I had a yard, I'd get a dog",
+      "it": "Se avessi un giardino, prenderei un cane",
+      "accept": [
+       "If I had a yard, I'd get a dog",
+       "If I had a yard, I'd adopt a dog",
+       "If I had a garden, I'd get a dog",
+       "If I had a garden, I'd adopt a dog",
+       "I'd get a dog if I had a yard",
+       "I'd adopt a dog if I had a yard",
+       "I'd get a dog if I had a garden",
+       "I'd adopt a dog if I had a garden",
+       "If I had a backyard, I'd get a dog",
+       "If I had a backyard, I'd adopt a dog",
+       "I'd get a dog if I had a backyard",
+       "I'd adopt a dog if I had a backyard"
+      ]
+     },
+     {
+      "id": "l33-02-boat",
+      "en": "If I had the money, I'd buy a boat",
+      "it": "Se avessi i soldi, mi comprerei una barca",
+      "accept": [
+       "If I had the money, I'd buy a boat",
+       "If I had the money, I'd buy myself a boat",
+       "If I had the money, I'd get myself a boat",
+       "If I had money, I'd buy a boat",
+       "If I had money, I'd buy myself a boat",
+       "If I had money, I'd get myself a boat",
+       "I'd buy a boat if I had the money",
+       "I'd buy myself a boat if I had the money",
+       "I'd get myself a boat if I had the money",
+       "I'd buy a boat if I had money",
+       "I'd buy myself a boat if I had money",
+       "I'd get myself a boat if I had money"
+      ]
+     },
+     {
+      "id": "l33-02-car",
+      "en": "If we had a car, we could go to the lake",
+      "it": "Se avessimo la macchina, potremmo andare al lago",
+      "accept": [
+       "If we had a car, we could go to the lake",
+       "If we had a car, we would be able to go to the lake",
+       "If we had the car, we could go to the lake",
+       "If we had the car, we would be able to go to the lake",
+       "We could go to the lake if we had a car",
+       "We would be able to go to the lake if we had a car",
+       "We could go to the lake if we had the car",
+       "We would be able to go to the lake if we had the car"
+      ]
+     },
+     {
+      "id": "l33-02-number",
+      "en": "If she had his number, she'd call him",
+      "it": "Se lei avesse il suo numero, lo chiamerebbe",
+      "accept": [
+       "If she had his number, she'd call him",
+       "If she had his number, she'd phone him",
+       "If she had his number, she'd give him a call",
+       "If she had his number, she'd ring him",
+       "If she had the number, she'd call him",
+       "If she had the number, she'd phone him",
+       "If she had the number, she'd give him a call",
+       "If she had the number, she'd ring him",
+       "If she had his phone number, she'd call him",
+       "If she had his phone number, she'd phone him",
+       "If she had his phone number, she'd give him a call",
+       "If she had his phone number, she'd ring him",
+       "She'd call him if she had his number",
+       "She'd phone him if she had his number",
+       "She'd give him a call if she had his number",
+       "She'd ring him if she had his number",
+       "She'd call him if she had the number",
+       "She'd phone him if she had the number",
+       "She'd give him a call if she had the number",
+       "She'd ring him if she had the number",
+       "She'd call him if she had his phone number",
+       "She'd phone him if she had his phone number",
+       "She'd give him a call if she had his phone number",
+       "She'd ring him if she had his phone number"
+      ]
+     },
+     {
+      "id": "l33-02-work",
+      "en": "If I didn't have to work, I'd stay in bed",
+      "it": "Se non dovessi lavorare, resterei a letto",
+      "accept": [
+       "If I didn't have to work, I'd stay in bed",
+       "If I didn't have to work, I'd remain in bed",
+       "If I didn't need to work, I'd stay in bed",
+       "If I didn't need to work, I'd remain in bed",
+       "I'd stay in bed if I didn't have to work",
+       "I'd remain in bed if I didn't have to work",
+       "I'd stay in bed if I didn't need to work",
+       "I'd remain in bed if I didn't need to work"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l33-03",
+    "title": "Se vincessi…",
+    "teoria": {
+     "it": "La stessa regola vale con tutti i verbi: dopo «if» il passato, nell'altra parte «would». \"If I won the lottery, I'd travel around the world\". Con «to be» si dice spesso «were» anche con «it», «he» e «she»: \"If it were sunny\". Nel parlare si sente anche «was». In frasi come queste, dopo «if» si mette il passato e non «would».",
+     "en": "The same rule works with every verb: the past after \"if\", \"would\" in the other part: \"If I won the lottery, I'd travel\". With \"be\" you often say \"were\": \"If it were sunny\". In sentences like these, use the past after \"if\", not \"would\"."
+    },
+    "items": [
+     {
+      "id": "l33-03-lottery",
+      "en": "If I won the lottery, I'd travel around the world",
+      "it": "Se vincessi alla lotteria, farei il giro del mondo",
+      "accept": [
+       "If I won the lottery, I'd travel around the world",
+       "If I won the lottery, I'd travel the world",
+       "If I won the lottery, I'd go around the world",
+       "If I won the lottery, I'd take a trip around the world",
+       "I'd travel around the world if I won the lottery",
+       "I'd travel the world if I won the lottery",
+       "I'd go around the world if I won the lottery",
+       "I'd take a trip around the world if I won the lottery"
+      ]
+     },
+     {
+      "id": "l33-03-sea",
+      "en": "If I lived near the sea, I'd swim every day",
+      "it": "Se abitassi vicino al mare, nuoterei ogni giorno",
+      "accept": [
+       "If I lived near the sea, I'd swim every day",
+       "If I lived near the sea, I'd go swimming every day",
+       "If I lived near the ocean, I'd swim every day",
+       "If I lived near the ocean, I'd go swimming every day",
+       "If I lived close to the sea, I'd swim every day",
+       "If I lived close to the sea, I'd go swimming every day",
+       "If I lived close to the ocean, I'd swim every day",
+       "If I lived close to the ocean, I'd go swimming every day",
+       "If I lived by the sea, I'd swim every day",
+       "If I lived by the sea, I'd go swimming every day",
+       "If I lived by the ocean, I'd swim every day",
+       "If I lived by the ocean, I'd go swimming every day",
+       "I'd swim every day if I lived near the sea",
+       "I'd go swimming every day if I lived near the sea",
+       "I'd swim every day if I lived near the ocean",
+       "I'd go swimming every day if I lived near the ocean",
+       "I'd swim every day if I lived close to the sea",
+       "I'd go swimming every day if I lived close to the sea",
+       "I'd swim every day if I lived close to the ocean",
+       "I'd go swimming every day if I lived close to the ocean",
+       "I'd swim every day if I lived by the sea",
+       "I'd go swimming every day if I lived by the sea",
+       "I'd swim every day if I lived by the ocean",
+       "I'd go swimming every day if I lived by the ocean",
+       "If I lived near the beach, I'd swim every day",
+       "If I lived near the beach, I'd go swimming every day",
+       "I'd swim every day if I lived near the beach",
+       "I'd go swimming every day if I lived near the beach"
+      ]
+     },
+     {
+      "id": "l33-03-sunny",
+      "en": "If it were sunny, we'd eat outside",
+      "it": "Se ci fosse il sole, mangeremmo fuori",
+      "accept": [
+       "If it were sunny, we'd eat outside",
+       "If it were sunny, we'd eat outdoors",
+       "If it was sunny, we'd eat outside",
+       "If it was sunny, we'd eat outdoors",
+       "If the sun were shining, we'd eat outside",
+       "If the sun were shining, we'd eat outdoors",
+       "If the sun was shining, we'd eat outside",
+       "If the sun was shining, we'd eat outdoors",
+       "We'd eat outside if it were sunny",
+       "We'd eat outdoors if it were sunny",
+       "We'd eat outside if it was sunny",
+       "We'd eat outdoors if it was sunny",
+       "We'd eat outside if the sun were shining",
+       "We'd eat outdoors if the sun were shining",
+       "We'd eat outside if the sun was shining",
+       "We'd eat outdoors if the sun was shining",
+       "If the sun were out, we'd eat outside",
+       "If the sun was out, we'd eat outside",
+       "We'd eat outside if the sun were out",
+       "We'd eat outside if the sun was out"
+      ]
+     },
+     {
+      "id": "l33-03-exam",
+      "en": "If he studied more, he'd pass the exam",
+      "it": "Se lui studiasse di più, passerebbe l'esame",
+      "accept": [
+       "If he studied more, he'd pass the exam",
+       "If he studied more, he'd pass the test",
+       "If he studied more, he'd pass his exam",
+       "If he studied harder, he'd pass the exam",
+       "If he studied harder, he'd pass the test",
+       "If he studied harder, he'd pass his exam",
+       "He'd pass the exam if he studied more",
+       "He'd pass the test if he studied more",
+       "He'd pass his exam if he studied more",
+       "He'd pass the exam if he studied harder",
+       "He'd pass the test if he studied harder",
+       "He'd pass his exam if he studied harder"
+      ]
+     },
+     {
+      "id": "l33-03-spanish",
+      "en": "If I spoke Spanish, I'd move to Spain",
+      "it": "Se parlassi spagnolo, mi trasferirei in Spagna",
+      "accept": [
+       "If I spoke Spanish, I'd move to Spain",
+       "If I spoke Spanish, I'd go to live in Spain",
+       "If I spoke Spanish, I'd go and live in Spain",
+       "If I could speak Spanish, I'd move to Spain",
+       "If I could speak Spanish, I'd go to live in Spain",
+       "If I could speak Spanish, I'd go and live in Spain",
+       "I'd move to Spain if I spoke Spanish",
+       "I'd go to live in Spain if I spoke Spanish",
+       "I'd go and live in Spain if I spoke Spanish",
+       "I'd move to Spain if I could speak Spanish",
+       "I'd go to live in Spain if I could speak Spanish",
+       "I'd go and live in Spain if I could speak Spanish"
+      ]
+     },
+     {
+      "id": "l33-03-if-you-came",
+      "en": "I'd be happy if you came",
+      "it": "Sarei felice se tu venissi",
+      "accept": [
+       "I'd be happy if you came",
+       "I'd be glad if you could come",
+       "I'd be happy if you could come",
+       "I'd be glad if you came",
+       "If you could come, I'd be glad",
+       "If you could come, I'd be happy",
+       "If you came, I'd be glad",
+       "If you came, I'd be happy",
+       "I'd be happy if you would come",
+       "I'd be glad if you would come",
+       "I'd be happy if you came over"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l33-04",
+    "title": "Che cosa faresti se…?",
+    "teoria": {
+     "it": "Nelle domande «would» va davanti alla persona: \"What would you do?\". Dopo «if» resta il passato: \"What would you do if you saw a bear?\". Per chiedere un sì o un no si comincia con «would»: \"Would you help me if I asked you?\". Si può anche partire da «if»: \"If you could choose, where would you live?\".",
+     "en": "In questions, \"would\" comes before the person: \"What would you do?\". After \"if\" use the past: \"What would you do if you saw a bear?\"."
+    },
+    "items": [
+     {
+      "id": "l33-04-bear",
+      "en": "What would you do if you saw a bear?",
+      "it": "Che cosa faresti se vedessi un orso?",
+      "accept": [
+       "What would you do if you saw a bear?",
+       "If you saw a bear, what would you do?"
+      ]
+     },
+     {
+      "id": "l33-04-choose",
+      "en": "Where would you live if you could choose?",
+      "it": "Dove abiteresti se potessi scegliere?",
+      "accept": [
+       "Where would you live if you could choose?",
+       "If you could choose, where would you live?",
+       "Where would you live if you could pick?",
+       "If you could pick, where would you live?"
+      ]
+     },
+     {
+      "id": "l33-04-help",
+      "en": "Would you help me if I asked you?",
+      "it": "Mi aiuteresti se te lo chiedessi?",
+      "accept": [
+       "Would you help me if I asked you?",
+       "Would you help me if I asked?",
+       "Would you help me if I asked you to?",
+       "If I asked, would you help me?",
+       "If I asked you to, would you help me?",
+       "If I asked you, would you help me?"
+      ]
+     },
+     {
+      "id": "l33-04-money",
+      "en": "What would you buy if you had a lot of money?",
+      "it": "Che cosa compreresti se avessi tanti soldi?",
+      "accept": [
+       "What would you buy if you had a lot of money?",
+       "What would you buy if you had so much money?",
+       "What would you buy if you had lots of money?",
+       "If you had so much money, what would you buy?",
+       "If you had lots of money, what would you buy?",
+       "If you had a lot of money, what would you buy?"
+      ]
+     },
+     {
+      "id": "l33-04-invited",
+      "en": "Would you go if they invited you?",
+      "it": "Ci andresti se ti invitassero?",
+      "accept": [
+       "Would you go if they invited you?",
+       "Would you go there if they invited you?",
+       "If they invited you, would you go there?",
+       "If they invited you, would you go?",
+       "Would you go if you were invited?",
+       "Would you go there if you were invited?",
+       "If you were invited, would you go?",
+       "If you were invited, would you go there?"
+      ]
+     },
+     {
+      "id": "l33-04-boss",
+      "en": "What would you do if you were boss?",
+      "it": "Che cosa faresti se fossi il capo?",
+      "accept": [
+       "What would you do if you were boss?",
+       "What would you do if you were the boss?",
+       "If you were boss, what would you do?",
+       "If you were the boss, what would you do?",
+       "What would you do if you were in charge?",
+       "If you were in charge, what would you do?"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
