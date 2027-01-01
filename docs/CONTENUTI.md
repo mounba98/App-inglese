@@ -183,9 +183,9 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: I viaggi (fatto 2026-12-17)
 - [x] Argomento: Il telefono (fatto 2026-12-24)
 - [x] Argomento: Le emozioni (fatto 2026-12-31)
-- [ ] Argomento: Il corpo
-- [ ] Argomento: Dal medico (facile)
-- [ ] Argomento: Croce Rossa, aiuto di base
+- [x] Argomento: Il corpo (fatto 2027-01-01)
+- [x] Argomento: Dal medico (fatto 2027-01-01)
+- [x] Argomento: Chiedere e dare aiuto (fatto 2027-01-01)
 - [x] Argomento: Gli animali (fatto 2027-01-01)
 - [x] Argomento: Orari e appuntamenti (fatto 2027-01-01)
 - [x] Argomento: Le feste (fatto 2027-01-01)
