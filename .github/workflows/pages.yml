@@ -49,6 +49,21 @@ jobs:
           BASE=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ljspeech/high
           curl -fsSL -o "voci/$VOCE.onnx" "$BASE/$VOCE.onnx"
           curl -fsSL -o "voci/$VOCE.onnx.json" "$BASE/$VOCE.onnx.json"
+      # Audio già generati: ogni esecuzione salva la sua copia aggiornata (chiave con run id)
+      # e riparte dall'ultima con la stessa voce e la stessa versione del generatore.
+      - name: Chiave della cache audio
+        id: audio
+        env:
+          VOCE: ${{ steps.corso.outputs.voce }}
+        run: |
+          VERSIONE=$(python3 -c "import sys; sys.path.insert(0, 'scripts'); from genera_audio import VERSIONE_GENERATORE as v; print(v)")
+          echo "prefisso=audio-$VOCE-$VERSIONE-" >> "$GITHUB_OUTPUT"
+      - name: Recupera la cache audio
+        uses: actions/cache/restore@v4
+        with:
+          path: cache-audio
+          key: ${{ steps.audio.outputs.prefisso }}${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ${{ steps.audio.outputs.prefisso }}
       - name: Prepara il sito
         env:
           VOCE: ${{ steps.corso.outputs.voce }}
@@ -57,7 +72,7 @@ jobs:
           mkdir _site
           cp -r $SITE_FILES _site/
           sed -i "s/__VERSIONE__/${GITHUB_SHA::12}/" _site/sw.js
-          python3 scripts/genera_audio.py _site/audio "voci/$VOCE.onnx"
+          python3 scripts/genera_audio.py _site/audio "voci/$VOCE.onnx" --cache cache-audio
           if grep -rq "__VERSIONE__" _site; then
             echo "Segnaposto __VERSIONE__ ancora presente in _site" >&2
             exit 1
@@ -66,6 +81,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # always(): si salva anche se la generazione o un passo successivo fallisce o è annullato.
+      - name: Salva la cache audio
+        if: always() && github.ref == 'refs/heads/main' && hashFiles('cache-audio/*.mp3') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: cache-audio
+          key: ${{ steps.audio.outputs.prefisso }}${{ github.run_id }}-${{ github.run_attempt }}
 
   deploy:
     needs: build

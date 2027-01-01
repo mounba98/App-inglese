@@ -2,7 +2,9 @@ import sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import json, tempfile
-from genera_audio import testo_da_leggere, raccogli_item, genera
+from unittest import mock
+import genera_audio
+from genera_audio import testo_da_leggere, raccogli_item, genera, chiave_cache
 
 
 class TestoDaLeggere(unittest.TestCase):
@@ -65,6 +67,93 @@ class Genera(unittest.TestCase):
             index, failed = genera([("a", "hi")], synth, Path(d))
             self.assertEqual(index, {})
             self.assertEqual(failed, ["a"])
+
+
+class Cache(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.out, self.cache = Path(d.name) / "out", Path(d.name) / "cache"
+        self.letti = []
+
+    def synth(self, iid, text, mp3):
+        self.letti.append(text)
+        mp3.write_bytes(text.encode())
+
+    def gira(self, items, synth=None, voce="v"):
+        c = {}
+        index, failed = genera(items, synth or self.synth, self.out, self.cache, voce, c)
+        return index, failed, (c["riusati"], c["generati"], c["saltati"], c["rimossi"])
+
+    def nomi(self):
+        return sorted(f.name for f in self.cache.iterdir())
+
+    def test_seconda_esecuzione_riusa_tutto(self):
+        items = [("a", "hi"), ("b", "yo")]
+        self.assertEqual(self.gira(items)[2], (0, 2, 0, 0))
+        for f in self.out.iterdir():
+            f.unlink()
+        index, failed, c = self.gira(items)
+        self.assertEqual(c, (2, 0, 0, 0))
+        self.assertEqual(self.letti, ["hi", "yo"])
+        self.assertEqual(index, {"a": "a.mp3", "b": "b.mp3"})
+        self.assertEqual((self.out / "b.mp3").read_bytes(), b"yo")
+        self.assertEqual(json.loads((self.out / "index.json").read_text()), index)
+
+    def test_testo_cambiato_rigenera_e_rimuove_il_vecchio(self):
+        self.gira([("a", "I live in a flat")])
+        self.assertEqual(self.gira([("a", "I live in an apartment")])[2], (0, 1, 0, 1))
+        self.assertEqual((self.out / "a.mp3").read_bytes(), b"I live in an apartment")
+        self.assertEqual(self.nomi(), [chiave_cache("v", "I live in an apartment") + ".mp3"])
+
+    def test_stesso_testo_sintetizzato_una_volta(self):
+        self.assertEqual(self.gira([("a", "hi"), ("b", "hi")])[2], (1, 1, 0, 0))
+        self.assertEqual((self.out / "b.mp3").read_bytes(), b"hi")
+
+    def test_chiave_dipende_da_voce_versione_testo_e_codifica(self):
+        base = chiave_cache("v", "hi")
+        self.assertNotEqual(base, chiave_cache("w", "hi"))
+        self.assertNotEqual(base, chiave_cache("v", "yo"))
+        for nome, valore in (("VERSIONE_GENERATORE", "altra"), ("CODIFICA", ("-b:a", "32k"))):
+            with mock.patch.object(genera_audio, nome, valore):
+                self.assertNotEqual(base, chiave_cache("v", "hi"))
+
+    def test_file_vuoto_in_cache_viene_rifatto(self):
+        self.cache.mkdir()
+        (self.cache / (chiave_cache("v", "hi") + ".mp3")).write_bytes(b"")
+        self.assertEqual(self.gira([("a", "hi")])[2], (0, 1, 0, 0))
+        self.assertEqual((self.out / "a.mp3").read_bytes(), b"hi")
+
+    def test_fallimento_o_file_vuoto_saltato_senza_resti(self):
+        def synth(iid, text, mp3):
+            if iid == "a":
+                mp3.write_bytes(b"meta")
+                raise RuntimeError("boom")
+            mp3.write_bytes(b"")
+        index, failed, c = self.gira([("a", "hi"), ("b", "yo")], synth)
+        self.assertEqual((index, failed, c), ({}, ["a", "b"], (0, 0, 2, 0)))
+        self.assertEqual(self.nomi(), [])
+
+    def test_interruzione_non_lascia_file_rotti(self):
+        def synth(iid, text, mp3):
+            mp3.write_bytes(b"meta")
+            raise KeyboardInterrupt
+        with self.assertRaises(KeyboardInterrupt):
+            self.gira([("a", "hi")], synth)
+        self.assertEqual(self.nomi(), [])
+
+    def test_resto_di_un_processo_ucciso_ripulito_e_altri_file_intatti(self):
+        self.cache.mkdir()
+        (self.cache / ("0" * 64 + ".tmp.mp3")).write_bytes(b"meta")
+        (self.cache / "canzone.mp3").write_bytes(b"x")
+        self.assertEqual(self.gira([("a", "hi")])[2], (0, 1, 0, 1))
+        self.assertEqual(self.nomi(), sorted(["canzone.mp3", chiave_cache("v", "hi") + ".mp3"]))
+
+    def test_senza_cache_sintetizza_sempre(self):
+        for _ in range(2):
+            genera([("a", "hi")], self.synth, self.out)
+        self.assertEqual(self.letti, ["hi", "hi"])
+        self.assertFalse(self.cache.exists())
 
 
 if __name__ == "__main__":

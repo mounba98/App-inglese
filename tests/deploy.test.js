@@ -59,3 +59,23 @@ test('pages.yml: due job, build carica l\'artefatto e deploy lo pubblica con un 
   assert.match(deploy, /sleep 30/);
   assert.match(deploy, /id: deployment2/);
 });
+
+test('pages.yml: cache degli audio ripristinata prima e salvata dopo, solo da main', () => {
+  const restore = pages.indexOf('actions/cache/restore@v4');
+  const genera = pages.indexOf('scripts/genera_audio.py _site/audio');
+  const save = pages.indexOf('actions/cache/save@v4');
+  assert.ok(restore > 0 && genera > restore && save > genera);
+  assert.match(pages, /genera_audio\.py _site\/audio "voci\/\$VOCE\.onnx" --cache cache-audio/);
+  assert.match(pages, /prefisso=audio-\$VOCE-\$VERSIONE-/);
+  assert.match(pages, /restore-keys: \$\{\{ steps\.audio\.outputs\.prefisso \}\}\n/);
+  const chiave = 'key: ${{ steps.audio.outputs.prefisso }}${{ github.run_id }}-${{ github.run_attempt }}';
+  assert.equal(pages.split(chiave).length - 1, 2);
+  assert.match(pages, /if: always\(\) && github\.ref == 'refs\/heads\/main' && hashFiles\('cache-audio\/\*\.mp3'\) != ''/);
+  assert.ok(!/SITE_FILES="[^"]*cache-audio/.test(pages));
+});
+
+test('genera_audio.py: la versione del generatore cita la versione di Piper installata', () => {
+  const py = readFileSync(path.join(root, 'scripts/genera_audio.py'), 'utf8');
+  const piper = pages.match(/piper-tts==([\d.]+)/)[1];
+  assert.ok(py.match(/VERSIONE_GENERATORE = "([^"]+)"/)[1].includes(`piper${piper}`));
+});
