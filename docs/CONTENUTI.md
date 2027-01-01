@@ -214,9 +214,9 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Livello: Da solo, da sola (myself, yourself) (fatto 2027-01-01)
 - [x] Livello: È stato aperto, è fatto di legno (il passivo semplice) (fatto 2027-01-01)
 - [x] Livello: Ha detto che… (raccontare le parole di un altro) (fatto 2027-01-01)
-- [ ] Livello: Mi piace fare, voglio fare (-ing oppure to)
-- [ ] Livello: Accendi, spegni, togliti (turn on, turn off, take off)
-- [ ] Livello: Se fossi in te (frasi con if e would)
+- [x] Livello: Mi piace fare, voglio fare (-ing oppure to) (fatto 2027-01-01)
+- [x] Livello: Accendi, spegni, togliti (turn on, turn off, take off) (fatto 2027-01-01)
+- [x] Livello: Se fossi in te (frasi con if e would) (fatto 2027-01-01)
 - [ ] Livello: Avrei dovuto (should have)
 - [ ] Livello: Anche se, perciò, mentre (although, so, while)
 - [ ] Livello: Non è vero? (le domande in fondo: isn't it?)
@@ -274,10 +274,10 @@ Elenco delle cose da scrivere, **in ordine**. La sessione automatica scrive **un
 - [x] Argomento: In palestra (fatto 2027-01-01)
 - [x] Argomento: Comprare online (fatto 2027-01-01)
 - [x] Argomento: Fare la valigia (fatto 2027-01-01)
-- [ ] Argomento: Al bar e in pasticceria
-- [ ] Argomento: Gli oggetti smarriti
-- [ ] Argomento: Raccontare una storia
-- [ ] Argomento: Fare un complimento
+- [x] Argomento: Al bar e in pasticceria (fatto 2027-01-01)
+- [x] Argomento: Gli oggetti smarriti (fatto 2027-01-01)
+- [x] Argomento: Raccontare una storia (fatto 2027-01-01)
+- [x] Argomento: Fare un complimento (fatto 2027-01-01)
 - [ ] Argomento: Lamentarsi con gentilezza
 - [ ] Argomento: Le faccende di casa
 - [ ] Argomento: Gli strumenti e la musica

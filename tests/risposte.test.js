@@ -141,3 +141,24 @@ test('la spiegazione dell\'errore guarda anche le altre forme', () => {
   assert.deepEqual(confronto(r, acc).tue.filter((p) => p.diversa).map((p) => p.testo), ['cleen']);
   assert.equal(tipoErrore('On Saturday I clean house', acc), 'manca');
 });
+
+test('«please» in più vale nelle richieste, non nelle altre frasi', () => {
+  for (const [r, acc] of [
+    ['Could I get a coffee to go, please?', 'Could I get a coffee to go?'],
+    ["I'd like a coffee please", "I'd like a coffee"],
+    ['Can you please help me?', 'Can you help me?'],
+    ['I would like a coffee, please', "I'd like a coffee"],
+    ['Please open the window', 'Open the window'],
+    ['Open the window, please', 'Open the window.'],
+  ]) assert.equal(isCorrect(r, [acc]), true, r);
+  for (const [r, acc] of [
+    ["I'm tired please", "I'm tired"],
+    ['Where is the station please', 'She is at the station'],
+    ['Please I like coffee', 'I like coffee'],
+    ['Can you please', 'Can you help me?'],
+    ['Can I please a coffee have', 'Can I have a coffee?'],
+    ['Help yourself please', 'Help yourself!'],
+    ["I'd like it please", "I'd like it"],
+    ['Yes please', 'Yes'],
+  ]) assert.equal(isCorrect(r, [acc]), false, r);
+});

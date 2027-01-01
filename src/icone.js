@@ -85,6 +85,10 @@ export const ICONE = {
   'arg-palestra': ['M8 12h8', 'M5 7h3v10H5z', 'M16 7h3v10h-3z', 'M2.5 10v4', 'M21.5 10v4'],
   'arg-comprare-online': ['M3 4h18v13H3z', 'M12 17v4', 'M8 21h8', 'M7 7.5h1.5l1.5 5h5l1.5-3.5H9'],
   'arg-valigia': ['M4.5 10l9-4.25 5 10.5-9 4.25z', 'M9 7.9 6.9 3.4', 'M4.8 4.4 9 2.4', 'M9.5 11.5l2.5 5.25', 'M12.5 10l2.5 5.25', 'M17 20.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 0 0 -3 0z'],
+  'arg-bar': ['M5 9h11v4a5.5 5.5 0 0 1-11 0z', 'M16 10h1.5a2.5 2.5 0 0 1 0 5H15.5', 'M3 21h15', 'M8.5 3v3', 'M12.5 3v3'],
+  'arg-oggetti-smarriti': ['M3.5 10a6.5 6.5 0 1 0 13 0a6.5 6.5 0 0 0-13 0z', 'M15 15l6 6', 'M8 8.3a2 2 0 1 1 2.8 1.9c-.6.3-.8.7-.8 1.3', 'M10 13.5h.01'],
+  'arg-raccontare': ['M4 4h16v12H11l-5 4.5V16H4z', 'M8 10h.01', 'M12 10h.01', 'M16 10h.01'],
+  'arg-complimenti': ['M11 5l2.1 4.6 5 .6-3.7 3.4 1 5-4.4-2.5-4.4 2.5 1-5-3.7-3.4 5-.6z', 'M19.5 3v4', 'M17.5 5h4'],
 };
 
 // Icona di un argomento: la sua se c'è, altrimenti quella del gruppo (vale per gli argomenti nuovi).
