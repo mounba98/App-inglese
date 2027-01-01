@@ -1,0 +1,4 @@
+// Pacchetto Android di prova: vedi docs/store/android.md.
+plugins {
+    id 'com.android.application' version '8.13.2' apply false
+}
