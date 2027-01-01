@@ -9,6 +9,12 @@ function addDays(ymd, days) {
   return fmt(new Date(y, m - 1, d + days));
 }
 
+// Il campo facoltativo «ripasso» (giorno dell'ultimo ripasso finito): il più recente tra quelli validi.
+export function campoRipasso(...date) {
+  const buone = date.filter((d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)).sort();
+  return buone.length ? { ripasso: buone[buone.length - 1] } : {};
+}
+
 export function todayLocal(now = new Date()) {
   return fmt(now);
 }

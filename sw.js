@@ -31,6 +31,7 @@ const ASSETS = [
   './src/profilo.js',
   './src/progress.js',
   './src/range.js',
+  './src/riepilogo.js',
   './src/scarica.js',
   './src/speech.js',
   './src/srs.js',

@@ -1,5 +1,5 @@
 // Progressi dell'utente: lezioni completate e carte di ripasso. Salvataggio best-effort.
-import { nextReview } from './srs.js';
+import { nextReview, campoRipasso } from './srs.js';
 import { rango, piuAvanti, campiPartenza } from './partenza.js';
 
 // Chiave di default: quella dell'app di inglese (cambiarla farebbe perdere i progressi).
@@ -26,7 +26,7 @@ export function sanitizzaProgressi(raw) {
       cards[id] = { box: c.box, due: c.due };
     }
   }
-  return { completed, cards, topicsOpen: raw.topicsOpen === true, ...campiPartenza(raw.partenza, raw.apertoFino) };
+  return { completed, cards, topicsOpen: raw.topicsOpen === true, ...campiPartenza(raw.partenza, raw.apertoFino), ...campoRipasso(raw.ripasso) };
 }
 
 function load(storage, KEY) {
@@ -76,6 +76,7 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {})
         cards: Object.fromEntries(Object.entries(state.cards).map(([k, c]) => [k, { ...c }])),
         topicsOpen: state.topicsOpen,
         ...campiPartenza(state.partenza, state.apertoFino),
+        ...campoRipasso(state.ripasso),
       };
     },
     // Sposta il punto di partenza: non toglie mai lezioni fatte, carte o lezioni già aperte.
@@ -97,6 +98,11 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange } = {})
     // Sostituisce tutto lo stato (per esempio con quello unito al salvataggio online): si sanifica e si salva.
     sostituisci(next) {
       state = sanitizzaProgressi(next);
+      save();
+    },
+    // Un ripasso finito: serve solo a non insistere più per quel giorno.
+    segnaRipasso(oggi) {
+      state = { ...state, ...campoRipasso(state.ripasso, oggi) };
       save();
     },
     completeLesson(id) {
