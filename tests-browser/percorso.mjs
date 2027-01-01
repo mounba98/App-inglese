@@ -26,12 +26,32 @@ function playwright() {
 
 // --- Server statico ---
 const TIPI = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png' };
+// Il sito «pubblicato»: versione dell'app, elenco audio (vuoto di norma) e rete che si può staccare.
+const sito = { versione: 'prova-1', audio: {}, spento: false };
+// Un decimo di secondo di silenzio (WAV): l'audio vero si genera solo alla pubblicazione.
+const silenzio = (() => {
+  const b = Buffer.alloc(44 + 800, 128);
+  b.write('RIFF'); b.writeUInt32LE(36 + 800, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16);
+  b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(8000, 24); b.writeUInt32LE(8000, 28);
+  b.writeUInt16LE(1, 32); b.writeUInt16LE(8, 34); b.write('data', 36); b.writeUInt32LE(800, 40);
+  return b;
+})();
 const server = createServer(async (req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   if (p.endsWith('/')) p += 'index.html';
+  if (sito.spento) return req.socket.destroy();
+  if (p === '/audio/index.json') {
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify(sito.audio));
+  }
+  if (p.startsWith('/audio/')) {
+    res.writeHead(200, { 'Content-Type': 'audio/wav' });
+    return res.end(silenzio);
+  }
   try {
     const file = path.join(root, path.normalize(p));
-    const dati = await readFile(file);
+    let dati = await readFile(file);
+    if (p === '/sw.js') dati = dati.toString().replace('__VERSIONE__', sito.versione);
     res.writeHead(200, { 'Content-Type': `${TIPI[path.extname(file)] ?? 'application/octet-stream'}; charset=utf-8` });
     res.end(dati);
   } catch {
@@ -47,7 +67,7 @@ const browser = await chromium.launch();
 const errori = []; // errori della console e della pagina, di tutte le prove
 
 // Un telefono nuovo: memoria vuota, oppure quella indicata (scritta una sola volta).
-async function telefono({ memoria = null, serviceWorker = false } = {}) {
+async function telefono({ memoria = null, serviceWorker = false, audio = false, prima = null } = {}) {
   const context = await browser.newContext({
     viewport: { width: 360, height: 740 }, locale: 'it-IT', hasTouch: true, isMobile: true,
     reducedMotion: 'reduce', serviceWorkers: serviceWorker ? 'allow' : 'block',
@@ -64,7 +84,8 @@ async function telefono({ memoria = null, serviceWorker = false } = {}) {
     return route.fulfill({ status: 204, headers: cors });
   });
   // L'audio si genera solo alla pubblicazione: qui l'indice è vuoto.
-  await context.route(`${base}audio/**`, (route) => route.fulfill({ contentType: 'application/json', body: '{}' }));
+  if (!audio) await context.route(`${base}audio/**`, (route) => route.fulfill({ contentType: 'application/json', body: '{}' }));
+  if (prima) await context.addInitScript(prima);
   if (memoria) {
     await context.addInitScript((m) => {
       if (localStorage.getItem('prova-avviata')) return;
@@ -240,6 +261,77 @@ const prove = {
     await titolo(page, 'Argomenti');
     await entraNelloSchermo(page, 'argomenti con testo molto grande');
     await context.close();
+  },
+
+  'gli audio restano dopo un aggiornamento, e si scaricano per usarli senza internet': async () => {
+    const alfabeto = levels[0].lessons[0];
+    sito.versione = 'prova-1';
+    sito.audio = Object.fromEntries(levels[0].lessons.flatMap((l) => l.items).map((i) => [i.id, `${i.id}.mp3?v=0123456789abcdef&b=${silenzio.length}`]));
+    const { context, page } = await telefono({
+      serviceWorker: true, audio: true,
+      prima: () => {
+        window.ascolti = [];
+        window.Audio = class extends window.Audio {
+          constructor(src) {
+            super(src);
+            this.addEventListener('ended', () => window.ascolti.push('sentito'));
+            this.addEventListener('error', () => window.ascolti.push('errore'));
+          }
+        };
+      },
+    });
+    await page.waitForFunction(() => navigator.serviceWorker.controller);
+    await nuovoUtente(page, /^Da zero/);
+    const apriAlfabeto = async () => {
+      await tocca(page, 'Inizia la lezione');
+      await page.getByRole('button', { name: 'Inizia', exact: true }).click();
+      await titolo(page, 'Ascolta e ripeti');
+    };
+    const ascolta = async (n) => {
+      await page.evaluate(() => { window.ascolti = []; });
+      await page.locator('.ascolto-riga button').nth(n).click();
+      await page.waitForFunction(() => window.ascolti.length > 0);
+      return page.evaluate(() => window.ascolti[0]);
+    };
+    const senzaRete = async (si) => { sito.spento = si; await context.setOffline(si); };
+
+    await apriAlfabeto();
+    assert.equal(await ascolta(0), 'sentito');
+
+    // Nuova pubblicazione: la versione dell'app cambia, l'audio già sentito no.
+    sito.versione = 'prova-2';
+    await page.evaluate(() => navigator.serviceWorker.getRegistration().then((r) => r.update()));
+    await page.waitForFunction(async () => (await caches.keys()).sort().join() === 'inglese-audio-v1,inglese-prova-2');
+    await senzaRete(true);
+    await page.reload();
+    await page.locator('.hero').waitFor();
+    await apriAlfabeto();
+    assert.equal(await ascolta(0), 'sentito', 'l\'audio già sentito c\'è ancora, senza internet');
+    assert.equal(await page.locator('.senza-audio').count(), 0);
+    await ascolta(1); // mai sentito
+    await page.locator('.senza-audio').filter({ hasText: 'Usare l\'app senza internet' }).waitFor();
+    await entraNelloSchermo(page, 'audio mancante');
+
+    // Con la rete si scarica il livello; poi anche quello mai sentito funziona.
+    await senzaRete(false);
+    await tocca(page, 'Esci');
+    await tocca(page, 'Impostazioni');
+    await tocca(page, 'Scarica gli audio di questo livello');
+    await page.getByText('Fatto: gli audio sono sul telefono.').waitFor();
+    await entraNelloSchermo(page, 'scarica gli audio');
+    await senzaRete(true);
+    await tocca(page, 'Indietro');
+    await apriAlfabeto();
+    assert.equal(await ascolta(1), 'sentito');
+    await tocca(page, 'Esci');
+    await tocca(page, 'Impostazioni');
+    await tocca(page, 'Cancella gli audio scaricati');
+    await page.getByText('ho tolto gli audio dal telefono').waitFor();
+    await senzaRete(false);
+    await context.close();
+    // Le richieste fallite apposta, senza rete, finiscono in console: sono attese.
+    errori.splice(0, errori.length, ...errori.filter((e) => !/Failed to load resource|ERR_INTERNET_DISCONNECTED|status of 503/.test(e)));
+    sito.audio = {};
   },
 
   'la pagina della privacy si apre anche senza internet': async () => {

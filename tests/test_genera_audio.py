@@ -7,6 +7,23 @@ import genera_audio
 from genera_audio import testo_da_leggere, raccogli_item, genera, chiave_cache
 
 
+def voce_indice(iid, voce, testo, peso):
+    return f"{iid}.mp3?v={chiave_cache(voce, testo)[:16]}&b={peso}"
+
+
+class Indice(unittest.TestCase):
+    def test_impronta_cambia_con_testo_e_voce_e_il_peso_e_quello_del_file(self):
+        def synth(iid, text, mp3):
+            mp3.write_bytes(text.encode())
+        with tempfile.TemporaryDirectory() as d:
+            uno, _ = genera([("a", "hi")], synth, Path(d), voce="v")
+            due, _ = genera([("a", "hello")], synth, Path(d), voce="v")
+            tre, _ = genera([("a", "hi")], synth, Path(d), voce="w")
+        self.assertRegex(uno["a"], r"^a\.mp3\?v=[0-9a-f]{16}&b=2$")
+        self.assertEqual(due["a"], voce_indice("a", "v", "hello", 5))
+        self.assertNotEqual(uno["a"], tre["a"])
+
+
 class TestoDaLeggere(unittest.TestCase):
     def test_trattino_diventa_virgola(self):
         self.assertEqual(testo_da_leggere("A — apple"), "A, apple")
@@ -45,7 +62,8 @@ class Genera(unittest.TestCase):
             mp3.write_bytes(b"x")
         with tempfile.TemporaryDirectory() as d:
             index, failed = genera([("a", "hi"), ("b", "yo"), ("c", "A — apple")], synth, Path(d))
-            self.assertEqual(index, {"a": "a.mp3", "c": "c.mp3"})
+            self.assertEqual(sorted(index), ["a", "c"])
+            self.assertEqual(index["a"], voce_indice("a", "", "hi", 1))
             self.assertEqual(failed, ["b"])
             self.assertEqual(json.loads((Path(d) / "index.json").read_text()), index)
 
@@ -57,7 +75,7 @@ class Genera(unittest.TestCase):
         lv = [{"lessons": [{"id": "l9-01", "teoria": {"it": "x", "en": "Say — hello"}, "items": [{"id": "l9-01-a", "en": "hi"}]}]}]
         with tempfile.TemporaryDirectory() as d:
             index, _ = genera(raccogli_item(lv, []), synth, Path(d))
-        self.assertEqual(index["l9-01-teoria"], "l9-01-teoria.mp3")
+        self.assertEqual(index["l9-01-teoria"], voce_indice("l9-01-teoria", "", "Say, hello", 1))
         self.assertEqual(letti["l9-01-teoria"], "Say, hello")
 
     def test_tutti_falliti_indice_vuoto(self):
@@ -96,7 +114,7 @@ class Cache(unittest.TestCase):
         index, failed, c = self.gira(items)
         self.assertEqual(c, (2, 0, 0, 0))
         self.assertEqual(self.letti, ["hi", "yo"])
-        self.assertEqual(index, {"a": "a.mp3", "b": "b.mp3"})
+        self.assertEqual(index, {"a": voce_indice("a", "v", "hi", 2), "b": voce_indice("b", "v", "yo", 2)})
         self.assertEqual((self.out / "b.mp3").read_bytes(), b"yo")
         self.assertEqual(json.loads((self.out / "index.json").read_text()), index)
 

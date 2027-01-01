@@ -120,3 +120,28 @@ test('stop cancella anche la voce del telefono; il timeout mette in pausa il fil
   await new Promise((r) => setTimeout(r, 40));
   assert.equal(made[1].paused, true);
 });
+
+test('valore con impronta e peso: il percorso resta audio/ + valore (come il client già pubblicato)', async () => {
+  const { env, made } = makeAudioEnv('end');
+  const p = createPlayer({ index: { a: 'a.mp3?v=abc&b=10' }, env, speakFn: async () => false, hasSpeechFn: () => false });
+  await p.play({ id: 'a', en: 'a' });
+  assert.equal(made[0].src, 'audio/a.mp3?v=abc&b=10');
+});
+
+test('file che non arriva: avvisa (anche se poi parla la voce del telefono)', async () => {
+  for (const b of ['error', 'reject']) {
+    const { env } = makeAudioEnv(b);
+    const avvisi = [];
+    const p = createPlayer({ index: { x: 'x.mp3' }, env, speakFn: async () => true, hasSpeechFn: () => true, onMancante: (i, v) => avvisi.push([i.id, v]) });
+    await p.play(other);
+    assert.deepEqual(avvisi, [['x', 'x.mp3']], b);
+  }
+});
+
+test('riproduzione bloccata dal browser: nessun avviso di audio mancante', async () => {
+  class Bloccato { play() { return Promise.reject(Object.assign(new Error('no'), { name: 'NotAllowedError' })); } pause() {} }
+  const avvisi = [];
+  const p = createPlayer({ index: { x: 'x.mp3' }, env: { Audio: Bloccato }, speakFn: async () => true, hasSpeechFn: () => true, onMancante: () => avvisi.push(1) });
+  await p.play(other);
+  assert.deepEqual(avvisi, []);
+});
