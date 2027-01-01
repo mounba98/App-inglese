@@ -467,3 +467,16 @@ button[aria-disabled="true"] { opacity: 0.55; cursor: default; }
   .azione .ico, .azione .vai { display: none; }
   .segmenti.compatto, .segmenti.compatto.due { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Benvenuto: le due strade per chi ha già dei progressi, affiancate se ci stanno */
+.link-riga { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 0.75rem; }
+.link-riga .link-btn { padding-inline: 0.5rem; }
+
+/* Home: quanto è stato fatto, detto piano */
+.totali { font-size: 1.125rem; margin-top: -0.625rem; }
+
+/* Argomenti: un pulsante per gruppo; una o due colonne secondo lo spazio (rem: segue la grandezza del testo) */
+.salti { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: 0.5rem; }
+.salti button.salto { min-height: 3.5rem; padding: 0.5rem; font-size: 1.125rem; line-height: 1.2; overflow-wrap: anywhere; }
+.gruppo-argomenti, .livello { scroll-margin-top: 0.5rem; }
+.gruppo-argomenti h2 { scroll-margin-top: 0.75rem; }
