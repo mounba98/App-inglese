@@ -104,6 +104,9 @@ const titolo = (page, nome) => page.getByRole('heading', { name: nome, exact: tr
 // «Indietro» c'è in cima e in fondo nelle pagine lunghe: basta il primo.
 const tocca = (page, nome) => (nome === 'Indietro' ? page.getByRole('button', { name: nome }).first() : page.getByRole('button', { name: nome })).click();
 
+// La conferma riporta la variante accettata più vicina: la punteggiatura può cambiare.
+const comeScritta = (en) => new RegExp(en.split(/[\s,.!?;:]+/).filter(Boolean).map((p) => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[\\s,.!?;:]+'));
+
 // Nessuno scorrimento orizzontale a 360 px.
 async function entraNelloSchermo(page, dove) {
   const w = await page.evaluate(() => document.documentElement.scrollWidth);
@@ -111,6 +114,15 @@ async function entraNelloSchermo(page, dove) {
 }
 
 const memorizzati = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('inglese-v1')));
+
+// Progressi senza profilo: una schermata con nome e genere, e basta.
+async function soloProfilo(page) {
+  await titolo(page, 'Ho ritrovato i tuoi progressi. Ancora una domanda');
+  assert.equal(await page.getByRole('button', { name: /codice|copia|Da zero/ }).count(), 0);
+  await entraNelloSchermo(page, 'progressi ritrovati');
+  await page.getByRole('radio', { name: 'Al femminile' }).click();
+  await tocca(page, 'Vai alla home');
+}
 
 // Utente nuovo: benvenuto, punto di partenza, salvataggio online «No».
 async function nuovoUtente(page, partenza) {
@@ -222,7 +234,8 @@ const prove = {
         'inglese-v1-codice-ok': '1',
       },
     });
-    // Niente benvenuto né domanda; il salvataggio resta acceso com'era.
+    // Niente benvenuto: solo nome e genere. Il salvataggio resta acceso com'era.
+    await soloProfilo(page);
     const oggi = levels[4].lessons[0];
     await page.locator('.hero h2').filter({ hasText: oggi.title }).waitFor();
     const dopo = await memorizzati(page);
@@ -494,7 +507,7 @@ const prove = {
   'ritorno dopo 10 giorni: si ricomincia con 8 parole, e il codice sta su una riga': async () => {
     const giorno = (n) => new Date(Date.now() - n * 86_400_000).toLocaleDateString('sv-SE');
     const fatte = levels.slice(0, 4).flatMap((l) => l.lessons.map((x) => x.id));
-    const parole = levels.slice(1, 4).flatMap((l) => l.lessons.flatMap((x) => x.items)).slice(0, 30);
+    const parole = levels.slice(1, 4).flatMap((l) => l.lessons.flatMap((x) => x.items)).slice(0, 11);
     const { context, page } = await telefono({
       memoria: {
         'inglese-v1': JSON.stringify({ completed: fatte, cards: Object.fromEntries(parole.map((p) => [p.id, { box: 1, due: giorno(10) }])), topicsOpen: true }),
@@ -508,13 +521,26 @@ const prove = {
     await titolo(page, 'Ricominciamo con 8 parole');
     await page.getByRole('button', { name: /^Lezione di oggi/ }).waitFor();
     assert.equal(await page.getByRole('button', { name: /^Ripasso/ }).count(), 0);
-    assert.ok(!(await page.locator('#app').innerText()).includes('30'), 'niente numeri grandi');
+    assert.ok(!(await page.locator('.hero, .azioni').allInnerTexts()).join().includes('11'), 'niente conto delle parole in attesa');
+    await page.locator('.totali').filter({ hasText: '11 parole studiate' }).waitFor();
     const codice = page.locator('.codice');
     assert.ok(await codice.evaluate((e) => e.scrollWidth <= e.clientWidth && e.clientHeight < 2 * parseFloat(getComputedStyle(e).lineHeight)), 'il codice sta su una riga');
     assert.ok(await page.evaluate(() => document.querySelector('.hero').compareDocumentPosition(document.querySelector('.card-codice')) & Node.DOCUMENT_POSITION_FOLLOWING));
     await entraNelloSchermo(page, 'ritorno');
     await tocca(page, 'Inizia il ripasso');
-    await page.locator('#risposta').waitFor();
+    // Finito il giro di 8 restano 3 parole: si possono fare, ma la home non insiste.
+    for (const parola of parole.slice(0, 8)) {
+      await page.locator('#risposta').fill(parola.en);
+      await tocca(page, 'Controlla');
+      await page.locator('.esito-prima').filter({ hasText: comeScritta(parola.en) }).waitFor();
+    }
+    await page.locator('.card.fine').waitFor();
+    await page.getByRole('button', { name: 'Ripassa altre 3' }).waitFor();
+    assert.match(await page.getByRole('button', { name: 'Torna alla home' }).getAttribute('class') ?? '', /^$/, 'il pulsante principale resta la home');
+    await entraNelloSchermo(page, 'fine ripasso');
+    await tocca(page, 'Torna alla home');
+    await page.getByRole('button', { name: /^Ripasso.*Per oggi va bene così\. Le altre parole aspettano\./ }).waitFor();
+    assert.equal(await page.locator('.contatore').count(), 0);
     await context.close();
   },
 
@@ -563,6 +589,92 @@ const prove = {
     await tocca(page, 'Un aiuto');
     await page.locator('.hint-text').waitFor();
     await inVista('dopo l\'aiuto');
+    await context.close();
+  },
+
+  'copia in un file o codice dal benvenuto: si chiede solo nome e genere': async () => {
+    const carta = { box: 2, due: '2099-01-01' };
+    const dati = { completed: ['l1-01', 'l2-01'], cards: { [levels[1].lessons[0].items[0].id]: carta }, topicsOpen: false };
+    const { context, page, chiamate } = await telefono();
+    const scegli = () => page.locator('#file-copia').setInputFiles({
+      name: 'copia.json', mimeType: 'application/json',
+      buffer: Buffer.from(JSON.stringify({ formato: 'inglese-progressi', versione: 1, ...dati })),
+    });
+    await page.getByLabel('Come ti chiami? (se vuoi)').fill('Carla');
+    await page.getByRole('button', { name: 'Ho una copia in un file' }).waitFor();
+    await entraNelloSchermo(page, 'benvenuto con la copia');
+    await scegli();
+    await titolo(page, 'Riprendere questa copia?');
+    await tocca(page, 'No, annulla');
+    assert.equal(await page.getByLabel('Come ti chiami? (se vuoi)').inputValue(), 'Carla');
+    await scegli();
+    await tocca(page, 'Sì, riprendi');
+    await soloProfilo(page);
+    // Telefono nuovo: prima di mandare qualcosa online si chiede.
+    await titolo(page, 'Vuoi salvare i progressi anche online?');
+    assert.deepEqual(chiamate, []);
+    await tocca(page, /^No, solo su questo telefono/);
+    await page.locator('.hero').waitFor();
+    assert.deepEqual((await memorizzati(page)).completed, dati.completed);
+    await context.close();
+
+    const altro = await telefono();
+    await altro.context.route(`${BACKEND}/rest/v1/rpc/carica_progressi`, (route) => route.fulfill({
+      status: 200, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' },
+      contentType: 'application/json', body: route.request().method() === 'OPTIONS' ? '' : JSON.stringify(dati),
+    }));
+    await tocca(altro.page, 'Ho già un codice');
+    await altro.page.locator('#codice').fill('ABCD-EFGH-JKLM');
+    await tocca(altro.page, 'Recupera i progressi');
+    await soloProfilo(altro.page);
+    await altro.page.locator('.hero').waitFor();
+    await altro.context.close();
+  },
+
+  'fine lezione e tasto indietro: dall\'elenco e da un argomento; argomento a metà in home': async () => {
+    const corta = (t) => t.lessons[0].items.length;
+    const tema = [...topics].sort((a, b) => corta(a) - corta(b))[0];
+    const { context, page } = await telefono({
+      memoria: {
+        'inglese-v1': JSON.stringify({ completed: [], cards: {}, topicsOpen: true, partenza: 'l7' }),
+        'inglese-profilo': JSON.stringify({ nome: '', genere: 'f' }),
+        'inglese-v1-online': '0',
+      },
+    });
+    const esatto = (t) => new RegExp(`^${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`);
+    // «Tutte le lezioni» si apre al livello di adesso, con il fuoco sul suo titolo.
+    await tocca(page, /^Tutte le lezioni/);
+    await page.waitForFunction(() => document.activeElement?.textContent.startsWith('Livello 7 ') && Math.abs(document.activeElement.getBoundingClientRect().top) < 80);
+    await tocca(page, esatto(levels[0].lessons[0].title));
+    await page.getByRole('button', { name: 'Inizia', exact: true }).click();
+    await tocca(page, 'Ho finito');
+    await page.locator('.card.fine').waitFor();
+    await page.goBack();
+    await titolo(page, 'Tutte le lezioni');
+    await tocca(page, 'Indietro');
+
+    // Argomenti: il pulsante di un gruppo porta lì il fuoco.
+    await tocca(page, /^Argomenti/);
+    const salto = page.locator('.salti button').last();
+    const gruppo = await salto.innerText();
+    await salto.click();
+    await page.waitForFunction((g) => document.activeElement?.tagName === 'H2' && document.activeElement.textContent === g && document.activeElement.getBoundingClientRect().top < innerHeight / 2, gruppo);
+    await tocca(page, esatto(tema.title));
+    await tocca(page, esatto(tema.lessons[0].title));
+    await tocca(page, 'So già scriverle');
+    for (const item of tema.lessons[0].items) {
+      await page.locator('#risposta').fill(item.en);
+      await tocca(page, 'Controlla');
+      await page.locator('.esito-prima').filter({ hasText: comeScritta(item.en) }).waitFor();
+    }
+    await page.getByRole('button', { name: 'Prossima lezione' }).waitFor();
+    await entraNelloSchermo(page, 'fine lezione di un argomento');
+    await page.goBack();
+    await titolo(page, tema.title);
+    await tocca(page, 'Indietro');
+    await tocca(page, 'Indietro');
+    await tocca(page, esatto(`Continua: ${tema.title}`));
+    await titolo(page, tema.title);
     await context.close();
   },
 
