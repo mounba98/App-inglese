@@ -1,4 +1,5 @@
-// Prova del percorso principale in un browser vero (Chromium, schermo largo 360 px).
+// Prova del percorso principale in un browser vero (schermo largo 360 px).
+// Di norma è Chromium; MOTORE=webkit usa il motore di Safari, quello di tutti i browser su iPhone.
 // Uso: node tests-browser/percorso.mjs   (serve Playwright: nella CI lo installa il job «browser»)
 // Il server vero del salvataggio non viene mai contattato: le richieste sono simulate e contate qui.
 import assert from 'node:assert/strict';
@@ -62,8 +63,8 @@ const server = createServer(async (req, res) => {
 await new Promise((ok) => server.listen(0, '127.0.0.1', ok));
 const base = `http://127.0.0.1:${server.address().port}/`;
 
-const { chromium } = playwright();
-const browser = await chromium.launch();
+const MOTORE = process.env.MOTORE || 'chromium';
+const browser = await playwright()[MOTORE].launch();
 const errori = []; // errori della console e della pagina, di tutte le prove
 
 // Un telefono nuovo: memoria vuota, oppure quella indicata (scritta una sola volta).
