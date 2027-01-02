@@ -89,10 +89,10 @@ test('«ripasso2» resta in unione, copia online e file; se non è valido si sca
   assert.equal('ripasso2' in sanitizzaProgressi(uno), false);
 });
 
-// La versione in uso oggi (copiata com'è da e916eda, in tests/fixtures) deve leggere i dati nuovi senza perdere niente.
+// La versione in uso oggi (copiata com'è da 1ec2f8a, in tests/fixtures) deve leggere i dati nuovi senza perdere niente.
 test('la versione online legge i progressi nuovi: niente si perde, «ripasso2» viene solo ignorato', async () => {
-  const vecchio = await import('./fixtures/online-e916eda/progress.js');
-  const vecchioSync = await import('./fixtures/online-e916eda/sync.js');
+  const vecchio = await import('./fixtures/online-1ec2f8a/progress.js');
+  const vecchioSync = await import('./fixtures/online-1ec2f8a/sync.js');
   const nuovo = { completed: ['l1-01'], cards: { a: { box: 3, due: '2027-01-23' } }, topicsOpen: true, partenza: 'l5', ripasso: OGGI, ripasso2: OGGI };
   const { ripasso2, ...atteso } = nuovo;
   const st = memoria(nuovo);
