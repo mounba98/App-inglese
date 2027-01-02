@@ -24821,5 +24821,1858 @@
     ]
    }
   ]
+ },
+ {
+  "id": "biblioteca",
+  "title": "In biblioteca",
+  "gruppo": "servizi",
+  "lessons": [
+   {
+    "id": "biblioteca-01",
+    "title": "La tessera della biblioteca",
+    "teoria": {
+     "it": "La tessera della biblioteca si chiama \"library card\". Per farla si dice \"get a library card\": \"I'd like to get a library card\". Per iscriversi si dice \"sign up\". \"How long\" serve a chiedere per quanto tempo: \"How long can I keep them?\".",
+     "en": "A \"library card\" lets you borrow books. To ask for one, say \"I'd like to get a library card\". \"Sign up\" means to join. Use \"How long\" to ask about time: \"How long can I keep them?\"."
+    },
+    "items": [
+     {
+      "id": "biblioteca-01-get-card",
+      "en": "I'd like to get a library card",
+      "it": "Vorrei fare la tessera della biblioteca",
+      "accept": [
+       "I'd like to get a library card",
+       "I'd like to apply for a library card",
+       "I'd like to sign up for a library card",
+       "I want to get a library card",
+       "I'd like a library card",
+       "Can I get a library card?",
+       "Can I have a library card?",
+       "Can I apply for a library card?",
+       "Can I sign up for a library card?",
+       "Could I get a library card?",
+       "Could I have a library card?",
+       "Could I apply for a library card?",
+       "Could I sign up for a library card?",
+       "May I get a library card?",
+       "May I have a library card?",
+       "May I sign up for a library card?"
+      ]
+     },
+     {
+      "id": "biblioteca-01-is-free",
+      "en": "Is the library card free?",
+      "it": "La tessera della biblioteca è gratis?",
+      "accept": [
+       "Is the library card free?",
+       "Is the library card free of charge?",
+       "Is a library card free?",
+       "Is a library card free of charge?",
+       "Is the card for the library free?",
+       "Is it free to get a library card?"
+      ]
+     },
+     {
+      "id": "biblioteca-01-need-id",
+      "en": "Do I need an ID to sign up?",
+      "it": "Serve un documento per iscriversi?",
+      "accept": [
+       "Do I need an ID to sign up?",
+       "Do I need an ID to register?",
+       "Do I need an ID to join?",
+       "Do I need ID to sign up?",
+       "Do I need ID to register?",
+       "Do I need ID to join?",
+       "Do I need a document to sign up?",
+       "Do I need a document to register?",
+       "Do I need identification to sign up?",
+       "Do I need identification to register?",
+       "Do you need an ID to sign up?",
+       "Do you need an ID to register?",
+       "Do you need ID to sign up?",
+       "Do you need ID to join?",
+       "Is an ID required to sign up?",
+       "Is an ID required to register?",
+       "Is ID required to sign up?",
+       "Is ID required to join?",
+       "Is an ID needed to sign up?",
+       "Is ID needed to register?",
+       "Is identification required to sign up?",
+       "Do I need to show ID to sign up?",
+       "Do I need to show an ID to register?",
+       "Do you need ID to register?"
+      ]
+     },
+     {
+      "id": "biblioteca-01-lost-card",
+      "en": "I lost my library card",
+      "it": "Ho perso la tessera della biblioteca",
+      "accept": [
+       "I lost my library card",
+       "I lost the library card",
+       "I have lost my library card",
+       "I have lost the library card"
+      ]
+     },
+     {
+      "id": "biblioteca-01-how-many",
+      "en": "How many books can I take out?",
+      "it": "Quanti libri posso prendere in prestito?",
+      "accept": [
+       "How many books can I take out?",
+       "How many books can I borrow?",
+       "How many books can I check out?",
+       "How many books can I take out at once?",
+       "How many books can I borrow at once?",
+       "How many books can I check out at once?",
+       "How many books can I take out at a time?",
+       "How many books can I borrow at a time?",
+       "How many books can I check out at a time?",
+       "How many books may I take out?",
+       "How many books may I borrow?",
+       "How many books may I check out?",
+       "How many books am I allowed to take out?",
+       "How many books am I allowed to borrow?",
+       "How many books am I allowed to check out?",
+       "How many books can I take?"
+      ]
+     },
+     {
+      "id": "biblioteca-01-how-long",
+      "en": "How long can I keep them?",
+      "it": "Per quanto tempo posso tenerli? (i libri)",
+      "accept": [
+       "How long can I keep them?",
+       "How long can I keep them for?",
+       "How long can I keep the books?",
+       "How long can I keep the books for?",
+       "How long can I keep these?",
+       "How long can I keep these books?",
+       "How long may I keep them?",
+       "How long may I keep the books?",
+       "For how long can I keep them?",
+       "For how long can I keep the books?",
+       "How long am I allowed to keep them?",
+       "How long am I allowed to keep the books?",
+       "How long can I have them?",
+       "How long can I have the books?",
+       "How long can I borrow them?",
+       "How long can I borrow the books?"
+      ]
+     },
+     {
+      "id": "biblioteca-01-close",
+      "en": "What time does the library close?",
+      "it": "A che ora chiude la biblioteca?",
+      "accept": [
+       "What time does the library close?",
+       "When does the library close?",
+       "At what time does the library close?",
+       "What time is the library closing?",
+       "When is the library closing?",
+       "What time does the library close at?"
+      ]
+     },
+     {
+      "id": "biblioteca-01-here-card",
+      "en": "Here's my card",
+      "it": "Ecco la mia tessera",
+      "accept": [
+       "Here's my card",
+       "Here's my library card",
+       "This is my card",
+       "This is my library card",
+       "Here you are, here's my card",
+       "Here you go, here's my card"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "biblioteca-02",
+    "title": "Prendere e restituire",
+    "teoria": {
+     "it": "Prendere in prestito un libro si dice \"check out\" o \"borrow\". Restituirlo è \"return\". \"When is it due?\" chiede entro quando va riportato. \"Renew\" vuol dire rinnovare, e \"late fee\" è la multa per il ritardo.",
+     "en": "\"Check out\" or \"borrow\" means to take a book home for a while. \"Return\" means to bring it back. \"When is it due?\" asks for the last day. \"Renew\" means to get more time, and a \"late fee\" is money you pay for being late."
+    },
+    "items": [
+     {
+      "id": "biblioteca-02-check-out",
+      "en": "I'd like to check out these books",
+      "it": "Vorrei prendere in prestito questi libri",
+      "accept": [
+       "I'd like to check out these books",
+       "I'd like to borrow these books",
+       "I'd like to take out these books",
+       "I want to check out these books",
+       "I want to borrow these books",
+       "I want to take out these books",
+       "Can I borrow these books?",
+       "Can I check out these books?",
+       "Can I take out these books?",
+       "Could I borrow these books?",
+       "Could I check out these books?",
+       "Could I take out these books?",
+       "May I borrow these books?",
+       "May I check out these books?",
+       "I'd like to check these books out",
+       "I'd like to take these books out",
+       "Can I check these books out?",
+       "Could I check these books out?"
+      ]
+     },
+     {
+      "id": "biblioteca-02-returning",
+      "en": "I'm returning this book",
+      "it": "Restituisco questo libro",
+      "accept": [
+       "I'm returning this book",
+       "I'm bringing this book back",
+       "I'm bringing back this book",
+       "I'm giving this book back",
+       "I'm giving back this book",
+       "I want to return this book",
+       "I would like to return this book",
+       "I'd like to bring this book back",
+       "I'd like to give this book back",
+       "I'm here to return this book"
+      ]
+     },
+     {
+      "id": "biblioteca-02-due",
+      "en": "When is the book due?",
+      "it": "Entro quando devo restituire il libro?",
+      "accept": [
+       "When is the book due?",
+       "When is it due?",
+       "When is the book due back?",
+       "When do I have to return the book?",
+       "When do I need to return the book?",
+       "When must I return the book?",
+       "When should I return the book?",
+       "When do I have to bring the book back?",
+       "When do I need to bring the book back?",
+       "When should I bring the book back?",
+       "When do I have to bring back the book?",
+       "When do I have to give back the book?",
+       "By when do I have to return the book?",
+       "By when do I need to return the book?",
+       "By when must I return the book?",
+       "By when should I return the book?",
+       "What day is the book due?",
+       "What date is the book due?",
+       "When does the book have to be returned?",
+       "When does the book need to be returned?",
+       "By what date do I have to return the book?"
+      ]
+     },
+     {
+      "id": "biblioteca-02-renew",
+      "en": "Can I renew the loan?",
+      "it": "Posso rinnovare il prestito?",
+      "accept": [
+       "Can I renew the loan?",
+       "Can I renew my loan?",
+       "Could I renew the loan?",
+       "Could I renew my loan?",
+       "May I renew the loan?",
+       "May I renew my loan?",
+       "Can I renew it?",
+       "Can I renew the book?",
+       "Can I renew this book?",
+       "Could I renew it?",
+       "Could I renew the book?",
+       "May I renew it?",
+       "May I renew the book?",
+       "Can I extend the loan?",
+       "Can I extend my loan?",
+       "Could I extend the loan?",
+       "Is it possible to renew the loan?",
+       "Is it possible to extend the loan?"
+      ]
+     },
+     {
+      "id": "biblioteca-02-not-finished",
+      "en": "I haven't finished the book yet",
+      "it": "Non ho ancora finito il libro",
+      "accept": [
+       "I haven't finished the book yet",
+       "I haven't finished this book yet",
+       "I haven't finished my book yet",
+       "I haven't finished reading the book yet",
+       "I haven't finished reading this book yet",
+       "I haven't finished reading my book yet",
+       "I still haven't finished the book",
+       "I still haven't finished this book",
+       "I still haven't finished my book",
+       "I still haven't finished reading the book",
+       "I still haven't finished reading this book",
+       "I didn't finish the book yet",
+       "I didn't finish this book yet",
+       "I have yet to finish the book",
+       "I'm not done with the book yet",
+       "I haven't yet finished the book"
+      ]
+     },
+     {
+      "id": "biblioteca-02-two-days-late",
+      "en": "The book is two days late",
+      "it": "Il libro è in ritardo di due giorni",
+      "accept": [
+       "The book is two days late",
+       "The book is two days overdue",
+       "This book is two days late",
+       "This book is two days overdue",
+       "The book is late by two days",
+       "The book is overdue by two days"
+      ]
+     },
+     {
+      "id": "biblioteca-02-late-fee",
+      "en": "Is there a late fee?",
+      "it": "C'è una multa per il ritardo?",
+      "accept": [
+       "Is there a late fee?",
+       "Is there a fine for being late?",
+       "Is there a fine for returning it late?",
+       "Is there a fine for late returns?",
+       "Is there a late fine?",
+       "Is there a late charge?",
+       "Is there a late penalty?",
+       "Is there a penalty for being late?",
+       "Is there a fee for being late?",
+       "Do I have to pay a late fee?",
+       "Do I have to pay a fine for being late?",
+       "Do I have to pay a fee for being late?",
+       "Is there a fee for late returns?",
+       "Is there a penalty for late returns?"
+      ]
+     },
+     {
+      "id": "biblioteca-02-where-return",
+      "en": "Where do I return the books?",
+      "it": "Dove si restituiscono i libri?",
+      "accept": [
+       "Where do I return the books?",
+       "Where do I return books?",
+       "Where do I drop off the books?",
+       "Where do I drop off books?",
+       "Where do I bring back books?",
+       "Where do I bring the books back?",
+       "Where do you return books?",
+       "Where do you return the books?",
+       "Where do we return books?",
+       "Where do we return the books?",
+       "Where can I return books?",
+       "Where can I return the books?",
+       "Where can I drop off books?",
+       "Where can I drop off the books?",
+       "Where should I return books?",
+       "Where should I return the books?",
+       "Where are books returned?",
+       "Where are the books returned?",
+       "Where do books get returned?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "biblioteca-03",
+    "title": "Cercare un libro",
+    "teoria": {
+     "it": "Per dire che stai cercando qualcosa usa \"I'm looking for\": \"I'm looking for a book about gardening\". Lo scaffale è \"shelf\". \"Reserve\" vuol dire prenotare. In biblioteca si parla piano: \"quiet\" vuol dire silenzioso.",
+     "en": "Use \"I'm looking for\" when you search for something: \"I'm looking for a book about gardening\". A \"shelf\" is where books stand. \"Reserve\" means to ask to keep it for you. A library is \"quiet\": people talk softly."
+    },
+    "items": [
+     {
+      "id": "biblioteca-03-looking-for",
+      "en": "I'm looking for a book about gardening",
+      "it": "Cerco un libro sul giardinaggio",
+      "accept": [
+       "I'm looking for a book about gardening",
+       "I'm looking for a book on gardening",
+       "I am searching for a book about gardening",
+       "I am searching for a book on gardening",
+       "I'm looking for a gardening book"
+      ]
+     },
+     {
+      "id": "biblioteca-03-which-shelf",
+      "en": "Which shelf is it on?",
+      "it": "Su quale scaffale si trova? (un libro)",
+      "accept": [
+       "Which shelf is it on?",
+       "Which shelf is the book on?",
+       "What shelf is it on?",
+       "What shelf is the book on?",
+       "On which shelf is it?",
+       "On which shelf is the book?",
+       "On what shelf is it?",
+       "On what shelf is the book?",
+       "Which shelf can I find it on?",
+       "What shelf can I find it on?",
+       "On which shelf can I find it?"
+      ]
+     },
+     {
+      "id": "biblioteca-03-help-find",
+      "en": "Can you help me find it?",
+      "it": "Mi aiuta a trovarlo? (un libro)",
+      "accept": [
+       "Can you help me find it?",
+       "Could you help me find it?",
+       "Will you help me find it?",
+       "Would you help me find it?",
+       "Can you help me to find it?",
+       "Could you help me to find it?",
+       "Can you help me find the book?",
+       "Could you help me find the book?",
+       "Can you help me look for the book?",
+       "Could you help me look for the book?",
+       "Can you help me look for it?"
+      ]
+     },
+     {
+      "id": "biblioteca-03-someone-else",
+      "en": "Someone else has the book right now",
+      "it": "In questo momento il libro ce l'ha un'altra persona",
+      "accept": [
+       "Someone else has the book right now",
+       "Someone else has the book at the moment",
+       "Someone else has the book now",
+       "Someone else has it right now",
+       "Someone else has it at the moment",
+       "Someone else has it now",
+       "Somebody else has the book right now",
+       "Somebody else has the book at the moment",
+       "Somebody else has it right now",
+       "Another person has the book right now",
+       "Another person has the book at the moment",
+       "Another person has the book now",
+       "Someone else has borrowed the book",
+       "Someone else has borrowed the book right now",
+       "The book is checked out to someone else",
+       "The book is checked out to someone else right now",
+       "The book is checked out to someone else at the moment",
+       "Right now, somebody else has the book",
+       "At the moment, someone else has the book",
+       "At the moment, another person has the book",
+       "Right now, another person has the book"
+      ]
+     },
+     {
+      "id": "biblioteca-03-reserve",
+      "en": "Can you reserve it for me?",
+      "it": "Me lo può prenotare? (un libro)",
+      "accept": [
+       "Can you reserve it for me?",
+       "Could you reserve it for me?",
+       "Will you reserve it for me?",
+       "Would you reserve it for me?",
+       "Can you put it on hold for me?",
+       "Could you put it on hold for me?",
+       "Can you hold it for me?",
+       "Could you hold it for me?",
+       "Can you reserve the book for me?",
+       "Could you reserve the book for me?"
+      ]
+     },
+     {
+      "id": "biblioteca-03-keep-voice",
+      "en": "Please keep your voice down",
+      "it": "Per favore, parla a bassa voce",
+      "accept": [
+       "Please keep your voice down",
+       "Please speak quietly",
+       "Please speak softly",
+       "Please speak in a low voice",
+       "Please talk quietly",
+       "Please talk softly",
+       "Please talk in a low voice",
+       "Please speak more quietly",
+       "Please talk more quietly",
+       "Please lower your voice",
+       "Keep your voice down, please",
+       "Speak quietly, please",
+       "Talk quietly, please",
+       "Lower your voice, please"
+      ]
+     },
+     {
+      "id": "biblioteca-03-be-quiet",
+      "en": "You have to be quiet in here",
+      "it": "Qui dentro bisogna fare silenzio",
+      "accept": [
+       "You have to be quiet in here",
+       "You have to be quiet here",
+       "You must be quiet in here",
+       "You must be quiet here",
+       "You need to be quiet in here",
+       "You need to be quiet here",
+       "You've got to be quiet in here",
+       "You should be quiet in here",
+       "We have to be quiet in here",
+       "We have to be quiet here",
+       "We must be quiet in here",
+       "We need to be quiet in here",
+       "We need to be quiet here",
+       "You have to keep quiet in here",
+       "You have to keep quiet here",
+       "You must keep quiet in here",
+       "You need to keep quiet in here",
+       "You have to be silent in here",
+       "You must be silent in here",
+       "In here, you have to be quiet",
+       "In here, you must be quiet"
+      ]
+     },
+     {
+      "id": "biblioteca-03-quiet-room",
+      "en": "Is there a quiet room?",
+      "it": "C'è una sala silenziosa?",
+      "accept": [
+       "Is there a quiet room?",
+       "Is there a silent room?",
+       "Is there a quiet reading room?",
+       "Is there a quiet study room?",
+       "Is there a silent reading room?",
+       "Is there a quiet area?",
+       "Is there a quiet space?",
+       "Do you have a quiet room?",
+       "Do you have a quiet area?",
+       "Do you have a quiet space?",
+       "Have you got a quiet room?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "appuntamento",
+  "title": "Prendere un appuntamento",
+  "gruppo": "servizi",
+  "lessons": [
+   {
+    "id": "appuntamento-01",
+    "title": "Fissare l'appuntamento",
+    "teoria": {
+     "it": "Fissare un appuntamento si dice \"make an appointment\" o \"book\". \"Available\" vuol dire libero, disponibile. Per chiedere un orario che viene prima usa \"earlier\": \"Do you have anything earlier?\". Su un sito si prenota \"online\".",
+     "en": "Say \"make an appointment\" or \"book\" when you choose a day and time. \"Available\" means free. To ask for a time that comes before, use \"earlier\": \"Do you have anything earlier?\". On a website, you book \"online\"."
+    },
+    "items": [
+     {
+      "id": "appuntamento-01-for-friday",
+      "en": "Can I make an appointment for Friday?",
+      "it": "Posso prendere un appuntamento per venerdì?",
+      "accept": [
+       "Can I make an appointment for Friday?",
+       "Can I make an appointment on Friday?",
+       "Can I book an appointment for Friday?",
+       "Can I book an appointment on Friday?",
+       "Can I schedule an appointment for Friday?",
+       "Can I schedule an appointment on Friday?",
+       "Can I get an appointment for Friday?",
+       "Can I get an appointment on Friday?",
+       "Can I set up an appointment for Friday?",
+       "Can I have an appointment on Friday?",
+       "Could I make an appointment for Friday?",
+       "Could I make an appointment on Friday?",
+       "Could I book an appointment for Friday?",
+       "Could I schedule an appointment for Friday?",
+       "Could I get an appointment for Friday?",
+       "Could I get an appointment on Friday?",
+       "Could I set up an appointment for Friday?",
+       "Could I have an appointment for Friday?",
+       "May I make an appointment for Friday?",
+       "May I book an appointment for Friday?",
+       "May I schedule an appointment for Friday?"
+      ]
+     },
+     {
+      "id": "appuntamento-01-available",
+      "en": "What days are available?",
+      "it": "Quali giorni sono disponibili?",
+      "accept": [
+       "What days are available?",
+       "What days are free?",
+       "What days are open?",
+       "Which days are available?",
+       "Which days are free?",
+       "Which days are open?",
+       "What days do you have available?",
+       "What days do you have free?",
+       "What days do you have open?",
+       "Which days do you have available?",
+       "Which days do you have open?",
+       "What days are you available?",
+       "What days are you free?",
+       "Which days are you available?",
+       "Which days are you free?"
+      ]
+     },
+     {
+      "id": "appuntamento-01-monday-ok",
+      "en": "Is Monday morning okay?",
+      "it": "Lunedì mattina va bene?",
+      "accept": [
+       "Is Monday morning okay?",
+       "Is Monday morning OK?",
+       "Is Monday morning all right?",
+       "Is Monday morning good?",
+       "Is Monday morning fine?",
+       "Does Monday morning work?",
+       "Does Monday morning work for you?",
+       "Would Monday morning be okay?",
+       "Would Monday morning be OK?",
+       "Would Monday morning work?",
+       "Would Monday morning be all right?"
+      ]
+     },
+     {
+      "id": "appuntamento-01-only-afternoon",
+      "en": "I can only come in the afternoon",
+      "it": "Posso venire solo di pomeriggio",
+      "accept": [
+       "I can only come in the afternoon",
+       "I can only come in the afternoons",
+       "I can come only in the afternoon",
+       "I can only come afternoons",
+       "I can only make it in the afternoon",
+       "I can only make it afternoons",
+       "I can only come during the afternoon"
+      ]
+     },
+     {
+      "id": "appuntamento-01-earlier",
+      "en": "Do you have anything earlier?",
+      "it": "Avete un orario un po' più presto?",
+      "accept": [
+       "Do you have anything earlier?",
+       "Do you have something earlier?",
+       "Do you have anything a little earlier?",
+       "Do you have anything a bit earlier?",
+       "Do you have something a little earlier?",
+       "Do you have something a bit earlier?",
+       "Do you have an earlier time?",
+       "Do you have a slightly earlier time?",
+       "Do you have an earlier appointment?",
+       "Do you have an earlier slot?",
+       "Is there anything earlier?",
+       "Is there anything a little earlier?",
+       "Is there something a little earlier?",
+       "Is there an earlier time?",
+       "Is there an earlier appointment?",
+       "Is there an earlier slot?",
+       "Have you got anything earlier?"
+      ]
+     },
+     {
+      "id": "appuntamento-01-booked-online",
+      "en": "I booked online",
+      "it": "Ho prenotato su internet",
+      "accept": [
+       "I booked online",
+       "I booked it online",
+       "I booked on the internet",
+       "I booked an appointment online",
+       "I booked the appointment online",
+       "I booked my appointment online",
+       "I made an appointment online",
+       "I made the appointment online",
+       "I made my appointment online",
+       "I made a reservation online",
+       "I reserved online",
+       "I've booked online",
+       "I've booked an appointment online",
+       "I have made a reservation online",
+       "I made the booking online"
+      ]
+     },
+     {
+      "id": "appuntamento-01-book-website",
+      "en": "You can book on the website",
+      "it": "Si può prenotare sul sito",
+      "accept": [
+       "You can book on the website",
+       "You can book on the site",
+       "You can book through the website",
+       "You can book on their website",
+       "You can book it on the website",
+       "You can book using the website",
+       "You can make an appointment on the website",
+       "You can make an appointment on the site",
+       "You can make an appointment through the website",
+       "You can make a reservation on the website",
+       "You can make a reservation on the site",
+       "You can reserve on the website",
+       "You can reserve on the site",
+       "It's possible to book on the website",
+       "Appointments can be booked on the website"
+      ]
+     },
+     {
+      "id": "appuntamento-01-how-long",
+      "en": "How long will it take?",
+      "it": "Quanto tempo ci vorrà?",
+      "accept": [
+       "How long will it take?",
+       "How long is it going to take?",
+       "How much time will it take?",
+       "How long will that take?",
+       "How long will this take?"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "appuntamento-02",
+    "title": "Spostare l'appuntamento",
+    "teoria": {
+     "it": "Spostare un appuntamento si dice \"reschedule\" o \"move\". \"Something came up\" vuol dire che c'è stato un imprevisto. \"I can't make it\" vuol dire che non riesci a venire. Per dire che un orario va bene: \"Friday works for me\".",
+     "en": "To \"reschedule\" means to choose a new day or time. \"Something came up\" means that you have an unexpected problem. \"I can't make it\" means you can't come. To accept a day, say \"Friday works for me\"."
+    },
+    "items": [
+     {
+      "id": "appuntamento-02-move",
+      "en": "Can we move the appointment to next week?",
+      "it": "Possiamo spostare l'appuntamento alla prossima settimana?",
+      "accept": [
+       "Can we move the appointment to next week?",
+       "Can we move my appointment to next week?",
+       "Can we move our appointment to next week?",
+       "Can we reschedule the appointment to next week?",
+       "Can we reschedule the appointment for next week?",
+       "Can we reschedule my appointment for next week?",
+       "Can we postpone the appointment to next week?",
+       "Can we postpone the appointment until next week?",
+       "Can we change the appointment to next week?",
+       "Can we push the appointment to next week?",
+       "Can we push back the appointment to next week?",
+       "Could we move the appointment to next week?",
+       "Could we move my appointment to next week?",
+       "Could we reschedule the appointment to next week?",
+       "Could we reschedule the appointment for next week?",
+       "Could we postpone the appointment until next week?",
+       "Could we change the appointment to next week?",
+       "Can I move my appointment to next week?",
+       "Can I reschedule my appointment for next week?",
+       "Could I move my appointment to next week?",
+       "Can you move my appointment to next week?",
+       "Could you move the appointment to next week?"
+      ]
+     },
+     {
+      "id": "appuntamento-02-reschedule",
+      "en": "I need to reschedule my appointment",
+      "it": "Devo cambiare la data del mio appuntamento",
+      "accept": [
+       "I need to reschedule my appointment",
+       "I have to reschedule my appointment",
+       "I must reschedule my appointment",
+       "I've got to reschedule my appointment",
+       "I need to move my appointment",
+       "I have to move my appointment",
+       "I need to change my appointment",
+       "I have to change my appointment",
+       "I need to change the date of my appointment",
+       "I have to change the date of my appointment",
+       "I must change the date of my appointment",
+       "I need to change the date for my appointment",
+       "I have to change the date for my appointment",
+       "I need to change my appointment date",
+       "I have to change my appointment date"
+      ]
+     },
+     {
+      "id": "appuntamento-02-came-up",
+      "en": "Something came up",
+      "it": "Ho avuto un imprevisto",
+      "accept": [
+       "Something came up",
+       "Something has come up",
+       "Something's come up",
+       "Something unexpected came up",
+       "Something unexpected has come up",
+       "Something unexpected happened",
+       "I had something come up",
+       "I've had something come up",
+       "I had an unexpected problem"
+      ]
+     },
+     {
+      "id": "appuntamento-02-cant-make",
+      "en": "I can't make it on Thursday",
+      "it": "Giovedì non riesco a venire",
+      "accept": [
+       "I can't make it on Thursday",
+       "I can't come on Thursday",
+       "I can't come Thursday",
+       "I can't make it Thursday",
+       "I won't be able to come on Thursday",
+       "I won't be able to come Thursday",
+       "I won't be able to make it on Thursday",
+       "I won't be able to make it Thursday",
+       "I'm not able to come on Thursday",
+       "I'm not going to make it on Thursday"
+      ]
+     },
+     {
+      "id": "appuntamento-02-another-time",
+      "en": "Is there another time that works?",
+      "it": "C'è un altro orario possibile?",
+      "accept": [
+       "Is there another time that works?",
+       "Is there another time?",
+       "Is there another time available?",
+       "Is there another possible time?",
+       "Is there another time slot?",
+       "Is there another slot?",
+       "Is there a different time?",
+       "Is there a different time available?",
+       "Is there another time we could do?",
+       "Is there another time that would work?",
+       "Is another time possible?",
+       "Is another time available?",
+       "Do you have another time?",
+       "Do you have another time available?",
+       "Do you have another time slot?",
+       "Do you have another slot available?",
+       "Do you have a different time?",
+       "Do you have a different time available?",
+       "Have you got another time?"
+      ]
+     },
+     {
+      "id": "appuntamento-02-same-time",
+      "en": "What about Tuesday at the same time?",
+      "it": "E martedì alla stessa ora?",
+      "accept": [
+       "What about Tuesday at the same time?",
+       "How about Tuesday at the same time?",
+       "And Tuesday at the same time?",
+       "And on Tuesday at the same time?",
+       "And how about Tuesday at the same time?",
+       "And what about Tuesday at the same time?",
+       "Tuesday at the same time?",
+       "What about same time Tuesday?",
+       "What about the same time on Tuesday?",
+       "How about same time Tuesday?",
+       "How about the same time on Tuesday?"
+      ]
+     },
+     {
+      "id": "appuntamento-02-friday-works",
+      "en": "Friday works for me",
+      "it": "Venerdì per me va bene",
+      "accept": [
+       "Friday works for me",
+       "Friday is good for me",
+       "Friday is fine for me",
+       "Friday is fine with me",
+       "Friday is okay for me",
+       "Friday is okay with me",
+       "Friday is OK for me",
+       "Friday is OK with me",
+       "Friday is all right for me",
+       "Friday is all right with me",
+       "Friday suits me",
+       "For me, Friday is fine"
+      ]
+     },
+     {
+      "id": "appuntamento-02-ten-late",
+      "en": "I'll be about ten minutes late",
+      "it": "Arriverò con circa dieci minuti di ritardo",
+      "accept": [
+       "I'll be about ten minutes late",
+       "I will be around ten minutes late",
+       "I'm going to be about ten minutes late",
+       "I'm going to be around ten minutes late",
+       "I'll be late by about ten minutes",
+       "I'll be late by around ten minutes",
+       "I'll arrive about ten minutes late",
+       "I'll arrive around ten minutes late",
+       "I'm going to arrive about ten minutes late",
+       "I'll be ten minutes or so late"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "appuntamento-03",
+    "title": "Confermare o disdire",
+    "teoria": {
+     "it": "Disdire si dice \"cancel\" e confermare \"confirm\". Al telefono si comincia spesso con \"I'm calling to\": \"I'm calling to cancel my appointment\". \"A reminder\" è un messaggio che ti ricorda una cosa. Su un sito puoi leggere \"Click here to cancel\".",
+     "en": "\"Cancel\" means to say that the appointment will not happen. \"Confirm\" means to say that it will. On the phone, people often start with \"I'm calling to\": \"I'm calling to cancel my appointment\". A \"reminder\" is a message that helps you remember. On a website you may read \"Click here to cancel\"."
+    },
+    "items": [
+     {
+      "id": "appuntamento-03-call-cancel",
+      "en": "I'm calling to cancel my appointment",
+      "it": "Chiamo per disdire il mio appuntamento",
+      "accept": [
+       "I'm calling to cancel my appointment",
+       "I'm calling to cancel the appointment",
+       "I'm phoning to cancel my appointment"
+      ]
+     },
+     {
+      "id": "appuntamento-03-confirm",
+      "en": "I'd like to confirm my appointment",
+      "it": "Vorrei confermare il mio appuntamento",
+      "accept": [
+       "I'd like to confirm my appointment",
+       "I want to confirm my appointment",
+       "I'd like to confirm the appointment",
+       "Can I confirm my appointment?",
+       "Could I confirm my appointment?",
+       "May I confirm my appointment?"
+      ]
+     },
+     {
+      "id": "appuntamento-03-no-email",
+      "en": "I didn't get the confirmation",
+      "it": "Non ho ricevuto la conferma",
+      "accept": [
+       "I didn't get the confirmation",
+       "I didn't get a confirmation",
+       "I didn't receive the confirmation",
+       "I didn't receive a confirmation",
+       "I haven't received the confirmation",
+       "I haven't received a confirmation",
+       "I haven't gotten the confirmation",
+       "I haven't gotten a confirmation",
+       "I never got the confirmation",
+       "I never got a confirmation",
+       "I never received the confirmation",
+       "I didn't get the confirmation email",
+       "I didn't receive the confirmation email",
+       "I haven't received the confirmation email",
+       "The confirmation didn't arrive",
+       "The confirmation hasn't arrived",
+       "The confirmation never arrived",
+       "The confirmation never came",
+       "The confirmation didn't come"
+      ]
+     },
+     {
+      "id": "appuntamento-03-click",
+      "en": "Click here to cancel",
+      "it": "Clicca qui per annullare",
+      "accept": [
+       "Click here to cancel",
+       "Click here to cancel it",
+       "Click here to cancel the appointment",
+       "Click here to cancel your appointment"
+      ]
+     },
+     {
+      "id": "appuntamento-03-let-us-know",
+      "en": "Please let us know if you can't come",
+      "it": "Se non può venire, ci avvisi",
+      "accept": [
+       "Please let us know if you can't come",
+       "Let us know if you can't come",
+       "Let us know if you can't make it",
+       "Please let us know if you can't make it",
+       "If you can't come, please let us know",
+       "If you can't come, let us know",
+       "If you can't make it, let us know",
+       "If you can't make it, please let us know",
+       "Please tell us if you can't come",
+       "Please tell us if you can't make it",
+       "If you can't come, tell us",
+       "If you are unable to come, please let us know",
+       "Please let us know if you are unable to come",
+       "If you can't come, please notify us",
+       "If you can't come, notify us"
+      ]
+     },
+     {
+      "id": "appuntamento-03-reminder",
+      "en": "Can you send me a reminder?",
+      "it": "Mi può mandare un promemoria?",
+      "accept": [
+       "Can you send me a reminder?",
+       "Could you send me a reminder?",
+       "Will you send me a reminder?",
+       "Would you send me a reminder?",
+       "Can you send a reminder to me?"
+      ]
+     },
+     {
+      "id": "appuntamento-03-canceled",
+      "en": "The appointment has been canceled",
+      "it": "L'appuntamento è stato annullato",
+      "accept": [
+       "The appointment has been canceled",
+       "The appointment was canceled",
+       "The appointment was cancelled",
+       "The appointment got canceled",
+       "The appointment got cancelled",
+       "The appointment has been cancelled",
+       "The appointment is canceled",
+       "The appointment is cancelled",
+       "The appointment's been canceled"
+      ]
+     },
+     {
+      "id": "appuntamento-03-see-you",
+      "en": "See you on Wednesday at ten",
+      "it": "Ci vediamo mercoledì alle dieci",
+      "accept": [
+       "See you on Wednesday at ten",
+       "See you Wednesday at ten",
+       "See you Wednesday at ten o'clock",
+       "See you on Wednesday at ten o'clock",
+       "I'll see you on Wednesday at ten",
+       "I'll see you Wednesday at ten",
+       "I'll see you Wednesday at ten o'clock",
+       "We'll see you on Wednesday at ten",
+       "See you at ten on Wednesday"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mangiare-sano",
+  "title": "Mangiare sano",
+  "gruppo": "cibo",
+  "lessons": [
+   {
+    "id": "mangiare-sano-01",
+    "title": "Le buone abitudini",
+    "teoria": {
+     "it": "\"Healthy\" vuol dire sano: \"I try to eat healthy\". \"I try to\" serve a dire che ci provi. \"Every day\" è tutti i giorni e \"twice a week\" è due volte alla settimana. La verdura si dice al plurale: \"vegetables\".",
+     "en": "\"Healthy\" means good for you. Use \"I try to\" to say you make an effort: \"I try to eat healthy\". \"Every day\" means all days, and \"twice a week\" means two times a week."
+    },
+    "items": [
+     {
+      "id": "mangiare-sano-01-try-healthy",
+      "en": "I try to eat healthy",
+      "it": "Cerco di mangiare sano",
+      "accept": [
+       "I try to eat healthy",
+       "I try to eat healthily",
+       "I try to eat healthy food",
+       "I try to eat healthy foods",
+       "I'm trying to eat healthy",
+       "I'm trying to eat healthily",
+       "I'm trying to eat healthy food",
+       "I try to have a healthy diet"
+      ]
+     },
+     {
+      "id": "mangiare-sano-01-breakfast",
+      "en": "I always have breakfast",
+      "it": "Faccio sempre colazione",
+      "accept": [
+       "I always have breakfast",
+       "I always eat breakfast"
+      ]
+     },
+     {
+      "id": "mangiare-sano-01-lots-veg",
+      "en": "We eat a lot of vegetables",
+      "it": "Mangiamo molta verdura",
+      "accept": [
+       "We eat a lot of vegetables",
+       "We eat lots of vegetables",
+       "We eat many vegetables",
+       "We eat plenty of vegetables",
+       "We eat a lot of veggies",
+       "We eat lots of veggies"
+      ]
+     },
+     {
+      "id": "mangiare-sano-01-fruit-daily",
+      "en": "I eat fruit every day",
+      "it": "Mangio frutta tutti i giorni",
+      "accept": [
+       "I eat fruit every day",
+       "I eat some fruit every day",
+       "I have fruit every day",
+       "I have some fruit every day",
+       "I eat fruit daily",
+       "I eat fruit each day"
+      ]
+     },
+     {
+      "id": "mangiare-sano-01-cook-home",
+      "en": "I try to cook at home",
+      "it": "Cerco di cucinare a casa",
+      "accept": [
+       "I try to cook at home",
+       "I'm trying to cook at home"
+      ]
+     },
+     {
+      "id": "mangiare-sano-01-skip-lunch",
+      "en": "Don't skip lunch",
+      "it": "Non saltare il pranzo",
+      "accept": [
+       "Don't skip lunch",
+       "Do not skip your lunch",
+       "Don't miss lunch"
+      ]
+     },
+     {
+      "id": "mangiare-sano-01-apple-snack",
+      "en": "I bring an apple for a snack",
+      "it": "Mi porto una mela per merenda",
+      "accept": [
+       "I bring an apple for a snack",
+       "I bring an apple as a snack",
+       "I bring an apple for my snack",
+       "I bring an apple as my snack",
+       "I take an apple for a snack",
+       "I take an apple as a snack",
+       "I take an apple for my snack",
+       "I pack an apple for a snack",
+       "I pack an apple as a snack",
+       "I pack an apple for my snack",
+       "I pack myself an apple for a snack",
+       "I bring an apple with me for a snack",
+       "I bring an apple with me as a snack",
+       "I take an apple with me for a snack",
+       "I take an apple with me as a snack",
+       "I bring along an apple for a snack",
+       "I take along an apple as a snack"
+      ]
+     },
+     {
+      "id": "mangiare-sano-01-fish",
+      "en": "We eat fish twice a week",
+      "it": "Mangiamo pesce due volte alla settimana",
+      "accept": [
+       "We eat fish twice a week",
+       "We have fish twice a week",
+       "We have fish two times a week",
+       "We have fish twice per week",
+       "We eat fish two times a week",
+       "We eat fish twice per week",
+       "We eat fish twice every week",
+       "We eat fish twice each week"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mangiare-sano-02",
+    "title": "Zucchero, sale e acqua",
+    "teoria": {
+     "it": "Per dire che riduci una cosa usa \"cut down on\": \"I'm cutting down on sugar\". \"Less\" vuol dire meno e \"without\" vuol dire senza. \"Instead of\" vuol dire al posto di: \"I use herbs instead of salt\".",
+     "en": "\"Cut down on\" means to use less of something: \"I'm cutting down on sugar\". \"Less\" is the opposite of \"more\". \"Without\" means with none. \"Instead of\" means in place of: \"I use herbs instead of salt\"."
+    },
+    "items": [
+     {
+      "id": "mangiare-sano-02-cut-sugar",
+      "en": "I'm cutting down on sugar",
+      "it": "Sto riducendo lo zucchero",
+      "accept": [
+       "I'm cutting down on sugar",
+       "I'm cutting back on sugar",
+       "I'm cutting down on the sugar",
+       "I'm cutting down on my sugar",
+       "I'm cutting back on the sugar",
+       "I'm reducing sugar",
+       "I'm reducing the sugar",
+       "I'm reducing my sugar intake"
+      ]
+     },
+     {
+      "id": "mangiare-sano-02-little-salt",
+      "en": "I don't add much salt",
+      "it": "Non metto molto sale",
+      "accept": [
+       "I don't add much salt",
+       "I don't add a lot of salt",
+       "I don't put much salt",
+       "I don't put a lot of salt",
+       "I don't use much salt",
+       "I don't use a lot of salt"
+      ]
+     },
+     {
+      "id": "mangiare-sano-02-coffee-no-sugar",
+      "en": "I drink my coffee without sugar",
+      "it": "Bevo il caffè senza zucchero",
+      "accept": [
+       "I drink my coffee without sugar",
+       "I drink coffee without sugar",
+       "I take my coffee without sugar",
+       "I take coffee without sugar",
+       "I have my coffee without sugar",
+       "I have coffee without sugar",
+       "I drink my coffee with no sugar",
+       "I drink coffee with no sugar",
+       "I take my coffee with no sugar",
+       "I take coffee with no sugar",
+       "I have my coffee with no sugar",
+       "I have coffee with no sugar"
+      ]
+     },
+     {
+      "id": "mangiare-sano-02-less-salt",
+      "en": "Try it with less salt",
+      "it": "Provalo con meno sale",
+      "accept": [
+       "Try it with less salt",
+       "Try it with a little less salt",
+       "Try it with a bit less salt",
+       "Try this with less salt",
+       "Try making it with less salt"
+      ]
+     },
+     {
+      "id": "mangiare-sano-02-water-meals",
+      "en": "I drink water with my meals",
+      "it": "Ai pasti bevo acqua",
+      "accept": [
+       "I drink water with my meals",
+       "I drink water with meals",
+       "I drink water at meals",
+       "I drink water during meals",
+       "I drink water at mealtimes",
+       "With meals, I drink water",
+       "At meals, I drink water",
+       "I drink water when I eat"
+      ]
+     },
+     {
+      "id": "mangiare-sano-02-bottle",
+      "en": "I always carry a bottle of water",
+      "it": "Porto sempre con me una bottiglia d'acqua",
+      "accept": [
+       "I always carry a bottle of water",
+       "I always carry a bottle of water with me",
+       "I always carry a water bottle with me",
+       "I always take a bottle of water with me",
+       "I always take a water bottle with me",
+       "I always bring a bottle of water with me",
+       "I always bring a water bottle with me",
+       "I always have a bottle of water with me",
+       "I always have a water bottle with me",
+       "I always carry a water bottle",
+       "I always have a water bottle",
+       "I always have a bottle of water",
+       "I always carry around a water bottle",
+       "I always carry around a bottle of water"
+      ]
+     },
+     {
+      "id": "mangiare-sano-02-too-sweet",
+      "en": "This juice is too sweet",
+      "it": "Questo succo è troppo dolce",
+      "accept": [
+       "This juice is too sweet",
+       "This juice is too sugary",
+       "This juice is way too sweet"
+      ]
+     },
+     {
+      "id": "mangiare-sano-02-herbs",
+      "en": "I use herbs instead of salt",
+      "it": "Uso le erbe aromatiche al posto del sale",
+      "accept": [
+       "I use herbs instead of salt",
+       "I use aromatic herbs instead of salt",
+       "I use herbs and spices instead of salt",
+       "I use herbs in place of salt",
+       "I use herbs rather than salt",
+       "Instead of salt, I use herbs"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mangiare-sano-03",
+    "title": "Leggere l'etichetta",
+    "teoria": {
+     "it": "L'etichetta si chiama \"label\". \"Added\" vuol dire aggiunto: \"no added sugar\" è senza zuccheri aggiunti. La data di scadenza è \"expiration date\". Per scegliere tra due prodotti usa \"which one\": \"Which one should we get?\".",
+     "en": "A \"label\" tells you what is in the food. \"Added\" means put in: \"no added sugar\". The \"expiration date\" is the last day to use it. To choose between two things, ask \"Which one\": \"Which one should we get?\"."
+    },
+    "items": [
+     {
+      "id": "mangiare-sano-03-read-label",
+      "en": "I always read the label",
+      "it": "Leggo sempre l'etichetta",
+      "accept": [
+       "I always read the label",
+       "I always check the label",
+       "I always look at the label",
+       "I always read the labels",
+       "I always read labels"
+      ]
+     },
+     {
+      "id": "mangiare-sano-03-how-much-sugar",
+      "en": "How much sugar does it have?",
+      "it": "Quanto zucchero contiene?",
+      "accept": [
+       "How much sugar does it have?",
+       "How much sugar does it contain?",
+       "How much sugar is in it?",
+       "How much sugar is there in it?",
+       "How much sugar is in this?",
+       "How much sugar does this have?",
+       "How much sugar does this contain?",
+       "How much sugar is there?"
+      ]
+     },
+     {
+      "id": "mangiare-sano-03-less-salt-one",
+      "en": "This one has less salt",
+      "it": "Questo ha meno sale",
+      "accept": [
+       "This one has less salt",
+       "This has less salt",
+       "This one contains less salt",
+       "This contains less salt",
+       "There's less salt in this",
+       "There's less salt in this one",
+       "This one is lower in salt"
+      ]
+     },
+     {
+      "id": "mangiare-sano-03-ingredients",
+      "en": "What are the ingredients?",
+      "it": "Quali sono gli ingredienti?",
+      "accept": [
+       "What are the ingredients?",
+       "What are the ingredients in it?",
+       "What ingredients are in it?",
+       "What ingredients does it have?",
+       "What ingredients does it contain?",
+       "What ingredients are there?",
+       "What are its ingredients?"
+      ]
+     },
+     {
+      "id": "mangiare-sano-03-expiration",
+      "en": "Check the expiration date",
+      "it": "Controlla la data di scadenza",
+      "accept": [
+       "Check the expiration date",
+       "Check the expiry date",
+       "Check the use-by date",
+       "Check the best-before date",
+       "Look at the expiration date",
+       "Look at the expiry date"
+      ]
+     },
+     {
+      "id": "mangiare-sano-03-no-added",
+      "en": "It doesn't have any added sugar",
+      "it": "Non ha zuccheri aggiunti",
+      "accept": [
+       "It doesn't have any added sugar",
+       "It doesn't have added sugar",
+       "It doesn't have added sugars",
+       "It has no added sugar",
+       "It has no added sugars",
+       "It doesn't contain added sugar",
+       "It doesn't contain added sugars",
+       "It doesn't contain any added sugar",
+       "It contains no added sugar",
+       "It contains no added sugars",
+       "There's no added sugar",
+       "There's no added sugar in it",
+       "There are no added sugars",
+       "This doesn't have any added sugar",
+       "This has no added sugar"
+      ]
+     },
+     {
+      "id": "mangiare-sano-03-small-print",
+      "en": "The print is too small",
+      "it": "La scritta è troppo piccola",
+      "accept": [
+       "The print is too small",
+       "The writing is too small",
+       "The text is too small",
+       "The lettering is too small",
+       "The words are too small",
+       "The letters are too small",
+       "The font is too small"
+      ]
+     },
+     {
+      "id": "mangiare-sano-03-which-get",
+      "en": "Which one should we get?",
+      "it": "Quale dei due prendiamo?",
+      "accept": [
+       "Which one should we get?",
+       "Which one should we take?",
+       "Which one should we buy?",
+       "Which one should we choose?",
+       "Which one should we pick?",
+       "Which one do we get?",
+       "Which one do we take?",
+       "Which one shall we get?",
+       "Which one shall we take?",
+       "Which one are we getting?",
+       "Which one are we taking?",
+       "Which should we get?",
+       "Which should we take?",
+       "Which of the two should we get?",
+       "Which of the two should we take?",
+       "Which of the two should we buy?",
+       "Which of the two should we choose?",
+       "Which of the two should we pick?",
+       "Which of the two do we get?",
+       "Which of the two do we take?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "risparmio-energia",
+  "title": "Risparmiare energia in casa",
+  "gruppo": "casa",
+  "lessons": [
+   {
+    "id": "risparmio-energia-01",
+    "title": "Luci ed elettrodomestici",
+    "teoria": {
+     "it": "\"Turn off\" vuol dire spegnere e \"on\" vuol dire acceso: \"Who left the light on?\". \"Unplug\" vuol dire staccare la spina. La lavatrice è \"washing machine\" e la lavastoviglie è \"dishwasher\". Per farle partire si usa \"run\".",
+     "en": "\"Turn off\" means to stop a light or a machine. \"On\" means working: \"Who left the light on?\". \"Unplug\" means to take the plug out of the wall. For a washing machine or a dishwasher, we use \"run\"."
+    },
+    "items": [
+     {
+      "id": "risparmio-energia-01-off-leaving",
+      "en": "Turn off the lights when you leave",
+      "it": "Spegni le luci quando esci",
+      "accept": [
+       "Turn off the lights when you leave",
+       "Turn off the lights when you go out",
+       "Switch off the lights when you leave",
+       "Switch off the lights when you go out",
+       "Turn the lights off when you leave",
+       "Turn the lights off when you go out",
+       "Switch the lights off when you leave",
+       "Switch the lights off when you go out",
+       "When you leave, turn off the lights",
+       "When you leave, switch off the lights",
+       "When you go out, turn off the lights",
+       "When you leave, turn the lights off",
+       "When you go out, turn the lights off",
+       "Turn off the lights when you go",
+       "Turn the lights off when you go"
+      ]
+     },
+     {
+      "id": "risparmio-energia-01-left-on",
+      "en": "Who left the light on?",
+      "it": "Chi ha lasciato la luce accesa?",
+      "accept": [
+       "Who left the light on?",
+       "Who has left the light on?",
+       "Who left the light turned on?",
+       "Who left the lights on?"
+      ]
+     },
+     {
+      "id": "risparmio-energia-01-tv-on",
+      "en": "Don't leave the TV on",
+      "it": "Non lasciare la televisione accesa",
+      "accept": [
+       "Don't leave the TV on",
+       "Do not leave the television on",
+       "Don't leave the TV turned on",
+       "Don't leave the television turned on"
+      ]
+     },
+     {
+      "id": "risparmio-energia-01-unplug",
+      "en": "Unplug the charger",
+      "it": "Stacca il caricabatterie dalla presa",
+      "accept": [
+       "Unplug the charger",
+       "Take the charger out of the socket",
+       "Take the charger out of the outlet",
+       "Take the charger out of the wall",
+       "Pull the charger out of the socket",
+       "Pull the charger out of the outlet",
+       "Pull the charger out of the wall",
+       "Unplug the charger from the socket",
+       "Unplug the charger from the outlet",
+       "Unplug the charger from the wall",
+       "Disconnect the charger",
+       "Disconnect the charger from the outlet"
+      ]
+     },
+     {
+      "id": "risparmio-energia-01-bulbs",
+      "en": "We use energy-saving light bulbs",
+      "it": "Usiamo lampadine a basso consumo",
+      "accept": [
+       "We use energy-saving light bulbs",
+       "We use energy-saving bulbs",
+       "We use energy-saving lightbulbs",
+       "We use energy-efficient light bulbs",
+       "We use energy-efficient bulbs",
+       "We use energy-efficient lightbulbs",
+       "We use low-energy light bulbs",
+       "We use low-energy bulbs",
+       "We use low-energy lightbulbs"
+      ]
+     },
+     {
+      "id": "risparmio-energia-01-washer-night",
+      "en": "I run the washing machine at night",
+      "it": "Faccio andare la lavatrice di notte",
+      "accept": [
+       "I run the washing machine at night",
+       "I run the washer at night",
+       "I use the washing machine at night",
+       "I use the washer at night",
+       "I turn on the washing machine at night",
+       "I turn on the washer at night",
+       "I start the washing machine at night",
+       "I start the washer at night",
+       "I do the laundry at night",
+       "I do my laundry at night",
+       "I do laundry at night",
+       "I do the washing at night",
+       "I do the wash at night"
+      ]
+     },
+     {
+      "id": "risparmio-energia-01-dishwasher-full",
+      "en": "Only run the dishwasher when it's full",
+      "it": "Fai partire la lavastoviglie solo quando è piena",
+      "accept": [
+       "Only run the dishwasher when it's full",
+       "Run the dishwasher only when it's full",
+       "Start the dishwasher only when it's full",
+       "Turn on the dishwasher only when it's full",
+       "Turn the dishwasher on only when it's full",
+       "Use the dishwasher only when it's full",
+       "Only start the dishwasher when it's full",
+       "Only turn on the dishwasher when it's full",
+       "Only use the dishwasher when it's full",
+       "Only run the dishwasher if it's full",
+       "Run the dishwasher only if it's full"
+      ]
+     },
+     {
+      "id": "risparmio-energia-01-fridge-door",
+      "en": "Don't leave the fridge open",
+      "it": "Non lasciare aperto il frigorifero",
+      "accept": [
+       "Don't leave the fridge open",
+       "Don't leave the fridge door open",
+       "Don't leave the refrigerator open",
+       "Don't leave the refrigerator door open",
+       "Don't keep the fridge open",
+       "Don't keep the fridge door open",
+       "Don't keep the refrigerator open",
+       "Don't keep the refrigerator door open"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "risparmio-energia-02",
+    "title": "Riscaldamento e acqua",
+    "teoria": {
+     "it": "\"Turn down\" vuol dire abbassare: \"Turn down the heat\". L'acqua si chiude con \"turn off\": \"Turn off the water\". \"Waste\" vuol dire sprecare. \"While\" vuol dire mentre: \"while you brush your teeth\".",
+     "en": "\"Turn down\" means to make something lower: \"Turn down the heat\". Use \"turn off\" to stop the water. \"Waste\" means to use more than you need. \"While\" means during the same time: \"while you brush your teeth\"."
+    },
+    "items": [
+     {
+      "id": "risparmio-energia-02-turn-down",
+      "en": "Turn down the heat",
+      "it": "Abbassa il riscaldamento",
+      "accept": [
+       "Turn down the heat",
+       "Turn the heat down",
+       "Turn down the heating",
+       "Turn the heating down",
+       "Lower the heat",
+       "Lower the heating"
+      ]
+     },
+     {
+      "id": "risparmio-energia-02-sweater",
+      "en": "Put on a sweater if you're cold",
+      "it": "Se hai freddo, mettiti un maglione",
+      "accept": [
+       "Put on a sweater if you're cold",
+       "If you're cold, put on a sweater",
+       "If you're cold, put a sweater on",
+       "If you're cold, put on a jumper",
+       "Put a sweater on if you're cold",
+       "If you feel cold, put on a sweater",
+       "If you feel cold, wear a sweater",
+       "If you're cold, wear a sweater",
+       "Put on a sweater if you feel cold",
+       "Put on a jumper if you are cold"
+      ]
+     },
+     {
+      "id": "risparmio-energia-02-close-window",
+      "en": "Close the window, the heat is on",
+      "it": "Chiudi la finestra, il riscaldamento è acceso",
+      "accept": [
+       "Close the window, the heat is on",
+       "Close the window, the heating is on",
+       "Close the window, the heater is on",
+       "Shut the window, the heat is on",
+       "Shut the window, the heating is on",
+       "Close the window because the heat is on",
+       "Close the window because the heating is on",
+       "Shut the window because the heat is on",
+       "The heat is on, close the window",
+       "The heat is on, shut the window",
+       "The heating is on, close the window",
+       "The heating is on, shut the window"
+      ]
+     },
+     {
+      "id": "risparmio-energia-02-short-showers",
+      "en": "I take short showers",
+      "it": "Faccio docce brevi",
+      "accept": [
+       "I take short showers",
+       "I take quick showers",
+       "I have short showers",
+       "I have quick showers",
+       "My showers are short"
+      ]
+     },
+     {
+      "id": "risparmio-energia-02-teeth",
+      "en": "Turn off the water while you brush your teeth",
+      "it": "Chiudi l'acqua mentre ti lavi i denti",
+      "accept": [
+       "Turn off the water while you brush your teeth",
+       "Turn off the water while you are brushing your teeth",
+       "Turn off the water when you brush your teeth",
+       "Turn off the water while brushing your teeth",
+       "Turn the water off while you brush your teeth",
+       "Turn the water off while you are brushing your teeth",
+       "Turn the water off when you brush your teeth",
+       "Shut off the water while you brush your teeth",
+       "Shut off the water when you brush your teeth",
+       "Shut off the water while brushing your teeth",
+       "Turn off the faucet while you brush your teeth",
+       "Turn off the faucet when you brush your teeth",
+       "Turn off the tap while you brush your teeth",
+       "Turn off the tap when you brush your teeth",
+       "Shut off the faucet while you brush your teeth",
+       "Turn off the water while you clean your teeth",
+       "While you brush your teeth, turn off the water",
+       "While you brush your teeth, turn off the faucet",
+       "When you brush your teeth, turn off the water"
+      ]
+     },
+     {
+      "id": "risparmio-energia-02-hot-water",
+      "en": "Don't waste hot water",
+      "it": "Non sprecare l'acqua calda",
+      "accept": [
+       "Don't waste hot water",
+       "Do not waste the hot water"
+      ]
+     },
+     {
+      "id": "risparmio-energia-02-hang-clothes",
+      "en": "I hang the clothes outside to dry",
+      "it": "Stendo i panni fuori ad asciugare",
+      "accept": [
+       "I hang the clothes outside to dry",
+       "I hang clothes outside to dry",
+       "I hang clothes out to dry",
+       "I hang laundry outside to dry",
+       "I hang laundry out to dry",
+       "I hang my clothes outside to dry",
+       "I hang my clothes out to dry",
+       "I hang my laundry outside to dry",
+       "I hang my laundry out to dry",
+       "I hang the clothes out to dry",
+       "I hang the laundry outside to dry",
+       "I hang the laundry out to dry",
+       "I hang the washing outside to dry",
+       "I hang the washing out to dry",
+       "I hang out the clothes to dry",
+       "I hang out the laundry to dry",
+       "I hang out the washing to dry",
+       "I hang out my clothes to dry",
+       "I hang out my laundry to dry",
+       "I dry the clothes outside",
+       "I dry the laundry outside",
+       "I dry my clothes outside"
+      ]
+     },
+     {
+      "id": "risparmio-energia-02-warm-enough",
+      "en": "It's warm enough in here",
+      "it": "Qui dentro fa abbastanza caldo",
+      "accept": [
+       "It's warm enough in here",
+       "It is warm enough here",
+       "It is warm enough inside",
+       "It's quite warm in here",
+       "It's quite warm inside",
+       "It's pretty warm in here",
+       "It's pretty warm inside",
+       "It's hot enough in here"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "risparmio-energia-03",
+    "title": "Le bollette",
+    "teoria": {
+     "it": "La bolletta si chiama \"bill\": \"the electric bill\", \"the gas bill\". \"High\" vuol dire alta. \"Save\" vuol dire risparmiare: \"save energy\". \"Due\" indica la scadenza: \"When is the bill due?\".",
+     "en": "A \"bill\" tells you how much you have to pay: \"the electric bill\", \"the gas bill\". \"Save\" means to use less: \"save energy\". To ask for the last day to pay, say \"When is the bill due?\"."
+    },
+    "items": [
+     {
+      "id": "risparmio-energia-03-electric-high",
+      "en": "The electric bill is very high",
+      "it": "La bolletta della luce è molto alta",
+      "accept": [
+       "The electric bill is very high",
+       "The electric bill is really high",
+       "The electricity bill is very high",
+       "The electricity bill is really high",
+       "The power bill is very high",
+       "The power bill is really high",
+       "The light bill is very high",
+       "The light bill is really high",
+       "Our electric bill is very high",
+       "Our electric bill is really high",
+       "Our electricity bill is very high",
+       "Our electricity bill is really high"
+      ]
+     },
+     {
+      "id": "risparmio-energia-03-gas-arrived",
+      "en": "The gas bill just arrived",
+      "it": "È appena arrivata la bolletta del gas",
+      "accept": [
+       "The gas bill just arrived",
+       "The gas bill has just arrived",
+       "The gas bill just came",
+       "The gas bill has just come",
+       "The gas bill just came in",
+       "The gas bill just got here",
+       "The gas bill's just arrived",
+       "We just got the gas bill",
+       "We have just received the gas bill",
+       "We just received the gas bill",
+       "We have just gotten the gas bill",
+       "I just got the gas bill"
+      ]
+     },
+     {
+      "id": "risparmio-energia-03-save-energy",
+      "en": "We need to save energy",
+      "it": "Dobbiamo risparmiare energia",
+      "accept": [
+       "We need to save energy",
+       "We have to save energy",
+       "We have to save power",
+       "We must save energy",
+       "We must save power",
+       "We've got to save energy",
+       "We need to save power",
+       "We need to conserve energy"
+      ]
+     },
+     {
+      "id": "risparmio-energia-03-spend-less",
+      "en": "How can we spend less?",
+      "it": "Come possiamo spendere meno?",
+      "accept": [
+       "How can we spend less?",
+       "How could we spend less?",
+       "How could we spend less money?",
+       "How can we spend less money?",
+       "How do we spend less?",
+       "How do we spend less money?",
+       "What can we do to spend less?",
+       "What can we do to spend less money?"
+      ]
+     },
+     {
+      "id": "risparmio-energia-03-paid-less",
+      "en": "We paid less this month",
+      "it": "Questo mese abbiamo pagato meno",
+      "accept": [
+       "We paid less this month",
+       "We have paid less this month"
+      ]
+     },
+     {
+      "id": "risparmio-energia-03-due-date",
+      "en": "When is the bill due?",
+      "it": "Quando scade la bolletta?",
+      "accept": [
+       "When is the bill due?",
+       "When's the bill due?",
+       "When does the bill have to be paid?",
+       "When does the bill need to be paid?",
+       "When do we have to pay the bill?",
+       "When do we need to pay the bill?",
+       "When do I have to pay the bill?",
+       "When do I need to pay the bill?",
+       "What is the due date of the bill?",
+       "What is the due date for the bill?",
+       "What is the due date on the bill?",
+       "When is the due date for the bill?",
+       "By when do we have to pay the bill?"
+      ]
+     },
+     {
+      "id": "risparmio-energia-03-pay-online",
+      "en": "I pay my bills online",
+      "it": "Pago le bollette su internet",
+      "accept": [
+       "I pay my bills online",
+       "I pay the bills online",
+       "I pay the bills on the internet",
+       "I pay the bills over the internet",
+       "I pay bills online",
+       "I pay bills on the internet",
+       "I pay bills over the internet",
+       "I pay my bills on the internet",
+       "I pay my bills over the internet"
+      ]
+     },
+     {
+      "id": "risparmio-energia-03-appliance",
+      "en": "This appliance uses a lot of electricity",
+      "it": "Questo elettrodomestico consuma molta corrente",
+      "accept": [
+       "This appliance uses a lot of electricity",
+       "This appliance uses a lot of power",
+       "This appliance uses a lot of energy",
+       "This appliance uses lots of electricity",
+       "This appliance uses lots of power",
+       "This appliance uses lots of energy",
+       "This appliance consumes a lot of electricity",
+       "This appliance consumes a lot of power",
+       "This appliance consumes a lot of energy",
+       "This appliance consumes lots of electricity",
+       "This appliance consumes lots of energy",
+       "This household appliance uses a lot of electricity",
+       "This household appliance uses a lot of power",
+       "This household appliance uses a lot of energy",
+       "This household appliance consumes a lot of electricity",
+       "This household appliance consumes a lot of energy"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
