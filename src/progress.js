@@ -1,5 +1,5 @@
 // Progressi dell'utente: lezioni completate e carte di ripasso. Salvataggio best-effort.
-import { nextReview, campoRipasso, ripassoCredibile } from './srs.js';
+import { nextReview, dovuta, campoRipasso, campoRipasso2, ripassoCredibile } from './srs.js';
 import { rango, piuAvanti, campiPartenza } from './partenza.js';
 
 // Chiave di default: quella dell'app di inglese (cambiarla farebbe perdere i progressi).
@@ -26,7 +26,7 @@ export function sanitizzaProgressi(raw) {
       cards[id] = { box: c.box, due: c.due };
     }
   }
-  return { completed, cards, topicsOpen: raw.topicsOpen === true, ...campiPartenza(raw.partenza, raw.apertoFino), ...campoRipasso(raw.ripasso) };
+  return { completed, cards, topicsOpen: raw.topicsOpen === true, ...campiPartenza(raw.partenza, raw.apertoFino), ...campoRipasso(raw.ripasso), ...campoRipasso2(raw.ripasso2) };
 }
 
 function load(storage, KEY) {
@@ -78,6 +78,7 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange, onErro
         topicsOpen: state.topicsOpen,
         ...campiPartenza(state.partenza, state.apertoFino),
         ...campoRipasso(state.ripasso),
+        ...campoRipasso2(state.ripasso2),
       };
     },
     // Sposta il punto di partenza: non toglie mai lezioni fatte, carte o lezioni già aperte.
@@ -87,12 +88,13 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange, onErro
       state = { ...resto, ...campiPartenza(id, piuAvanti(partenza, apertoFino)) };
       save();
     },
-    // Lezione di oggi: la prima non fatta e aperta dalla partenza in poi; finite quelle, le saltate.
-    lezioneDiOggi(levels) {
+    // Lezione di oggi: la prima non fatta e aperta dalla partenza in poi; finite quelle, le saltate
+    // (con «saltate: false» no: a chi è partito avanti si propongono prima gli argomenti).
+    lezioneDiOggi(levels, { saltate = true } = {}) {
       const da = rango(state.partenza);
       const daFare = levels.flatMap((lv) => lv.lessons.map((lesson) => ({ lv, lesson })))
         .filter(({ lesson }) => !state.completed.includes(lesson.id) && unlocked(lesson.id, levels));
-      return daFare.find(({ lv }) => rango(lv.id) >= da) ?? daFare[0] ?? null;
+      return daFare.find(({ lv }) => rango(lv.id) >= da) ?? (saltate ? daFare[0] : null) ?? null;
     },
     // Vero se il livello n è stato saltato in avanti con il punto di partenza.
     oltre: (n) => aperto() > n,
@@ -101,16 +103,20 @@ export function createProgress(storage, KEY = CHIAVE_DEFAULT, { onChange, onErro
       state = sanitizzaProgressi(next);
       save();
     },
-    // Un ripasso finito: serve solo a non insistere più per quel giorno.
+    // Un ripasso finito: il primo del giorno va in «ripasso», dal secondo anche in «ripasso2».
     segnaRipasso(oggi) {
-      state = { ...state, ...campoRipasso(ripassoCredibile(state.ripasso, oggi), oggi) };
+      const primo = ripassoCredibile(state.ripasso, oggi);
+      const secondo = ripassoCredibile(state.ripasso2, oggi);
+      state = { ...state, ...campoRipasso2(secondo, primo === oggi ? oggi : undefined), ...campoRipasso(primo, oggi) };
       save();
     },
     completeLesson(id) {
       if (!state.completed.includes(id)) state.completed.push(id);
       save();
     },
-    recordAnswer(cardId, correct, today) {
+    // «soloSeDovuta» (allenamento libero): una risposta giusta in anticipo non alza il livello.
+    recordAnswer(cardId, correct, today, { soloSeDovuta = false } = {}) {
+      if (soloSeDovuta && correct && state.cards[cardId] && !dovuta(state.cards[cardId], today)) return;
       const card = state.cards[cardId] ?? { box: 1, due: today };
       state.cards[cardId] = nextReview(card, correct, today);
       save();

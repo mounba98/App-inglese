@@ -75,9 +75,6 @@ export function bentornato(genere, nome) {
   return n ? `${frase}, ${n}!` : `${frase}!`;
 }
 
-// Le parole da ripassare senza numeri che scoraggiano: oltre 20 si dice «20+».
-export const quante = (n) => (n > 20 ? '20+' : String(n));
-
 // «204 parole studiate · 31 lezioni fatte»; a zero non si dice niente.
 export function rigaTotali(parole, lezioni) {
   return [
@@ -86,11 +83,14 @@ export function rigaTotali(parole, lezioni) {
   ].filter(Boolean).join(' · ');
 }
 
-// Il pulsante in fondo al ripasso: quante parole avrà il prossimo giro.
-export function ripassaAltre(inAttesa, massimo) {
-  const n = Math.min(inAttesa, massimo);
-  return n === 1 ? 'Ripassa un\'altra parola' : `Ripassa altre ${n}`;
-}
+const altre = (n) => (n === 1 ? 'Un\'altra parola?' : `Altre ${n} parole?`);
 
-// Vero se oggi è già stato finito un ripasso (campo facoltativo «ripasso» dei progressi).
-export const ripassatoOggi = (stato, oggi) => stato?.ripasso === oggi;
+// Il pulsante in fondo al primo ripasso del giorno: quante parole avrà il giro dopo (un invito, non un compito).
+export const ripassaAltre = (inAttesa, massimo) => altre(Math.min(inAttesa, massimo));
+
+// La riga «Ripasso» della home: n = parole del prossimo giro, giri = ripassi già finiti oggi.
+export function testoRipasso(n, giri) {
+  if (giri >= 2) return 'Per oggi va bene così. Le altre parole aspettano.';
+  if (giri === 1) return `${altre(n)} Solo se ti va.`;
+  return n === 1 ? '1 parola pronta da ripassare.' : `${n} parole pronte da ripassare.`;
+}

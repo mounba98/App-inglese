@@ -130,3 +130,14 @@ test('argomenti: dopo il livello 3, oppure subito se si parte oltre il 3', () =>
   b.impostaPartenza('l1');
   assert.equal(b.topicsUnlocked(levels), true);
 });
+
+test('chi è partito più avanti: finiti gli ultimi livelli, le lezioni saltate si possono non proporre', () => {
+  const p = createProgress(null);
+  p.impostaPartenza(PARTENZE.cavo);
+  for (const lv of levels.slice(6)) for (const l of lv.lessons) p.completeLesson(l.id);
+  assert.equal(p.lezioneDiOggi(levels).lesson.id, levels[0].lessons[0].id);
+  assert.equal(p.lezioneDiOggi(levels, { saltate: false }), null);
+  assert.equal(p.isLessonUnlocked(levels[0].lessons[0].id, levels), true, 'nell\'elenco restano aperte');
+  const daZero = createProgress(null);
+  assert.equal(daZero.lezioneDiOggi(levels, { saltate: false }).lesson.id, levels[0].lessons[0].id);
+});

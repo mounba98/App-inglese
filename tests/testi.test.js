@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, normalizzaGenere, testoItaliano, dataOra, bentornato, quante } from '../src/testi.js';
+import { bravo, pronto, saluto, pulisciNome, lezioniSu, passo, normalizzaGenere, testoItaliano, dataOra, bentornato } from '../src/testi.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -70,11 +70,4 @@ test('bentornato: secondo il genere scelto, neutro se non c\'è', () => {
   assert.equal(bentornato('f', 'Anna'), 'Bentornata, Anna!');
   assert.equal(bentornato('m', ''), 'Bentornato!');
   assert.equal(bentornato(undefined, ''), 'Che bello rivederti!');
-});
-
-test('quante parole: niente numeri grandi', () => {
-  assert.equal(quante(1), '1');
-  assert.equal(quante(20), '20');
-  assert.equal(quante(21), '20+');
-  assert.equal(quante(104), '20+');
 });

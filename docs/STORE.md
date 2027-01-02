@@ -24,6 +24,7 @@ Richiesta di Nicola dell'1/1/2027: più argomenti e un'app che chiunque possa us
 - [x] Correzioni dal controllo di accessibilità, 17 punti. (1/1) Da provare con TalkBack su un telefono vero.
 - [x] Correzioni dalla seconda prova: cambio telefono, ripasso lungo, home con i progressi, pulsanti per gruppo, ordine delle parole, «have got», «please». (1/1)
 - [x] Salvataggio online che regge 5.590 frasi studiate. (1/1)
+- [x] Ripasso provato su 90 giorni simulati: parole nuove e sbagliate tornano prima, due giri leggeri al giorno, data del telefono sbagliata, ritorno dopo una pausa (`scegliRipasso` in `src/srs.js`). (2/1)
 - [x] Rete lenta, senza internet, memoria piena e versioni nuove con il pulsante «Aggiorna» (`tests-browser/rete.mjs`). (1/1)
 - [x] Passato prossimo: accettato anche «I've called the doctor» dove l'italiano lo permette, 333 risposte su 72 frasi. (1/1)
 

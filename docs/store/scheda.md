@@ -1,7 +1,7 @@
 # Scheda Google Play (italiano) — bozza
 
 Preparata il 1/1/2027 e aggiornata lo stesso giorno, confrontata con l'app (livelli, argomenti, errori spiegati, audio senza internet, punto di partenza, tasto indietro). I testi tra le righe `<!-- inizio:… -->` e `<!-- fine -->` sono quelli da incollare in Play Console.
-Nei testi non ci sono numeri esatti di livelli e argomenti (oggi sono 30 e 50): «oltre» resta vero quando se ne aggiungono. Se l'app cambia, ricontrollare le frasi. C'è solo la scheda in italiano; una in inglese non è stata preparata, perché l'app è tutta in italiano.
+Nei testi non ci sono numeri esatti di livelli e argomenti (il 2/1/2027 sono 38 e 70): «oltre» resta vero quando se ne aggiungono. Se l'app cambia, ricontrollare le frasi. C'è solo la scheda in italiano; una in inglese non è stata preparata, perché l'app è tutta in italiano.
 
 ## Titolo (massimo 30 caratteri; ora 16)
 
@@ -36,8 +36,8 @@ Quando sbagli
 L'app ti invita a riprovare. Al secondo errore mostra quello che hai scritto accanto alla risposta, con le parole diverse sottolineate.
 
 Che cosa trovi
-• Oltre 25 livelli, dai numeri e dai saluti fino al passato, al futuro e a «ha detto che…».
-• Oltre 40 argomenti di ogni giorno, divisi in gruppi: casa, cibo, salute, viaggi, lavoro, negozi e altro. Si aprono dopo i primi tre livelli, o subito se cominci più avanti.
+• Oltre 35 livelli, dai numeri e dai saluti fino al passato, al futuro e a «ha detto che…».
+• Oltre 60 argomenti di ogni giorno, divisi in gruppi: casa, cibo, salute, viaggi, lavoro, negozi e altro. Si aprono dopo i primi tre livelli, o subito se cominci più avanti.
 • Il ripasso, che ti ripropone le frasi dopo qualche tempo.
 • L'allenamento libero con le frasi già studiate, e i numeri sempre nuovi.
 
@@ -85,7 +85,7 @@ Altre dichiarazioni della console: nessun accesso con credenziali; non è un'app
 
 Ricontrollata il 1/1/2027 con `privacy.html`, `src/sync.js`, `src/online.js` e la guida ufficiale <https://support.google.com/googleplay/android-developer/answer/10787469>. Il modulo vero in console non è stato visto.
 
-Che cosa fa l'app: con il salvataggio acceso invia a Supabase il codice personale, le lezioni finite, le carte di ripasso (sigla della frase, livello, data), il giorno dell'ultimo ripasso, se gli argomenti sono aperti, il punto di partenza e il livello più avanti scelto. Il server aggiunge la data. Nome, impostazioni e risposte scritte non partono. Chi comincia adesso sceglie prima di qualsiasi invio (tranne se scrive un codice in «Ho già un codice»); chi usava già l'app tiene il salvataggio acceso e lo può spegnere.
+Che cosa fa l'app: con il salvataggio acceso invia a Supabase il codice personale, le lezioni finite, le carte di ripasso (sigla della frase, livello, data), i giorni degli ultimi ripassi, se gli argomenti sono aperti, il punto di partenza e il livello più avanti scelto. Il server aggiunge la data. Nome, impostazioni e risposte scritte non partono. Chi comincia adesso sceglie prima di qualsiasi invio (tranne se scrive un codice in «Ho già un codice»); chi usava già l'app tiene il salvataggio acceso e lo può spegnere.
 
 | Domanda | Risposta proposta | Perché | Chi decide |
 |---|---|---|---|

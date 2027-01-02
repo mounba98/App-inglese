@@ -3,7 +3,7 @@ import { loadContent, CORSO_DEFAULT, gruppiDiArgomenti } from './content.js';
 import { createProgress, TOPICS_AFTER_LEVELS } from './progress.js';
 import { PARTENZE, livelloEsistente } from './partenza.js';
 import { createLessonFlow, clearFeedback } from './lesson.js';
-import { dueCards, todayLocal, giorniFermi } from './srs.js';
+import { scegliRipasso, ripassiOggi, todayLocal, giorniFermi } from './srs.js';
 import { numberItems } from './numbers.js';
 import { pickPractice, nextMode } from './practice.js';
 import { hasSpeech, whenVoicesReady, speak } from './speech.js';
@@ -19,14 +19,13 @@ import { creaAggiornamento } from './aggiornamento.js';
 import { creaCopia, leggiCopia, nomeFileCopia, riassuntoCopia, MAX_BYTE_COPIA } from './copia.js';
 import { lessonStatus, STATUS_LABEL, paragrafiTeoria, distractorPool, choiceMode, isAscolto, reviewableItems } from './stato.js';
 import { icona, iconaArgomento, marchio, festa } from './icone.js';
-import { bravo, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra, bentornato, quante, suggerimentoParlato, rigaTotali, ripassaAltre, ripassatoOggi } from './testi.js';
-import { totali, argomentoDaContinuare, prossimaLezione, argomentiRimasti } from './riepilogo.js';
+import { bravo, saluto, pulisciNome, lezioniSu, passo, FRASE_FINE, testoItaliano, dataOra, bentornato, suggerimentoParlato, rigaTotali, ripassaAltre, testoRipasso } from './testi.js';
+import { totali, argomentoDaContinuare, prossimaLezione, argomentiRimasti, ritorno } from './riepilogo.js';
 import {
   leggiProfilo, salvaProfilo, haProgressi, leggiTema, salvaTema, leggiTesto, salvaTesto, applicaTema, applicaTesto, TEMI,
 } from './profilo.js';
 
 const REVIEW_MAX = 8;
-const GIORNI_PAUSA = 3; // dopo tanti giorni fermi, con molte parole in attesa, si ricomincia dal ripasso
 // Blocco dei pulsanti dopo ogni cambio schermata: è questa la guardia anti doppio tocco
 // che conta nell'app (quella in lesson.js è solo una difesa in più). Non portarlo a 0.
 const LOCK_MS = 300;
@@ -193,17 +192,25 @@ function show(...nodes) {
   if (!avvio && !ridisegno) mettiFuoco();
 }
 
+// Le parole del prossimo giro di ripasso (solo quelle che nel corso ci sono ancora).
 function reviewItems() {
-  const ids = dueCards(progress.get().cards, todayLocal());
-  return reviewableItems(ids, [...levels, ...topics]);
+  const { cards } = progress.get();
+  const gruppi = [...levels, ...topics];
+  const valide = Object.fromEntries(reviewableItems(Object.keys(cards), gruppi).map((it) => [it.id, cards[it.id]]));
+  return reviewableItems(scegliRipasso(valide, todayLocal(), REVIEW_MAX), gruppi);
+}
+
+// La lezione da proporre: a chi è partito avanti, finiti i livelli, prima gli argomenti delle lezioni saltate.
+function lezioneProposta() {
+  const prima = progress.topicsUnlocked(levels) && argomentiRimasti(topics, progress.get().completed) > 0;
+  return progress.lezioneDiOggi(levels, { saltate: !prima });
 }
 
 // Una riga-pulsante della home: icona, titolo, sottotitolo.
-function azione({ ico, titolo, testo, onclick, evidenza = false, contatore = null }) {
+function azione({ ico, titolo, testo, onclick, evidenza = false }) {
   return h('button', { class: `azione${evidenza ? ' evidenza' : ''}`, onclick },
     h('span', { class: 'ico' }, icona(ico, { size: 28 })),
     h('span', { class: 'testi' }, h('span', { class: 'titolo' }, titolo), testo ? h('span', { class: 'sotto' }, testo) : null),
-    contatore ? h('span', { class: 'contatore', 'aria-hidden': 'true' }, String(contatore)) : null,
     icona('avanti', { size: 22, classe: 'vai' }));
 }
 
@@ -232,13 +239,13 @@ function renderHome() {
   stopAudio();
   schermata(0);
   inizio = false;
-  const today = progress.lezioneDiOggi(levels);
+  const today = lezioneProposta();
   const review = reviewItems();
   const done = progress.get().completed;
   const fermi = giorniFermi(progress.get().cards, todayLocal());
-  const rientro = fermi !== null && fermi >= GIORNI_PAUSA && review.length >= REVIEW_MAX;
-  const basta = review.length > 0 && ripassatoOggi(progress.get(), todayLocal()); // un ripasso oggi è già stato fatto
-  const nodes = [testata(), cartaAggiornamento(), avvisoMemoria(), h('h1', { class: 'saluto' }, rientro ? bentornato(profilo.genere, profilo.nome) : saluto(profilo.nome))];
+  const { saluto: bentornata, conCalma: rientro } = ritorno(fermi, review.length, REVIEW_MAX);
+  const giri = ripassiOggi(progress.get(), todayLocal());
+  const nodes = [testata(), cartaAggiornamento(), avvisoMemoria(), h('h1', { class: 'saluto' }, bentornata ? bentornato(profilo.genere, profilo.nome) : saluto(profilo.nome))];
   const { parole, lezioni } = totali(progress.get(), [...levels, ...topics]);
   if (rigaTotali(parole, lezioni)) nodes.push(h('p', { class: 'muted totali' }, rigaTotali(parole, lezioni)));
   const allenabile = pickPractice(progress.get(), { levels, topics }, Math.random, 1).length > 0; // ci sono parole studiate (l'alfabeto da ascoltare non conta)
@@ -260,7 +267,7 @@ function renderHome() {
       h('button', { onclick: () => startLesson(today.lesson) }, `Inizia la lezione`),
     ));
   } else {
-    nodes.push(corsoFinito(review, basta, allenabile));
+    nodes.push(corsoFinito(review, giri, allenabile));
   }
   // Il codice si mostra dopo la prima lezione finita, sotto la lezione del giorno.
   if (done.length > 0 && online?.mostraCardCodice()) nodes.push(codiceCard());
@@ -270,15 +277,8 @@ function renderHome() {
     azioni.push(azione({ ico: 'lezione', titolo: 'Lezione di oggi', testo: today.lesson.title, onclick: () => startLesson(today.lesson) }));
   }
   if (!rientro && review.length > 0) {
-    const n = review.length;
-    // Fatto un ripasso oggi, non si insiste: niente numero né colore, ma ci si può tornare.
-    azioni.push(azione(basta ? {
-      ico: 'ripasso', titolo: 'Ripasso', testo: 'Per oggi va bene così. Le altre parole aspettano.', onclick: startReview,
-    } : {
-      ico: 'ripasso', titolo: 'Ripasso', evidenza: true, contatore: quante(n),
-      testo: n === 1 ? 'C\'è 1 parola da ripassare.' : `Ci sono ${n > 20 ? 'più di 20' : n} parole da ripassare.`,
-      onclick: startReview,
-    }));
+    // In evidenza solo il primo giro del giorno: il secondo è un invito, poi non si insiste.
+    azioni.push(azione({ ico: 'ripasso', titolo: 'Ripasso', evidenza: giri === 0, testo: testoRipasso(review.length, giri), onclick: startReview }));
   }
   const argomentiAperti = progress.topicsUnlocked(levels) && topics.length > 0;
   const aMeta = argomentiAperti ? argomentoDaContinuare(topics, done) : null;
@@ -313,27 +313,29 @@ function renderHome() {
   giornoHome = todayLocal();
 }
 
-// Corso finito: complimenti, e che cosa resta da fare.
-function corsoFinito(review, basta, allenabile) {
+// Livelli finiti (tutti, o tutti quelli dalla partenza in poi): complimenti, e che cosa resta da fare.
+function corsoFinito(review, giri, allenabile) {
   const restano = argomentiRimasti(topics, progress.get().completed);
-  const n = Math.min(review.length, REVIEW_MAX);
+  const saltate = progress.lezioneDiOggi(levels) !== null;
+  const n = review.length;
   let dopo;
   if (restano > 0) {
     dopo = [
       h('p', {}, restano === 1 ? 'Ti resta 1 argomento da scoprire.' : `Ti restano ${restano} argomenti da scoprire.`),
       h('button', { onclick: () => renderTopics() }, 'Argomenti'),
+      saltate ? h('p', {}, 'Le lezioni che hai saltato sono in «Tutte le lezioni».') : null,
     ];
   } else {
     dopo = [
       h('p', {}, 'Hai fatto anche tutti gli argomenti. Per non dimenticare, ogni tanto ripassa.'),
-      review.length > 0 && !basta
+      n > 0 && giri === 0
         ? h('button', { onclick: startReview }, n === 1 ? 'Ripassa 1 parola' : `Ripassa ${n} parole`)
         : allenabile ? h('button', { onclick: startTraining }, 'Allenamento libero') : null,
     ];
   }
   return h('section', { class: 'hero' },
-    h('h2', {}, 'Hai finito il corso!'),
-    h('p', {}, `${bravo(profilo.genere)} Hai fatto tutte le lezioni.`),
+    h('h2', {}, saltate ? 'Sei in fondo ai livelli!' : 'Hai finito il corso!'),
+    h('p', {}, `${bravo(profilo.genere)} ${saltate ? `Hai fatto le lezioni dal livello ${numeroLivello(livelloDiPartenza())} in poi.` : 'Hai fatto tutte le lezioni.'}`),
     ...dopo);
 }
 
@@ -1522,12 +1524,12 @@ function renderDone() {
     session.recorded = true;
     if (!lesson.isPractice) {
       const today = todayLocal();
-      for (const [id, ok] of Object.entries(flow.results())) progress.recordAnswer(id, ok, today);
+      for (const [id, ok] of Object.entries(flow.results())) progress.recordAnswer(id, ok, today, { soloSeDovuta: !!lesson.isTraining });
       if (lesson.isReview) progress.segnaRipasso(today);
       else if (!lesson.isTraining) {
-        const mancava = progress.lezioneDiOggi(levels) !== null;
+        const mancava = lezioneProposta() !== null;
         progress.completeLesson(lesson.id);
-        session.corsoFinito = mancava && progress.lezioneDiOggi(levels) === null; // era l'ultima
+        session.corsoFinito = mancava && lezioneProposta() === null; // era l'ultima
       }
     }
   }
@@ -1538,16 +1540,20 @@ function renderDone() {
   schermata(livelloLezione(), leave); // lezione finita: «indietro» torna da dove si è partiti
   const { topic, fromAll, giu } = session;
   const dopo = topic ? prossimaLezione(topic, lesson.id, progress.get().completed) : null;
-  const inAttesa = lesson.isReview ? reviewItems().length : 0;
+  // Dopo il primo giro si offre il secondo; dopo il secondo, «per oggi va bene così».
+  const giri = lesson.isReview ? ripassiOggi(progress.get(), todayLocal()) : 0;
+  const inAttesa = giri === 1 ? reviewItems().length : 0;
   const tipo = lesson.isPractice ? 'numeri' : lesson.isTraining ? 'allenamento' : lesson.isReview ? 'ripasso' : 'lezione';
   show(
     h('div', { class: 'card fine' },
       festa(),
       h('h1', { class: 'prompt' }, `${FRASE_FINE[tipo]} ${bravo(profilo?.genere)}`),
       session.corsoFinito ? [
-        h('h2', {}, 'Hai finito tutto il corso!'),
-        h('p', {}, 'Hai fatto tutte le lezioni. Restano gli argomenti e il ripasso, quando vuoi.'),
-      ] : h('p', { class: 'muted' }, 'Puoi fermarti qui o continuare.'),
+        h('h2', {}, progress.lezioneDiOggi(levels) ? 'Sei in fondo ai livelli!' : 'Hai finito tutto il corso!'),
+        h('p', {}, progress.lezioneDiOggi(levels)
+          ? 'Restano gli argomenti, il ripasso e le lezioni che hai saltato, quando vuoi.'
+          : 'Hai fatto tutte le lezioni. Restano gli argomenti e il ripasso, quando vuoi.'),
+      ] : h('p', { class: 'muted' }, giri >= 2 ? 'Per oggi va bene così.' : 'Puoi fermarti qui o continuare.'),
     ),
     avvisoMemoria(),
     esitoPrima(),

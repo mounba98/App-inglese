@@ -2,7 +2,7 @@
 // Dentro ci sono solo lezioni fatte, carte di ripasso, argomenti aperti e punto di partenza: mai il nome, mai il codice.
 import { sanitizzaProgressi } from './progress.js';
 import { campiPartenza } from './partenza.js';
-import { campoRipasso } from './srs.js';
+import { campoRipasso, campoRipasso2 } from './srs.js';
 
 export const FORMATO_COPIA = 'inglese-progressi';
 export const VERSIONE_COPIA = 1;
@@ -14,7 +14,7 @@ const YMD = /^\d{4}-\d{2}-\d{2}$/;
 
 export function creaCopia(stato) {
   const p = sanitizzaProgressi(stato);
-  return { formato: FORMATO_COPIA, versione: VERSIONE_COPIA, completed: p.completed, cards: p.cards, topicsOpen: p.topicsOpen, ...campiPartenza(p.partenza, p.apertoFino), ...campoRipasso(p.ripasso) };
+  return { formato: FORMATO_COPIA, versione: VERSIONE_COPIA, completed: p.completed, cards: p.cards, topicsOpen: p.topicsOpen, ...campiPartenza(p.partenza, p.apertoFino), ...campoRipasso(p.ripasso), ...campoRipasso2(p.ripasso2) };
 }
 
 export function nomeFileCopia(data = new Date()) {

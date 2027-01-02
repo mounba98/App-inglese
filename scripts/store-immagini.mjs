@@ -82,8 +82,10 @@ const lezioni = levels.flatMap((l) => l.lessons);
 const OGGI = 'l4-03'; // la «lezione di oggi» nelle schermate
 const fatte = lezioni.slice(0, lezioni.findIndex((l) => l.id === OGGI));
 const cards = {};
+// Date vicine a oggi, come chi ha studiato ieri: quelle impossibili l'app le prende per un orologio sbagliato.
+const fra = (giorni) => new Date(Date.now() + giorni * 86_400_000).toISOString().slice(0, 10);
 fatte.filter((l) => l.tipo !== 'ascolto').flatMap((l) => l.items).forEach((it, i) => {
-  cards[it.id] = { box: 2 + (i % 3), due: i % 14 === 0 ? '2020-01-01' : '2099-01-01' };
+  cards[it.id] = i % 14 === 0 ? { box: 2, due: fra(0) } : { box: 4, due: fra(6) };
 });
 const progressi = { completed: fatte.map((l) => l.id), cards, topicsOpen: false };
 // L'audio vero si genera solo alla pubblicazione. Qui l'indice è finto, con il peso medio di un file
