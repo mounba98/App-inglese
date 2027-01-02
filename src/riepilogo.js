@@ -1,6 +1,15 @@
 // Quanto è stato fatto e che cosa viene dopo: logica pura, nessun DOM.
 import { reviewableItems } from './stato.js';
 
+// Chi torna: dopo 3 giorni un bentornato; solo dopo 10 la home mette il ripasso davanti alla lezione
+// (così chi studia una volta alla settimana trova la sua lezione). Con meno di un giro in attesa, niente.
+const GIORNI_SALUTO = 3;
+const GIORNI_PAUSA = 10;
+export function ritorno(fermi, attesa, giro) {
+  const via = (giorni) => fermi !== null && fermi >= giorni && attesa >= giro;
+  return { saluto: via(GIORNI_SALUTO), conCalma: via(GIORNI_PAUSA) };
+}
+
 // Per la riga della home: parole con una carta e lezioni fatte, contando solo ciò che c'è ancora nel corso.
 export function totali(stato, groups) {
   const fatte = new Set(stato.completed);

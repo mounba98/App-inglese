@@ -541,12 +541,18 @@ const prove = {
       await page.locator('.esito-prima').filter({ hasText: comeScritta(parola.en) }).waitFor();
     }
     await page.locator('.card.fine').waitFor();
-    await page.getByRole('button', { name: 'Ripassa altre 3' }).waitFor();
+    await page.getByRole('button', { name: 'Altre 3 parole?' }).waitFor();
     assert.match(await page.getByRole('button', { name: 'Torna alla home' }).getAttribute('class') ?? '', /^$/, 'il pulsante principale resta la home');
     await entraNelloSchermo(page, 'fine ripasso');
     await tocca(page, 'Torna alla home');
-    await page.getByRole('button', { name: /^Ripasso.*Per oggi va bene così\. Le altre parole aspettano\./ }).waitFor();
-    assert.equal(await page.locator('.contatore').count(), 0);
+    await page.getByRole('button', { name: /^Ripasso.*Altre 3 parole\? Solo se ti va\./ }).click();
+    for (const parola of parole.slice(8)) {
+      await page.locator('#risposta').fill(parola.en);
+      await tocca(page, 'Controlla');
+      await page.locator('.esito-prima').filter({ hasText: comeScritta(parola.en) }).waitFor();
+    }
+    await page.locator('.card.fine').getByText('Per oggi va bene così.').waitFor();
+    assert.equal(await page.getByRole('button', { name: /^Altre|altra parola/ }).count(), 0);
     await context.close();
   },
 
@@ -644,7 +650,7 @@ const prove = {
     const oggi = `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`;
     const { context, page } = await telefono({
       memoria: {
-        'inglese-v1': JSON.stringify({ completed: ['l1-01'], cards: { [carta]: { box: 1, due: '2000-01-01' } }, topicsOpen: false, ripasso: oggi }),
+        'inglese-v1': JSON.stringify({ completed: ['l1-01'], cards: { [carta]: { box: 1, due: '2000-01-01' } }, topicsOpen: false, ripasso: oggi, ripasso2: oggi }),
         'inglese-profilo': '{"nome":"Anna","genere":"f"}',
         'inglese-v1-online': '0',
       },
@@ -663,7 +669,7 @@ const prove = {
       window.scarto = 5 * 86_400_000;
       document.dispatchEvent(new Event('visibilitychange'));
     });
-    await page.getByText('C\'è 1 parola da ripassare.').waitFor();
+    await page.getByText('1 parola pronta da ripassare.').waitFor();
     await context.close();
   },
 

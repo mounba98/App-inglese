@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { argomentoDaContinuare, prossimaLezione, argomentiRimasti, totali } from '../src/riepilogo.js';
-import { rigaTotali, ripassaAltre, ripassatoOggi } from '../src/testi.js';
+import { rigaTotali, ripassaAltre } from '../src/testi.js';
 
 const lez = (id, items = [], extra = {}) => ({ id, title: id, items: items.map((i) => ({ id: i })), ...extra });
 const topics = [
@@ -51,13 +51,7 @@ test('rigaTotali: singolare, plurale, niente a zero', () => {
 });
 
 test('ripassaAltre: al massimo il numero della sessione, o quelle che restano', () => {
-  assert.equal(ripassaAltre(30, 8), 'Ripassa altre 8');
-  assert.equal(ripassaAltre(3, 8), 'Ripassa altre 3');
-  assert.equal(ripassaAltre(1, 8), 'Ripassa un\'altra parola');
-});
-
-test('ripassatoOggi: solo con la data di oggi', () => {
-  assert.equal(ripassatoOggi({ ripasso: '2027-01-01' }, '2027-01-01'), true);
-  assert.equal(ripassatoOggi({ ripasso: '2026-12-31' }, '2027-01-01'), false);
-  assert.equal(ripassatoOggi({}, '2027-01-01'), false);
+  assert.equal(ripassaAltre(30, 8), 'Altre 8 parole?');
+  assert.equal(ripassaAltre(3, 8), 'Altre 3 parole?');
+  assert.equal(ripassaAltre(1, 8), 'Un\'altra parola?');
 });
